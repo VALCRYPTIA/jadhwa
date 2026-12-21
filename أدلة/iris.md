@@ -25,3 +25,5 @@
 ## نسب البيانات وترخيصها
 
 Fisher, R. (1936). *Iris* [Dataset]. UCI Machine Learning Repository. [DOI: 10.24432/C56C76](https://doi.org/10.24432/C56C76). استُخدم ملف [bezdekIris.data](https://archive.ics.uci.edu/ml/machine-learning-databases/iris/bezdekIris.data). ترخيص القياسات المشتقة [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) كما هو مبيّن في [صفحة UCI](https://archive.ics.uci.edu/dataset/53/iris)، منفصل عن رخصة MIT لشيفرة المشروع. التغييرات: انتقاء نوعين وميزتين، وتمثيل القياسات بالأعشار، وترقيم المصدر، وتقسيم السجلات وترتيبها.
+
+[التحقق المتقاطع](iris-cv.md) يعيد هذا القسم ويجمع النتائج من الأقسام الأربعة.
