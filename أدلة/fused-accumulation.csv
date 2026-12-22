@@ -1,0 +1,11 @@
+round,mode,step_us
+1,baseline,1193552
+1,fused,1199697
+2,fused,1118476
+2,baseline,1193435
+3,baseline,1208453
+3,fused,1150075
+4,fused,1147474
+4,baseline,1260827
+5,baseline,1181297
+5,fused,1164989
