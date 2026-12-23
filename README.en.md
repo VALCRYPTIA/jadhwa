@@ -1,0 +1,35 @@
+# Jadhwa | جذوة
+
+**A Burhan-native deep learning framework — 0.1.0-alpha.1 release candidate.**
+
+[Arabic README](README.md) · [Release qualification](أدلة/alpha-release.md) · [MIT](LICENSE)
+
+Jadhwa implements reverse-mode autodifferentiation, dense tensors, elementwise broadcasting, ReLU, dense networks, and minibatch/full-batch gradient accumulation in Burhan. It delegates numerical matrix arithmetic to Masfufa. No Python, C or Rust implementation is part of the Jadhwa source. The PyTorch reference is external and used solely for measurement.
+
+## Verified scope
+
+- 120 checks across 15 test programs per target: native Linux x86-64 (public starter), Wasm/Node, i386, and RV32IMFD (historical pinned compiler).
+- 73 gradient and weight values matched the small repeated-block reference for a synthetic 720-row full-batch update.
+- A matched native Iris comparison gave 24/24 held-out classifications for both Jadhwa and PyTorch. Fused Jadhwa used about 20 MiB peak process RSS versus 206 MiB for PyTorch; warm update medians were 62.78 ms versus 0.694 ms. This is one fixed CPU workload, not general PyTorch parity.
+
+## Getting started
+
+Download and verify the [pinned Burhan Linux x86-64 starter](https://github.com/LeaderX404/Burhan/tree/231ffa78d6d3877f9cf6b2a3fa534a867ebcdb0f/release-preview/2026-12-23-public). Stage the [exact Masfufa source](https://github.com/LeaderX404/Burhan/blob/36253b9741a1215354538d0d96bec41f1654a8eb/حزم/مصفوفة/مصفوفة.burhan) at `اعتماديات/مصفوفة.burhan`; its Git blob is `3fcdb3bf9d8ca4c5db7305679f37c9ab05b76464`, identical to the pinned standalone library. Compile `اختبار.burhan` with Burhan and run the result; 15 success lines are expected. See the [full test inventory](أدلة/alpha-tests.tsv).
+
+```text
+استورد "موتر.burhan"
+اجعل شريط = موتر_شريط()
+اجعل س = موتر_مدخل(شريط، موتر_أنشئ([2، 1]، [2، 3]))
+اجعل ص = موتر_مدخل(شريط، موتر_أنشئ([1، 2]، [4، 5]))
+اجعل خرج = موتر_مجموع(شريط، موتر_ضرب_عنصري(شريط، س، ص))
+اجعل مشتقات = موتر_رجوع(شريط، خرج)
+اطبع_سطر مشتقات[س]
+```
+
+Expected gradient: `[[2، 1]، [9، 9]]`.
+
+## Limits and contributions
+
+The current tensor cap is 256 elements and six axes, with 128 tape nodes. No GPU, automatic device interchange, batched matmul or higher-order autodiff is supported. Longer training on 720 rows can exhaust the Burhan runtime's internal allocation arena; do not use this alpha as an unrestricted production training engine. See the qualification report for reproducible numbers and the exact scope of failures. All project code, tests and examples must remain in Burhan. The code is MIT-licensed; experimental datasets retain their documented licenses and attribution.
+
+The [Raisin evaluation](أدلة/raisin-alpha.md) reached 759/900 (84.33%) across five stratified folds after eight updates; the matched nearest-centroid control tied it, and ridge reached 780/900. A 14-update attempt was blocked by the runtime arena.

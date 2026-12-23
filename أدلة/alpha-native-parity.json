@@ -1,0 +1,75 @@
+{
+  "cpu": 0,
+  "rounds": [
+    {
+      "round": 1,
+      "backend": "Jadhwa-base",
+      "max_parameter": 4.6629367034256575e-15,
+      "max_prediction": 2.6645352591003757e-15,
+      "mse_difference": 4.163336342344337e-17
+    },
+    {
+      "round": 1,
+      "backend": "Jadhwa-fused",
+      "max_parameter": 4.6629367034256575e-15,
+      "max_prediction": 2.6645352591003757e-15,
+      "mse_difference": 4.163336342344337e-17
+    },
+    {
+      "round": 2,
+      "backend": "Jadhwa-base",
+      "max_parameter": 4.6629367034256575e-15,
+      "max_prediction": 2.6645352591003757e-15,
+      "mse_difference": 4.163336342344337e-17
+    },
+    {
+      "round": 2,
+      "backend": "Jadhwa-fused",
+      "max_parameter": 4.6629367034256575e-15,
+      "max_prediction": 2.6645352591003757e-15,
+      "mse_difference": 4.163336342344337e-17
+    },
+    {
+      "round": 3,
+      "backend": "Jadhwa-base",
+      "max_parameter": 4.6629367034256575e-15,
+      "max_prediction": 2.6645352591003757e-15,
+      "mse_difference": 4.163336342344337e-17
+    },
+    {
+      "round": 3,
+      "backend": "Jadhwa-fused",
+      "max_parameter": 4.6629367034256575e-15,
+      "max_prediction": 2.6645352591003757e-15,
+      "mse_difference": 4.163336342344337e-17
+    },
+    {
+      "round": 4,
+      "backend": "Jadhwa-base",
+      "max_parameter": 4.6629367034256575e-15,
+      "max_prediction": 2.6645352591003757e-15,
+      "mse_difference": 4.163336342344337e-17
+    },
+    {
+      "round": 4,
+      "backend": "Jadhwa-fused",
+      "max_parameter": 4.6629367034256575e-15,
+      "max_prediction": 2.6645352591003757e-15,
+      "mse_difference": 4.163336342344337e-17
+    },
+    {
+      "round": 5,
+      "backend": "Jadhwa-base",
+      "max_parameter": 4.6629367034256575e-15,
+      "max_prediction": 2.6645352591003757e-15,
+      "mse_difference": 4.163336342344337e-17
+    },
+    {
+      "round": 5,
+      "backend": "Jadhwa-fused",
+      "max_parameter": 4.6629367034256575e-15,
+      "max_prediction": 2.6645352591003757e-15,
+      "mse_difference": 4.163336342344337e-17
+    }
+  ]
+}
