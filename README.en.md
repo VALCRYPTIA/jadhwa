@@ -14,10 +14,10 @@ Jadhwa implements reverse-mode autodifferentiation, dense tensors, elementwise b
 
 ## Getting started
 
-Download and verify the [pinned Burhan Linux x86-64 starter](https://github.com/LeaderX404/Burhan/tree/231ffa78d6d3877f9cf6b2a3fa534a867ebcdb0f/release-preview/2026-12-23-public). Stage the [exact Masfufa source](https://github.com/LeaderX404/Burhan/blob/36253b9741a1215354538d0d96bec41f1654a8eb/حزم/مصفوفة/مصفوفة.burhan) at `اعتماديات/مصفوفة.burhan`; its Git blob is `3fcdb3bf9d8ca4c5db7305679f37c9ab05b76464`, identical to the pinned standalone library. Compile `اختبار.burhan` with Burhan and run the result; 15 success lines are expected. See the [full test inventory](أدلة/alpha-tests.tsv).
+Download and verify the [pinned Burhan Linux x86-64 starter](https://github.com/LeaderX404/Burhan/tree/231ffa78d6d3877f9cf6b2a3fa534a867ebcdb0f/release-preview/2026-12-23-public). Stage the [exact Masfufa source](https://github.com/LeaderX404/Burhan/blob/36253b9741a1215354538d0d96bec41f1654a8eb/حزم/مصفوفة/مصفوفة.burhan) at `اعتماديات/مصفوفة.برهان`; its Git blob is `3fcdb3bf9d8ca4c5db7305679f37c9ab05b76464`, identical to the pinned standalone library. Compile `اختبار.برهان` with Burhan and run the result; 15 success lines are expected. See the [full test inventory](أدلة/alpha-tests.tsv).
 
 ```text
-استورد "موتر.burhan"
+استورد "موتر.برهان"
 اجعل شريط = موتر_شريط()
 اجعل س = موتر_مدخل(شريط، موتر_أنشئ([2، 1]، [2، 3]))
 اجعل ص = موتر_مدخل(شريط، موتر_أنشئ([1، 2]، [4، 5]))
