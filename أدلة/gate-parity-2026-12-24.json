@@ -1,0 +1,95 @@
+{
+  "wide": {
+    "same_state": true,
+    "max_abs_vs_torch": {
+      "weights": 7.313594174718219e-15,
+      "first": 4.5102810375396984e-17,
+      "second": 1.3552527156068805e-20,
+      "loss": 2.6645352591003757e-15,
+      "probabilities": 7.355227538141662e-16
+    },
+    "heldout": 32,
+    "correct": 6,
+    "sha256": "eca448e96ed46b0b5862bf5f67f6e92bb9ba2d6a683d19f10ac30b7e4530deb6",
+    "old_wins": 9,
+    "torch_wins": 8,
+    "sparse_candidate_torch_wins": 9,
+    "rounds": 9,
+    "old_ms": 1.0679541255740332,
+    "gate_ms": 0.40247762444778346,
+    "sparse_candidate_ms": 0.3995766246589483,
+    "torch_ms": 0.6899278751006932,
+    "own_speedup": 2.6534496844124242,
+    "torch_speedup": 1.7142018169266027,
+    "paired_median_speedup": 1.7652808352258529
+  },
+  "sparse": {
+    "same_state": true,
+    "max_abs_vs_torch": {
+      "weights": 5.051514762044462e-15,
+      "first": 4.597017211338539e-17,
+      "second": 1.2176098616780567e-20,
+      "loss": 1.7763568394002505e-15,
+      "probabilities": 5.828670879282072e-16
+    },
+    "heldout": 32,
+    "correct": 2,
+    "sha256": "1a05b66447f8cd6a48bd789b9e3ceb32f9a7bb1d4f0dc9fdca369b9128a39e1f",
+    "old_wins": 9,
+    "torch_wins": 9,
+    "sparse_candidate_torch_wins": 7,
+    "rounds": 9,
+    "old_ms": 1.0199218750130967,
+    "gate_ms": 0.3972166250605369,
+    "sparse_candidate_ms": 0.38515512460435275,
+    "torch_ms": 0.575755624595331,
+    "own_speedup": 2.5676716699802227,
+    "torch_speedup": 1.4494751434625484,
+    "paired_median_speedup": 1.6679850452227853
+  },
+  "wine": {
+    "same_state": true,
+    "max_abs_vs_torch": {
+      "weights": 5.551115123125783e-16,
+      "first": 1.734723475976807e-17,
+      "second": 1.6940658945086007e-20,
+      "loss": 2.220446049250313e-16,
+      "probabilities": 7.216449660063518e-16
+    },
+    "heldout": 34,
+    "correct": 22,
+    "sha256": "722790722e89225e4bee45ae88679072fefdd3255e1df88dc3c402b2238fc14d",
+    "old_wins": 5,
+    "torch_wins": 5,
+    "sparse_candidate_torch_wins": 5,
+    "rounds": 5,
+    "old_ms": 0.6667645002380596,
+    "gate_ms": 0.13225912516645622,
+    "sparse_candidate_ms": 0.14061900037631858,
+    "torch_ms": 0.5691930000466527,
+    "own_speedup": 5.041349694388917,
+    "torch_speedup": 4.303619877496456,
+    "paired_median_speedup": 5.022389028583755
+  },
+  "confirm": {
+    "same_state": true,
+    "max_abs_vs_torch": {
+      "weights": 7.313594174718219e-15,
+      "first": 4.5102810375396984e-17,
+      "second": 1.3552527156068805e-20,
+      "loss": 2.6645352591003757e-15,
+      "probabilities": 7.355227538141662e-16
+    },
+    "heldout": 32,
+    "correct": 6,
+    "rounds": 5,
+    "old_wins": 5,
+    "torch_wins": 4,
+    "old_ms": 1.0330197501389193,
+    "gate_ms": 0.40284262558998307,
+    "torch_ms": 0.7035990001895698,
+    "own_speedup": 2.5643258297852927,
+    "torch_speedup": 1.746585280440753,
+    "paired_median_speedup": 1.8504936393388622
+  }
+}
