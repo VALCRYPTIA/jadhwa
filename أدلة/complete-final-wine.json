@@ -1,0 +1,73 @@
+{
+  "records": [
+    {
+      "name": "bench-wine-integrated-final",
+      "round": 1,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 2.0631201246033015,
+      "rss_kib": 7468,
+      "setup_two_steps_ms": 107.50108799766167,
+      "useful_result_ms": 183.16868799956865
+    },
+    {
+      "name": "bench-fused8",
+      "round": 1,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 2.934420999736176,
+      "rss_kib": 26600,
+      "setup_two_steps_ms": 611.5869770001154,
+      "useful_result_ms": 1248.653798000305
+    },
+    {
+      "name": "bench-fused8",
+      "round": 2,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 3.1399609997606603,
+      "rss_kib": 26572,
+      "setup_two_steps_ms": 744.8557490024541,
+      "useful_result_ms": 1419.9003030007589
+    },
+    {
+      "name": "bench-wine-integrated-final",
+      "round": 2,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 2.0809343750443077,
+      "rss_kib": 7472,
+      "setup_two_steps_ms": 94.10320599999977,
+      "useful_result_ms": 181.7538909999712
+    },
+    {
+      "name": "bench-wine-integrated-final",
+      "round": 3,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 2.906987000187655,
+      "rss_kib": 7472,
+      "setup_two_steps_ms": 111.79306000121869,
+      "useful_result_ms": 196.63174400193384
+    },
+    {
+      "name": "bench-fused8",
+      "round": 3,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 2.4815586252771027,
+      "rss_kib": 26568,
+      "setup_two_steps_ms": 605.2500490004604,
+      "useful_result_ms": 1281.2916260008933
+    }
+  ],
+  "summary": {
+    "bench-wine-integrated-final": {
+      "step_ms": 2.0809343750443077,
+      "rss_kib": 7472,
+      "setup_two_steps_ms": 107.50108799766167,
+      "useful_result_ms": 183.16868799956865
+    },
+    "bench-fused8": {
+      "step_ms": 2.934420999736176,
+      "rss_kib": 26572,
+      "setup_two_steps_ms": 611.5869770001154,
+      "useful_result_ms": 1281.2916260008933
+    }
+  },
+  "logical_cpu": 0
+}

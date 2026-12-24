@@ -1,0 +1,73 @@
+{
+  "records": [
+    {
+      "name": "bench-integrated-final",
+      "round": 1,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 11.853638749926176,
+      "rss_kib": 26304,
+      "setup_two_steps_ms": 224.99874400091358,
+      "useful_result_ms": 549.2880390011123
+    },
+    {
+      "name": "bench-wide-jadhwa",
+      "round": 1,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 13.350783999612759,
+      "rss_kib": 115744,
+      "setup_two_steps_ms": 1175.5769529991085,
+      "useful_result_ms": 5922.00903200137
+    },
+    {
+      "name": "bench-wide-jadhwa",
+      "round": 2,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 9.935257624874794,
+      "rss_kib": 115708,
+      "setup_two_steps_ms": 1362.5978459967882,
+      "useful_result_ms": 5986.620593997941
+    },
+    {
+      "name": "bench-integrated-final",
+      "round": 2,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 9.115017000112857,
+      "rss_kib": 26308,
+      "setup_two_steps_ms": 192.64341800226248,
+      "useful_result_ms": 488.10509700342664
+    },
+    {
+      "name": "bench-integrated-final",
+      "round": 3,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 11.094008500094787,
+      "rss_kib": 26304,
+      "setup_two_steps_ms": 241.75170899980003,
+      "useful_result_ms": 571.3997530001507
+    },
+    {
+      "name": "bench-wide-jadhwa",
+      "round": 3,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 10.788698750275216,
+      "rss_kib": 115712,
+      "setup_two_steps_ms": 1201.5048939974804,
+      "useful_result_ms": 5873.692304998258
+    }
+  ],
+  "summary": {
+    "bench-integrated-final": {
+      "step_ms": 11.094008500094787,
+      "rss_kib": 26304,
+      "setup_two_steps_ms": 224.99874400091358,
+      "useful_result_ms": 549.2880390011123
+    },
+    "bench-wide-jadhwa": {
+      "step_ms": 10.788698750275216,
+      "rss_kib": 115712,
+      "setup_two_steps_ms": 1201.5048939974804,
+      "useful_result_ms": 5922.00903200137
+    }
+  },
+  "logical_cpu": 0
+}

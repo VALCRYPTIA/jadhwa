@@ -1,0 +1,95 @@
+{
+  "cpu": 0,
+  "records": [
+    {
+      "round": 1,
+      "path": "instrumented",
+      "setup_ms": 1271.764393997728,
+      "step_ms": 13.110974750361493,
+      "post_ms": 4706.166525997105,
+      "result_ms": 6082.818717997725,
+      "rss_kib": 115712,
+      "checkpoint_encode_ms": 3355.6352619998506,
+      "checkpoint_print_ms": 0.800271998741664,
+      "loss_ms": 1082.5893340006587,
+      "prediction_ms": 260.969382001349,
+      "prediction_print_ms": 6.1091129973647185
+    },
+    {
+      "round": 1,
+      "path": "baseline",
+      "setup_ms": 1303.4010830015177,
+      "step_ms": 9.412605249963235,
+      "post_ms": 4575.036344998807,
+      "result_ms": 5953.738270000031,
+      "rss_kib": 115728
+    },
+    {
+      "round": 2,
+      "path": "baseline",
+      "setup_ms": 1277.6602749981976,
+      "step_ms": 9.903738000048179,
+      "post_ms": 4576.182136999705,
+      "result_ms": 5933.072315998288,
+      "rss_kib": 115712
+    },
+    {
+      "round": 2,
+      "path": "instrumented",
+      "setup_ms": 1464.0928490007354,
+      "step_ms": 12.190132874820847,
+      "post_ms": 5071.787019001931,
+      "result_ms": 6633.400931001233,
+      "rss_kib": 115712,
+      "checkpoint_encode_ms": 3786.878209000861,
+      "checkpoint_print_ms": 1.4257760012696963,
+      "loss_ms": 1015.8865279991005,
+      "prediction_ms": 264.37821299987263,
+      "prediction_print_ms": 2.9316600011952687
+    },
+    {
+      "round": 3,
+      "path": "instrumented",
+      "setup_ms": 1494.1437010020309,
+      "step_ms": 11.762031499984005,
+      "post_ms": 4464.7815539974545,
+      "result_ms": 6053.021506999357,
+      "rss_kib": 115712,
+      "checkpoint_encode_ms": 3402.9782120014715,
+      "checkpoint_print_ms": 1.7526880001241807,
+      "loss_ms": 829.8408589980681,
+      "prediction_ms": 227.35254600047483,
+      "prediction_print_ms": 2.7797549992101267
+    },
+    {
+      "round": 3,
+      "path": "baseline",
+      "setup_ms": 1195.2289149994613,
+      "step_ms": 8.913790250062448,
+      "post_ms": 4592.018762999942,
+      "result_ms": 5858.557999999903,
+      "rss_kib": 115708
+    }
+  ],
+  "summary": {
+    "instrumented": {
+      "setup_ms": 1464.0928490007354,
+      "step_ms": 12.190132874820847,
+      "post_ms": 4706.166525997105,
+      "result_ms": 6082.818717997725,
+      "rss_kib": 115712,
+      "checkpoint_encode_ms": 3402.9782120014715,
+      "checkpoint_print_ms": 1.4257760012696963,
+      "loss_ms": 1015.8865279991005,
+      "prediction_ms": 260.969382001349,
+      "prediction_print_ms": 2.9316600011952687
+    },
+    "baseline": {
+      "setup_ms": 1277.6602749981976,
+      "step_ms": 9.412605249963235,
+      "post_ms": 4576.182136999705,
+      "result_ms": 5933.072315998288,
+      "rss_kib": 115712
+    }
+  }
+}
