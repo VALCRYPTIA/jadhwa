@@ -51,3 +51,6 @@ Expected gradient: `[[2، 1]، [9، 9]]`.
 The current tensor cap is 256 elements and six axes, with 128 tape nodes. No GPU, automatic device interchange, batched matmul or higher-order autodiff is supported. Longer training on 720 rows can exhaust the Burhan runtime's internal allocation arena; do not use this alpha as an unrestricted production training engine. See the qualification report for reproducible numbers and the exact scope of failures. All project code, tests and examples must remain in Burhan. The code is MIT-licensed; experimental datasets retain their documented licenses and attribution.
 
 The [Raisin evaluation](أدلة/raisin-alpha.md) reached 759/900 (84.33%) across five stratified folds after eight updates; the matched nearest-centroid control tied it, and ridge reached 780/900. A 14-update attempt was blocked by the runtime arena.
+
+### Shared numerical kernel
+Batched multiplication and explicit gradients now import the pinned Masfufa numerical module; the previous Jadhwa import path remains compatible. [Dependency pin and verification](أدلة/masfufa-shared-kernel.md).
