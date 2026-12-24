@@ -1,0 +1,90 @@
+{
+  "wide": {
+    "new_and_old_exact": true,
+    "max_abs_vs_torch": {
+      "weights": 7.313594174718219e-15,
+      "first": 4.5102810375396984e-17,
+      "second": 1.3552527156068805e-20,
+      "loss": 2.6645352591003757e-15,
+      "probabilities": 7.355227538141662e-16
+    },
+    "heldout": 32,
+    "correct": 6,
+    "sha256": "eca448e96ed46b0b5862bf5f67f6e92bb9ba2d6a683d19f10ac30b7e4530deb6",
+    "wins": 5,
+    "torch_wins_for_jadhwa": 3,
+    "rounds": 5,
+    "old_ms": 1.075937874702504,
+    "new_ms": 0.9652785001890152,
+    "torch_ms": 1.0160732499571168,
+    "own_speedup": 1.1146398417573997,
+    "torch_gap": 0.9500087717393944,
+    "paired_median_new_over_torch": 0.9741052137703902
+  },
+  "wine": {
+    "new_and_old_exact": true,
+    "max_abs_vs_torch": {
+      "weights": 5.551115123125783e-16,
+      "first": 1.734723475976807e-17,
+      "second": 1.6940658945086007e-20,
+      "loss": 2.220446049250313e-16,
+      "probabilities": 7.216449660063518e-16
+    },
+    "heldout": 34,
+    "correct": 22,
+    "sha256": "722790722e89225e4bee45ae88679072fefdd3255e1df88dc3c402b2238fc14d",
+    "wins": 3,
+    "torch_wins_for_jadhwa": 2,
+    "rounds": 5,
+    "old_ms": 0.7284128751052776,
+    "new_ms": 0.7137654993130127,
+    "torch_ms": 0.5808028745377669,
+    "own_speedup": 1.020521271771139,
+    "torch_gap": 1.2289290060436846,
+    "paired_median_new_over_torch": 1.2289290060436846
+  },
+  "sparse": {
+    "new_and_old_exact": true,
+    "max_abs_vs_torch": {
+      "weights": 5.051514762044462e-15,
+      "first": 4.597017211338539e-17,
+      "second": 1.2176098616780567e-20,
+      "loss": 1.7763568394002505e-15,
+      "probabilities": 5.828670879282072e-16
+    },
+    "heldout": 32,
+    "correct": 2,
+    "sha256": "1a05b66447f8cd6a48bd789b9e3ceb32f9a7bb1d4f0dc9fdca369b9128a39e1f",
+    "wins": 3,
+    "torch_wins_for_jadhwa": 0,
+    "rounds": 5,
+    "old_ms": 1.0617731250022189,
+    "new_ms": 1.0582777504168916,
+    "torch_ms": 0.5373836256694631,
+    "own_speedup": 1.0033028896090372,
+    "torch_gap": 1.9693152151752071,
+    "paired_median_new_over_torch": 1.8739381352221423
+  },
+  "confirm": {
+    "new_and_old_exact": true,
+    "max_abs_vs_torch": {
+      "weights": 7.313594174718219e-15,
+      "first": 4.5102810375396984e-17,
+      "second": 1.3552527156068805e-20,
+      "loss": 2.6645352591003757e-15,
+      "probabilities": 7.355227538141662e-16
+    },
+    "heldout": 32,
+    "correct": 6,
+    "sha256": "eca448e96ed46b0b5862bf5f67f6e92bb9ba2d6a683d19f10ac30b7e4530deb6",
+    "wins": 6,
+    "torch_wins_for_jadhwa": 2,
+    "rounds": 9,
+    "old_ms": 1.2570801245601615,
+    "new_ms": 1.0324388749722857,
+    "torch_ms": 0.7577797505291528,
+    "own_speedup": 1.2175830986545386,
+    "torch_gap": 1.3624524464415158,
+    "paired_median_new_over_torch": 1.2312145284712033
+  }
+}
