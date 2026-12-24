@@ -1,0 +1,262 @@
+{
+  "records": [
+    {
+      "name": "jadhwa-raw",
+      "round": 1,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 6.260469624976395,
+      "rss_kib": 13784,
+      "setup_two_steps_ms": 346.0968609979318,
+      "useful_result_ms": 714.6708429972932
+    },
+    {
+      "name": "jadhwa-selective",
+      "round": 1,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 3.8846991251375584,
+      "rss_kib": 13788,
+      "setup_two_steps_ms": 235.63074200137635,
+      "useful_result_ms": 561.4051109987486
+    },
+    {
+      "name": "torch",
+      "round": 1,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 1.7634697501307528,
+      "rss_kib": 268616,
+      "setup_two_steps_ms": 3424.1551619998063,
+      "useful_result_ms": 3443.826246999379
+    },
+    {
+      "name": "jax",
+      "round": 1,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 0.4925988750983379,
+      "rss_kib": 266476,
+      "setup_two_steps_ms": 3544.633886001975,
+      "useful_result_ms": 5426.739092999924
+    },
+    {
+      "name": "tf",
+      "round": 1,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 3.224052125005983,
+      "rss_kib": 642324,
+      "setup_two_steps_ms": 6297.723807998409,
+      "useful_result_ms": 6392.23638600015
+    },
+    {
+      "name": "jadhwa-selective",
+      "round": 2,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 4.676289500366693,
+      "rss_kib": 13772,
+      "setup_two_steps_ms": 272.8804120015411,
+      "useful_result_ms": 732.1560190030141
+    },
+    {
+      "name": "torch",
+      "round": 2,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 1.3118352499077446,
+      "rss_kib": 268644,
+      "setup_two_steps_ms": 4334.787204999884,
+      "useful_result_ms": 4360.967168999196
+    },
+    {
+      "name": "jax",
+      "round": 2,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 0.21118325003044447,
+      "rss_kib": 264760,
+      "setup_two_steps_ms": 4253.396771000553,
+      "useful_result_ms": 5809.954324999126
+    },
+    {
+      "name": "tf",
+      "round": 2,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 1.079700250102178,
+      "rss_kib": 639604,
+      "setup_two_steps_ms": 4533.901167000295,
+      "useful_result_ms": 4578.63004599858
+    },
+    {
+      "name": "jadhwa-raw",
+      "round": 2,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 5.230480124737369,
+      "rss_kib": 13772,
+      "setup_two_steps_ms": 209.77195800151094,
+      "useful_result_ms": 525.5557329983276
+    },
+    {
+      "name": "torch",
+      "round": 3,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 0.48873325022213976,
+      "rss_kib": 268648,
+      "setup_two_steps_ms": 2631.300838998868,
+      "useful_result_ms": 2641.548153002077
+    },
+    {
+      "name": "jax",
+      "round": 3,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 0.15740987510071136,
+      "rss_kib": 266364,
+      "setup_two_steps_ms": 2314.6793190026074,
+      "useful_result_ms": 3829.985021002358
+    },
+    {
+      "name": "tf",
+      "round": 3,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 1.5173218753261608,
+      "rss_kib": 641196,
+      "setup_two_steps_ms": 4537.780122002005,
+      "useful_result_ms": 4566.280195002037
+    },
+    {
+      "name": "jadhwa-raw",
+      "round": 3,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 5.31377812512801,
+      "rss_kib": 13772,
+      "setup_two_steps_ms": 216.68290300294757,
+      "useful_result_ms": 755.0462910003262
+    },
+    {
+      "name": "jadhwa-selective",
+      "round": 3,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 4.295990624996193,
+      "rss_kib": 13772,
+      "setup_two_steps_ms": 230.90839399810648,
+      "useful_result_ms": 608.2275090011535
+    },
+    {
+      "name": "jax",
+      "round": 4,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 0.3583222501220007,
+      "rss_kib": 264428,
+      "setup_two_steps_ms": 2652.64360600122,
+      "useful_result_ms": 4124.789896999573
+    },
+    {
+      "name": "tf",
+      "round": 4,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 0.9612844996809145,
+      "rss_kib": 642252,
+      "setup_two_steps_ms": 4054.45018699902,
+      "useful_result_ms": 4081.488451000041
+    },
+    {
+      "name": "jadhwa-raw",
+      "round": 4,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 6.221541749710013,
+      "rss_kib": 13768,
+      "setup_two_steps_ms": 275.7220220009913,
+      "useful_result_ms": 667.383713000163
+    },
+    {
+      "name": "jadhwa-selective",
+      "round": 4,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 3.672501625260338,
+      "rss_kib": 13772,
+      "setup_two_steps_ms": 210.63022700036527,
+      "useful_result_ms": 540.0478240007942
+    },
+    {
+      "name": "torch",
+      "round": 4,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 1.9086243751189613,
+      "rss_kib": 268612,
+      "setup_two_steps_ms": 2902.429805999418,
+      "useful_result_ms": 2922.959990999516
+    },
+    {
+      "name": "tf",
+      "round": 5,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 1.4461796249634062,
+      "rss_kib": 639656,
+      "setup_two_steps_ms": 4336.125448997336,
+      "useful_result_ms": 4366.529930997785
+    },
+    {
+      "name": "jadhwa-raw",
+      "round": 5,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 4.587348499626387,
+      "rss_kib": 13772,
+      "setup_two_steps_ms": 228.73701799835544,
+      "useful_result_ms": 557.212162999349
+    },
+    {
+      "name": "jadhwa-selective",
+      "round": 5,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 3.8211506248444493,
+      "rss_kib": 13772,
+      "setup_two_steps_ms": 196.21366399951512,
+      "useful_result_ms": 528.2684699996025
+    },
+    {
+      "name": "torch",
+      "round": 5,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 0.7004766248428496,
+      "rss_kib": 268664,
+      "setup_two_steps_ms": 2830.1788790013234,
+      "useful_result_ms": 2839.7656199995254
+    },
+    {
+      "name": "jax",
+      "round": 5,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 0.2839053749994491,
+      "rss_kib": 264704,
+      "setup_two_steps_ms": 3072.578111998155,
+      "useful_result_ms": 5061.007600997982
+    }
+  ],
+  "summary": {
+    "jadhwa-raw": {
+      "step_ms": 5.31377812512801,
+      "rss_kib": 13772,
+      "setup_two_steps_ms": 228.73701799835544,
+      "useful_result_ms": 667.383713000163
+    },
+    "jadhwa-selective": {
+      "step_ms": 3.8846991251375584,
+      "rss_kib": 13772,
+      "setup_two_steps_ms": 230.90839399810648,
+      "useful_result_ms": 561.4051109987486
+    },
+    "torch": {
+      "step_ms": 1.3118352499077446,
+      "rss_kib": 268644,
+      "setup_two_steps_ms": 2902.429805999418,
+      "useful_result_ms": 2922.959990999516
+    },
+    "jax": {
+      "step_ms": 0.2839053749994491,
+      "rss_kib": 264760,
+      "setup_two_steps_ms": 3072.578111998155,
+      "useful_result_ms": 5061.007600997982
+    },
+    "tf": {
+      "step_ms": 1.4461796249634062,
+      "rss_kib": 641196,
+      "setup_two_steps_ms": 4533.901167000295,
+      "useful_result_ms": 4566.280195002037
+    }
+  },
+  "logical_cpu": 0
+}

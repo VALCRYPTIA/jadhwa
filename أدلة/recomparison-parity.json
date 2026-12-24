@@ -1,0 +1,594 @@
+{
+  "records": [
+    {
+      "workload": "wide",
+      "round": 1,
+      "raw_selective_byte_exact": true,
+      "correct": 6,
+      "participants": {
+        "torch": {
+          "weights": 7.431555371084642e-15,
+          "first": 4.423544863740858e-17,
+          "second": 1.3552527156068805e-20,
+          "loss": 2.6645352591003757e-15,
+          "probabilities": 8.049116928532385e-16
+        },
+        "jax": {
+          "weights": 3.094746681142624e-15,
+          "first": 2.1467203015212988e-17,
+          "second": 8.787966827763366e-21,
+          "loss": 2.4424906541753444e-15,
+          "probabilities": 7.216449660063518e-16
+        },
+        "tf": {
+          "weights": 1.033895191682177e-15,
+          "first": 1.3877787807814457e-17,
+          "second": 6.1409888675936775e-21,
+          "loss": 2.886579864025407e-15,
+          "probabilities": 5.828670879282072e-16
+        }
+      }
+    },
+    {
+      "workload": "wide",
+      "round": 2,
+      "raw_selective_byte_exact": true,
+      "correct": 6,
+      "participants": {
+        "torch": {
+          "weights": 7.431555371084642e-15,
+          "first": 4.423544863740858e-17,
+          "second": 1.3552527156068805e-20,
+          "loss": 2.6645352591003757e-15,
+          "probabilities": 8.049116928532385e-16
+        },
+        "jax": {
+          "weights": 3.094746681142624e-15,
+          "first": 2.1467203015212988e-17,
+          "second": 8.787966827763366e-21,
+          "loss": 2.4424906541753444e-15,
+          "probabilities": 7.216449660063518e-16
+        },
+        "tf": {
+          "weights": 1.033895191682177e-15,
+          "first": 1.3877787807814457e-17,
+          "second": 6.1409888675936775e-21,
+          "loss": 2.886579864025407e-15,
+          "probabilities": 5.828670879282072e-16
+        }
+      }
+    },
+    {
+      "workload": "wide",
+      "round": 3,
+      "raw_selective_byte_exact": true,
+      "correct": 6,
+      "participants": {
+        "torch": {
+          "weights": 7.431555371084642e-15,
+          "first": 4.423544863740858e-17,
+          "second": 1.3552527156068805e-20,
+          "loss": 2.6645352591003757e-15,
+          "probabilities": 8.049116928532385e-16
+        },
+        "jax": {
+          "weights": 3.094746681142624e-15,
+          "first": 2.1467203015212988e-17,
+          "second": 8.787966827763366e-21,
+          "loss": 2.4424906541753444e-15,
+          "probabilities": 7.216449660063518e-16
+        },
+        "tf": {
+          "weights": 1.033895191682177e-15,
+          "first": 1.3877787807814457e-17,
+          "second": 6.1409888675936775e-21,
+          "loss": 2.886579864025407e-15,
+          "probabilities": 5.828670879282072e-16
+        }
+      }
+    },
+    {
+      "workload": "wide",
+      "round": 4,
+      "raw_selective_byte_exact": true,
+      "correct": 6,
+      "participants": {
+        "torch": {
+          "weights": 7.431555371084642e-15,
+          "first": 4.423544863740858e-17,
+          "second": 1.3552527156068805e-20,
+          "loss": 2.6645352591003757e-15,
+          "probabilities": 8.049116928532385e-16
+        },
+        "jax": {
+          "weights": 3.094746681142624e-15,
+          "first": 2.1467203015212988e-17,
+          "second": 8.787966827763366e-21,
+          "loss": 2.4424906541753444e-15,
+          "probabilities": 7.216449660063518e-16
+        },
+        "tf": {
+          "weights": 1.033895191682177e-15,
+          "first": 1.3877787807814457e-17,
+          "second": 6.1409888675936775e-21,
+          "loss": 2.886579864025407e-15,
+          "probabilities": 5.828670879282072e-16
+        }
+      }
+    },
+    {
+      "workload": "wide",
+      "round": 5,
+      "raw_selective_byte_exact": true,
+      "correct": 6,
+      "participants": {
+        "torch": {
+          "weights": 7.431555371084642e-15,
+          "first": 4.423544863740858e-17,
+          "second": 1.3552527156068805e-20,
+          "loss": 2.6645352591003757e-15,
+          "probabilities": 8.049116928532385e-16
+        },
+        "jax": {
+          "weights": 3.094746681142624e-15,
+          "first": 2.1467203015212988e-17,
+          "second": 8.787966827763366e-21,
+          "loss": 2.4424906541753444e-15,
+          "probabilities": 7.216449660063518e-16
+        },
+        "tf": {
+          "weights": 1.033895191682177e-15,
+          "first": 1.3877787807814457e-17,
+          "second": 6.1409888675936775e-21,
+          "loss": 2.886579864025407e-15,
+          "probabilities": 5.828670879282072e-16
+        }
+      }
+    },
+    {
+      "workload": "wine",
+      "round": 1,
+      "raw_selective_byte_exact": true,
+      "correct": 22,
+      "participants": {
+        "torch": {
+          "weights": 5.273559366969494e-16,
+          "first": 1.734723475976807e-17,
+          "second": 1.6940658945086007e-20,
+          "loss": 2.220446049250313e-16,
+          "probabilities": 6.661338147750939e-16
+        },
+        "jax": {
+          "weights": 2.8796409701215e-16,
+          "first": 1.734723475976807e-17,
+          "second": 1.2705494208814505e-20,
+          "loss": 2.220446049250313e-16,
+          "probabilities": 6.661338147750939e-16
+        },
+        "tf": {
+          "weights": 9.020562075079397e-16,
+          "first": 3.729655473350135e-17,
+          "second": 1.4399560103323106e-20,
+          "loss": 0.0,
+          "probabilities": 5.551115123125783e-16
+        }
+      }
+    },
+    {
+      "workload": "wine",
+      "round": 2,
+      "raw_selective_byte_exact": true,
+      "correct": 22,
+      "participants": {
+        "torch": {
+          "weights": 5.273559366969494e-16,
+          "first": 1.734723475976807e-17,
+          "second": 1.6940658945086007e-20,
+          "loss": 2.220446049250313e-16,
+          "probabilities": 6.661338147750939e-16
+        },
+        "jax": {
+          "weights": 2.8796409701215e-16,
+          "first": 1.734723475976807e-17,
+          "second": 1.2705494208814505e-20,
+          "loss": 2.220446049250313e-16,
+          "probabilities": 6.661338147750939e-16
+        },
+        "tf": {
+          "weights": 9.020562075079397e-16,
+          "first": 3.729655473350135e-17,
+          "second": 1.4399560103323106e-20,
+          "loss": 0.0,
+          "probabilities": 5.551115123125783e-16
+        }
+      }
+    },
+    {
+      "workload": "wine",
+      "round": 3,
+      "raw_selective_byte_exact": true,
+      "correct": 22,
+      "participants": {
+        "torch": {
+          "weights": 5.273559366969494e-16,
+          "first": 1.734723475976807e-17,
+          "second": 1.6940658945086007e-20,
+          "loss": 2.220446049250313e-16,
+          "probabilities": 6.661338147750939e-16
+        },
+        "jax": {
+          "weights": 2.8796409701215e-16,
+          "first": 1.734723475976807e-17,
+          "second": 1.2705494208814505e-20,
+          "loss": 2.220446049250313e-16,
+          "probabilities": 6.661338147750939e-16
+        },
+        "tf": {
+          "weights": 9.020562075079397e-16,
+          "first": 3.729655473350135e-17,
+          "second": 1.4399560103323106e-20,
+          "loss": 0.0,
+          "probabilities": 5.551115123125783e-16
+        }
+      }
+    },
+    {
+      "workload": "wine",
+      "round": 4,
+      "raw_selective_byte_exact": true,
+      "correct": 22,
+      "participants": {
+        "torch": {
+          "weights": 5.273559366969494e-16,
+          "first": 1.734723475976807e-17,
+          "second": 1.6940658945086007e-20,
+          "loss": 2.220446049250313e-16,
+          "probabilities": 6.661338147750939e-16
+        },
+        "jax": {
+          "weights": 2.8796409701215e-16,
+          "first": 1.734723475976807e-17,
+          "second": 1.2705494208814505e-20,
+          "loss": 2.220446049250313e-16,
+          "probabilities": 6.661338147750939e-16
+        },
+        "tf": {
+          "weights": 9.020562075079397e-16,
+          "first": 3.729655473350135e-17,
+          "second": 1.4399560103323106e-20,
+          "loss": 0.0,
+          "probabilities": 5.551115123125783e-16
+        }
+      }
+    },
+    {
+      "workload": "wine",
+      "round": 5,
+      "raw_selective_byte_exact": true,
+      "correct": 22,
+      "participants": {
+        "torch": {
+          "weights": 5.273559366969494e-16,
+          "first": 1.734723475976807e-17,
+          "second": 1.6940658945086007e-20,
+          "loss": 2.220446049250313e-16,
+          "probabilities": 6.661338147750939e-16
+        },
+        "jax": {
+          "weights": 2.8796409701215e-16,
+          "first": 1.734723475976807e-17,
+          "second": 1.2705494208814505e-20,
+          "loss": 2.220446049250313e-16,
+          "probabilities": 6.661338147750939e-16
+        },
+        "tf": {
+          "weights": 9.020562075079397e-16,
+          "first": 3.729655473350135e-17,
+          "second": 1.4399560103323106e-20,
+          "loss": 0.0,
+          "probabilities": 5.551115123125783e-16
+        }
+      }
+    },
+    {
+      "workload": "sparse",
+      "round": 1,
+      "raw_selective_byte_exact": true,
+      "correct": 2,
+      "participants": {
+        "torch": {
+          "weights": 4.794775687599895e-15,
+          "first": 4.597017211338539e-17,
+          "second": 1.2176098616780567e-20,
+          "loss": 1.7763568394002505e-15,
+          "probabilities": 5.828670879282072e-16
+        },
+        "jax": {
+          "weights": 2.400857290751901e-15,
+          "first": 1.9949319973733282e-17,
+          "second": 5.082197683525802e-21,
+          "loss": 1.7763568394002505e-15,
+          "probabilities": 5.828670879282072e-16
+        },
+        "tf": {
+          "weights": 7.153999614928352e-15,
+          "first": 5.0306980803327406e-17,
+          "second": 1.3129010682441655e-20,
+          "loss": 2.220446049250313e-15,
+          "probabilities": 6.38378239159465e-16
+        }
+      }
+    },
+    {
+      "workload": "sparse",
+      "round": 2,
+      "raw_selective_byte_exact": true,
+      "correct": 2,
+      "participants": {
+        "torch": {
+          "weights": 4.794775687599895e-15,
+          "first": 4.597017211338539e-17,
+          "second": 1.2176098616780567e-20,
+          "loss": 1.7763568394002505e-15,
+          "probabilities": 5.828670879282072e-16
+        },
+        "jax": {
+          "weights": 2.400857290751901e-15,
+          "first": 1.9949319973733282e-17,
+          "second": 5.082197683525802e-21,
+          "loss": 1.7763568394002505e-15,
+          "probabilities": 5.828670879282072e-16
+        },
+        "tf": {
+          "weights": 7.153999614928352e-15,
+          "first": 5.0306980803327406e-17,
+          "second": 1.3129010682441655e-20,
+          "loss": 2.220446049250313e-15,
+          "probabilities": 6.38378239159465e-16
+        }
+      }
+    },
+    {
+      "workload": "sparse",
+      "round": 3,
+      "raw_selective_byte_exact": true,
+      "correct": 2,
+      "participants": {
+        "torch": {
+          "weights": 4.794775687599895e-15,
+          "first": 4.597017211338539e-17,
+          "second": 1.2176098616780567e-20,
+          "loss": 1.7763568394002505e-15,
+          "probabilities": 5.828670879282072e-16
+        },
+        "jax": {
+          "weights": 2.400857290751901e-15,
+          "first": 1.9949319973733282e-17,
+          "second": 5.082197683525802e-21,
+          "loss": 1.7763568394002505e-15,
+          "probabilities": 5.828670879282072e-16
+        },
+        "tf": {
+          "weights": 7.153999614928352e-15,
+          "first": 5.0306980803327406e-17,
+          "second": 1.3129010682441655e-20,
+          "loss": 2.220446049250313e-15,
+          "probabilities": 6.38378239159465e-16
+        }
+      }
+    },
+    {
+      "workload": "sparse",
+      "round": 4,
+      "raw_selective_byte_exact": true,
+      "correct": 2,
+      "participants": {
+        "torch": {
+          "weights": 4.794775687599895e-15,
+          "first": 4.597017211338539e-17,
+          "second": 1.2176098616780567e-20,
+          "loss": 1.7763568394002505e-15,
+          "probabilities": 5.828670879282072e-16
+        },
+        "jax": {
+          "weights": 2.400857290751901e-15,
+          "first": 1.9949319973733282e-17,
+          "second": 5.082197683525802e-21,
+          "loss": 1.7763568394002505e-15,
+          "probabilities": 5.828670879282072e-16
+        },
+        "tf": {
+          "weights": 7.153999614928352e-15,
+          "first": 5.0306980803327406e-17,
+          "second": 1.3129010682441655e-20,
+          "loss": 2.220446049250313e-15,
+          "probabilities": 6.38378239159465e-16
+        }
+      }
+    },
+    {
+      "workload": "sparse",
+      "round": 5,
+      "raw_selective_byte_exact": true,
+      "correct": 2,
+      "participants": {
+        "torch": {
+          "weights": 4.794775687599895e-15,
+          "first": 4.597017211338539e-17,
+          "second": 1.2176098616780567e-20,
+          "loss": 1.7763568394002505e-15,
+          "probabilities": 5.828670879282072e-16
+        },
+        "jax": {
+          "weights": 2.400857290751901e-15,
+          "first": 1.9949319973733282e-17,
+          "second": 5.082197683525802e-21,
+          "loss": 1.7763568394002505e-15,
+          "probabilities": 5.828670879282072e-16
+        },
+        "tf": {
+          "weights": 7.153999614928352e-15,
+          "first": 5.0306980803327406e-17,
+          "second": 1.3129010682441655e-20,
+          "loss": 2.220446049250313e-15,
+          "probabilities": 6.38378239159465e-16
+        }
+      }
+    }
+  ],
+  "summary": {
+    "wide": {
+      "correct": 6,
+      "heldout": 32,
+      "reference_sha256": "b8cf67560cd9213d44cd34adf211f6d540994201ee2ab75607bd8d93b4fea7d9",
+      "max_abs": {
+        "weights": 7.431555371084642e-15,
+        "first": 4.423544863740858e-17,
+        "second": 1.3552527156068805e-20,
+        "loss": 2.886579864025407e-15,
+        "probabilities": 8.049116928532385e-16
+      },
+      "timing": {
+        "jadhwa-raw": {
+          "step_ms": 4.829872874779539,
+          "rss_kib": 13952,
+          "setup_two_steps_ms": 315.841964998981,
+          "useful_result_ms": 663.2725979980023
+        },
+        "jadhwa-selective": {
+          "step_ms": 4.567572374980955,
+          "rss_kib": 13952,
+          "setup_two_steps_ms": 223.74348900120822,
+          "useful_result_ms": 573.0338510002184
+        },
+        "torch": {
+          "step_ms": 0.6688393750664545,
+          "rss_kib": 268576,
+          "setup_two_steps_ms": 2640.140674000577,
+          "useful_result_ms": 2650.1191050010675
+        },
+        "jax": {
+          "step_ms": 0.36683449980046134,
+          "rss_kib": 265344,
+          "setup_two_steps_ms": 3141.953811998974,
+          "useful_result_ms": 4947.177676000138
+        },
+        "tf": {
+          "step_ms": 1.6241051248471194,
+          "rss_kib": 641320,
+          "setup_two_steps_ms": 4498.625102001824,
+          "useful_result_ms": 4530.184223000106
+        }
+      },
+      "selective_pair_ratios": [
+        1.2374066259324559,
+        1.19916125399852,
+        3.0629144656374976,
+        0.7026597926787188,
+        1.1274898692662714
+      ]
+    },
+    "wine": {
+      "correct": 22,
+      "heldout": 34,
+      "reference_sha256": "a1403e4fe003196d030a17749ee457e0b8eb7524bd6aab0975f39460642e8d54",
+      "max_abs": {
+        "weights": 9.020562075079397e-16,
+        "first": 3.729655473350135e-17,
+        "second": 1.6940658945086007e-20,
+        "loss": 2.220446049250313e-16,
+        "probabilities": 6.661338147750939e-16
+      },
+      "timing": {
+        "jadhwa-raw": {
+          "step_ms": 1.4425077501982742,
+          "rss_kib": 4120,
+          "setup_two_steps_ms": 140.37300800191588,
+          "useful_result_ms": 235.70298599952366
+        },
+        "jadhwa-selective": {
+          "step_ms": 1.1340683749949676,
+          "rss_kib": 4116,
+          "setup_two_steps_ms": 130.29284100048244,
+          "useful_result_ms": 216.1135819987976
+        },
+        "torch": {
+          "step_ms": 0.8206597499338386,
+          "rss_kib": 269412,
+          "setup_two_steps_ms": 3202.445082999475,
+          "useful_result_ms": 3210.4558749997523
+        },
+        "jax": {
+          "step_ms": 0.2447091246722266,
+          "rss_kib": 250024,
+          "setup_two_steps_ms": 2583.3881569997175,
+          "useful_result_ms": 4445.832531000633
+        },
+        "tf": {
+          "step_ms": 1.4127993749752932,
+          "rss_kib": 635992,
+          "setup_two_steps_ms": 4950.196376001259,
+          "useful_result_ms": 4991.339413001697
+        }
+      },
+      "selective_pair_ratios": [
+        1.9526223722480924,
+        1.2790026755140822,
+        1.271975995455014,
+        1.0154971591409248,
+        1.247575278237008
+      ]
+    },
+    "sparse": {
+      "correct": 2,
+      "heldout": 32,
+      "reference_sha256": "1de21f8ceae4e56a5d4960f67cf66e505a2fb653bc4d433ec477d2c5be5df7c0",
+      "max_abs": {
+        "weights": 7.153999614928352e-15,
+        "first": 5.0306980803327406e-17,
+        "second": 1.3129010682441655e-20,
+        "loss": 2.220446049250313e-15,
+        "probabilities": 6.38378239159465e-16
+      },
+      "timing": {
+        "jadhwa-raw": {
+          "step_ms": 5.31377812512801,
+          "rss_kib": 13772,
+          "setup_two_steps_ms": 228.73701799835544,
+          "useful_result_ms": 667.383713000163
+        },
+        "jadhwa-selective": {
+          "step_ms": 3.8846991251375584,
+          "rss_kib": 13772,
+          "setup_two_steps_ms": 230.90839399810648,
+          "useful_result_ms": 561.4051109987486
+        },
+        "torch": {
+          "step_ms": 1.3118352499077446,
+          "rss_kib": 268644,
+          "setup_two_steps_ms": 2902.429805999418,
+          "useful_result_ms": 2922.959990999516
+        },
+        "jax": {
+          "step_ms": 0.2839053749994491,
+          "rss_kib": 264760,
+          "setup_two_steps_ms": 3072.578111998155,
+          "useful_result_ms": 5061.007600997982
+        },
+        "tf": {
+          "step_ms": 1.4461796249634062,
+          "rss_kib": 641196,
+          "setup_two_steps_ms": 4533.901167000295,
+          "useful_result_ms": 4566.280195002037
+        }
+      },
+      "selective_pair_ratios": [
+        1.6115713014852107,
+        1.1185107603640063,
+        1.236915670674379,
+        1.6940882222942455,
+        1.2005149626398535
+      ]
+    }
+  }
+}
