@@ -1,0 +1,13 @@
+{
+  "new_and_old_exact": true,
+  "max_abs_vs_torch": {
+    "weights": 7.313594174718219e-15,
+    "first": 4.5102810375396984e-17,
+    "second": 1.3552527156068805e-20,
+    "loss": 2.6645352591003757e-15,
+    "probabilities": 7.355227538141662e-16
+  },
+  "heldout": 32,
+  "correct": 6,
+  "sha256": "eca448e96ed46b0b5862bf5f67f6e92bb9ba2d6a683d19f10ac30b7e4530deb6"
+}
