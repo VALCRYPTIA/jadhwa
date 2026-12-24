@@ -1,0 +1,31 @@
+{
+  "records": [
+    {
+      "name": "bench-final",
+      "round": 1,
+      "mode": "\u0623\u062c\u0632\u0627\u0621",
+      "step_ms": 226.18163162496785,
+      "rss_kib": 66012,
+      "gradient_ms": 212.36029675014834,
+      "optimizer_ms": 13.821334874819513
+    },
+    {
+      "name": "bench-final",
+      "round": 2,
+      "mode": "\u0623\u062c\u0632\u0627\u0621",
+      "step_ms": 222.82978675025333,
+      "rss_kib": 66020,
+      "gradient_ms": 208.67994050036032,
+      "optimizer_ms": 14.149846249893017
+    }
+  ],
+  "summary": {
+    "bench-final": {
+      "step_ms": 224.5057091876106,
+      "rss_kib": 66016.0,
+      "gradient_ms": 210.52011862525433,
+      "optimizer_ms": 13.985590562356265
+    }
+  },
+  "logical_cpu": 0
+}

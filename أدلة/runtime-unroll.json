@@ -1,0 +1,204 @@
+{
+  "terms": 72000,
+  "logical_cpu": 0,
+  "rounds": [
+    {
+      "round": 1,
+      "mode": "قياسي",
+      "ms": 259.96005,
+      "arena_start": 541401220,
+      "arena_end": 546105648,
+      "arena_delta_bytes": 4704428,
+      "result": 3.375
+    },
+    {
+      "round": 1,
+      "mode": "قوائم",
+      "ms": 308.376788,
+      "arena_start": 541401220,
+      "arena_end": 546105676,
+      "arena_delta_bytes": 4704456,
+      "result": 3.375
+    },
+    {
+      "round": 1,
+      "mode": "قياسي_مفكوك",
+      "ms": 96.623094,
+      "arena_start": 541401232,
+      "arena_end": 543769656,
+      "arena_delta_bytes": 2368424,
+      "result": 3.375
+    },
+    {
+      "round": 1,
+      "mode": "قوائم_مفكوكة",
+      "ms": 138.484692,
+      "arena_start": 541401232,
+      "arena_end": 543772288,
+      "arena_delta_bytes": 2371056,
+      "result": 3.375
+    },
+    {
+      "round": 2,
+      "mode": "قوائم",
+      "ms": 289.986015,
+      "arena_start": 541401220,
+      "arena_end": 546105676,
+      "arena_delta_bytes": 4704456,
+      "result": 3.375
+    },
+    {
+      "round": 2,
+      "mode": "قياسي_مفكوك",
+      "ms": 92.18469,
+      "arena_start": 541401232,
+      "arena_end": 543769656,
+      "arena_delta_bytes": 2368424,
+      "result": 3.375
+    },
+    {
+      "round": 2,
+      "mode": "قوائم_مفكوكة",
+      "ms": 150.398545,
+      "arena_start": 541401232,
+      "arena_end": 543772288,
+      "arena_delta_bytes": 2371056,
+      "result": 3.375
+    },
+    {
+      "round": 2,
+      "mode": "قياسي",
+      "ms": 243.844397,
+      "arena_start": 541401220,
+      "arena_end": 546105648,
+      "arena_delta_bytes": 4704428,
+      "result": 3.375
+    },
+    {
+      "round": 3,
+      "mode": "قياسي_مفكوك",
+      "ms": 76.026799,
+      "arena_start": 541401232,
+      "arena_end": 543769656,
+      "arena_delta_bytes": 2368424,
+      "result": 3.375
+    },
+    {
+      "round": 3,
+      "mode": "قوائم_مفكوكة",
+      "ms": 136.925299,
+      "arena_start": 541401232,
+      "arena_end": 543772288,
+      "arena_delta_bytes": 2371056,
+      "result": 3.375
+    },
+    {
+      "round": 3,
+      "mode": "قياسي",
+      "ms": 214.027066,
+      "arena_start": 541401220,
+      "arena_end": 546105648,
+      "arena_delta_bytes": 4704428,
+      "result": 3.375
+    },
+    {
+      "round": 3,
+      "mode": "قوائم",
+      "ms": 252.159006,
+      "arena_start": 541401220,
+      "arena_end": 546105676,
+      "arena_delta_bytes": 4704456,
+      "result": 3.375
+    },
+    {
+      "round": 4,
+      "mode": "قوائم_مفكوكة",
+      "ms": 107.76046,
+      "arena_start": 541401232,
+      "arena_end": 543772288,
+      "arena_delta_bytes": 2371056,
+      "result": 3.375
+    },
+    {
+      "round": 4,
+      "mode": "قياسي",
+      "ms": 192.382023,
+      "arena_start": 541401220,
+      "arena_end": 546105648,
+      "arena_delta_bytes": 4704428,
+      "result": 3.375
+    },
+    {
+      "round": 4,
+      "mode": "قوائم",
+      "ms": 257.388117,
+      "arena_start": 541401220,
+      "arena_end": 546105676,
+      "arena_delta_bytes": 4704456,
+      "result": 3.375
+    },
+    {
+      "round": 4,
+      "mode": "قياسي_مفكوك",
+      "ms": 83.822992,
+      "arena_start": 541401232,
+      "arena_end": 543769656,
+      "arena_delta_bytes": 2368424,
+      "result": 3.375
+    },
+    {
+      "round": 5,
+      "mode": "قياسي",
+      "ms": 213.520446,
+      "arena_start": 541401220,
+      "arena_end": 546105648,
+      "arena_delta_bytes": 4704428,
+      "result": 3.375
+    },
+    {
+      "round": 5,
+      "mode": "قوائم",
+      "ms": 215.42484,
+      "arena_start": 541401220,
+      "arena_end": 546105676,
+      "arena_delta_bytes": 4704456,
+      "result": 3.375
+    },
+    {
+      "round": 5,
+      "mode": "قياسي_مفكوك",
+      "ms": 70.998365,
+      "arena_start": 541401232,
+      "arena_end": 543769656,
+      "arena_delta_bytes": 2368424,
+      "result": 3.375
+    },
+    {
+      "round": 5,
+      "mode": "قوائم_مفكوكة",
+      "ms": 95.131026,
+      "arena_start": 541401232,
+      "arena_end": 543772288,
+      "arena_delta_bytes": 2371056,
+      "result": 3.375
+    }
+  ],
+  "median": {
+    "قياسي": {
+      "ms": 214.027066,
+      "bytes": 4704428
+    },
+    "قوائم": {
+      "ms": 257.388117,
+      "bytes": 4704456
+    },
+    "قياسي_مفكوك": {
+      "ms": 83.822992,
+      "bytes": 2368424
+    },
+    "قوائم_مفكوكة": {
+      "ms": 136.925299,
+      "bytes": 2371056
+    }
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "step": 3,
+    "gradient_arena_bytes": 4181584,
+    "optimizer_arena_bytes": 323232,
+    "arena_end": 567682560
+  },
+  {
+    "step": 4,
+    "gradient_arena_bytes": 4175748,
+    "optimizer_arena_bytes": 321252,
+    "arena_end": 572179560
+  },
+  {
+    "step": 5,
+    "gradient_arena_bytes": 4161764,
+    "optimizer_arena_bytes": 318820,
+    "arena_end": 576660144
+  },
+  {
+    "step": 6,
+    "gradient_arena_bytes": 4139524,
+    "optimizer_arena_bytes": 317668,
+    "arena_end": 581117336
+  },
+  {
+    "step": 7,
+    "gradient_arena_bytes": 4121284,
+    "optimizer_arena_bytes": 316228,
+    "arena_end": 585554848
+  },
+  {
+    "step": 8,
+    "gradient_arena_bytes": 4122140,
+    "optimizer_arena_bytes": 314916,
+    "arena_end": 589991904
+  },
+  {
+    "step": 9,
+    "gradient_arena_bytes": 4128644,
+    "optimizer_arena_bytes": 313412,
+    "arena_end": 594433960
+  },
+  {
+    "step": 10,
+    "gradient_arena_bytes": 4124420,
+    "optimizer_arena_bytes": 312484,
+    "arena_end": 598870864
+  }
+]
