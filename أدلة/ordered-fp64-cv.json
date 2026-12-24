@@ -1,0 +1,96 @@
+{
+  "16": {
+    "packed_correct": 125,
+    "old_correct": 125,
+    "pytorch_correct": 125,
+    "total": 178,
+    "historical_differences": {
+      "weights": 1.6653345369377348e-16,
+      "first": 1.0408340855860843e-17,
+      "second": 1.0164395367051604e-20,
+      "loss": 0.0,
+      "probabilities": 9.992007221626409e-16
+    },
+    "pytorch_differences": {
+      "weights": 2.4980018054066022e-15,
+      "first": 8.326672684688674e-17,
+      "second": 1.6263032587282567e-19,
+      "loss": 1.4432899320127035e-15,
+      "probabilities": 2.220446049250313e-15
+    },
+    "folds": [
+      {
+        "fold": 0,
+        "correct": 23,
+        "total": 37
+      },
+      {
+        "fold": 1,
+        "correct": 20,
+        "total": 36
+      },
+      {
+        "fold": 2,
+        "correct": 32,
+        "total": 36
+      },
+      {
+        "fold": 3,
+        "correct": 30,
+        "total": 35
+      },
+      {
+        "fold": 4,
+        "correct": 20,
+        "total": 34
+      }
+    ]
+  },
+  "112": {
+    "packed_correct": 173,
+    "old_correct": 173,
+    "pytorch_correct": 173,
+    "total": 178,
+    "historical_differences": {
+      "weights": 1.2212453270876722e-15,
+      "first": 1.0299920638612292e-17,
+      "second": 6.776263578034403e-20,
+      "loss": 9.974659986866641e-18,
+      "probabilities": 2.9976021664879227e-15
+    },
+    "pytorch_differences": {
+      "weights": 7.91033905045424e-15,
+      "first": 1.474514954580286e-17,
+      "second": 3.1509625637859973e-19,
+      "loss": 1.1709383462843448e-17,
+      "probabilities": 2.1094237467877974e-15
+    },
+    "folds": [
+      {
+        "fold": 0,
+        "correct": 37,
+        "total": 37
+      },
+      {
+        "fold": 1,
+        "correct": 36,
+        "total": 36
+      },
+      {
+        "fold": 2,
+        "correct": 35,
+        "total": 36
+      },
+      {
+        "fold": 3,
+        "correct": 35,
+        "total": 35
+      },
+      {
+        "fold": 4,
+        "correct": 30,
+        "total": 34
+      }
+    ]
+  }
+}

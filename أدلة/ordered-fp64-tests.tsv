@@ -1,0 +1,12 @@
+program	checks	status
+اختبار_مصفوفي.برهان	860	PASS
+tests/native/ordered-fp64.برهان	67	PASS
+اختبار_تصنيف.برهان	85	PASS
+اختبار_واسع.برهان	68	PASS
+اختبار_نهضة.برهان	47	PASS
+اختبار_دافئ.برهان	53	PASS
+اختبار_واسع_سعة.برهان	10	PASS
+اختبار_دفعي_تصنيف.برهان	79	PASS
+Burhan tests/native/runtime-{01..12}	12	EXACT
+ordered-fp64-overflow.برهان	1	EXPECTED_EXIT_1
+BRHAPP1 package attempt	1	EXPECTED_REJECTION
