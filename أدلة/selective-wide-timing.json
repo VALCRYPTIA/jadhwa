@@ -1,0 +1,73 @@
+{
+  "records": [
+    {
+      "name": "bench-opt-wide",
+      "round": 1,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 4.092741874956118,
+      "rss_kib": 13952,
+      "setup_two_steps_ms": 167.72591399785597,
+      "useful_result_ms": 514.2070379988581
+    },
+    {
+      "name": "bench-ref-wide",
+      "round": 1,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 4.245140624789201,
+      "rss_kib": 13948,
+      "setup_two_steps_ms": 192.1803250006633,
+      "useful_result_ms": 486.39750300208107
+    },
+    {
+      "name": "bench-ref-wide",
+      "round": 2,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 4.31103062510374,
+      "rss_kib": 13948,
+      "setup_two_steps_ms": 216.74175199950696,
+      "useful_result_ms": 499.5065599978261
+    },
+    {
+      "name": "bench-opt-wide",
+      "round": 2,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 4.058968124809326,
+      "rss_kib": 13952,
+      "setup_two_steps_ms": 239.80910300088,
+      "useful_result_ms": 522.5805699992634
+    },
+    {
+      "name": "bench-opt-wide",
+      "round": 3,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 3.44829337518604,
+      "rss_kib": 13952,
+      "setup_two_steps_ms": 192.93534999815165,
+      "useful_result_ms": 498.79451200104086
+    },
+    {
+      "name": "bench-ref-wide",
+      "round": 3,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 3.9456051249544544,
+      "rss_kib": 13948,
+      "setup_two_steps_ms": 208.42266700128675,
+      "useful_result_ms": 507.5719039996329
+    }
+  ],
+  "summary": {
+    "bench-opt-wide": {
+      "step_ms": 4.058968124809326,
+      "rss_kib": 13952,
+      "setup_two_steps_ms": 192.93534999815165,
+      "useful_result_ms": 514.2070379988581
+    },
+    "bench-ref-wide": {
+      "step_ms": 4.245140624789201,
+      "rss_kib": 13948,
+      "setup_two_steps_ms": 208.42266700128675,
+      "useful_result_ms": 499.5065599978261
+    }
+  },
+  "logical_cpu": 0
+}

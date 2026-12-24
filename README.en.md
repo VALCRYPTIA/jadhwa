@@ -24,6 +24,7 @@ The [warm training kernel](أدلة/warm-step.md) is a fixed-network optimizatio
 [Integrated guide](أدلة/integrated.md) unifies the general tensor engine, portable training and optional native training; [matched competitor comparison](أدلة/competitors.md) reports warm steps, cold jobs, RSS and parity.
 [End-to-end native path](أدلة/complete-native.md): exact checkpoint encoding/decoding, batched evaluation and faster job completion; optional `تدريب_متكامل.برهان` requires the experimental [Burhan d79db70](https://github.com/LeaderX404/Burhan/tree/d79db70617998597af13b03a1e433b8248db7180) compiler.
 [Contiguous raw warm kernel](أدلة/raw-warm.md): ordered four-column contraction, scoped workspace, and transactional AdamW, with exact state parity. Requires the experimental [Burhan 55f87cc](https://github.com/LeaderX404/Burhan/tree/55f87cc48da323af7b3e917e5c859a563156f0c0) compiler.
+[Exact-zero selective path](أدلة/selective-zero.md): optional sparse row contraction and zero-state AdamW, preserving checkpoint bytes; uses [Burhan f99e94a](https://github.com/LeaderX404/Burhan/tree/f99e94ae9e8949a9f8a2513e00a4d2e5af244338).
 
 ## Getting started
 

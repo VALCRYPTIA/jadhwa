@@ -1,0 +1,61 @@
+[
+  {
+    "case": "wide",
+    "pairs_exact": 3,
+    "paired_ratios": [
+      1.0372363453374924,
+      1.0621001428303296,
+      1.144219674969385
+    ],
+    "ratio_of_medians": 1.0458669529435196,
+    "output_sha256": "b8cf67560cd9213d44cd34adf211f6d540994201ee2ab75607bd8d93b4fea7d9"
+  },
+  {
+    "case": "wine",
+    "pairs_exact": 3,
+    "paired_ratios": [
+      1.2711287358616898,
+      1.0976473027323588,
+      0.8433082868829359
+    ],
+    "ratio_of_medians": 1.1009087987429977,
+    "output_sha256": "a1403e4fe003196d030a17749ee457e0b8eb7524bd6aab0975f39460642e8d54"
+  },
+  {
+    "case": "sparse",
+    "pairs_exact": 3,
+    "paired_ratios": [
+      1.144153020844087,
+      1.3043253356330522,
+      1.2490825127142247
+    ],
+    "ratio_of_medians": 1.2490825127142247,
+    "output_sha256": "1de21f8ceae4e56a5d4960f67cf66e505a2fb653bc4d433ec477d2c5be5df7c0"
+  },
+  {
+    "case": "matrix64-sparse",
+    "pairs_exact": 5,
+    "paired_ratios": [
+      0.657774576984821,
+      2.363226167139502,
+      1.7249648970073244,
+      2.318891860479637,
+      2.310830642341742
+    ],
+    "ratio_of_medians": 2.0067487453435615,
+    "output_sha256": "d638dd7170bbacef462461c02d66da525a679e1ae6e16b3843943933fef8aeb0"
+  },
+  {
+    "case": "matrix64-dense",
+    "pairs_exact": 5,
+    "paired_ratios": [
+      1.1243508522424608,
+      1.1016606673839662,
+      0.9215191788369863,
+      1.0453475286056508,
+      1.1634862735812874
+    ],
+    "ratio_of_medians": 1.051148738819984,
+    "output_sha256": "4a2a44d49a2fc3469338178e4b5e0c83ccb1fcbd496079dbaaea4266825b9bae"
+  }
+]

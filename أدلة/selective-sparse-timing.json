@@ -1,0 +1,73 @@
+{
+  "records": [
+    {
+      "name": "bench-opt-sparse",
+      "round": 1,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 3.752130875000148,
+      "rss_kib": 13772,
+      "setup_two_steps_ms": 219.00222600015695,
+      "useful_result_ms": 551.7986550003116
+    },
+    {
+      "name": "bench-ref-sparse",
+      "round": 1,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 4.293011875233788,
+      "rss_kib": 13772,
+      "setup_two_steps_ms": 192.05201600198052,
+      "useful_result_ms": 543.8087170005019
+    },
+    {
+      "name": "bench-ref-sparse",
+      "round": 2,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 4.408522624999023,
+      "rss_kib": 13768,
+      "setup_two_steps_ms": 202.6800790008565,
+      "useful_result_ms": 521.4126210012182
+    },
+    {
+      "name": "bench-opt-sparse",
+      "round": 2,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 3.3799256248130405,
+      "rss_kib": 13772,
+      "setup_two_steps_ms": 188.224067002011,
+      "useful_result_ms": 493.676731002779
+    },
+    {
+      "name": "bench-opt-sparse",
+      "round": 3,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 3.5081888750028156,
+      "rss_kib": 13772,
+      "setup_two_steps_ms": 183.32442400060245,
+      "useful_result_ms": 475.8378129990888
+    },
+    {
+      "name": "bench-ref-sparse",
+      "round": 3,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 4.382017375064606,
+      "rss_kib": 13768,
+      "setup_two_steps_ms": 188.51804600126343,
+      "useful_result_ms": 490.585560000909
+    }
+  ],
+  "summary": {
+    "bench-opt-sparse": {
+      "step_ms": 3.5081888750028156,
+      "rss_kib": 13772,
+      "setup_two_steps_ms": 188.224067002011,
+      "useful_result_ms": 493.676731002779
+    },
+    "bench-ref-sparse": {
+      "step_ms": 4.382017375064606,
+      "rss_kib": 13768,
+      "setup_two_steps_ms": 192.05201600198052,
+      "useful_result_ms": 521.4126210012182
+    }
+  },
+  "logical_cpu": 0
+}
