@@ -1,10 +1,10 @@
 # Jadhwa | جذوة
 
-**A Burhan-native deep learning framework — 0.1.0-alpha.1 release candidate.**
+**A Burhan-native deep learning framework — integrated experimental candidate.**
 
 [Arabic README](README.md) · [Release qualification](أدلة/alpha-release.md) · [MIT](LICENSE)
 
-Jadhwa implements reverse-mode autodifferentiation, dense tensors, elementwise broadcasting, ReLU, dense networks, and minibatch/full-batch gradient accumulation in Burhan. It delegates numerical matrix arithmetic to Masfufa. No Python, C or Rust implementation is part of the Jadhwa source. The PyTorch reference is external and used solely for measurement.
+Jadhwa implements reverse-mode autodifferentiation, dense tensors, elementwise broadcasting, ReLU, dense networks, and minibatch/full-batch gradient accumulation in Burhan. General matrix arithmetic delegates to Masfufa; the optional native dense-training path uses the pinned Burhan numeric kernel. No Python, C or Rust implementation is part of the Jadhwa source. The PyTorch reference is external and used solely for measurement.
 
 ## Verified scope
 
@@ -21,6 +21,7 @@ The [warm training kernel](أدلة/warm-step.md) is a fixed-network optimizatio
 [Warm-step acceleration](أدلة/step-speed.md) reduces the measured dense AdamW update while keeping gradients and checkpoint compatibility; PyTorch still leads on warm-step time.
 [Ordered FP64 contraction](أدلة/ordered-fp64.md): experimental native Linux x86-64 path, 221.40→33.19 ms median over five matched rounds with identical AdamW checkpoint output; requires a separate reproducible Burhan seed.
 [Native training kernel](أدلة/native-training.md): 108.77× cumulative matched speedup, experimental compiler patch required; portable path unchanged.
+[Integrated guide](أدلة/integrated.md) unifies the general tensor engine, portable training and optional native training; [matched competitor comparison](أدلة/competitors.md) reports warm steps, cold jobs, RSS and parity.
 
 ## Getting started
 
