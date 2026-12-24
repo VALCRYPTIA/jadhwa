@@ -1,0 +1,310 @@
+[
+  {
+    "workload": "wide",
+    "timing": {
+      "bench-fast-wide": {
+        "step_ms": 3.3564045002094645,
+        "rss_kib": 13968,
+        "setup_two_steps_ms": 228.1681419990491,
+        "useful_result_ms": 540.9653870010516
+      },
+      "bench-raw-wide": {
+        "step_ms": 4.330336625116615,
+        "rss_kib": 13960,
+        "setup_two_steps_ms": 222.23353900335496,
+        "useful_result_ms": 546.8429730026401
+      }
+    },
+    "pairs": [
+      {
+        "round": 1,
+        "max_abs": {
+          "weights": 1.942890293094024e-16,
+          "first": 2.168404344971009e-18,
+          "second": 8.470329472543003e-22,
+          "loss": 0.0,
+          "probabilities": 9.992007221626409e-16
+        },
+        "predictions_match": true,
+        "correct": 6
+      },
+      {
+        "round": 2,
+        "max_abs": {
+          "weights": 1.942890293094024e-16,
+          "first": 2.168404344971009e-18,
+          "second": 8.470329472543003e-22,
+          "loss": 0.0,
+          "probabilities": 9.992007221626409e-16
+        },
+        "predictions_match": true,
+        "correct": 6
+      },
+      {
+        "round": 3,
+        "max_abs": {
+          "weights": 1.942890293094024e-16,
+          "first": 2.168404344971009e-18,
+          "second": 8.470329472543003e-22,
+          "loss": 0.0,
+          "probabilities": 9.992007221626409e-16
+        },
+        "predictions_match": true,
+        "correct": 6
+      }
+    ],
+    "paired_ratios": [
+      1.2953907688907425,
+      1.2522803992302567,
+      1.3119581161353513
+    ],
+    "ratio_of_medians": 1.2901712605993616
+  },
+  {
+    "workload": "wine",
+    "timing": {
+      "bench-fast-wine": {
+        "step_ms": 1.4514166250592098,
+        "rss_kib": 4136,
+        "setup_two_steps_ms": 120.544820001669,
+        "useful_result_ms": 211.9006229986553
+      },
+      "bench-raw-wine": {
+        "step_ms": 1.0713773749557731,
+        "rss_kib": 4132,
+        "setup_two_steps_ms": 126.42632399729337,
+        "useful_result_ms": 207.06953199987765
+      }
+    },
+    "pairs": [
+      {
+        "round": 1,
+        "max_abs": {
+          "weights": 8.326672684688674e-17,
+          "first": 3.577867169202165e-18,
+          "second": 3.3881317890172014e-21,
+          "loss": 0.0,
+          "probabilities": 9.992007221626409e-16
+        },
+        "predictions_match": true,
+        "correct": 22
+      },
+      {
+        "round": 2,
+        "max_abs": {
+          "weights": 8.326672684688674e-17,
+          "first": 3.577867169202165e-18,
+          "second": 3.3881317890172014e-21,
+          "loss": 0.0,
+          "probabilities": 9.992007221626409e-16
+        },
+        "predictions_match": true,
+        "correct": 22
+      },
+      {
+        "round": 3,
+        "max_abs": {
+          "weights": 8.326672684688674e-17,
+          "first": 3.577867169202165e-18,
+          "second": 3.3881317890172014e-21,
+          "loss": 0.0,
+          "probabilities": 9.992007221626409e-16
+        },
+        "predictions_match": true,
+        "correct": 22
+      }
+    ],
+    "paired_ratios": [
+      0.7381597788381864,
+      1.1239333936154385,
+      0.586256131724176
+    ],
+    "ratio_of_medians": 0.7381597788381864
+  },
+  {
+    "workload": "sparse",
+    "timing": {
+      "bench-fast-sparse": {
+        "step_ms": 2.7987632497570303,
+        "rss_kib": 13788,
+        "setup_two_steps_ms": 252.5462220000918,
+        "useful_result_ms": 610.5414279991237
+      },
+      "bench-raw-sparse": {
+        "step_ms": 5.5511347495667,
+        "rss_kib": 13784,
+        "setup_two_steps_ms": 241.9285089999903,
+        "useful_result_ms": 689.9075829969661
+      }
+    },
+    "pairs": [
+      {
+        "round": 1,
+        "max_abs": {
+          "weights": 2.914335439641036e-16,
+          "first": 1.0842021724855044e-18,
+          "second": 1.0587911840678754e-22,
+          "loss": 0.0,
+          "probabilities": 9.992007221626409e-16
+        },
+        "predictions_match": true,
+        "correct": 2
+      },
+      {
+        "round": 2,
+        "max_abs": {
+          "weights": 2.914335439641036e-16,
+          "first": 1.0842021724855044e-18,
+          "second": 1.0587911840678754e-22,
+          "loss": 0.0,
+          "probabilities": 9.992007221626409e-16
+        },
+        "predictions_match": true,
+        "correct": 2
+      },
+      {
+        "round": 3,
+        "max_abs": {
+          "weights": 2.914335439641036e-16,
+          "first": 1.0842021724855044e-18,
+          "second": 1.0587911840678754e-22,
+          "loss": 0.0,
+          "probabilities": 9.992007221626409e-16
+        },
+        "predictions_match": true,
+        "correct": 2
+      }
+    ],
+    "paired_ratios": [
+      1.4943325940969283,
+      1.334149651701067,
+      1.9834241964012538
+    ],
+    "ratio_of_medians": 1.9834241964012538
+  },
+  {
+    "workload": "balanced",
+    "timing": {
+      "bench-fast-balanced": {
+        "step_ms": 5.417474625119212,
+        "rss_kib": 13840,
+        "setup_two_steps_ms": 296.89561200211756,
+        "useful_result_ms": 700.7639980001841
+      },
+      "bench-raw-balanced": {
+        "step_ms": 11.789581749781064,
+        "rss_kib": 13836,
+        "setup_two_steps_ms": 297.99887699846295,
+        "useful_result_ms": 747.9953360016225
+      }
+    },
+    "pairs": [
+      {
+        "round": 1,
+        "max_abs": {
+          "weights": 2.0122792321330962e-16,
+          "first": 1.734723475976807e-18,
+          "second": 8.470329472543003e-22,
+          "loss": 0.0,
+          "probabilities": 1.0130785099704553e-15
+        },
+        "predictions_match": true,
+        "correct": 7
+      },
+      {
+        "round": 2,
+        "max_abs": {
+          "weights": 2.0122792321330962e-16,
+          "first": 1.734723475976807e-18,
+          "second": 8.470329472543003e-22,
+          "loss": 0.0,
+          "probabilities": 1.0130785099704553e-15
+        },
+        "predictions_match": true,
+        "correct": 7
+      },
+      {
+        "round": 3,
+        "max_abs": {
+          "weights": 2.0122792321330962e-16,
+          "first": 1.734723475976807e-18,
+          "second": 8.470329472543003e-22,
+          "loss": 0.0,
+          "probabilities": 1.0130785099704553e-15
+        },
+        "predictions_match": true,
+        "correct": 7
+      }
+    ],
+    "paired_ratios": [
+      2.2410096552441545,
+      2.178158170608421,
+      1.324527316032712
+    ],
+    "ratio_of_medians": 2.1762135617795595
+  },
+  {
+    "workload": "matrix-dense",
+    "timing": {
+      "bench-fast-matrix": {
+        "step_ms": 0.4903409061967068,
+        "rss_kib": 14248,
+        "setup_two_steps_ms": 44.25198100216221,
+        "useful_result_ms": 128.7129599986656
+      },
+      "bench-raw-matrix": {
+        "step_ms": 0.9296871249944161,
+        "rss_kib": 14248,
+        "setup_two_steps_ms": 41.89003500141553,
+        "useful_result_ms": 154.55071900214534
+      }
+    },
+    "max_abs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "paired_ratios": [
+      2.306628447893598,
+      1.6635879303398056,
+      1.807363633713272,
+      2.0419613418705787,
+      1.6729807370060044
+    ],
+    "ratio_of_medians": 1.8960015639026855
+  },
+  {
+    "workload": "matrix-sparse",
+    "timing": {
+      "bench-fast-matrix": {
+        "step_ms": 0.5468354687536703,
+        "rss_kib": 14000,
+        "setup_two_steps_ms": 45.68781200214289,
+        "useful_result_ms": 141.27765000012005
+      },
+      "bench-raw-matrix": {
+        "step_ms": 1.1620884843637214,
+        "rss_kib": 14000,
+        "setup_two_steps_ms": 54.986618997645564,
+        "useful_result_ms": 179.64686099730898
+      }
+    },
+    "max_abs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "paired_ratios": [
+      2.219717155023627,
+      2.0168972622678707,
+      1.6830274128914244,
+      2.545605243148236,
+      2.170585130805014
+    ],
+    "ratio_of_medians": 2.125115415450859
+  }
+]

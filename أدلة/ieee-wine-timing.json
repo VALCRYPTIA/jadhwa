@@ -1,0 +1,73 @@
+{
+  "records": [
+    {
+      "name": "bench-fast-wine",
+      "round": 1,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 1.4514166250592098,
+      "rss_kib": 4136,
+      "setup_two_steps_ms": 107.5547930013272,
+      "useful_result_ms": 188.43866200040793
+    },
+    {
+      "name": "bench-raw-wine",
+      "round": 1,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 1.0713773749557731,
+      "rss_kib": 4132,
+      "setup_two_steps_ms": 108.39998200026457,
+      "useful_result_ms": 186.8885900003079
+    },
+    {
+      "name": "bench-raw-wine",
+      "round": 2,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 1.2710821251857851,
+      "rss_kib": 4128,
+      "setup_two_steps_ms": 126.42632399729337,
+      "useful_result_ms": 207.06953199987765
+    },
+    {
+      "name": "bench-fast-wine",
+      "round": 2,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 1.1309229998914816,
+      "rss_kib": 4136,
+      "setup_two_steps_ms": 122.36452399884001,
+      "useful_result_ms": 211.9006229986553
+    },
+    {
+      "name": "bench-fast-wine",
+      "round": 3,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 1.7793771248761914,
+      "rss_kib": 4132,
+      "setup_two_steps_ms": 120.544820001669,
+      "useful_result_ms": 235.76731700086384
+    },
+    {
+      "name": "bench-raw-wine",
+      "round": 3,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 1.043170750108402,
+      "rss_kib": 4132,
+      "setup_two_steps_ms": 142.82306899985997,
+      "useful_result_ms": 222.79613299906487
+    }
+  ],
+  "summary": {
+    "bench-fast-wine": {
+      "step_ms": 1.4514166250592098,
+      "rss_kib": 4136,
+      "setup_two_steps_ms": 120.544820001669,
+      "useful_result_ms": 211.9006229986553
+    },
+    "bench-raw-wine": {
+      "step_ms": 1.0713773749557731,
+      "rss_kib": 4132,
+      "setup_two_steps_ms": 126.42632399729337,
+      "useful_result_ms": 207.06953199987765
+    }
+  },
+  "logical_cpu": 0
+}

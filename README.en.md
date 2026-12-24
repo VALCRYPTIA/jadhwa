@@ -26,6 +26,7 @@ The [warm training kernel](أدلة/warm-step.md) is a fixed-network optimizatio
 [Contiguous raw warm kernel](أدلة/raw-warm.md): ordered four-column contraction, scoped workspace, and transactional AdamW, with exact state parity. Requires the experimental [Burhan 55f87cc](https://github.com/LeaderX404/Burhan/tree/55f87cc48da323af7b3e917e5c859a563156f0c0) compiler.
 [Exact-zero selective path](أدلة/selective-zero.md): optional sparse row contraction and zero-state AdamW, preserving checkpoint bytes; uses [Burhan f99e94a](https://github.com/LeaderX404/Burhan/tree/f99e94ae9e8949a9f8a2513e00a4d2e5af244338).
 [Fresh comparison against PyTorch, JAX and TensorFlow](أدلة/recomparison-2026-12-24.md): 75 independent runs, five participants and three workloads, including sparse training.
+[Optional IEEE AVX2 backend, batched matmul and JSON integration](أدلة/ieee-batch.md). Requires the experimental [Burhan 9ff385b](https://github.com/LeaderX404/Burhan/tree/9ff385b5d46b9c5f34949a4485a446742b798504) compiler; the exact legacy path remains available.
 
 ## Getting started
 

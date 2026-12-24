@@ -1,0 +1,73 @@
+{
+  "records": [
+    {
+      "name": "bench-fast-wide",
+      "round": 1,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 3.3384472499164985,
+      "rss_kib": 13968,
+      "setup_two_steps_ms": 228.1681419990491,
+      "useful_result_ms": 528.2760209993285
+    },
+    {
+      "name": "bench-raw-wide",
+      "round": 1,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 4.324593749970518,
+      "rss_kib": 13960,
+      "setup_two_steps_ms": 222.23353900335496,
+      "useful_result_ms": 546.8429730026401
+    },
+    {
+      "name": "bench-raw-wide",
+      "round": 2,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 4.330336625116615,
+      "rss_kib": 13956,
+      "setup_two_steps_ms": 231.06979300064268,
+      "useful_result_ms": 534.0371419988514
+    },
+    {
+      "name": "bench-fast-wide",
+      "round": 2,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 3.4579608750391344,
+      "rss_kib": 13968,
+      "setup_two_steps_ms": 209.90972399886232,
+      "useful_result_ms": 540.9653870010516
+    },
+    {
+      "name": "bench-fast-wide",
+      "round": 3,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 3.3564045002094645,
+      "rss_kib": 13964,
+      "setup_two_steps_ms": 259.5543829993403,
+      "useful_result_ms": 557.9196390026482
+    },
+    {
+      "name": "bench-raw-wide",
+      "round": 3,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 4.403462125083024,
+      "rss_kib": 13960,
+      "setup_two_steps_ms": 215.24294199844007,
+      "useful_result_ms": 553.0951770015236
+    }
+  ],
+  "summary": {
+    "bench-fast-wide": {
+      "step_ms": 3.3564045002094645,
+      "rss_kib": 13968,
+      "setup_two_steps_ms": 228.1681419990491,
+      "useful_result_ms": 540.9653870010516
+    },
+    "bench-raw-wide": {
+      "step_ms": 4.330336625116615,
+      "rss_kib": 13960,
+      "setup_two_steps_ms": 222.23353900335496,
+      "useful_result_ms": 546.8429730026401
+    }
+  },
+  "logical_cpu": 0
+}
