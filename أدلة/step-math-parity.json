@@ -1,0 +1,20 @@
+{
+  "exp": {
+    "count": 151,
+    "max_abs": 2.6020852139652106e-18,
+    "max_relative_normal": 3.74655071502235e-13,
+    "max_subnormal_abs": 1.665e-321
+  },
+  "log": {
+    "count": 253,
+    "max_abs": 8.881784197001252e-16,
+    "max_relative_normal": 2.2163827629136876e-16,
+    "max_subnormal_abs": 0
+  },
+  "sqrt": {
+    "count": 201,
+    "max_abs": 0,
+    "max_relative_normal": 0,
+    "max_subnormal_abs": 0
+  }
+}

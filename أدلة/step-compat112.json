@@ -1,0 +1,12 @@
+{
+  "restored_step": 96,
+  "end_step": 112,
+  "max_abs_diffs": {
+    "weights": 2.168404344971009e-19,
+    "first": 1.0842021724855044e-19,
+    "second": 0.0,
+    "loss": 0.0,
+    "probabilities": 0.0
+  },
+  "correct": 30
+}

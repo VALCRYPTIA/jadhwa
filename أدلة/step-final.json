@@ -1,0 +1,82 @@
+{
+  "records": [
+    {
+      "name": "bench-base",
+      "round": 1,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 461.9321361249149,
+      "rss_kib": 88896
+    },
+    {
+      "name": "bench-final",
+      "round": 1,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 254.50381175005532,
+      "rss_kib": 66016
+    },
+    {
+      "name": "bench-torch",
+      "round": 1,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 1.1218740000913385,
+      "rss_kib": 269120
+    },
+    {
+      "name": "bench-final",
+      "round": 2,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 261.12115274986536,
+      "rss_kib": 66012
+    },
+    {
+      "name": "bench-torch",
+      "round": 2,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 0.5240054999831045,
+      "rss_kib": 269340
+    },
+    {
+      "name": "bench-base",
+      "round": 2,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 315.63653312491624,
+      "rss_kib": 88900
+    },
+    {
+      "name": "bench-torch",
+      "round": 3,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 0.5463931249778398,
+      "rss_kib": 269404
+    },
+    {
+      "name": "bench-base",
+      "round": 3,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 338.3445357499113,
+      "rss_kib": 88900
+    },
+    {
+      "name": "bench-final",
+      "round": 3,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 223.2538908749575,
+      "rss_kib": 66016
+    }
+  ],
+  "summary": {
+    "bench-base": {
+      "step_ms": 338.3445357499113,
+      "rss_kib": 88900
+    },
+    "bench-final": {
+      "step_ms": 254.50381175005532,
+      "rss_kib": 66016
+    },
+    "bench-torch": {
+      "step_ms": 0.5463931249778398,
+      "rss_kib": 269340
+    }
+  },
+  "logical_cpu": 0
+}
