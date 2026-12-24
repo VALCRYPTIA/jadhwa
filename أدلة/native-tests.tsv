@@ -1,0 +1,15 @@
+program	checks	status
+اختبار_تدريب_أصلي.برهان	379	PASS
+اختبار_مصفوفي.برهان	860	PASS
+Burhan ordered-fp64	67	PASS
+Burhan training-fp64	75	PASS
+اختبار_تصنيف.برهان	85	PASS
+اختبار_واسع.برهان	68	PASS
+اختبار_نهضة.برهان	47	PASS
+اختبار_دافئ.برهان	53	PASS
+اختبار_واسع_سعة.برهان	10	PASS
+اختبار_دفعي_تصنيف.برهان	79	PASS
+Burhan runtime 01..12	12	EXACT
+overflow	1	EXPECTED_EXIT_1
+BRHAPP1	1	EXPECTED_REJECTION
+Wine 112-update stages	35	EXACT

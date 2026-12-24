@@ -20,6 +20,7 @@ The [warm training kernel](أدلة/warm-step.md) is a fixed-network optimizatio
 [Cross-entropy classification and AdamW](أدلة/class-adam.md) add stable softmax, adaptive optimization, exact restart of both moments, and matched five-fold Wine validation.
 [Warm-step acceleration](أدلة/step-speed.md) reduces the measured dense AdamW update while keeping gradients and checkpoint compatibility; PyTorch still leads on warm-step time.
 [Ordered FP64 contraction](أدلة/ordered-fp64.md): experimental native Linux x86-64 path, 221.40→33.19 ms median over five matched rounds with identical AdamW checkpoint output; requires a separate reproducible Burhan seed.
+[Native training kernel](أدلة/native-training.md): 108.77× cumulative matched speedup, experimental compiler patch required; portable path unchanged.
 
 ## Getting started
 
