@@ -1,0 +1,160 @@
+{
+  "records": [
+    {
+      "name": "old",
+      "round": 1,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 0.7367607495325501,
+      "rss_kib": 4164,
+      "setup_two_steps_ms": 159.50962000351865,
+      "useful_result_ms": 248.66647000453668
+    },
+    {
+      "name": "a",
+      "round": 1,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 0.7283283757715253,
+      "rss_kib": 4124,
+      "setup_two_steps_ms": 143.60517200111644,
+      "useful_result_ms": 225.0123789999634
+    },
+    {
+      "name": "torch",
+      "round": 1,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 1.0841003750101663,
+      "rss_kib": 269368,
+      "setup_two_steps_ms": 2847.759980002593,
+      "useful_result_ms": 2858.616379002342
+    },
+    {
+      "name": "a",
+      "round": 2,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 1.2760590007019346,
+      "rss_kib": 4120,
+      "setup_two_steps_ms": 160.894055996323,
+      "useful_result_ms": 257.5366439996287
+    },
+    {
+      "name": "torch",
+      "round": 2,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 0.6188090001160163,
+      "rss_kib": 269440,
+      "setup_two_steps_ms": 2608.825016999617,
+      "useful_result_ms": 2615.0206289967173
+    },
+    {
+      "name": "old",
+      "round": 2,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 0.8476446246277192,
+      "rss_kib": 4160,
+      "setup_two_steps_ms": 152.87289399566362,
+      "useful_result_ms": 252.77352099510608
+    },
+    {
+      "name": "torch",
+      "round": 3,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 0.6480110005213646,
+      "rss_kib": 269364,
+      "setup_two_steps_ms": 2205.8522310035187,
+      "useful_result_ms": 2212.2845630001393
+    },
+    {
+      "name": "old",
+      "round": 3,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 0.8548466248612385,
+      "rss_kib": 4160,
+      "setup_two_steps_ms": 149.53314699960174,
+      "useful_result_ms": 246.9213700023829
+    },
+    {
+      "name": "a",
+      "round": 3,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 0.8198073746825685,
+      "rss_kib": 4128,
+      "setup_two_steps_ms": 147.6583670009859,
+      "useful_result_ms": 244.79740200331435
+    },
+    {
+      "name": "old",
+      "round": 4,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 0.8152731252266676,
+      "rss_kib": 4164,
+      "setup_two_steps_ms": 146.7831150002894,
+      "useful_result_ms": 243.48745799943572
+    },
+    {
+      "name": "a",
+      "round": 4,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 0.8146271247824188,
+      "rss_kib": 4124,
+      "setup_two_steps_ms": 142.16298899555113,
+      "useful_result_ms": 246.05944699578686
+    },
+    {
+      "name": "torch",
+      "round": 4,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 0.5873463742318563,
+      "rss_kib": 269388,
+      "setup_two_steps_ms": 2550.512734000222,
+      "useful_result_ms": 2556.5103650005767
+    },
+    {
+      "name": "a",
+      "round": 5,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 0.7371752499238937,
+      "rss_kib": 4120,
+      "setup_two_steps_ms": 158.61450000375044,
+      "useful_result_ms": 269.29056500375737
+    },
+    {
+      "name": "torch",
+      "round": 5,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 0.5066722496849252,
+      "rss_kib": 269356,
+      "setup_two_steps_ms": 2978.930416997173,
+      "useful_result_ms": 2984.1215159976855
+    },
+    {
+      "name": "old",
+      "round": 5,
+      "mode": "\u0643\u0627\u0645\u0644",
+      "step_ms": 1.3628308752231533,
+      "rss_kib": 4168,
+      "setup_two_steps_ms": 146.204526994552,
+      "useful_result_ms": 260.28329599648714
+    }
+  ],
+  "summary": {
+    "old": {
+      "step_ms": 0.8476446246277192,
+      "rss_kib": 4164,
+      "setup_two_steps_ms": 149.53314699960174,
+      "useful_result_ms": 248.66647000453668
+    },
+    "a": {
+      "step_ms": 0.8146271247824188,
+      "rss_kib": 4124,
+      "setup_two_steps_ms": 147.6583670009859,
+      "useful_result_ms": 246.05944699578686
+    },
+    "torch": {
+      "step_ms": 0.6188090001160163,
+      "rss_kib": 269368,
+      "setup_two_steps_ms": 2608.825016999617,
+      "useful_result_ms": 2615.0206289967173
+    }
+  },
+  "logical_cpu": 2
+}
