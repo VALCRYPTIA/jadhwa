@@ -1,0 +1,51 @@
+{
+  "logical_cpu": 0,
+  "runs": [
+    {
+      "round": 1,
+      "engine": "jadhwa",
+      "seconds": 7.2436841590006225,
+      "rss_kib": 127756
+    },
+    {
+      "round": 1,
+      "engine": "pytorch",
+      "seconds": 3.965641703000074,
+      "rss_kib": 269760
+    },
+    {
+      "round": 2,
+      "engine": "pytorch",
+      "seconds": 3.5595140240002365,
+      "rss_kib": 269580
+    },
+    {
+      "round": 2,
+      "engine": "jadhwa",
+      "seconds": 6.327331655000307,
+      "rss_kib": 127756
+    },
+    {
+      "round": 3,
+      "engine": "jadhwa",
+      "seconds": 6.591849308999372,
+      "rss_kib": 127756
+    },
+    {
+      "round": 3,
+      "engine": "pytorch",
+      "seconds": 3.2830816710011277,
+      "rss_kib": 269648
+    }
+  ],
+  "summary": {
+    "jadhwa": {
+      "median_seconds": 6.591849308999372,
+      "median_rss_kib": 127756
+    },
+    "pytorch": {
+      "median_seconds": 3.5595140240002365,
+      "median_rss_kib": 269648
+    }
+  }
+}

@@ -17,6 +17,7 @@ Jadhwa implements reverse-mode autodifferentiation, dense tensors, elementwise b
 The [warm training kernel](أدلة/warm-step.md) is a fixed-network optimization; the [wide dense network engine](أدلة/wide-network.md) supports configurable dense stacks (1–6 layers), multiple linear outputs, compensated shard accumulation and SGD with momentum. Its admission limits are 4,096 parameters and 1,024 rows subject to a per-update work cap. Verified examples include a six-layer, 2,793-parameter update and a separate 1,024-row small-network test. These specialized paths do not expand the general tensor tape or establish PyTorch performance parity. See the reports for accuracy, exact scope, and measured limitations.
 
 [Rise 7: exact training checkpoints](أدلة/rise7.md) adds restartable training across seven separate processes, 112 Iris updates, and an independently verified 4,096-parameter checkpoint.
+[Cross-entropy classification and AdamW](أدلة/class-adam.md) add stable softmax, adaptive optimization, exact restart of both moments, and matched five-fold Wine validation.
 
 ## Getting started
 
