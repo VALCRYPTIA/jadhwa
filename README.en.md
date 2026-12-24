@@ -18,6 +18,8 @@ The [warm training kernel](أدلة/warm-step.md) is a fixed-network optimizatio
 
 ## Getting started
 
+[Clean public-dependency verification](أدلة/public-smoke.md): 287/287 assertions passed on Linux x86-64 for the expansion candidate, with only public dependencies.
+
 Download and verify the [pinned Burhan Linux x86-64 starter](https://github.com/LeaderX404/Burhan/tree/231ffa78d6d3877f9cf6b2a3fa534a867ebcdb0f/release-preview/2026-12-23-public). Stage the [exact Masfufa source](https://github.com/LeaderX404/Burhan/blob/36253b9741a1215354538d0d96bec41f1654a8eb/حزم/مصفوفة/مصفوفة.burhan) at `اعتماديات/مصفوفة.برهان`; its Git blob is `3fcdb3bf9d8ca4c5db7305679f37c9ab05b76464`, identical to the pinned standalone library. Compile `اختبار.برهان` with Burhan and run the result; 15 success lines are expected. See the [full test inventory](أدلة/alpha-tests.tsv).
 
 ```text
