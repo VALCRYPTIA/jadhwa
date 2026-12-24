@@ -1,0 +1,7 @@
+target	compiler	suffix	checks	result
+Linux-x86_64	231ffa7	.برهان	68	PASS
+wasm	36253b9	.burhan	68	PASS
+i386	36253b9	.burhan	68	PASS
+rv32	36253b9	.burhan	68	PASS
+Linux-x86_64-capacity	231ffa7	.برهان	10	PASS
+Linux-x86_64-warm-regression	231ffa7	.برهان	53	PASS

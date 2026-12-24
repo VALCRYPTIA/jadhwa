@@ -12,6 +12,10 @@ Jadhwa implements reverse-mode autodifferentiation, dense tensors, elementwise b
 - 73 gradient and weight values matched the small repeated-block reference for a synthetic 720-row full-batch update.
 - A matched native Iris comparison gave 24/24 held-out classifications for both Jadhwa and PyTorch. Fused Jadhwa used about 20 MiB peak process RSS versus 206 MiB for PyTorch; warm update medians were 62.78 ms versus 0.694 ms. This is one fixed CPU workload, not general PyTorch parity.
 
+## Optional post-alpha expansion
+
+The [warm training kernel](أدلة/warm-step.md) is a fixed-network optimization; the [wide dense network engine](أدلة/wide-network.md) supports configurable dense stacks (1–6 layers), multiple linear outputs, compensated shard accumulation and SGD with momentum. Its admission limits are 4,096 parameters and 1,024 rows subject to a per-update work cap. Verified examples include a six-layer, 2,793-parameter update and a separate 1,024-row small-network test. These specialized paths do not expand the general tensor tape or establish PyTorch performance parity. See the reports for accuracy, exact scope, and measured limitations.
+
 ## Getting started
 
 Download and verify the [pinned Burhan Linux x86-64 starter](https://github.com/LeaderX404/Burhan/tree/231ffa78d6d3877f9cf6b2a3fa534a867ebcdb0f/release-preview/2026-12-23-public). Stage the [exact Masfufa source](https://github.com/LeaderX404/Burhan/blob/36253b9741a1215354538d0d96bec41f1654a8eb/حزم/مصفوفة/مصفوفة.burhan) at `اعتماديات/مصفوفة.برهان`; its Git blob is `3fcdb3bf9d8ca4c5db7305679f37c9ab05b76464`, identical to the pinned standalone library. Compile `اختبار.برهان` with Burhan and run the result; 15 success lines are expected. See the [full test inventory](أدلة/alpha-tests.tsv).
