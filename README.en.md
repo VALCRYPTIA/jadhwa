@@ -56,3 +56,5 @@ The [Raisin evaluation](أدلة/raisin-alpha.md) reached 759/900 (84.33%) acros
 Batched multiplication and explicit gradients now import the pinned Masfufa numerical module; the previous Jadhwa import path remains compatible. [Dependency pin and verification](أدلة/masfufa-shared-kernel.md).
 
 The pinned optional Masfufa modules now support independent contractions up to 256×256, two-axis broadcasting and compensated portable reductions. Wide mode requires experimental Burhan 24c4e2a. The shared integration passed 394 checks; the existing 4,096-parameter, 33-update checkpoint is byte-identical under the new compiler. Neural-network shape limits remain unchanged. [Dependency details](أدلة/masfufa-shared-kernel.md).
+
+The optional 4×8 grid in experimental Burhan 74a2cef accelerated Masfufa's 256×256 contraction 5.13×. The matched Jadhwa 1,720-parameter workload improved warm-step median from 3.957ms to 3.617ms with byte-identical state, loss and predictions across all five rounds. [Results and limits](أدلة/masfufa-shared-kernel.md).
