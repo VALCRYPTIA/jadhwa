@@ -1,0 +1,21 @@
+{
+  "stages": [
+    {
+      "start": 0,
+      "steps": 8,
+      "seconds": 2.430213040000126,
+      "child_max_rss_so_far_kib": 32000,
+      "returncode": 0,
+      "loss": 0.239142014442723
+    },
+    {
+      "start": 8,
+      "steps": 8,
+      "seconds": 2.051723049999964,
+      "child_max_rss_so_far_kib": 33024,
+      "returncode": 0,
+      "loss": 0.222197130846652
+    }
+  ],
+  "exact": true
+}
