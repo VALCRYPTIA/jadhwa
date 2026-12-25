@@ -1,0 +1,114 @@
+[
+  {
+    "parameter": 1,
+    "profile": "GPU-FP64-IEEE-ordered",
+    "device": "independent SPIR-V interpreter CPU",
+    "pieces_executed": 9,
+    "results": [
+      [
+        2.5,
+        1.0
+      ],
+      [
+        4.0,
+        3.0
+      ],
+      [
+        5.0,
+        5.5
+      ]
+    ],
+    "max_abs": 0.0,
+    "artifact_sha256": [
+      "d8ccaf769b4ef1a29d83fe7de751132f619f6ad24164758066a164cbf80ba5dc",
+      "3867bb49834ec1a6fe89f3fdb9f3cad0a05c1ceee19f44c6b37b130b4e45ebed",
+      "088b6818fd8c92c6249b6f02ba9be51ccf96d638d95463430042019afdaa2658",
+      "f7d107606216b7f9d6f1df146e4e618ae82e3035ea014dceb1f0343837b722cb",
+      "3b62217b769723bace85739c48654302b47c65ee7ece91945f937d14ba8a8638",
+      "f7d107606216b7f9d6f1df146e4e618ae82e3035ea014dceb1f0343837b722cb",
+      "f7d107606216b7f9d6f1df146e4e618ae82e3035ea014dceb1f0343837b722cb",
+      "0d720ee1326794f6c5d6e258404d9a2153f797b61d45ff3b8fefce5d6fcceed2",
+      "ecc871ac34a8f960d463a225d7b7edee7362d0619d57fe5ab651a51ac3d905c0"
+    ]
+  },
+  {
+    "parameter": 1,
+    "profile": "GPU-FP32-IEEE-ordered",
+    "device": "independent SPIR-V interpreter CPU",
+    "pieces_executed": 9,
+    "results": [
+      [
+        2.5,
+        1.0
+      ],
+      [
+        4.0,
+        3.0
+      ],
+      [
+        5.0,
+        5.5
+      ]
+    ],
+    "max_abs": 0.0,
+    "artifact_sha256": [
+      "2e3d4dd980fb93e72c5c86ae5c334d2c134ec4f6ddbab8ca3a7c2bd0e8f42d3d",
+      "6f77058d86fdce4eb635d56f7d703b5961d17b160e4767e2a354119a9783291f",
+      "545c82ba3bfe91770defe892772f54d9ba57996bafa9b731ab25917ba920f47e",
+      "f78e4b0aae34a2a37a80969bd0bd599e8023598cb200bf4ecc16be63cbee67d4",
+      "ddd54038a528f7cb69646f0aa78f401cdc2b107bcde6b8afefe1a75506521e8b",
+      "f78e4b0aae34a2a37a80969bd0bd599e8023598cb200bf4ecc16be63cbee67d4",
+      "f78e4b0aae34a2a37a80969bd0bd599e8023598cb200bf4ecc16be63cbee67d4",
+      "66836be3044eeadc41b3d90acf2056479efb59e00359c35e1d222f08074e247f",
+      "af99a4fcdfe5db2383374daa0135606bf218a5090f8be2d51a471bb606dad09b"
+    ]
+  },
+  {
+    "parameter": 2,
+    "profile": "GPU-FP64-IEEE-ordered",
+    "device": "independent SPIR-V interpreter CPU",
+    "pieces_executed": 9,
+    "results": [
+      [
+        1.5,
+        2.0
+      ]
+    ],
+    "max_abs": 0.0,
+    "artifact_sha256": [
+      "d8ccaf769b4ef1a29d83fe7de751132f619f6ad24164758066a164cbf80ba5dc",
+      "3867bb49834ec1a6fe89f3fdb9f3cad0a05c1ceee19f44c6b37b130b4e45ebed",
+      "088b6818fd8c92c6249b6f02ba9be51ccf96d638d95463430042019afdaa2658",
+      "f7d107606216b7f9d6f1df146e4e618ae82e3035ea014dceb1f0343837b722cb",
+      "3b62217b769723bace85739c48654302b47c65ee7ece91945f937d14ba8a8638",
+      "f7d107606216b7f9d6f1df146e4e618ae82e3035ea014dceb1f0343837b722cb",
+      "f7d107606216b7f9d6f1df146e4e618ae82e3035ea014dceb1f0343837b722cb",
+      "0d720ee1326794f6c5d6e258404d9a2153f797b61d45ff3b8fefce5d6fcceed2",
+      "2b1484ec0fd21f720523f28514982e1108c1513412c786e0c5c0cf3c1c4fc3ad"
+    ]
+  },
+  {
+    "parameter": 2,
+    "profile": "GPU-FP32-IEEE-ordered",
+    "device": "independent SPIR-V interpreter CPU",
+    "pieces_executed": 9,
+    "results": [
+      [
+        1.5,
+        2.0
+      ]
+    ],
+    "max_abs": 0.0,
+    "artifact_sha256": [
+      "2e3d4dd980fb93e72c5c86ae5c334d2c134ec4f6ddbab8ca3a7c2bd0e8f42d3d",
+      "6f77058d86fdce4eb635d56f7d703b5961d17b160e4767e2a354119a9783291f",
+      "545c82ba3bfe91770defe892772f54d9ba57996bafa9b731ab25917ba920f47e",
+      "f78e4b0aae34a2a37a80969bd0bd599e8023598cb200bf4ecc16be63cbee67d4",
+      "ddd54038a528f7cb69646f0aa78f401cdc2b107bcde6b8afefe1a75506521e8b",
+      "f78e4b0aae34a2a37a80969bd0bd599e8023598cb200bf4ecc16be63cbee67d4",
+      "f78e4b0aae34a2a37a80969bd0bd599e8023598cb200bf4ecc16be63cbee67d4",
+      "66836be3044eeadc41b3d90acf2056479efb59e00359c35e1d222f08074e247f",
+      "0d1ce38c51db3a84383c4fcc0e1478c71f0e3532b3fa2d4d534c0ee48e38ef4d"
+    ]
+  }
+]

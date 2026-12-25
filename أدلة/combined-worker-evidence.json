@@ -1,0 +1,9 @@
+{
+  "worker_blocks": 8,
+  "worker_parameters": 33280,
+  "rows": 256,
+  "elapsed_seconds": 8.704960746999859,
+  "peak_rss_kib": 85380,
+  "replay_exact": true,
+  "concurrent_other_workers": true
+}

@@ -1,0 +1,37 @@
+{
+  "logical_cpu_affinity": 0,
+  "threads_per_process": 1,
+  "measurement": "same eight shards, 64 rows one part, process start/read/update/write; rotate all orders, first round warmup excluded; no global publish",
+  "rounds_per_path": 5,
+  "individual_seconds": {
+    "direct": [
+      1.8659219290002511,
+      1.508582739999838,
+      1.2922963069995603,
+      1.3577541850008856,
+      1.705479889000344
+    ],
+    "general": [
+      2.878077321998717,
+      2.4572207579985843,
+      2.033285449999312,
+      2.0763123559991072,
+      1.968052866999642
+    ],
+    "fast": [
+      2.050421271000232,
+      1.354083520000131,
+      1.3595834970001306,
+      1.3194355809991976,
+      1.3204354259996762
+    ]
+  },
+  "median_seconds": {
+    "direct": 1.508582739999838,
+    "general": 2.0763123559991072,
+    "fast": 1.354083520000131
+  },
+  "exact_weight_bias_comparisons_including_warmup": 192,
+  "exact_flow_headers_seals_including_warmup": 96,
+  "parameter_row_products_per_worker": 2129920
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "parameter": 1,
+    "profile": "TPU-FP32",
+    "device": "XLA CPU",
+    "pieces_executed": 9,
+    "results": [
+      [
+        2.5,
+        1.0
+      ],
+      [
+        4.0,
+        3.0
+      ],
+      [
+        5.0,
+        5.5
+      ]
+    ],
+    "max_abs": 0.0,
+    "artifact_sha256": [
+      "dd2c4e771465a65575d1f493a85dfe360b3d0bf10ee7603a879363328feb5e90",
+      "d37ca483ac74f6528e64399c1de3cbcc1fc9447fd32057a9393152fcbaf8d6f1",
+      "7e1cc960ed641eb911a8bf824b95b5eac10789a2be528e6f830754c7bc3d5c08",
+      "e870c367cfbdc8f1266a47842cd9d8044e02cafba05900e29e35bf028df1d709",
+      "aefbe84c468ee3c63e2bdf436412f5104de04303c09d4c26e5a6f2a18cbbb2b0",
+      "9f6ae759920801f5433ee385883dea6f0194bcf1596c738af0e026f08a3220ab",
+      "9f6ae759920801f5433ee385883dea6f0194bcf1596c738af0e026f08a3220ab",
+      "b35f2b2a5983ee015effbca569cc024086235f01ba510a82a80fc04bf6d423f9",
+      "e275ca74e188e8d3e70e6ced812c9be35100681ca8908ef0716c84ceb12797d6"
+    ]
+  },
+  {
+    "parameter": 1,
+    "profile": "TPU-BF16",
+    "device": "XLA CPU",
+    "pieces_executed": 9,
+    "results": [
+      [
+        2.5,
+        1.0
+      ],
+      [
+        4.0,
+        3.0
+      ],
+      [
+        5.0,
+        5.5
+      ]
+    ],
+    "max_abs": 0.0,
+    "artifact_sha256": [
+      "7d464a89f5475d0eb3820c93441bde76b004ab269ec4b939d9ac271c4ff94dd2",
+      "1a80324de9909b4cb3c8ca23ecb2d4141da11f6cb28a17094b31b71b0a10f24e",
+      "9e39bcdede8fa8459c6ea210a8cfae47d17fcd8af03811c6b58b6b115eb916cc",
+      "b7d78c65411c2789b3c375ccb42005903f656ed9f6a99c1f5139626ae978d8e2",
+      "4bc9233e496861d97dbcf64878276a16d15c15fe4cae068a84f230283dec2238",
+      "a27899f9a9dd5df109745915518a3faf2f8664f7967de986aa147dd4110cba0e",
+      "a27899f9a9dd5df109745915518a3faf2f8664f7967de986aa147dd4110cba0e",
+      "db8840c87294d2bb532920abdade528045e404b0eb432c5de1841b3bd399a553",
+      "c77323ef909a00fa73f1233f121413b23335fe86eff1e819257b3c993592deb7"
+    ]
+  },
+  {
+    "parameter": 2,
+    "profile": "TPU-FP32",
+    "device": "XLA CPU",
+    "pieces_executed": 9,
+    "results": [
+      [
+        1.5,
+        2.0
+      ]
+    ],
+    "max_abs": 0.0,
+    "artifact_sha256": [
+      "dd2c4e771465a65575d1f493a85dfe360b3d0bf10ee7603a879363328feb5e90",
+      "d37ca483ac74f6528e64399c1de3cbcc1fc9447fd32057a9393152fcbaf8d6f1",
+      "7e1cc960ed641eb911a8bf824b95b5eac10789a2be528e6f830754c7bc3d5c08",
+      "e870c367cfbdc8f1266a47842cd9d8044e02cafba05900e29e35bf028df1d709",
+      "aefbe84c468ee3c63e2bdf436412f5104de04303c09d4c26e5a6f2a18cbbb2b0",
+      "9f6ae759920801f5433ee385883dea6f0194bcf1596c738af0e026f08a3220ab",
+      "9f6ae759920801f5433ee385883dea6f0194bcf1596c738af0e026f08a3220ab",
+      "b35f2b2a5983ee015effbca569cc024086235f01ba510a82a80fc04bf6d423f9",
+      "a192da6a5ad39ae426c64a1ba44cf8b328dab9c72ef9508f9a86448b8b18e36e"
+    ]
+  },
+  {
+    "parameter": 2,
+    "profile": "TPU-BF16",
+    "device": "XLA CPU",
+    "pieces_executed": 9,
+    "results": [
+      [
+        1.5,
+        2.0
+      ]
+    ],
+    "max_abs": 0.0,
+    "artifact_sha256": [
+      "7d464a89f5475d0eb3820c93441bde76b004ab269ec4b939d9ac271c4ff94dd2",
+      "1a80324de9909b4cb3c8ca23ecb2d4141da11f6cb28a17094b31b71b0a10f24e",
+      "9e39bcdede8fa8459c6ea210a8cfae47d17fcd8af03811c6b58b6b115eb916cc",
+      "b7d78c65411c2789b3c375ccb42005903f656ed9f6a99c1f5139626ae978d8e2",
+      "4bc9233e496861d97dbcf64878276a16d15c15fe4cae068a84f230283dec2238",
+      "a27899f9a9dd5df109745915518a3faf2f8664f7967de986aa147dd4110cba0e",
+      "a27899f9a9dd5df109745915518a3faf2f8664f7967de986aa147dd4110cba0e",
+      "db8840c87294d2bb532920abdade528045e404b0eb432c5de1841b3bd399a553",
+      "96047de04f32e5ac963e32b6be9ead5e6bfa00c12162977e362b26d606e4a49d"
+    ]
+  }
+]

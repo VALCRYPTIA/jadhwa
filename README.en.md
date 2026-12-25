@@ -63,3 +63,6 @@ The [unified gradient and functional SGD guide](أدلة/unified-gradient.md) do
 
 ### Experimental file-backed 4M-parameter layer
 [Column-sharded model](أدلة/sharded-model.md) trained a single dense layer with 4,259,840 parameters in 1,024 blocks, including a second SGD step from the sealed first checkpoint. Independent FP64 CPU reference; no physical accelerator qualification.
+
+### Experimental combined sharded flow
+[Combined flow evidence](أدلة/combined-sharded-flow.md) measures a single SGD update of 4,259,840 parameters on 256 rows (1,090,519,040 parameter-row products), with maximum weight difference 6.94e-18 against independent PyTorch FP64. CPU-only; other axis maxima are independent workloads.

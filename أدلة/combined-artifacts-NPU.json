@@ -1,0 +1,114 @@
+[
+  {
+    "parameter": 1,
+    "profile": "NPU-FP32",
+    "device": "ONNX Runtime CPU",
+    "pieces_executed": 9,
+    "results": [
+      [
+        2.5,
+        1.0
+      ],
+      [
+        4.0,
+        3.0
+      ],
+      [
+        5.0,
+        5.5
+      ]
+    ],
+    "max_abs": 0.0,
+    "artifact_sha256": [
+      "a38dae934acd7c3b81aa424674b7ae58f473851186f77e19b7fbb05c059386e7",
+      "a2014a3333f96cb14742601876ef1c52b3a621f869aada29f630991f726e2370",
+      "015a4e9a15b037609f8c4f1837af63d38c6348349f4a4caffa96eae33f7e5c6c",
+      "bbfb669dc4cc9919cb025e07713c6f3c435e7a81ac73441548f5503369abcf87",
+      "9c3be605b71f23ca229d165340e84f854dd468d2a0ae47fdc321ddf2f8853747",
+      "b31593d06f036782e41b3231a68addcd526d9837a4d4516aa4f4b9ea06e382e7",
+      "b31593d06f036782e41b3231a68addcd526d9837a4d4516aa4f4b9ea06e382e7",
+      "5bdb4e1bef1644f73a228a72c5f1b8c58dd83e29eb304758962636e902ede1f7",
+      "8a4cca056f53592b99ae254d37906f7bfe67f5ee40968ca4be7151e995c1df58"
+    ]
+  },
+  {
+    "parameter": 1,
+    "profile": "NPU-FP16",
+    "device": "ONNX Runtime CPU",
+    "pieces_executed": 9,
+    "results": [
+      [
+        2.5,
+        1.0
+      ],
+      [
+        4.0,
+        3.0
+      ],
+      [
+        5.0,
+        5.5
+      ]
+    ],
+    "max_abs": 0.0,
+    "artifact_sha256": [
+      "cc6ce21b7ec0048b412e213d0a9ed140cf404f114530feaee87e49cb8f9d42ff",
+      "8419a4ed5be6e0c444eccbc38384312343b56a665eac618e57eb6498528c006a",
+      "189fd6f8e8aa1aaf717f89d10d9cf690ee5474c70d1eb9918435a007d9ab7c51",
+      "16f7dbf9d1402824e8298b10330fe8c4af362afc40ffa38d59b07bd9e21f5b75",
+      "b4b34704f83f6c30765fbe2005fa7afe20119c35da5b51534cf447d1580bc03e",
+      "6e5b5d273cd5acee1e30c4a3e0c00fab3294177ca1b65454bdee14231479c4d1",
+      "6e5b5d273cd5acee1e30c4a3e0c00fab3294177ca1b65454bdee14231479c4d1",
+      "d0456f072780bfe7fe0799f0a8d7f1cb0656820262f6f187315ad9d48da0246f",
+      "5ea4d7f19ca94e710afb0d7a4ba30aa109a28c540222cabd83debe47253eaf8d"
+    ]
+  },
+  {
+    "parameter": 2,
+    "profile": "NPU-FP32",
+    "device": "ONNX Runtime CPU",
+    "pieces_executed": 9,
+    "results": [
+      [
+        1.5,
+        2.0
+      ]
+    ],
+    "max_abs": 0.0,
+    "artifact_sha256": [
+      "a38dae934acd7c3b81aa424674b7ae58f473851186f77e19b7fbb05c059386e7",
+      "a2014a3333f96cb14742601876ef1c52b3a621f869aada29f630991f726e2370",
+      "015a4e9a15b037609f8c4f1837af63d38c6348349f4a4caffa96eae33f7e5c6c",
+      "bbfb669dc4cc9919cb025e07713c6f3c435e7a81ac73441548f5503369abcf87",
+      "9c3be605b71f23ca229d165340e84f854dd468d2a0ae47fdc321ddf2f8853747",
+      "b31593d06f036782e41b3231a68addcd526d9837a4d4516aa4f4b9ea06e382e7",
+      "b31593d06f036782e41b3231a68addcd526d9837a4d4516aa4f4b9ea06e382e7",
+      "5bdb4e1bef1644f73a228a72c5f1b8c58dd83e29eb304758962636e902ede1f7",
+      "fbc231d89dd1a89c62f306a09489fbad992b4ef0f416914becd54e5fb7f02b9f"
+    ]
+  },
+  {
+    "parameter": 2,
+    "profile": "NPU-FP16",
+    "device": "ONNX Runtime CPU",
+    "pieces_executed": 9,
+    "results": [
+      [
+        1.5,
+        2.0
+      ]
+    ],
+    "max_abs": 0.0,
+    "artifact_sha256": [
+      "cc6ce21b7ec0048b412e213d0a9ed140cf404f114530feaee87e49cb8f9d42ff",
+      "8419a4ed5be6e0c444eccbc38384312343b56a665eac618e57eb6498528c006a",
+      "189fd6f8e8aa1aaf717f89d10d9cf690ee5474c70d1eb9918435a007d9ab7c51",
+      "16f7dbf9d1402824e8298b10330fe8c4af362afc40ffa38d59b07bd9e21f5b75",
+      "b4b34704f83f6c30765fbe2005fa7afe20119c35da5b51534cf447d1580bc03e",
+      "6e5b5d273cd5acee1e30c4a3e0c00fab3294177ca1b65454bdee14231479c4d1",
+      "6e5b5d273cd5acee1e30c4a3e0c00fab3294177ca1b65454bdee14231479c4d1",
+      "d0456f072780bfe7fe0799f0a8d7f1cb0656820262f6f187315ad9d48da0246f",
+      "932a3dd04f782e9b41c2c5326b0c9f8b3f3bf3ec32135b127b237299afdf2f68"
+    ]
+  }
+]

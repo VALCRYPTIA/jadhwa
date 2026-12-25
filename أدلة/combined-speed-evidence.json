@@ -1,0 +1,37 @@
+{
+  "logical_cpu_affinity": 0,
+  "threads_per_process": 1,
+  "measurement": "same eight shards, 64 rows one part, process start/read/update/write; rotate all orders, first round warmup excluded; no global publish; no other Jadhwa job",
+  "rounds_per_path": 5,
+  "individual_seconds": {
+    "direct": [
+      1.830085430001418,
+      1.9835105250003835,
+      1.5610867159994086,
+      1.703917516000729,
+      2.8987939749986253
+    ],
+    "general": [
+      3.403317924001385,
+      2.7607042460003868,
+      2.388053665999905,
+      3.0488875589999225,
+      2.7842224670002906
+    ],
+    "fast": [
+      2.499171880999711,
+      1.7106665860010253,
+      1.5086686059985368,
+      1.6774190439991798,
+      1.872494846000336
+    ]
+  },
+  "median_seconds": {
+    "direct": 1.830085430001418,
+    "general": 2.7842224670002906,
+    "fast": 1.7106665860010253
+  },
+  "exact_weight_bias_comparisons_including_warmup": 192,
+  "exact_flow_headers_seals_including_warmup": 96,
+  "parameter_row_products_per_worker": 2129920
+}
