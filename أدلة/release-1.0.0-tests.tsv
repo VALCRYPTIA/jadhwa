@@ -1,0 +1,125 @@
+phase	result	program	detail
+portable	PASS	اختبار.برهان	15
+portable	PASS	اختبار_التجميع.برهان	9
+portable	PASS	اختبار_التجميع_الثابت.برهان	6
+portable	PASS	اختبار_التحديث_المباشر.برهان	5
+portable	PASS	اختبار_التقييم.برهان	8
+portable	PASS	اختبار_الثابت.برهان	7
+portable	PASS	اختبار_الدفعة.برهان	3
+portable	PASS	اختبار_الدمج.برهان	2
+portable	PASS	اختبار_الرجوع_المحدد.برهان	9
+portable	PASS	اختبار_السوسن.برهان	7
+portable	PASS	اختبار_الشبكة.برهان	10
+portable	PASS	اختبار_الموتر.برهان	18
+portable	PASS	اختبار_دافئ.برهان	53
+portable	PASS	اختبار_دفعي_تصنيف.برهان	79
+portable	PASS	اختبار_تصنيف.برهان	85
+portable	PASS	اختبار_عرض_الميزات.برهان	7
+portable	PASS	اختبار_مستطيل.برهان	6
+portable	PASS	اختبار_نهضة.برهان	47
+portable	PASS	اختبار_هامش.برهان	8
+portable	PASS	اختبار_واسع.برهان	68
+portable	PASS	اختبار_واسع_سعة.برهان	10
+native-before-fix	PASS	اختبار.برهان	15
+native-before-fix	PASS	اختبار_99_ترميز.برهان	0
+native-before-fix	PASS	اختبار_99_عريض_تهيئة.برهان	0
+native-before-fix	PASS	اختبار_التجميع.برهان	9
+native-before-fix	PASS	اختبار_التجميع_الثابت.برهان	6
+native-before-fix	PASS	اختبار_التحديث_المباشر.برهان	5
+native-before-fix	PASS	اختبار_التقييم.برهان	8
+native-before-fix	PASS	اختبار_الثابت.برهان	7
+native-before-fix	PASS	اختبار_الدفعة.برهان	3
+native-before-fix	PASS	اختبار_الدمج.برهان	2
+native-before-fix	PASS	اختبار_الرجوع_المحدد.برهان	9
+native-before-fix	PASS	اختبار_السوسن.برهان	7
+native-before-fix	PASS	اختبار_الشبكة.برهان	10
+native-before-fix	PASS	اختبار_الموتر.برهان	18
+native-before-fix	PASS	اختبار_انتقائي.برهان	0
+native-before-fix	PASS	اختبار_انتقائي_رفض.برهان	0
+native-before-fix	PASS	اختبار_تبديل_محرك.برهان	150
+native-before-fix	PASS	اختبار_تدريب_أصلي.برهان	379
+native-before-fix	PASS	اختبار_تصنيف.برهان	85
+native-before-fix	PASS	اختبار_تطابق_صفوف.برهان	0
+native-before-fix	PASS	اختبار_خام.برهان	0
+native-before-fix	PASS	اختبار_خام_رفض.برهان	0
+native-before-fix	PASS	اختبار_دافئ.برهان	53
+native-before-fix	PASS	اختبار_دفعي_تصنيف.برهان	79
+native-before-fix	PASS	اختبار_دقة_تصنيف.برهان	0
+native-before-fix	PASS	اختبار_ضرب_دفعي.برهان	0
+native-before-fix	PASS	اختبار_عرض_الميزات.برهان	7
+native-before-fix	PASS	اختبار_متكامل.برهان	0
+native-before-fix	PASS	اختبار_متكامل_رفض.برهان	0
+native-before-fix	PASS	اختبار_مستطيل.برهان	6
+native-before-fix	PASS	اختبار_مصفوفي.برهان	860
+native-before-fix	PASS	اختبار_مقيم_أشكال.برهان	0
+native-before-fix	PASS	اختبار_مقيم_استعادة.برهان	0
+native-before-fix	PASS	اختبار_مقيم_رفض.برهان	0
+native-before-fix	PASS	اختبار_مقيم_صفر.برهان	0
+native-before-fix	FAIL	اختبار_مقيم_موسع_حدود.برهان
+native-before-fix	PASS	اختبار_منصهر.برهان	0
+native-before-fix	PASS	اختبار_نهضة.برهان	47
+native-before-fix	PASS	اختبار_نواة_مشتركة.برهان	0
+native-before-fix	PASS	اختبار_هامش.برهان	8
+native-before-fix	PASS	اختبار_واسع.برهان	68
+native-before-fix	PASS	اختبار_واسع_سعة.برهان	10
+native-input	PASS	اختبار_99_استعادة.برهان
+native-input	PASS	اختبار_99_رفض.برهان
+native-input	PASS	اختبار_99_صفوف.برهان
+native-input	PASS	اختبار_99_مرحلة1.برهان
+native-input	PASS	اختبار_السعة.برهان
+native-input	PASS	اختبار_انتقائي_سعة.برهان
+native-input	PASS	اختبار_خام_سعة.برهان
+native-input	PASS	اختبار_خام_طويل.برهان
+native-input	PASS	اختبار_خام_طويل_مرجع.برهان
+native-input	PASS	اختبار_متجه_سعة.برهان
+native-input	PASS	اختبار_متكامل_سعة.برهان
+native-input	PASS	اختبار_مقيم_سعة.برهان
+native-input	PASS	اختبار_مقيم_موسع_استعادة.برهان
+native-input	PASS	اختبار_مقيم_موسع_دفعات.برهان
+native-input	PASS	اختبار_منصهر_سعة.برهان
+native-input	PASS	اختبار_نهضة_سعة.برهان
+native-input	PASS	اختبار_نهضة_قصوى.برهان
+native-final-retest	PASS	اختبار_مقيم_أشكال.برهان
+native-final-retest	PASS	اختبار_مقيم_استعادة.برهان
+native-final-retest	PASS	اختبار_مقيم_رفض.برهان
+native-final-retest	PASS	اختبار_مقيم_صفر.برهان
+native-final-retest	PASS	اختبار_مقيم_موسع_حدود.برهان
+native-final-retest	CHANGED	اختبار_مقيم_موسع_حدود.برهان
+native-final-retest	PASS	اختبار_متكامل.برهان
+native-final-retest	PASS	اختبار_متكامل_رفض.برهان
+native-final-retest	PASS	اختبار_منصهر.برهان
+native-final-retest	PASS	اختبار_انتقائي.برهان
+native-final-retest	PASS	اختبار_انتقائي_رفض.برهان
+native-final-retest	PASS	اختبار_خام.برهان
+native-final-retest	PASS	اختبار_خام_رفض.برهان
+native-final-retest	PASS	اختبار_تبديل_محرك.برهان
+native-final-retest	PASS	اختبار_تدريب_أصلي.برهان
+native-final-retest	PASS	اختبار_مصفوفي.برهان
+native-final-retest	PASS	اختبار_99_ترميز.برهان
+native-final-retest	PASS	اختبار_99_عريض_تهيئة.برهان
+native-final-retest	PASS	اختبار_تشغيل_أصلي.برهان
+compiler-public-build	PASS	checkpoint-fp64	0
+compiler-public-build	PASS	ieee-vector-fp64	0
+compiler-public-build	PASS	ordered-fp64	67
+compiler-public-build	PASS	raw-training-fp64	0
+compiler-public-build	PASS	selective-zero-fp64	0
+compiler-public-build	PASS	training-fp64	75
+compiler-public-build	PASS	wide-vector-fp64	0
+compiler-public-build	PASS	fused-ieee-parity	0
+compiler-public-build	PASS	bias-ieee-overflow	expected rejection 1
+compiler-public-build	PASS	grid-ieee-overflow	expected rejection 1
+compiler-public-build	PASS	ordered-fp64-overflow	expected rejection 1
+portable-final	PASS	اختبار_تشغيل.برهان	اشتقاق وتدريب واستعادة
+json-forward	PASS	واجهة_دفعات.برهان	[[8],[18]]
+json-backward	PASS	واجهة_دفعات.برهان	grad_a=[[2,3],[2,3]],grad_b=[[4,6]]
+json-reject	PASS	واجهة_دفعات.برهان	missing op rejected
+resident-final	PASS	اختبار_مقيم_سعة.برهان	33 steps, old exact SHA-256
+stage1-final	PASS	اختبار_99_مرحلة1.برهان	byte-identical previous output
+stage3	PASS	اختبار_99_مجزأ.برهان	25344 rows, 103809024 work, 6 files exact
+stage4-final	PASS	اختبار_99_خام.برهان	2 steps, 1622016 params, 3 directories exact
+native-input-final	PASS	اختبار_99_استعادة	identical
+native-input-final	PASS	اختبار_99_رفض	identical
+native-input-final	PASS	اختبار_99_صفوف	identical
+native-input-final	PASS	اختبار_مقيم_موسع_استعادة	identical
+native-input-final	PASS	اختبار_مقيم_موسع_دفعات	identical
+stage2-final	PASS	اختبار_99_عريض_حد.برهان	262144 parameters, 4194304 work, exact prior seal
