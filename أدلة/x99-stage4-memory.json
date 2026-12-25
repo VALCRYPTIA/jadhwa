@@ -1,0 +1,18 @@
+{
+  "initialize": {
+    "peak_rss_kib": 13884,
+    "wall_seconds": 3.5407638429987855
+  },
+  "gradient": {
+    "peak_rss_kib": 58940,
+    "wall_seconds": 2.395933383000738
+  },
+  "adam_one_block": {
+    "peak_rss_kib": 8832,
+    "wall_seconds": 0.449699798000438
+  },
+  "publish_verify": {
+    "peak_rss_kib": 8832,
+    "wall_seconds": 3.5143431769993185
+  }
+}

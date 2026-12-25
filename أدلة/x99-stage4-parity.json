@@ -1,0 +1,62 @@
+{
+  "torch": "2.9.1+cpu",
+  "dtype": "FP64 CPU one thread",
+  "shape": [
+    1011,
+    773,
+    1002,
+    64
+  ],
+  "parameters": 1622016,
+  "rows": 2,
+  "init_bit_identical": false,
+  "init_max_abs_diff": 4.336808689942018e-19,
+  "init_differing_values": 204,
+  "training_reference_uses_exact_saved_initial_weights": true,
+  "records": {
+    "eager": [
+      {
+        "step": 1,
+        "max_abs_weight_first_second": [
+          1.2540099167401841e-14,
+          6.505213034913027e-19,
+          2.117582368135751e-22
+        ],
+        "strict_1e_10_pass": true,
+        "reference_loss_before_step": 4.158881237756386
+      },
+      {
+        "step": 2,
+        "max_abs_weight_first_second": [
+          1.283261691353843e-14,
+          8.382183835919932e-15,
+          9.992007221626409e-16
+        ],
+        "strict_1e_10_pass": true,
+        "reference_loss_before_step": 6.136111434459364
+      }
+    ],
+    "fused": [
+      {
+        "step": 1,
+        "max_abs_weight_first_second": [
+          1.2540099167401841e-14,
+          6.505213034913027e-19,
+          2.117582368135751e-22
+        ],
+        "strict_1e_10_pass": true,
+        "reference_loss_before_step": 4.158881237756386
+      },
+      {
+        "step": 2,
+        "max_abs_weight_first_second": [
+          1.283261691353843e-14,
+          8.382183835919932e-15,
+          9.992007221626409e-16
+        ],
+        "strict_1e_10_pass": true,
+        "reference_loss_before_step": 6.136111434459364
+      }
+    ]
+  }
+}

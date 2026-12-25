@@ -72,3 +72,6 @@ The [wide resident stage](أدلة/x99-stage2.md) demonstrates 262,144 trained p
 
 ## ×99 initiative: stage 3
 [Exact split full-batch accumulation](أدلة/x99-stage3.md) demonstrates 25,344 rows at 4,096 parameters and 103,809,024 parameter-row products in **one** AdamW update: 99× the original work and row axes. Two independent process partitions (25 and 33) produce identical W/M/V bits. The single-model parameter axis remains at 262,144 (16×).
+
+## ×99 initiative: all three measured targets achieved
+[Stage 4 compact raw resident training](أدلة/x99-stage4.md) demonstrates one 1,622,016-parameter model, two AdamW steps, and byte-identical replay from disk in reverse block order. Together with stage 3's 25,344-row, 103,809,024-work single-update workload, all three original ×99 targets were measured, in separate workloads (not simultaneous maxima). Independent FP64 comparison passed; no broad performance-superiority claim.
