@@ -57,3 +57,6 @@ The [unified gradient and functional SGD guide](أدلة/unified-gradient.md) do
 
 ### Experimental segmented graph
 [Segmented graph and ordered contraction tiling](أدلة/segmented-unified-graph.md) extend the logical graph through independently validated pieces and bounded CPU tiling. Accelerator artifact replay was performed on CPU references only.
+
+### Experimental billion parameter-row update
+[Hierarchical accumulation](أدلة/hierarchical-batch.md) measured one FP64 AdamW update over 262,144 rows and 4,096 model parameters (1,073,741,824 parameter-row products), via a separate optional CPU IEEE path. No physical accelerator or throughput superiority claim.
