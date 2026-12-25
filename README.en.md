@@ -68,3 +68,5 @@ The [unified gradient and functional SGD guide](أدلة/unified-gradient.md) do
 [Combined flow evidence](أدلة/combined-sharded-flow.md) measures a single SGD update of 4,259,840 parameters on 256 rows (1,090,519,040 parameter-row products), with maximum weight difference 6.94e-18 against independent PyTorch FP64. CPU-only; other axis maxima are independent workloads.
 
 [Production flow and worker resume](أدلة/production-flow-resume.md) records a 9.8% multi-part group latency reduction with byte-identical output and explicit validated prefix resume.
+
+[Production scale stage 2](أدلة/production-1024-flow.md) measures 4,259,840 parameters × 1,024 rows in one SGD update (4,362,076,160 parameter-row products; maximum weight difference 6.94e-18 against PyTorch FP64).
