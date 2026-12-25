@@ -1,0 +1,37 @@
+{
+  "m": 3,
+  "n": 130,
+  "rows": 4,
+  "parameters": 520,
+  "parameter_row_products": 2080,
+  "actual_weight_dot_products_forward": 1560,
+  "actual_weight_gradient_products": 1560,
+  "logical_updates": 1,
+  "blocks": 3,
+  "groups": 1,
+  "all_block_data_group_seals_verified": true,
+  "source_seal": "8a1a6418bc42f01e5e0540b20b7c0fef3c941db78e6ae9b9a8553c226e42e8db",
+  "data_seal": "317249a2d45938da4bd7f1ee264d9b07d884aed25b80bf21eacbcd50fab8dbe5",
+  "output_seal": "9f15923effcba6d3eae7b7cf4e7597f2813197f3ec15cd1b07c8b16445a67c3a",
+  "source_group_seals": [
+    "6b33a65b11cff962b8aabd6a94de30bbcd9c5bba82af985336afe7ae1f06f3f0"
+  ],
+  "data_group_seals": [
+    "a5143f7e936bde6043b1e7076d292ff7d3d255d08d534c7f81ffcf1680685512"
+  ],
+  "output_group_seals": [
+    "ccae956e92643520d3bc18709452a6fbb7563b28eba895a8e893034cbccef298"
+  ],
+  "verified_weight_values": 390,
+  "verified_bias_values": 130,
+  "max_abs_weight": 8.673617379884035e-19,
+  "max_abs_bias": 1.734723475976807e-18,
+  "bit_equal_weight_count": 382,
+  "bit_equal_bias_count": 123,
+  "loss_before_burhan": 0.17289772188434235,
+  "loss_before_torch": 0.17289772188434235,
+  "loss_after_torch_on_actual_burhan_weights": 0.17278189080252035,
+  "reference": "PyTorch 2.9.1+cpu CPU one thread full-matrix SGD FP64",
+  "reference_warm_step_seconds": 0.030965968000600697,
+  "reference_peak_rss_kib_including_audit": 277856
+}

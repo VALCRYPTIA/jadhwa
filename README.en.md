@@ -60,3 +60,6 @@ The [unified gradient and functional SGD guide](أدلة/unified-gradient.md) do
 
 ### Experimental billion parameter-row update
 [Hierarchical accumulation](أدلة/hierarchical-batch.md) measured one FP64 AdamW update over 262,144 rows and 4,096 model parameters (1,073,741,824 parameter-row products), via a separate optional CPU IEEE path. No physical accelerator or throughput superiority claim.
+
+### Experimental file-backed 4M-parameter layer
+[Column-sharded model](أدلة/sharded-model.md) trained a single dense layer with 4,259,840 parameters in 1,024 blocks, including a second SGD step from the sealed first checkpoint. Independent FP64 CPU reference; no physical accelerator qualification.
