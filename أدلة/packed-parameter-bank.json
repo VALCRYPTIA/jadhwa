@@ -1,0 +1,68 @@
+{
+  "schema": "packed-fp64-expert-bank-v1",
+  "compiler_commit": "5beadb41ff8f0cfc55f0c95f6be8cdec55d7a599",
+  "compiler_seed_sha256": "3b649481000b9a952657aed72e5882cfb6844dd47a8ac3fbdd9a95deef64187e",
+  "smoke": {
+    "torch": "2.9.1+cpu",
+    "dtype": "FP64",
+    "cpu_threads_reference": 1,
+    "storage_roots_per_generation": 2,
+    "materialized_experts": 2,
+    "materialized_parameters": 2000000,
+    "updated_and_changed": 2000000,
+    "bit_equal_reference": 1997410,
+    "weight_max_abs": 6.938893903907228E-18,
+    "bias_max_abs": 0.0,
+    "post_update_loss_abs_diff": 0.0,
+    "mean_mse_before": 17.575360904823643,
+    "mean_mse_after": 17.56387289051137,
+    "physical_binary_payload_bytes_two_generations": 32000000,
+    "physical_payload_files_two_generations": 4,
+    "payload_allocated_bytes_stat_two_generations": 32014336,
+    "old_hex_bank_bit_identical_params_per_generation": 2000000,
+    "source_bank_seal": "bce54c5c3a4c6320288b742fde8b3c017f44d24dca6a20402c3e35e31d8f9858",
+    "destination_bank_seal": "19bd1de94e743d6762b84c1cc1772020137d5e6b4df9c7bcc49199a4ea56b5fa",
+    "data_seal": "fec92aa4b8cb8a6f8df22a1c6ea2a6eed2003630c642cf79701e4f8be9af0f7b",
+    "reference_compute_s": 0.03250242200010689,
+    "reference_total_s": 1.6346512339987385,
+    "reference_peak_rss_kib": 338408,
+    "full_trillion_materialized": false,
+    "multiple_physical_hosts": false,
+    "experts": [
+      {
+        "id": 0,
+        "weight_max_abs": 6.938893903907228E-18,
+        "bias_max_abs": 0.0,
+        "post_update_loss_diff": 0.0,
+        "parameters_changed": 1000000,
+        "bit_equal": 998653,
+        "mse_before": 17.597283407165037,
+        "mse_after": 17.58578106335922
+      },
+      {
+        "id": 1,
+        "weight_max_abs": 6.938893903907228E-18,
+        "bias_max_abs": 0.0,
+        "post_update_loss_diff": 0.0,
+        "parameters_changed": 1000000,
+        "bit_equal": 998757,
+        "mse_before": 17.55343840248225,
+        "mse_after": 17.54196471766352
+      }
+    ],
+    "pass": true
+  },
+  "tests": {
+    "binary_io": true,
+    "bank_layout_two_generations": true,
+    "negative_tests": 6,
+    "loopback_workers": 2,
+    "valid_network_queries": 3,
+    "wrong_owner_rejected": true,
+    "legacy_regression_programs": 3
+  },
+  "target_raw_fp64_bytes": 8000000000000,
+  "full_trillion_materialized": false,
+  "distributed_physical_hosts_verified": false,
+  "stage128_status": "running"
+}
