@@ -1,0 +1,45 @@
+{
+  "training": {
+    "workers": 512,
+    "seconds": {
+      "min": 6.971797271000469,
+      "median": 10.414241037001375,
+      "max": 15.180366694999975
+    },
+    "child_max_rss_kib": {
+      "min": 85576,
+      "median": 85832.0,
+      "max": 85976
+    }
+  },
+  "audit": {
+    "workers": 128,
+    "seconds": {
+      "min": 3.647072859999753,
+      "median": 4.124036879000414,
+      "max": 5.198200479000661
+    },
+    "child_max_rss_kib": {
+      "min": 21960,
+      "median": 22088.0,
+      "max": 22216
+    }
+  },
+  "resume": {
+    "seconds": 2.6666456580005615,
+    "child_max_rss_kib": 19912,
+    "exit": 0
+  },
+  "publish": {
+    "seconds": 16.279522390999773,
+    "child_max_rss_kib": 169288,
+    "exit": 0
+  },
+  "timestamp": {
+    "train-start": "2026-12-25T13:42:24+02:00",
+    "train-end": "2026-12-25T13:55:41+02:00",
+    "audit-end": "2026-12-25T13:57:13+02:00",
+    "publish-end": "2026-12-25T13:57:30+02:00"
+  },
+  "prefix_sha256_identical": true
+}

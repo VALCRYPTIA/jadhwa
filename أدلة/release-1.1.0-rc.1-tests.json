@@ -1,0 +1,1051 @@
+{
+  "version": "1.1.0-rc.1",
+  "main_base": "04d07453ba934a2374a5fb85900ea53ff93bbbdf",
+  "selected_cpu_source_commit": "c36e6e79f07c71a609c0a52f8058e0274c807501",
+  "qualification": {
+    "clean_index_checkout": true,
+    "all_232_Burhan_sources_byte_identical_to_tested_checkout": true,
+    "legacy_implementations_unchanged": true,
+    "unqualified_accelerator_code_excluded": true,
+    "vendored_MIT_masfufa_blob": "3fcdb3bf9d8ca4c5db7305679f37c9ab05b76464",
+    "public_portable_seed_sha256": "f35f71b8fcb29ff8908a5dad80ac323d0db5e39dfcee281314a5ff57b62d0255",
+    "public_native_seed_sha256": "51f15c76e224813b1d5ab64f9c0c70ad15791637c49124044c6c909e146ce5ab",
+    "graph_umbrella_initial_compile_rejection": "شيفرة Linux x86 تتجاوز 256 كيلوبايت.",
+    "graph_lightweight_portable_native_smokes": "PASS",
+    "no_GitHub_Actions_claim": true
+  },
+  "suite": {
+    "programs": 89,
+    "successful": 88,
+    "expected_rejection": 1,
+    "records": [
+      {
+        "tier": "portable",
+        "program": "اختبار.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 0.7812872960003006,
+        "output_lines": 16,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_اشتقاق.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.08550286100035,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_اشتقاق_مرجع.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.2315142970001034,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_التجميع.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.6371810199998436,
+        "output_lines": 9,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_التحديث_المباشر.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.2316870510003355,
+        "output_lines": 5,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_التجميع_الثابت.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.6847118900004716,
+        "output_lines": 7,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_الثابت.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 0.930147458000647,
+        "output_lines": 8,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_التقييم.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.081898544998694,
+        "output_lines": 10,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_الدفعة.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.2321277459996054,
+        "output_lines": 3,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_الرجوع_المحدد.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.0304071480004495,
+        "output_lines": 10,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_الدمج.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.6330840310001804,
+        "output_lines": 7,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_الموتر.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 0.6753834520004602,
+        "output_lines": 18,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_الشبكة.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.2340073649993428,
+        "output_lines": 13,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_السوسن.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.836926019999737,
+        "output_lines": 14,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_تدريب_رسم.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 0.9839252709989523,
+        "output_lines": 4,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_تراكم_رسم.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.100989077000122,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_بلاطات.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.5827403470011632,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_تشغيل.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 2.987391282000317,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_دافئ.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 2.6870609990000958,
+        "output_lines": 53,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_تصنيف.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 3.4901212289987598,
+        "output_lines": 85,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_رسم_إصدار_محمول.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 0.9199781400002394,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_عرض_الميزات.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.2324098789995332,
+        "output_lines": 7,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_مجزأ.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.289399899998898,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_دفعي_تصنيف.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 2.733946037998976,
+        "output_lines": 79,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_مجزأ_فيض.برهان",
+        "result": "RUN_FAIL",
+        "exit": 1,
+        "seconds": 0.8705339589996584,
+        "output_lines": 1,
+        "qualification": "EXPECTED_REJECTION",
+        "diagnostic": "عدد غير صالح أو خارج المجال"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_محرك_رسم.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 0.7316277819991228,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_محرك_نقل.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 0.8734180560004461,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_مستطيل.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 0.8741000539994275,
+        "output_lines": 6,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_هامش.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.2829231579999032,
+        "output_lines": 8,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_محرك_محمول.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 3.046909456001231,
+        "output_lines": 3,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_نهضة.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 2.239142845999595,
+        "output_lines": 47,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.7467511430004379,
+        "output_lines": 16,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_99_ترميز.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 0.16704485500122246,
+        "output_lines": 9,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_واسع.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 2.5358822449998115,
+        "output_lines": 68,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_واسع_سعة.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 3.699018883999088,
+        "output_lines": 10,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_اشتقاق_أصلي.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 2.4956789999996545,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_اشتقاق_حد.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.5328209999988758,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_التجميع.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.9346581369991327,
+        "output_lines": 9,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_التجميع_الثابت.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 2.086120727999514,
+        "output_lines": 7,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_99_عريض_تهيئة.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 5.425875128999905,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_التحديث_المباشر.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.4874243949998345,
+        "output_lines": 5,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_الثابت.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.283651527000984,
+        "output_lines": 8,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_التقييم.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.9360719730011624,
+        "output_lines": 10,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_الدفعة.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.5337008540009265,
+        "output_lines": 3,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_الرجوع_المحدد.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.382392395998977,
+        "output_lines": 10,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_الدمج.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.886878354000146,
+        "output_lines": 7,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_الموتر.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 0.8864027330000681,
+        "output_lines": 18,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_السوسن.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 2.3409286409987544,
+        "output_lines": 14,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_الشبكة.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.4816123229993536,
+        "output_lines": 13,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_بلاطات_أصلي.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 2.6879504509997787,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_انتقائي.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 4.392294747000051,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_انتقائي_رفض.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 4.709252069998911,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_بلاطات_حد.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 2.6856466150002234,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_تدريب_أصلي.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 3.1859774669992476,
+        "output_lines": 379,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_تدفق_رسم.برهان",
+        "result": "RUN_FAIL",
+        "exit": 1,
+        "seconds": 2.623033485999258,
+        "output_lines": 1,
+        "qualification": "PASS_AFTER_CORRECT_ARGUMENTS",
+        "retest_stdout": "تم تدرج قطعة الرسم: 256؛ أقصى فرق: 0",
+        "initial_failure": "test invoked without two required arguments"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_تبديل_محرك.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 5.591988243999367,
+        "output_lines": 150,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_تراكم_رسم_أصلي.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 2.687363594999624,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_تراكم_رسم_حد.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 2.987973094001063,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_تصنيف.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 3.187126583999998,
+        "output_lines": 85,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_تطابق_صفوف.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 3.4411671929992735,
+        "output_lines": 13333,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_تشغيل_أصلي.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 5.532347298998502,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_دافئ.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 2.43444700299915,
+        "output_lines": 53,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_خام.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 3.8884668610007793,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_خام_رفض.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 3.4912446420003107,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_رسم_إصدار_أصلي.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.324805940999795,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_ضرب_دفعي.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 0.2329234999997425,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_دفعي_تصنيف.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 3.138822443999743,
+        "output_lines": 79,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_دقة_تصنيف.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 3.4882529559999966,
+        "output_lines": 605,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_عرض_الميزات.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.4817860059993109,
+        "output_lines": 7,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_مجزأ_أصلي.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.7339184409993322,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_متكامل.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 4.742559657001038,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_مجزأ_انكماش.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 2.7867607839998527,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_متكامل_رفض.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 4.909854718000133,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_مستطيل.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.0244634509999742,
+        "output_lines": 6,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_محرك_متجه.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 4.389150638000501,
+        "output_lines": 2,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_محرك_أصلي.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 4.741683763000765,
+        "output_lines": 3,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_مصفوفي.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 3.7380865660015843,
+        "output_lines": 860,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_مقيم_استعادة.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 3.738952490999509,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_مقيم_أشكال.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 5.842624975000945,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_مقيم_رفض.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 5.649990600999445,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_مقيم_صفر.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 4.59242997399997,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_منصهر.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 4.242645840000478,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_نهضة.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 2.938476235000053,
+        "output_lines": 47,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_نواة_مشتركة.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 0.8245463619987277,
+        "output_lines": 1,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_هامش.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 1.4522345469995344,
+        "output_lines": 8,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_مقيم_موسع_حدود.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 7.300960603000931,
+        "output_lines": 10,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_واسع.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 2.7367912879999494,
+        "output_lines": 68,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_واسع_سعة.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 2.6846613260004233,
+        "output_lines": 10,
+        "qualification": "PASS"
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_هرمي_مرجع.برهان",
+        "result": "PASS",
+        "exit": 0,
+        "seconds": 4.594512187000873,
+        "output_lines": 1,
+        "qualification": "PASS"
+      }
+    ]
+  },
+  "legacy_input": {
+    "programs": 17,
+    "successful": 17,
+    "extra_subchecks": 7,
+    "records": [
+      {
+        "program": "اختبار_99_رفض.برهان",
+        "result": "PASS",
+        "seconds": 5.432485784000164,
+        "extra": []
+      },
+      {
+        "program": "اختبار_99_استعادة.برهان",
+        "result": "PASS",
+        "seconds": 8.749742882000646,
+        "extra": []
+      },
+      {
+        "program": "اختبار_99_مرحلة1.برهان",
+        "result": "PASS",
+        "seconds": 5.693810447000942,
+        "extra": []
+      },
+      {
+        "program": "اختبار_99_صفوف.برهان",
+        "result": "PASS",
+        "seconds": 12.148864888999015,
+        "extra": []
+      },
+      {
+        "program": "اختبار_السعة.برهان",
+        "result": "PASS",
+        "seconds": 4.620981017000304,
+        "extra": []
+      },
+      {
+        "program": "اختبار_انتقائي_سعة.برهان",
+        "result": "PASS",
+        "seconds": 4.269885016999979,
+        "extra": []
+      },
+      {
+        "program": "اختبار_خام_طويل_مرجع.برهان",
+        "result": "PASS",
+        "seconds": 4.14043081499949,
+        "extra": []
+      },
+      {
+        "program": "اختبار_خام_طويل.برهان",
+        "result": "PASS",
+        "seconds": 6.664794137001081,
+        "extra": []
+      },
+      {
+        "program": "اختبار_متجه_سعة.برهان",
+        "result": "PASS",
+        "seconds": 4.189608470000167,
+        "extra": []
+      },
+      {
+        "program": "اختبار_مقيم_سعة.برهان",
+        "result": "PASS",
+        "seconds": 4.350637755000207,
+        "extra": []
+      },
+      {
+        "program": "اختبار_خام_سعة.برهان",
+        "result": "PASS",
+        "seconds": 16.20313735200034,
+        "extra": [
+          "استعد",
+          "استعد_أصلي"
+        ]
+      },
+      {
+        "program": "اختبار_مقيم_موسع_استعادة.برهان",
+        "result": "PASS",
+        "seconds": 5.105502394000723,
+        "extra": []
+      },
+      {
+        "program": "اختبار_متكامل_سعة.برهان",
+        "result": "PASS",
+        "seconds": 14.221301551000579,
+        "extra": [
+          "استعد",
+          "استعد_أصلي"
+        ]
+      },
+      {
+        "program": "اختبار_مقيم_موسع_دفعات.برهان",
+        "result": "PASS",
+        "seconds": 6.179239068000243,
+        "extra": [
+          "single_equals_batch"
+        ]
+      },
+      {
+        "program": "اختبار_منصهر_سعة.برهان",
+        "result": "PASS",
+        "seconds": 4.25061915599872,
+        "extra": []
+      },
+      {
+        "program": "اختبار_نهضة_سعة.برهان",
+        "result": "PASS",
+        "seconds": 8.991221295000287,
+        "extra": [
+          "restore_exact"
+        ]
+      },
+      {
+        "program": "اختبار_نهضة_قصوى.برهان",
+        "result": "PASS",
+        "seconds": 12.660623696001494,
+        "extra": [
+          "restore_exact"
+        ]
+      }
+    ]
+  },
+  "public_cli_small": {
+    "data_ingest_exact_seals_and_output": true,
+    "ordinary_and_repeat_partial_width_and_resume_and_strict_publish_exact": true,
+    "reject_wrong_input_size_repeat_factor_and_source_equal_destination": true,
+    "documentation_2x2_ordered_example_executed": true
+  },
+  "full_public_cli": {
+    "time": {
+      "train-start": "2026-12-25T21:47:43+02:00",
+      "train-end": "2026-12-25T21:51:30+02:00",
+      "audit-end": "2026-12-25T21:51:42+02:00",
+      "publish-end": "2026-12-25T21:51:49+02:00",
+      "reference-start": "2026-12-25T21:51:50+02:00",
+      "reference-end": "2026-12-25T21:54:44+02:00"
+    },
+    "elapsed_seconds": {
+      "resume_and_remaining_workers": 227.0,
+      "group_audits": 12.0,
+      "publication": 7.0,
+      "total": 246.0
+    },
+    "sample_reused_byte_exact": true,
+    "remaining_workers": 1023,
+    "worker_parallelism": 7,
+    "worker_seconds": {
+      "min": 0.9790589959993667,
+      "median": 1.5545001669997873,
+      "max": 2.1525203119999787
+    },
+    "worker_child_max_rss_kib": {
+      "min": 43612,
+      "median": 43740,
+      "max": 43740
+    },
+    "audit_groups": 128,
+    "audit_parallelism": 6,
+    "resume": {
+      "seconds": 0.3531022489987663,
+      "child_max_rss_kib": 8192,
+      "exit": 0
+    },
+    "prepare": {
+      "seconds": 0.31927103100133536,
+      "child_max_rss_kib": 8192,
+      "exit": 0
+    },
+    "publish": {
+      "seconds": 6.520045166000273,
+      "child_max_rss_kib": 153948,
+      "exit": 0
+    },
+    "all_destination_files_byte_exact": true,
+    "file_count": 4356,
+    "reference": {
+      "torch": "2.9.1+cpu",
+      "cpu_threads": 7,
+      "dtype": "float64",
+      "shape": [
+        [
+          64,
+          65536
+        ],
+        [
+          262144,
+          64
+        ],
+        [
+          262144,
+          65536
+        ]
+      ],
+      "params": 4259840,
+      "base_rows": 2048,
+      "repeat_factor": 128,
+      "expanded_rows": 262144,
+      "logical_parameter_row_products": 1116691496960,
+      "jadhwa_base_parameter_row_products": 8724152320,
+      "reference_physically_materialized_each_tile": true,
+      "source_seal": "4c51c854eb0521be0f1ccd8aa00479706f4367fd443b933cad479c16fe26cd10",
+      "base_flow_seal": "b5bdb8d9bcbc2bdcff4cfb488638d1519131fc946b58427a2a40e7bfbda4a1d8",
+      "repeat_flow_seal": "0ac9436d55c119d01041c98213562e3453b69bbe3ecd67f00e04a523a261fe16",
+      "destination_seal": "81b6a39cd1496e9309be1627c56e8e95deb63cf5f823e8894d9888bf670d8c03",
+      "step_from": 1,
+      "step_to": 2,
+      "tile_columns": 256,
+      "tiles": 256,
+      "target_files_checked": 32768,
+      "reference_tiled_compute_s": 136.16045276399564,
+      "load_and_integrity_s": 27.654468749013176,
+      "reference_total_s": 171.7796441570008,
+      "weight_max_abs": 6.938893903907228e-18,
+      "bias_max_abs": 8.673617379884035e-19,
+      "weight_bit_equal": 4072125,
+      "bias_bit_equal": 61071,
+      "burhan_loss_before": 0.17486256603852637,
+      "torch_loss_before": 0.17486256603852637,
+      "actual_burhan_weights_loss_after": 0.17486254597063453,
+      "max_rss_kib_including_audit": 3638644,
+      "weight_and_bias_threshold": 7e-18,
+      "pass": true
+    }
+  }
+}

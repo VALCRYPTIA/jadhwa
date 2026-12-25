@@ -1,0 +1,37 @@
+{
+  "torch": "2.9.1+cpu",
+  "cpu_threads": 1,
+  "dtype": "float64",
+  "shape": [
+    [
+      64,
+      65536
+    ],
+    [
+      1024,
+      64
+    ],
+    [
+      1024,
+      65536
+    ]
+  ],
+  "params": 4259840,
+  "rows": 1024,
+  "parameter_row_products": 4362076160,
+  "source_seal": "a128e116cd4af3690e69ad97f267ed1d0fe4e5ab9799a4d572d1c00dfaadbb89",
+  "flow_seal": "69ec7b4af660cdc9166b905d995de46e8999ce29546b2bafcbe64e78416e9c6b",
+  "destination_seal": "f9e6fee2f30b6e3dec593b25d8f74191fab8871552aa029da2152f01631ddca2",
+  "step": 5,
+  "reference_warm_step_s": 7.863111333997949,
+  "load_and_integrity_s": 25.241906946997915,
+  "weight_max_abs": 6.938893903907228e-18,
+  "bias_max_abs": 1.734723475976807e-18,
+  "weight_bit_equal": 4070060,
+  "bias_bit_equal": 61207,
+  "burhan_loss_before": 0.1748631350499978,
+  "torch_loss_before": 0.17486313504999776,
+  "actual_burhan_weights_loss_after": 0.1748631142972158,
+  "max_rss_kib_including_audit": 4050644,
+  "tolerance": 1e-12
+}

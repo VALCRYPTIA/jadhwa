@@ -1,47 +1,48 @@
 # Jadhwa | جذوة
 
-**First operational release 1.0.0 — a deep learning framework written entirely in Burhan.**
+**An Arabic deep learning framework written in Burhan — 1.1.0-rc.1 release candidate (CPU FP64)**
 
-[Arabic](README.md) · [Release and verification guide](أدلة/release-1.0.0.md) · [MIT](LICENSE)
+[العربية](README.md) · [Release and setup guide](أدلة/release-1.1.0-rc.1.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa combines Masfufa numerical kernels, dense tensors, reverse-mode autodiff, dense training, AdamW and checkpoint/restart. Earlier interfaces remain available. Backend selection is explicit; numerical reduction contracts are not switched silently.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. This candidate qualifies CPU paths only; unqualified accelerator export remains on the experimental branch. Release 1.0.0 remains the stable version until candidate promotion.
 
-| Path | Entry point | Qualified scope |
-|---|---|---|
-| Portable | `جذوة_تشغيل.برهان` | Tensor ranks up to 6, 256 elements and 128 tape nodes; dense networks up to 4,096 parameters within the work limit |
-| Native | `جذوة_أصلية.برهان` | Pinned Linux x86-64 Burhan build, resident FP64 training, ordered/batched contractions, checkpoint and large-model stages |
-| Integration | `واجهة_دفعات.برهان` | Standalone local JSON process for batched matmul and explicit backward |
+## Entry points
 
-The portable path uses the public Burhan starter. The native path requires the pinned public source build described in the [release guide](أدلة/release-1.0.0.md); the upstream Burhan branch itself remains experimental and is not merged into Burhan main. This release is qualified only for the stated scope.
+The pinned MIT Masfufa source is vendored here; no private repository or separate account is needed to resolve it. Use the pinned Burhan compiler described in the [setup guide](أدلة/release-1.1.0-rc.1.md).
 
-## Quick start
-
-Stage the exact public Masfufa source and compile `اختبار_تشغيل.برهان` with the portable starter or `اختبار_تشغيل_أصلي.برهان` with the qualified native seed. See the [build and verification guide](أدلة/release-1.0.0.md) for exact pins and fingerprints. Jadhwa source, tests and examples are Burhan only; external competitor measurement is not part of the library.
+| Entry point | Use |
+|---|---|
+| `جذوة_تشغيل.برهان` | Portable tensor, differentiation and training; existing API retained |
+| `جذوة_أصلية.برهان` | Native Linux x86-64 CPU FP64 training and checkpoint/restart |
+| `جذوة_رسم.برهان` / `جذوة_رسم_أصلية.برهان` | Lightweight graph execution and plan transport; training, differentiation, tiling and accumulation are separate opt-in modules |
+| `جذوة_تدفق.برهان` | File-backed sharded layers and explicit repeated-batch flow library |
+| `واجهة_دفعات.برهان` | JSON batch matmul and explicit backward integration |
+| `واجهة_طبقة_ملفية.برهان` / `واجهة_تدفق_ملفي.برهان` | Ingest actual FP64 data, initialize, train, resume, audit and strictly publish |
 
 ```text
-استورد "جذوة_تشغيل.برهان"
-اجعل شريط = موتر_شريط()
-اجعل س = موتر_مدخل(شريط، موتر_أنشئ([2، 1]، [2، 3]))
-اجعل ص = موتر_مدخل(شريط، موتر_أنشئ([1، 2]، [4، 5]))
-اجعل خرج = موتر_مجموع(شريط، موتر_ضرب_عنصري(شريط، س، ص))
-اجعل مشتقات = موتر_رجوع(شريط، خرج)
-اطبع_سطر مشتقات[س]
+استورد "جذوة_رسم.برهان"
+اجعل خطة = محرك_خطة([[2،3]،[3،2]]،[["ضرب"،0،1]]،2)
+اجعل ر = محرك_نفذ(محرك_اختر("CPU"،"FP64-ordered"،باطل)،خطة،[[2،3،[1،2،3،4،5،6]]،[3،2،[7،8،9،10،11،12]]])
+اطبع_سطر ر
 ```
 
-Expected gradient: `[[2، 1]، [9، 9]]`.
+Numerical output: [58,64,139,154]. Native IEEE/vector use is explicit; the portable and native graph providers are mutually exclusive imports.
 
-## Measured capacity
+## Qualified operating envelope and performance
 
-| Metric | Measured result |
+| Measure | Result |
 |---|---:|
-| Parameters in one model | 1,622,016 |
-| Parameter-row products in one AdamW update | 103,809,024 |
-| Rows at 4,096 parameters | 25,344 |
+| Parameters in one sharded layer | 4,259,840 |
+| Physical base rows | 2,048 |
+| Explicit repetition of the same batch | 128× |
+| Logical expanded rows | 262,144 |
+| Logical parameter-row products per SGD update | 1,116,691,496,960 |
+| Maximum absolute weight discrepancy against PyTorch FP64 | 6.938893903907228e-18 |
+| Prior → optimized file pipeline, same sealed model and data | 902 → 246 s |
+| Prior → optimized peak RSS per worker | 77,772 → 43,736 KiB |
 
-These are separate workloads, not simultaneous maxima. [Stage 3](أدلة/x99-stage3.md) and [stage 4](أدلة/x99-stage4.md) document exact restart and numerical parity. Largest-model maximum weight difference against PyTorch after two updates was 1.29e-14; bit identity against PyTorch and broad performance superiority are not claimed. [Measured speed](أدلة/gate-2026-12-24.md) and [competitor comparison](أدلة/recomparison-2026-12-24.md).
+[Full numerical verification](أدلة/trillion-repeated-flow.md) · [Measured speed and memory](أدلة/operating-efficiency.md). The trillion figure measures logical repeated-batch work, not distinct rows or a trillion materialized Jadhwa operations. Physically expanded tiled PyTorch remains faster in this workload (181.385 s in the latest comparison). No generalized superiority or qualified GPU/TPU/NPU training is claimed. The operating ceiling is unchanged.
 
-## Supported limits
+[Previous release 1.0.0](أدلة/release-1.0.0.md) · [Changelog](CHANGELOG.md) · [Evidence](أدلة) · [Masfufa license](اعتماديات/مصفوفة-LICENSE.txt).
 
-This is a bounded operational release, not full PyTorch compatibility. GPU, qualified distributed training, and higher-order autodiff are not supported. Batched matmul and explicit backward are separate from the general tensor tape. Large workloads require the native path and local checkpoint files; integrity seals do not authenticate origin or guarantee power-loss durability. Older multi-target experiments do not qualify this release on those targets.
-
-[Historical README](https://github.com/VALCRYPTIA/jadhwa/blob/acc228f05d4a65073d4bff0ee6afcd1037358e2a/README.en.md) · [Backend guide](أدلة/integrated.md) · [Evidence](أدلة) · [Dependency license](اعتماديات/مصفوفة-LICENSE.txt).
+**Candidate gate:** 105 successful test programs and one expected overflow rejection; the public CLI repeated the full qualified update in 246 seconds with all 4,356 destination files byte-identical and the independent FP64 gate passed. [Qualification evidence](أدلة/release-1.1.0-rc.1-tests.json).

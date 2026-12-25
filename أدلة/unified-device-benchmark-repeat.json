@@ -1,0 +1,104 @@
+{
+  "cpu": "AMD EPYC 9V74 logical core 5; AVX2 advertised",
+  "warmups": 1,
+  "rounds": 7,
+  "method": "pipe ready, timed start to completion, ms per call or group; exact all cells compared before measurement, checksum after; separate fresh processes; cross builds finished before repeat",
+  "results": {
+    "64x64": {
+      "iterations_measured": 32,
+      "checksum": "1.21484375",
+      "milliseconds_per_call_or_batch": {
+        "initial-vector": [
+          2.960002,
+          0.5618933125,
+          0.52539909375,
+          0.71961475,
+          0.6048429375,
+          0.82655253125,
+          0.66181175
+        ],
+        "final-vector": [
+          0.4859635,
+          0.308281125,
+          0.43943690625,
+          0.29852103125,
+          0.59468509375,
+          0.35519140625,
+          0.34265715625
+        ],
+        "direct-vector": [
+          0.2244348125,
+          0.25195878125,
+          0.355534125,
+          0.28055684375,
+          0.25305915625,
+          0.41036640625,
+          0.39321484375
+        ],
+        "final-ordered": [
+          3.8778338125,
+          2.78280284375,
+          2.43732078125,
+          2.47135275,
+          3.14681321875,
+          2.81847553125,
+          2.43960646875
+        ],
+        "direct-ordered": [
+          3.208847625,
+          2.39112703125,
+          3.1605163125,
+          3.028026125,
+          3.21966025,
+          2.15643078125,
+          2.623506875
+        ]
+      },
+      "median_ms": {
+        "initial-vector": 0.66181175,
+        "final-vector": 0.35519140625,
+        "direct-vector": 0.28055684375,
+        "final-ordered": 2.78280284375,
+        "direct-ordered": 3.028026125
+      }
+    },
+    "32x16x16": {
+      "iterations_measured": 8,
+      "checksum": "1.48828125",
+      "milliseconds_per_call_or_batch": {
+        "serial-graph": [
+          7.880127,
+          7.733401375,
+          7.4336645,
+          8.142587875,
+          8.33279525,
+          7.56518675,
+          7.0052235
+        ],
+        "batch-graph": [
+          4.605454625,
+          7.04325725,
+          3.784829375,
+          3.7321775,
+          3.38888475,
+          4.994129625,
+          5.55296375
+        ],
+        "direct-batch": [
+          1.19166225,
+          1.00183475,
+          1.3295415,
+          0.88909225,
+          1.24190625,
+          1.760219625,
+          1.801624625
+        ]
+      },
+      "median_ms": {
+        "serial-graph": 7.733401375,
+        "batch-graph": 4.605454625,
+        "direct-batch": 1.24190625
+      }
+    }
+  }
+}
