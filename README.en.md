@@ -69,3 +69,6 @@ The optional [stage 1 resident expansion](أدلة/x99-stage1.md) demonstrates 6
 
 ## ×99 initiative: stage 2
 The [wide resident stage](أدلة/x99-stage2.md) demonstrates 262,144 trained parameters (16× the original base), width 256, and byte-identical fresh-process segmented checkpoint restoration. An independent two-step FP64 comparison passes the 1e-10 threshold. The work and row axes remain at 4×; not a claim of completing ×99.
+
+## ×99 initiative: stage 3
+[Exact split full-batch accumulation](أدلة/x99-stage3.md) demonstrates 25,344 rows at 4,096 parameters and 103,809,024 parameter-row products in **one** AdamW update: 99× the original work and row axes. Two independent process partitions (25 and 33) produce identical W/M/V bits. The single-model parameter axis remains at 262,144 (16×).
