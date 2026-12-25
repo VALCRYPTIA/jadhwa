@@ -1,0 +1,1461 @@
+{
+  "release": "1.1.0",
+  "stable_merge_commit": "89541cff41c2063e2ac95976c1b75318238be928",
+  "cpu": "Intel Xeon Platinum 8573C",
+  "framework_versions": {
+    "PyTorch": "2.9.1+cpu",
+    "JAX": "0.12.2",
+    "Optax": "0.2.9",
+    "TensorFlow": "2.22.1",
+    "NumPy": "2.5.5"
+  },
+  "warm": {
+    "records": [
+      {
+        "name": "Jadhwa",
+        "workload": "wine",
+        "round": 0,
+        "step_ms": 0.10348612499910814,
+        "ready_ms": 78.59566200022527,
+        "result_ms": 140.69306700002926,
+        "peak_child_rss_kib": 8960
+      },
+      {
+        "name": "PyTorch",
+        "workload": "wine",
+        "round": 0,
+        "step_ms": 0.38696175010954903,
+        "ready_ms": 2313.848497999061,
+        "result_ms": 2318.15497199932,
+        "peak_child_rss_kib": 268780
+      },
+      {
+        "name": "JAX",
+        "workload": "wine",
+        "round": 0,
+        "step_ms": 0.11415062499509077,
+        "ready_ms": 1268.0061970004317,
+        "result_ms": 1960.8702900004573,
+        "peak_child_rss_kib": 248100
+      },
+      {
+        "name": "TensorFlow",
+        "workload": "wine",
+        "round": 0,
+        "step_ms": 1.079222249927625,
+        "ready_ms": 2670.6465179995575,
+        "result_ms": 2699.521354999888,
+        "peak_child_rss_kib": 635440
+      },
+      {
+        "name": "PyTorch",
+        "workload": "wine",
+        "round": 1,
+        "step_ms": 0.5547210000713676,
+        "ready_ms": 1458.5659309996117,
+        "result_ms": 1463.831905999541,
+        "peak_child_rss_kib": 269988
+      },
+      {
+        "name": "JAX",
+        "workload": "wine",
+        "round": 1,
+        "step_ms": 0.12281450017326279,
+        "ready_ms": 1186.03302199881,
+        "result_ms": 1869.9266599996918,
+        "peak_child_rss_kib": 249548
+      },
+      {
+        "name": "TensorFlow",
+        "workload": "wine",
+        "round": 1,
+        "step_ms": 0.9305283749654336,
+        "ready_ms": 2346.454611999434,
+        "result_ms": 2365.639415998885,
+        "peak_child_rss_kib": 636188
+      },
+      {
+        "name": "Jadhwa",
+        "workload": "wine",
+        "round": 1,
+        "step_ms": 0.09469275005358213,
+        "ready_ms": 69.93935699938447,
+        "result_ms": 113.6849020003865,
+        "peak_child_rss_kib": 8960
+      },
+      {
+        "name": "JAX",
+        "workload": "wine",
+        "round": 2,
+        "step_ms": 0.10406912497273879,
+        "ready_ms": 1119.2177969987824,
+        "result_ms": 1808.525901999019,
+        "peak_child_rss_kib": 249616
+      },
+      {
+        "name": "TensorFlow",
+        "workload": "wine",
+        "round": 2,
+        "step_ms": 0.9656381250806589,
+        "ready_ms": 2245.518167999762,
+        "result_ms": 2265.4519120005716,
+        "peak_child_rss_kib": 635576
+      },
+      {
+        "name": "Jadhwa",
+        "workload": "wine",
+        "round": 2,
+        "step_ms": 0.08940525003708899,
+        "ready_ms": 71.36984200042207,
+        "result_ms": 115.20793700037757,
+        "peak_child_rss_kib": 8960
+      },
+      {
+        "name": "PyTorch",
+        "workload": "wine",
+        "round": 2,
+        "step_ms": 0.33529987490510393,
+        "ready_ms": 1461.6062460008834,
+        "result_ms": 1464.9441100009426,
+        "peak_child_rss_kib": 270032
+      },
+      {
+        "name": "TensorFlow",
+        "workload": "wine",
+        "round": 3,
+        "step_ms": 1.0559721249592258,
+        "ready_ms": 2329.7762170004717,
+        "result_ms": 2355.073557000651,
+        "peak_child_rss_kib": 637936
+      },
+      {
+        "name": "Jadhwa",
+        "workload": "wine",
+        "round": 3,
+        "step_ms": 0.08825825011626875,
+        "ready_ms": 70.64749100027257,
+        "result_ms": 114.06943000110914,
+        "peak_child_rss_kib": 8960
+      },
+      {
+        "name": "PyTorch",
+        "workload": "wine",
+        "round": 3,
+        "step_ms": 0.38922800013097003,
+        "ready_ms": 1454.6622569996543,
+        "result_ms": 1458.4535079993657,
+        "peak_child_rss_kib": 269996
+      },
+      {
+        "name": "JAX",
+        "workload": "wine",
+        "round": 3,
+        "step_ms": 0.10565949992269452,
+        "ready_ms": 1176.7201000002387,
+        "result_ms": 1872.2223189997749,
+        "peak_child_rss_kib": 250120
+      },
+      {
+        "name": "Jadhwa",
+        "workload": "wine",
+        "round": 4,
+        "step_ms": 0.08732012497603137,
+        "ready_ms": 70.28251700103283,
+        "result_ms": 140.91449800071132,
+        "peak_child_rss_kib": 8960
+      },
+      {
+        "name": "PyTorch",
+        "workload": "wine",
+        "round": 4,
+        "step_ms": 0.3596119997837377,
+        "ready_ms": 1625.0740420000511,
+        "result_ms": 1628.79540799986,
+        "peak_child_rss_kib": 269924
+      },
+      {
+        "name": "JAX",
+        "workload": "wine",
+        "round": 4,
+        "step_ms": 0.10895175000769086,
+        "ready_ms": 1201.4947120005672,
+        "result_ms": 1898.6734850004723,
+        "peak_child_rss_kib": 251008
+      },
+      {
+        "name": "TensorFlow",
+        "workload": "wine",
+        "round": 4,
+        "step_ms": 1.3917298749674956,
+        "ready_ms": 2543.852947999767,
+        "result_ms": 2571.90738799909,
+        "peak_child_rss_kib": 635572
+      },
+      {
+        "name": "Jadhwa",
+        "workload": "wide",
+        "round": 0,
+        "step_ms": 0.22855349993733398,
+        "ready_ms": 130.40288499905728,
+        "result_ms": 315.55871599994134,
+        "peak_child_rss_kib": 12684
+      },
+      {
+        "name": "PyTorch",
+        "workload": "wide",
+        "round": 0,
+        "step_ms": 0.4215716248836543,
+        "ready_ms": 1550.238215000718,
+        "result_ms": 1556.497004999983,
+        "peak_child_rss_kib": 269128
+      },
+      {
+        "name": "JAX",
+        "workload": "wide",
+        "round": 0,
+        "step_ms": 0.16235250018326042,
+        "ready_ms": 1344.0276049987006,
+        "result_ms": 2187.6379739987897,
+        "peak_child_rss_kib": 264724
+      },
+      {
+        "name": "TensorFlow",
+        "workload": "wide",
+        "round": 0,
+        "step_ms": 1.1271113748989592,
+        "ready_ms": 2650.2367770008277,
+        "result_ms": 2674.885250000443,
+        "peak_child_rss_kib": 638732
+      },
+      {
+        "name": "PyTorch",
+        "workload": "wide",
+        "round": 1,
+        "step_ms": 0.3904750001311186,
+        "ready_ms": 1457.0515979994525,
+        "result_ms": 1463.2280370005901,
+        "peak_child_rss_kib": 269160
+      },
+      {
+        "name": "JAX",
+        "workload": "wide",
+        "round": 1,
+        "step_ms": 0.15255212520060013,
+        "ready_ms": 1311.343848999968,
+        "result_ms": 2158.060364999983,
+        "peak_child_rss_kib": 266212
+      },
+      {
+        "name": "TensorFlow",
+        "workload": "wide",
+        "round": 1,
+        "step_ms": 0.9584967499449704,
+        "ready_ms": 2468.4724519993324,
+        "result_ms": 2491.2047639991215,
+        "peak_child_rss_kib": 640412
+      },
+      {
+        "name": "Jadhwa",
+        "workload": "wide",
+        "round": 1,
+        "step_ms": 0.21747362484347832,
+        "ready_ms": 130.42519600094238,
+        "result_ms": 315.8900190010172,
+        "peak_child_rss_kib": 12684
+      },
+      {
+        "name": "JAX",
+        "workload": "wide",
+        "round": 2,
+        "step_ms": 0.16412262493759044,
+        "ready_ms": 1382.8180590007833,
+        "result_ms": 2187.6558550011396,
+        "peak_child_rss_kib": 265496
+      },
+      {
+        "name": "TensorFlow",
+        "workload": "wide",
+        "round": 2,
+        "step_ms": 1.052330999982587,
+        "ready_ms": 2523.004208000202,
+        "result_ms": 2546.5238699998736,
+        "peak_child_rss_kib": 638544
+      },
+      {
+        "name": "Jadhwa",
+        "workload": "wide",
+        "round": 2,
+        "step_ms": 0.2506126249954832,
+        "ready_ms": 131.51341500088165,
+        "result_ms": 313.6898430002475,
+        "peak_child_rss_kib": 12684
+      },
+      {
+        "name": "PyTorch",
+        "workload": "wide",
+        "round": 2,
+        "step_ms": 0.4130897500544961,
+        "ready_ms": 1457.5898359998973,
+        "result_ms": 1464.2323440002656,
+        "peak_child_rss_kib": 269372
+      },
+      {
+        "name": "TensorFlow",
+        "workload": "wide",
+        "round": 3,
+        "step_ms": 0.9251501251128502,
+        "ready_ms": 2417.367910999019,
+        "result_ms": 2439.994383999874,
+        "peak_child_rss_kib": 641488
+      },
+      {
+        "name": "Jadhwa",
+        "workload": "wide",
+        "round": 3,
+        "step_ms": 0.2217341250343452,
+        "ready_ms": 130.83154099876992,
+        "result_ms": 314.5213589996274,
+        "peak_child_rss_kib": 12684
+      },
+      {
+        "name": "PyTorch",
+        "workload": "wide",
+        "round": 3,
+        "step_ms": 0.40853125005924085,
+        "ready_ms": 1458.0529390004813,
+        "result_ms": 1463.9628050008469,
+        "peak_child_rss_kib": 269256
+      },
+      {
+        "name": "JAX",
+        "workload": "wide",
+        "round": 3,
+        "step_ms": 0.14302249996944738,
+        "ready_ms": 1304.67483800021,
+        "result_ms": 2148.215784000058,
+        "peak_child_rss_kib": 265500
+      },
+      {
+        "name": "Jadhwa",
+        "workload": "wide",
+        "round": 4,
+        "step_ms": 0.2329174999431416,
+        "ready_ms": 130.49092900109827,
+        "result_ms": 317.68256800023664,
+        "peak_child_rss_kib": 12684
+      },
+      {
+        "name": "PyTorch",
+        "workload": "wide",
+        "round": 4,
+        "step_ms": 0.5235482499301725,
+        "ready_ms": 1520.72855500046,
+        "result_ms": 1528.7851270004467,
+        "peak_child_rss_kib": 269176
+      },
+      {
+        "name": "JAX",
+        "workload": "wide",
+        "round": 4,
+        "step_ms": 0.14220037496670557,
+        "ready_ms": 1291.952551000577,
+        "result_ms": 2128.3414629997424,
+        "peak_child_rss_kib": 264720
+      },
+      {
+        "name": "TensorFlow",
+        "workload": "wide",
+        "round": 4,
+        "step_ms": 1.0912987499978044,
+        "ready_ms": 2475.255899000331,
+        "result_ms": 2499.362320999353,
+        "peak_child_rss_kib": 638936
+      }
+    ],
+    "summary": {
+      "wine": {
+        "Jadhwa": {
+          "step_ms": 0.08940525003708899,
+          "ready_ms": 70.64749100027257,
+          "result_ms": 115.20793700037757,
+          "peak_child_rss_kib": 8960
+        },
+        "PyTorch": {
+          "step_ms": 0.38696175010954903,
+          "ready_ms": 1461.6062460008834,
+          "result_ms": 1464.9441100009426,
+          "peak_child_rss_kib": 269988
+        },
+        "JAX": {
+          "step_ms": 0.10895175000769086,
+          "ready_ms": 1186.03302199881,
+          "result_ms": 1872.2223189997749,
+          "peak_child_rss_kib": 249616
+        },
+        "TensorFlow": {
+          "step_ms": 1.0559721249592258,
+          "ready_ms": 2346.454611999434,
+          "result_ms": 2365.639415998885,
+          "peak_child_rss_kib": 635576
+        }
+      },
+      "wide": {
+        "Jadhwa": {
+          "step_ms": 0.22855349993733398,
+          "ready_ms": 130.49092900109827,
+          "result_ms": 315.55871599994134,
+          "peak_child_rss_kib": 12684
+        },
+        "PyTorch": {
+          "step_ms": 0.4130897500544961,
+          "ready_ms": 1458.0529390004813,
+          "result_ms": 1464.2323440002656,
+          "peak_child_rss_kib": 269176
+        },
+        "JAX": {
+          "step_ms": 0.15255212520060013,
+          "ready_ms": 1311.343848999968,
+          "result_ms": 2158.060364999983,
+          "peak_child_rss_kib": 265496
+        },
+        "TensorFlow": {
+          "step_ms": 1.052330999982587,
+          "ready_ms": 2475.255899000331,
+          "result_ms": 2499.362320999353,
+          "peak_child_rss_kib": 638936
+        }
+      }
+    },
+    "parity": [
+      {
+        "workload": "wine",
+        "round": 0,
+        "name": "PyTorch",
+        "weights": 3.0531133177191805e-16,
+        "first": 1.734723475976807e-17,
+        "second": 1.6940658945086007e-20,
+        "loss": 2.220446049250313e-16,
+        "probabilities": 7.216449660063518e-16
+      },
+      {
+        "workload": "wine",
+        "round": 0,
+        "name": "JAX",
+        "weights": 2.7755575615628914e-16,
+        "first": 1.3877787807814457e-17,
+        "second": 1.1858461261560205e-20,
+        "loss": 2.220446049250313e-16,
+        "probabilities": 7.216449660063518e-16
+      },
+      {
+        "workload": "wine",
+        "round": 0,
+        "name": "TensorFlow",
+        "weights": 8.604228440844963e-16,
+        "first": 3.642919299551295e-17,
+        "second": 1.2705494208814505e-20,
+        "loss": 0.0,
+        "probabilities": 5.551115123125783e-16
+      },
+      {
+        "workload": "wine",
+        "round": 1,
+        "name": "PyTorch",
+        "weights": 3.0531133177191805e-16,
+        "first": 1.734723475976807e-17,
+        "second": 1.6940658945086007e-20,
+        "loss": 2.220446049250313e-16,
+        "probabilities": 7.216449660063518e-16
+      },
+      {
+        "workload": "wine",
+        "round": 1,
+        "name": "JAX",
+        "weights": 2.7755575615628914e-16,
+        "first": 1.3877787807814457e-17,
+        "second": 1.1858461261560205e-20,
+        "loss": 2.220446049250313e-16,
+        "probabilities": 7.216449660063518e-16
+      },
+      {
+        "workload": "wine",
+        "round": 1,
+        "name": "TensorFlow",
+        "weights": 8.604228440844963e-16,
+        "first": 3.642919299551295e-17,
+        "second": 1.2705494208814505e-20,
+        "loss": 0.0,
+        "probabilities": 5.551115123125783e-16
+      },
+      {
+        "workload": "wine",
+        "round": 2,
+        "name": "PyTorch",
+        "weights": 3.0531133177191805e-16,
+        "first": 1.734723475976807e-17,
+        "second": 1.6940658945086007e-20,
+        "loss": 2.220446049250313e-16,
+        "probabilities": 7.216449660063518e-16
+      },
+      {
+        "workload": "wine",
+        "round": 2,
+        "name": "JAX",
+        "weights": 2.7755575615628914e-16,
+        "first": 1.3877787807814457e-17,
+        "second": 1.1858461261560205e-20,
+        "loss": 2.220446049250313e-16,
+        "probabilities": 7.216449660063518e-16
+      },
+      {
+        "workload": "wine",
+        "round": 2,
+        "name": "TensorFlow",
+        "weights": 8.604228440844963e-16,
+        "first": 3.642919299551295e-17,
+        "second": 1.2705494208814505e-20,
+        "loss": 0.0,
+        "probabilities": 5.551115123125783e-16
+      },
+      {
+        "workload": "wine",
+        "round": 3,
+        "name": "PyTorch",
+        "weights": 3.0531133177191805e-16,
+        "first": 1.734723475976807e-17,
+        "second": 1.6940658945086007e-20,
+        "loss": 2.220446049250313e-16,
+        "probabilities": 7.216449660063518e-16
+      },
+      {
+        "workload": "wine",
+        "round": 3,
+        "name": "JAX",
+        "weights": 2.7755575615628914e-16,
+        "first": 1.3877787807814457e-17,
+        "second": 1.1858461261560205e-20,
+        "loss": 2.220446049250313e-16,
+        "probabilities": 7.216449660063518e-16
+      },
+      {
+        "workload": "wine",
+        "round": 3,
+        "name": "TensorFlow",
+        "weights": 8.604228440844963e-16,
+        "first": 3.642919299551295e-17,
+        "second": 1.2705494208814505e-20,
+        "loss": 0.0,
+        "probabilities": 5.551115123125783e-16
+      },
+      {
+        "workload": "wine",
+        "round": 4,
+        "name": "PyTorch",
+        "weights": 3.0531133177191805e-16,
+        "first": 1.734723475976807e-17,
+        "second": 1.6940658945086007e-20,
+        "loss": 2.220446049250313e-16,
+        "probabilities": 7.216449660063518e-16
+      },
+      {
+        "workload": "wine",
+        "round": 4,
+        "name": "JAX",
+        "weights": 2.7755575615628914e-16,
+        "first": 1.3877787807814457e-17,
+        "second": 1.1858461261560205e-20,
+        "loss": 2.220446049250313e-16,
+        "probabilities": 7.216449660063518e-16
+      },
+      {
+        "workload": "wine",
+        "round": 4,
+        "name": "TensorFlow",
+        "weights": 8.604228440844963e-16,
+        "first": 3.642919299551295e-17,
+        "second": 1.2705494208814505e-20,
+        "loss": 0.0,
+        "probabilities": 5.551115123125783e-16
+      },
+      {
+        "workload": "wide",
+        "round": 0,
+        "name": "PyTorch",
+        "weights": 7.341349750333848e-15,
+        "first": 4.5102810375396984e-17,
+        "second": 1.3446648037662018e-20,
+        "loss": 2.6645352591003757e-15,
+        "probabilities": 7.494005416219807e-16
+      },
+      {
+        "workload": "wide",
+        "round": 0,
+        "name": "JAX",
+        "weights": 3.2127078775090467e-15,
+        "first": 2.0383000842727483e-17,
+        "second": 8.682087709356578e-21,
+        "loss": 2.4424906541753444e-15,
+        "probabilities": 7.216449660063518e-16
+      },
+      {
+        "workload": "wide",
+        "round": 0,
+        "name": "TensorFlow",
+        "weights": 1.1518563880486e-15,
+        "first": 1.5612511283791264e-17,
+        "second": 6.3527471044072525e-21,
+        "loss": 2.886579864025407e-15,
+        "probabilities": 5.828670879282072e-16
+      },
+      {
+        "workload": "wide",
+        "round": 1,
+        "name": "PyTorch",
+        "weights": 7.341349750333848e-15,
+        "first": 4.5102810375396984e-17,
+        "second": 1.3446648037662018e-20,
+        "loss": 2.6645352591003757e-15,
+        "probabilities": 7.494005416219807e-16
+      },
+      {
+        "workload": "wide",
+        "round": 1,
+        "name": "JAX",
+        "weights": 3.2127078775090467e-15,
+        "first": 2.0383000842727483e-17,
+        "second": 8.682087709356578e-21,
+        "loss": 2.4424906541753444e-15,
+        "probabilities": 7.216449660063518e-16
+      },
+      {
+        "workload": "wide",
+        "round": 1,
+        "name": "TensorFlow",
+        "weights": 1.1518563880486e-15,
+        "first": 1.5612511283791264e-17,
+        "second": 6.3527471044072525e-21,
+        "loss": 2.886579864025407e-15,
+        "probabilities": 5.828670879282072e-16
+      },
+      {
+        "workload": "wide",
+        "round": 2,
+        "name": "PyTorch",
+        "weights": 7.341349750333848e-15,
+        "first": 4.5102810375396984e-17,
+        "second": 1.3446648037662018e-20,
+        "loss": 2.6645352591003757e-15,
+        "probabilities": 7.494005416219807e-16
+      },
+      {
+        "workload": "wide",
+        "round": 2,
+        "name": "JAX",
+        "weights": 3.2127078775090467e-15,
+        "first": 2.0383000842727483e-17,
+        "second": 8.682087709356578e-21,
+        "loss": 2.4424906541753444e-15,
+        "probabilities": 7.216449660063518e-16
+      },
+      {
+        "workload": "wide",
+        "round": 2,
+        "name": "TensorFlow",
+        "weights": 1.1518563880486e-15,
+        "first": 1.5612511283791264e-17,
+        "second": 6.3527471044072525e-21,
+        "loss": 2.886579864025407e-15,
+        "probabilities": 5.828670879282072e-16
+      },
+      {
+        "workload": "wide",
+        "round": 3,
+        "name": "PyTorch",
+        "weights": 7.341349750333848e-15,
+        "first": 4.5102810375396984e-17,
+        "second": 1.3446648037662018e-20,
+        "loss": 2.6645352591003757e-15,
+        "probabilities": 7.494005416219807e-16
+      },
+      {
+        "workload": "wide",
+        "round": 3,
+        "name": "JAX",
+        "weights": 3.2127078775090467e-15,
+        "first": 2.0383000842727483e-17,
+        "second": 8.682087709356578e-21,
+        "loss": 2.4424906541753444e-15,
+        "probabilities": 7.216449660063518e-16
+      },
+      {
+        "workload": "wide",
+        "round": 3,
+        "name": "TensorFlow",
+        "weights": 1.1518563880486e-15,
+        "first": 1.5612511283791264e-17,
+        "second": 6.3527471044072525e-21,
+        "loss": 2.886579864025407e-15,
+        "probabilities": 5.828670879282072e-16
+      },
+      {
+        "workload": "wide",
+        "round": 4,
+        "name": "PyTorch",
+        "weights": 7.341349750333848e-15,
+        "first": 4.5102810375396984e-17,
+        "second": 1.3446648037662018e-20,
+        "loss": 2.6645352591003757e-15,
+        "probabilities": 7.494005416219807e-16
+      },
+      {
+        "workload": "wide",
+        "round": 4,
+        "name": "JAX",
+        "weights": 3.2127078775090467e-15,
+        "first": 2.0383000842727483e-17,
+        "second": 8.682087709356578e-21,
+        "loss": 2.4424906541753444e-15,
+        "probabilities": 7.216449660063518e-16
+      },
+      {
+        "workload": "wide",
+        "round": 4,
+        "name": "TensorFlow",
+        "weights": 1.1518563880486e-15,
+        "first": 1.5612511283791264e-17,
+        "second": 6.3527471044072525e-21,
+        "loss": 2.886579864025407e-15,
+        "probabilities": 5.828670879282072e-16
+      }
+    ],
+    "cpu": 0,
+    "threads": 1,
+    "warmups": 2,
+    "steps_per_round": 8,
+    "rounds": 5,
+    "parity_threshold": 1e-12,
+    "modes": {
+      "Jadhwa": "resident native",
+      "PyTorch": "eager AdamW",
+      "JAX": "jit Optax AdamW",
+      "TensorFlow": "XLA explicit matching AdamW"
+    }
+  },
+  "warm_classification_count_all_frameworks": {
+    "wine": [
+      {
+        "round": 0,
+        "correct": 22,
+        "held_out": 34
+      },
+      {
+        "round": 1,
+        "correct": 22,
+        "held_out": 34
+      },
+      {
+        "round": 2,
+        "correct": 22,
+        "held_out": 34
+      },
+      {
+        "round": 3,
+        "correct": 22,
+        "held_out": 34
+      },
+      {
+        "round": 4,
+        "correct": 22,
+        "held_out": 34
+      }
+    ],
+    "wide": [
+      {
+        "round": 0,
+        "correct": 6,
+        "held_out": 32
+      },
+      {
+        "round": 1,
+        "correct": 6,
+        "held_out": 32
+      },
+      {
+        "round": 2,
+        "correct": 6,
+        "held_out": 32
+      },
+      {
+        "round": 3,
+        "correct": 6,
+        "held_out": 32
+      },
+      {
+        "round": 4,
+        "correct": 6,
+        "held_out": 32
+      }
+    ]
+  },
+  "full_equal_repeat_baselines": {
+    "records": [
+      {
+        "backend": "PyTorch",
+        "version": "2.9.1+cpu",
+        "cpu_affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "dtype": "float64",
+        "params": 4259840,
+        "base_rows": 2048,
+        "logical_rows": 262144,
+        "repeat_factor": 128,
+        "tile_columns": 4096,
+        "tiles": 16,
+        "target_files_checked": 32768,
+        "source_seal": "4c51c854eb0521be0f1ccd8aa00479706f4367fd443b933cad479c16fe26cd10",
+        "flow_seal": "0ac9436d55c119d01041c98213562e3453b69bbe3ecd67f00e04a523a261fe16",
+        "destination_seal": "81b6a39cd1496e9309be1627c56e8e95deb63cf5f823e8894d9888bf670d8c03",
+        "compute_s": 3.817188224002166,
+        "first_tile_s": 1.072634078000192,
+        "remaining_tiles_s": 2.744554146001974,
+        "load_integrity_s": 19.04267358999823,
+        "imports_s": 1.3939902570000413,
+        "total_s": 24.299646272000246,
+        "max_rss_kib": 695216,
+        "weight_max_abs": 6.938893903907228e-18,
+        "bias_max_abs": 8.673617379884035e-19,
+        "weight_bit_equal": 4074526,
+        "bias_bit_equal": 65527,
+        "loss_before": 0.17486256603852637,
+        "loss_reference": 0.17486256603852637,
+        "loss_abs_diff": 0.0,
+        "hard_gate_pass": true,
+        "mathematical_equivalence": "base rows and repeat factor common to all; no physical expansion; outputs verified in memory, not published",
+        "round": 0
+      },
+      {
+        "backend": "JAX",
+        "version": "0.12.2",
+        "cpu_affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "dtype": "float64",
+        "params": 4259840,
+        "base_rows": 2048,
+        "logical_rows": 262144,
+        "repeat_factor": 128,
+        "tile_columns": 4096,
+        "tiles": 16,
+        "target_files_checked": 32768,
+        "source_seal": "4c51c854eb0521be0f1ccd8aa00479706f4367fd443b933cad479c16fe26cd10",
+        "flow_seal": "0ac9436d55c119d01041c98213562e3453b69bbe3ecd67f00e04a523a261fe16",
+        "destination_seal": "81b6a39cd1496e9309be1627c56e8e95deb63cf5f823e8894d9888bf670d8c03",
+        "compute_s": 2.2172528699993563,
+        "first_tile_s": 0.3304994620011712,
+        "remaining_tiles_s": 1.8867534079981851,
+        "load_integrity_s": 6.393800675998136,
+        "imports_s": 0.446738632999768,
+        "total_s": 9.159592168000017,
+        "max_rss_kib": 577100,
+        "weight_max_abs": 6.938893903907228e-18,
+        "bias_max_abs": 8.673617379884035e-19,
+        "weight_bit_equal": 4080244,
+        "bias_bit_equal": 65527,
+        "loss_before": 0.17486256603852637,
+        "loss_reference": 0.17486256603852637,
+        "loss_abs_diff": 0.0,
+        "hard_gate_pass": true,
+        "mathematical_equivalence": "base rows and repeat factor common to all; no physical expansion; outputs verified in memory, not published",
+        "round": 0
+      },
+      {
+        "backend": "TensorFlow",
+        "version": "2.22.1",
+        "cpu_affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "dtype": "float64",
+        "params": 4259840,
+        "base_rows": 2048,
+        "logical_rows": 262144,
+        "repeat_factor": 128,
+        "tile_columns": 4096,
+        "tiles": 16,
+        "target_files_checked": 32768,
+        "source_seal": "4c51c854eb0521be0f1ccd8aa00479706f4367fd443b933cad479c16fe26cd10",
+        "flow_seal": "0ac9436d55c119d01041c98213562e3453b69bbe3ecd67f00e04a523a261fe16",
+        "destination_seal": "81b6a39cd1496e9309be1627c56e8e95deb63cf5f823e8894d9888bf670d8c03",
+        "compute_s": 0.8801478550012689,
+        "first_tile_s": 0.22483172499960347,
+        "remaining_tiles_s": 0.6553161300016654,
+        "load_integrity_s": 6.338807831001759,
+        "imports_s": 1.5081375659992773,
+        "total_s": 8.758087862999673,
+        "max_rss_kib": 1136896,
+        "weight_max_abs": 6.938893903907228e-18,
+        "bias_max_abs": 8.673617379884035e-19,
+        "weight_bit_equal": 4079047,
+        "bias_bit_equal": 65527,
+        "loss_before": 0.17486256603852637,
+        "loss_reference": 0.17486256603852637,
+        "loss_abs_diff": 0.0,
+        "hard_gate_pass": true,
+        "mathematical_equivalence": "base rows and repeat factor common to all; no physical expansion; outputs verified in memory, not published",
+        "round": 0
+      },
+      {
+        "backend": "NumPy",
+        "version": "2.5.5",
+        "cpu_affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "dtype": "float64",
+        "params": 4259840,
+        "base_rows": 2048,
+        "logical_rows": 262144,
+        "repeat_factor": 128,
+        "tile_columns": 4096,
+        "tiles": 16,
+        "target_files_checked": 32768,
+        "source_seal": "4c51c854eb0521be0f1ccd8aa00479706f4367fd443b933cad479c16fe26cd10",
+        "flow_seal": "0ac9436d55c119d01041c98213562e3453b69bbe3ecd67f00e04a523a261fe16",
+        "destination_seal": "81b6a39cd1496e9309be1627c56e8e95deb63cf5f823e8894d9888bf670d8c03",
+        "compute_s": 1.1179018919974624,
+        "first_tile_s": 0.07352031099981104,
+        "remaining_tiles_s": 1.0443815809976513,
+        "load_integrity_s": 6.753749452002012,
+        "imports_s": 0.0561463289996027,
+        "total_s": 7.965177080001013,
+        "max_rss_kib": 306624,
+        "weight_max_abs": 6.938893903907228e-18,
+        "bias_max_abs": 8.673617379884035e-19,
+        "weight_bit_equal": 4074798,
+        "bias_bit_equal": 65527,
+        "loss_before": 0.17486256603852637,
+        "loss_reference": 0.17486256603852637,
+        "loss_abs_diff": 0.0,
+        "hard_gate_pass": true,
+        "mathematical_equivalence": "base rows and repeat factor common to all; no physical expansion; outputs verified in memory, not published",
+        "round": 0
+      },
+      {
+        "backend": "JAX",
+        "version": "0.12.2",
+        "cpu_affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "dtype": "float64",
+        "params": 4259840,
+        "base_rows": 2048,
+        "logical_rows": 262144,
+        "repeat_factor": 128,
+        "tile_columns": 4096,
+        "tiles": 16,
+        "target_files_checked": 32768,
+        "source_seal": "4c51c854eb0521be0f1ccd8aa00479706f4367fd443b933cad479c16fe26cd10",
+        "flow_seal": "0ac9436d55c119d01041c98213562e3453b69bbe3ecd67f00e04a523a261fe16",
+        "destination_seal": "81b6a39cd1496e9309be1627c56e8e95deb63cf5f823e8894d9888bf670d8c03",
+        "compute_s": 2.286553124002239,
+        "first_tile_s": 0.51136147500074,
+        "remaining_tiles_s": 1.7751916490014992,
+        "load_integrity_s": 6.268035774002783,
+        "imports_s": 0.5028319730008661,
+        "total_s": 9.147813047000454,
+        "max_rss_kib": 575240,
+        "weight_max_abs": 6.938893903907228e-18,
+        "bias_max_abs": 8.673617379884035e-19,
+        "weight_bit_equal": 4080244,
+        "bias_bit_equal": 65527,
+        "loss_before": 0.17486256603852637,
+        "loss_reference": 0.17486256603852637,
+        "loss_abs_diff": 0.0,
+        "hard_gate_pass": true,
+        "mathematical_equivalence": "base rows and repeat factor common to all; no physical expansion; outputs verified in memory, not published",
+        "round": 1
+      },
+      {
+        "backend": "TensorFlow",
+        "version": "2.22.1",
+        "cpu_affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "dtype": "float64",
+        "params": 4259840,
+        "base_rows": 2048,
+        "logical_rows": 262144,
+        "repeat_factor": 128,
+        "tile_columns": 4096,
+        "tiles": 16,
+        "target_files_checked": 32768,
+        "source_seal": "4c51c854eb0521be0f1ccd8aa00479706f4367fd443b933cad479c16fe26cd10",
+        "flow_seal": "0ac9436d55c119d01041c98213562e3453b69bbe3ecd67f00e04a523a261fe16",
+        "destination_seal": "81b6a39cd1496e9309be1627c56e8e95deb63cf5f823e8894d9888bf670d8c03",
+        "compute_s": 1.037550076000116,
+        "first_tile_s": 0.3604775769999833,
+        "remaining_tiles_s": 0.6770724990001327,
+        "load_integrity_s": 6.064756287998534,
+        "imports_s": 1.4086878829984926,
+        "total_s": 8.540609857998788,
+        "max_rss_kib": 1244280,
+        "weight_max_abs": 6.938893903907228e-18,
+        "bias_max_abs": 8.673617379884035e-19,
+        "weight_bit_equal": 4079047,
+        "bias_bit_equal": 65527,
+        "loss_before": 0.17486256603852637,
+        "loss_reference": 0.17486256603852637,
+        "loss_abs_diff": 0.0,
+        "hard_gate_pass": true,
+        "mathematical_equivalence": "base rows and repeat factor common to all; no physical expansion; outputs verified in memory, not published",
+        "round": 1
+      },
+      {
+        "backend": "NumPy",
+        "version": "2.5.5",
+        "cpu_affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "dtype": "float64",
+        "params": 4259840,
+        "base_rows": 2048,
+        "logical_rows": 262144,
+        "repeat_factor": 128,
+        "tile_columns": 4096,
+        "tiles": 16,
+        "target_files_checked": 32768,
+        "source_seal": "4c51c854eb0521be0f1ccd8aa00479706f4367fd443b933cad479c16fe26cd10",
+        "flow_seal": "0ac9436d55c119d01041c98213562e3453b69bbe3ecd67f00e04a523a261fe16",
+        "destination_seal": "81b6a39cd1496e9309be1627c56e8e95deb63cf5f823e8894d9888bf670d8c03",
+        "compute_s": 1.1666899879983248,
+        "first_tile_s": 0.08395586799997545,
+        "remaining_tiles_s": 1.0827341199983493,
+        "load_integrity_s": 6.578662274994713,
+        "imports_s": 0.05545576799886476,
+        "total_s": 7.839741108999078,
+        "max_rss_kib": 306584,
+        "weight_max_abs": 6.938893903907228e-18,
+        "bias_max_abs": 8.673617379884035e-19,
+        "weight_bit_equal": 4074798,
+        "bias_bit_equal": 65527,
+        "loss_before": 0.17486256603852637,
+        "loss_reference": 0.17486256603852637,
+        "loss_abs_diff": 0.0,
+        "hard_gate_pass": true,
+        "mathematical_equivalence": "base rows and repeat factor common to all; no physical expansion; outputs verified in memory, not published",
+        "round": 1
+      },
+      {
+        "backend": "PyTorch",
+        "version": "2.9.1+cpu",
+        "cpu_affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "dtype": "float64",
+        "params": 4259840,
+        "base_rows": 2048,
+        "logical_rows": 262144,
+        "repeat_factor": 128,
+        "tile_columns": 4096,
+        "tiles": 16,
+        "target_files_checked": 32768,
+        "source_seal": "4c51c854eb0521be0f1ccd8aa00479706f4367fd443b933cad479c16fe26cd10",
+        "flow_seal": "0ac9436d55c119d01041c98213562e3453b69bbe3ecd67f00e04a523a261fe16",
+        "destination_seal": "81b6a39cd1496e9309be1627c56e8e95deb63cf5f823e8894d9888bf670d8c03",
+        "compute_s": 2.6323798269968393,
+        "first_tile_s": 0.9695584919991234,
+        "remaining_tiles_s": 1.662821334997716,
+        "load_integrity_s": 6.335265516003346,
+        "imports_s": 1.1101084530000662,
+        "total_s": 10.117167046999384,
+        "max_rss_kib": 695260,
+        "weight_max_abs": 6.938893903907228e-18,
+        "bias_max_abs": 8.673617379884035e-19,
+        "weight_bit_equal": 4074526,
+        "bias_bit_equal": 65527,
+        "loss_before": 0.17486256603852637,
+        "loss_reference": 0.17486256603852637,
+        "loss_abs_diff": 0.0,
+        "hard_gate_pass": true,
+        "mathematical_equivalence": "base rows and repeat factor common to all; no physical expansion; outputs verified in memory, not published",
+        "round": 1
+      },
+      {
+        "backend": "TensorFlow",
+        "version": "2.22.1",
+        "cpu_affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "dtype": "float64",
+        "params": 4259840,
+        "base_rows": 2048,
+        "logical_rows": 262144,
+        "repeat_factor": 128,
+        "tile_columns": 4096,
+        "tiles": 16,
+        "target_files_checked": 32768,
+        "source_seal": "4c51c854eb0521be0f1ccd8aa00479706f4367fd443b933cad479c16fe26cd10",
+        "flow_seal": "0ac9436d55c119d01041c98213562e3453b69bbe3ecd67f00e04a523a261fe16",
+        "destination_seal": "81b6a39cd1496e9309be1627c56e8e95deb63cf5f823e8894d9888bf670d8c03",
+        "compute_s": 0.9841443560035259,
+        "first_tile_s": 0.28688564900039637,
+        "remaining_tiles_s": 0.6972587070031295,
+        "load_integrity_s": 6.2106201330007025,
+        "imports_s": 1.5909631320009794,
+        "total_s": 8.816674105000857,
+        "max_rss_kib": 1158600,
+        "weight_max_abs": 6.938893903907228e-18,
+        "bias_max_abs": 8.673617379884035e-19,
+        "weight_bit_equal": 4079047,
+        "bias_bit_equal": 65527,
+        "loss_before": 0.17486256603852637,
+        "loss_reference": 0.17486256603852637,
+        "loss_abs_diff": 0.0,
+        "hard_gate_pass": true,
+        "mathematical_equivalence": "base rows and repeat factor common to all; no physical expansion; outputs verified in memory, not published",
+        "round": 2
+      },
+      {
+        "backend": "NumPy",
+        "version": "2.5.5",
+        "cpu_affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "dtype": "float64",
+        "params": 4259840,
+        "base_rows": 2048,
+        "logical_rows": 262144,
+        "repeat_factor": 128,
+        "tile_columns": 4096,
+        "tiles": 16,
+        "target_files_checked": 32768,
+        "source_seal": "4c51c854eb0521be0f1ccd8aa00479706f4367fd443b933cad479c16fe26cd10",
+        "flow_seal": "0ac9436d55c119d01041c98213562e3453b69bbe3ecd67f00e04a523a261fe16",
+        "destination_seal": "81b6a39cd1496e9309be1627c56e8e95deb63cf5f823e8894d9888bf670d8c03",
+        "compute_s": 1.0508909500003938,
+        "first_tile_s": 0.06419099399863626,
+        "remaining_tiles_s": 0.9866999560017575,
+        "load_integrity_s": 6.697161730995504,
+        "imports_s": 0.07181753800068691,
+        "total_s": 7.859039105000193,
+        "max_rss_kib": 306472,
+        "weight_max_abs": 6.938893903907228e-18,
+        "bias_max_abs": 8.673617379884035e-19,
+        "weight_bit_equal": 4074798,
+        "bias_bit_equal": 65527,
+        "loss_before": 0.17486256603852637,
+        "loss_reference": 0.17486256603852637,
+        "loss_abs_diff": 0.0,
+        "hard_gate_pass": true,
+        "mathematical_equivalence": "base rows and repeat factor common to all; no physical expansion; outputs verified in memory, not published",
+        "round": 2
+      },
+      {
+        "backend": "PyTorch",
+        "version": "2.9.1+cpu",
+        "cpu_affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "dtype": "float64",
+        "params": 4259840,
+        "base_rows": 2048,
+        "logical_rows": 262144,
+        "repeat_factor": 128,
+        "tile_columns": 4096,
+        "tiles": 16,
+        "target_files_checked": 32768,
+        "source_seal": "4c51c854eb0521be0f1ccd8aa00479706f4367fd443b933cad479c16fe26cd10",
+        "flow_seal": "0ac9436d55c119d01041c98213562e3453b69bbe3ecd67f00e04a523a261fe16",
+        "destination_seal": "81b6a39cd1496e9309be1627c56e8e95deb63cf5f823e8894d9888bf670d8c03",
+        "compute_s": 2.499279859001035,
+        "first_tile_s": 0.9347283480001352,
+        "remaining_tiles_s": 1.5645515110009,
+        "load_integrity_s": 6.035674553995705,
+        "imports_s": 1.1662106390012923,
+        "total_s": 9.734101793999798,
+        "max_rss_kib": 695460,
+        "weight_max_abs": 6.938893903907228e-18,
+        "bias_max_abs": 8.673617379884035e-19,
+        "weight_bit_equal": 4074526,
+        "bias_bit_equal": 65527,
+        "loss_before": 0.17486256603852637,
+        "loss_reference": 0.17486256603852637,
+        "loss_abs_diff": 0.0,
+        "hard_gate_pass": true,
+        "mathematical_equivalence": "base rows and repeat factor common to all; no physical expansion; outputs verified in memory, not published",
+        "round": 2
+      },
+      {
+        "backend": "JAX",
+        "version": "0.12.2",
+        "cpu_affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "dtype": "float64",
+        "params": 4259840,
+        "base_rows": 2048,
+        "logical_rows": 262144,
+        "repeat_factor": 128,
+        "tile_columns": 4096,
+        "tiles": 16,
+        "target_files_checked": 32768,
+        "source_seal": "4c51c854eb0521be0f1ccd8aa00479706f4367fd443b933cad479c16fe26cd10",
+        "flow_seal": "0ac9436d55c119d01041c98213562e3453b69bbe3ecd67f00e04a523a261fe16",
+        "destination_seal": "81b6a39cd1496e9309be1627c56e8e95deb63cf5f823e8894d9888bf670d8c03",
+        "compute_s": 2.018191699002273,
+        "first_tile_s": 0.25838674300030107,
+        "remaining_tiles_s": 1.7598049560019717,
+        "load_integrity_s": 6.227510360005908,
+        "imports_s": 0.5070763399999123,
+        "total_s": 8.87287968200144,
+        "max_rss_kib": 577248,
+        "weight_max_abs": 6.938893903907228e-18,
+        "bias_max_abs": 8.673617379884035e-19,
+        "weight_bit_equal": 4080244,
+        "bias_bit_equal": 65527,
+        "loss_before": 0.17486256603852637,
+        "loss_reference": 0.17486256603852637,
+        "loss_abs_diff": 0.0,
+        "hard_gate_pass": true,
+        "mathematical_equivalence": "base rows and repeat factor common to all; no physical expansion; outputs verified in memory, not published",
+        "round": 2
+      }
+    ],
+    "summary": {
+      "PyTorch": {
+        "runs": 3,
+        "compute_s": 2.6323798269968393,
+        "first_tile_s": 0.9695584919991234,
+        "remaining_tiles_s": 1.662821334997716,
+        "imports_s": 1.1662106390012923,
+        "load_integrity_s": 6.335265516003346,
+        "total_s": 10.117167046999384,
+        "max_rss_kib": 695260,
+        "weight_max_abs": 6.938893903907228e-18,
+        "bias_max_abs": 8.673617379884035e-19,
+        "loss_abs_diff": 0.0,
+        "hard_gate_all_pass": true
+      },
+      "JAX": {
+        "runs": 3,
+        "compute_s": 2.2172528699993563,
+        "first_tile_s": 0.3304994620011712,
+        "remaining_tiles_s": 1.7751916490014992,
+        "imports_s": 0.5028319730008661,
+        "load_integrity_s": 6.268035774002783,
+        "total_s": 9.147813047000454,
+        "max_rss_kib": 577100,
+        "weight_max_abs": 6.938893903907228e-18,
+        "bias_max_abs": 8.673617379884035e-19,
+        "loss_abs_diff": 0.0,
+        "hard_gate_all_pass": true
+      },
+      "TensorFlow": {
+        "runs": 3,
+        "compute_s": 0.9841443560035259,
+        "first_tile_s": 0.28688564900039637,
+        "remaining_tiles_s": 0.6770724990001327,
+        "imports_s": 1.5081375659992773,
+        "load_integrity_s": 6.2106201330007025,
+        "total_s": 8.758087862999673,
+        "max_rss_kib": 1158600,
+        "weight_max_abs": 6.938893903907228e-18,
+        "bias_max_abs": 8.673617379884035e-19,
+        "loss_abs_diff": 0.0,
+        "hard_gate_all_pass": true
+      },
+      "NumPy": {
+        "runs": 3,
+        "compute_s": 1.1179018919974624,
+        "first_tile_s": 0.07352031099981104,
+        "remaining_tiles_s": 1.0443815809976513,
+        "imports_s": 0.0561463289996027,
+        "load_integrity_s": 6.697161730995504,
+        "total_s": 7.859039105000193,
+        "max_rss_kib": 306584,
+        "weight_max_abs": 6.938893903907228e-18,
+        "bias_max_abs": 8.673617379884035e-19,
+        "loss_abs_diff": 0.0,
+        "hard_gate_all_pass": true
+      }
+    },
+    "rounds": 3,
+    "tile_columns": 4096,
+    "cpu_affinity": "0-6",
+    "equal_representation": "all compute repeated batch using base 2048 rows from same data; factor128 in numerator and denominator, all outputs checked against same sealed Jadhwa result; no published competitor checkpoints"
+  },
+  "stable_Jadhwa_public_CLI_qualification": {
+    "time": {
+      "train-start": "2026-12-25T21:47:43+02:00",
+      "train-end": "2026-12-25T21:51:30+02:00",
+      "audit-end": "2026-12-25T21:51:42+02:00",
+      "publish-end": "2026-12-25T21:51:49+02:00",
+      "reference-start": "2026-12-25T21:51:50+02:00",
+      "reference-end": "2026-12-25T21:54:44+02:00"
+    },
+    "elapsed_seconds": {
+      "resume_and_remaining_workers": 227.0,
+      "group_audits": 12.0,
+      "publication": 7.0,
+      "total": 246.0
+    },
+    "sample_reused_byte_exact": true,
+    "remaining_workers": 1023,
+    "worker_parallelism": 7,
+    "worker_seconds": {
+      "min": 0.9790589959993667,
+      "median": 1.5545001669997873,
+      "max": 2.1525203119999787
+    },
+    "worker_child_max_rss_kib": {
+      "min": 43612,
+      "median": 43740,
+      "max": 43740
+    },
+    "audit_groups": 128,
+    "audit_parallelism": 6,
+    "resume": {
+      "seconds": 0.3531022489987663,
+      "child_max_rss_kib": 8192,
+      "exit": 0
+    },
+    "prepare": {
+      "seconds": 0.31927103100133536,
+      "child_max_rss_kib": 8192,
+      "exit": 0
+    },
+    "publish": {
+      "seconds": 6.520045166000273,
+      "child_max_rss_kib": 153948,
+      "exit": 0
+    },
+    "all_destination_files_byte_exact": true,
+    "file_count": 4356,
+    "reference": {
+      "torch": "2.9.1+cpu",
+      "cpu_threads": 7,
+      "dtype": "float64",
+      "shape": [
+        [
+          64,
+          65536
+        ],
+        [
+          262144,
+          64
+        ],
+        [
+          262144,
+          65536
+        ]
+      ],
+      "params": 4259840,
+      "base_rows": 2048,
+      "repeat_factor": 128,
+      "expanded_rows": 262144,
+      "logical_parameter_row_products": 1116691496960,
+      "jadhwa_base_parameter_row_products": 8724152320,
+      "reference_physically_materialized_each_tile": true,
+      "source_seal": "4c51c854eb0521be0f1ccd8aa00479706f4367fd443b933cad479c16fe26cd10",
+      "base_flow_seal": "b5bdb8d9bcbc2bdcff4cfb488638d1519131fc946b58427a2a40e7bfbda4a1d8",
+      "repeat_flow_seal": "0ac9436d55c119d01041c98213562e3453b69bbe3ecd67f00e04a523a261fe16",
+      "destination_seal": "81b6a39cd1496e9309be1627c56e8e95deb63cf5f823e8894d9888bf670d8c03",
+      "step_from": 1,
+      "step_to": 2,
+      "tile_columns": 256,
+      "tiles": 256,
+      "target_files_checked": 32768,
+      "reference_tiled_compute_s": 136.16045276399564,
+      "load_and_integrity_s": 27.654468749013176,
+      "reference_total_s": 171.7796441570008,
+      "weight_max_abs": 6.938893903907228e-18,
+      "bias_max_abs": 8.673617379884035e-19,
+      "weight_bit_equal": 4072125,
+      "bias_bit_equal": 61071,
+      "burhan_loss_before": 0.17486256603852637,
+      "torch_loss_before": 0.17486256603852637,
+      "actual_burhan_weights_loss_after": 0.17486254597063453,
+      "max_rss_kib_including_audit": 3638644,
+      "weight_and_bias_threshold": 7e-18,
+      "pass": true
+    }
+  },
+  "rules": {
+    "full_compressed_references_not_durable_publish": true,
+    "Jadhwa_full_rss_per_worker_not_aggregate": true,
+    "warm_parity_threshold": 1e-12,
+    "full_hard_gate": 7e-18,
+    "logical_parameter_row_not_Jadhwa_physical_trillion": true
+  }
+}
