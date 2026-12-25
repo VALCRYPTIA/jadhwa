@@ -1,0 +1,260 @@
+{
+  "reference": {
+    "torch": "2.9.1+cpu",
+    "cpu_threads": 1,
+    "dtype": "float64",
+    "shape": [
+      [
+        64,
+        65536
+      ],
+      [
+        2048,
+        64
+      ],
+      [
+        2048,
+        65536
+      ]
+    ],
+    "params": 4259840,
+    "rows": 2048,
+    "parameter_row_products": 8724152320,
+    "source_seal": "fe5f263d5270453375445b92db5667a08bb40a3772379121a402b92bbc58997a",
+    "flow_seal": "b5bdb8d9bcbc2bdcff4cfb488638d1519131fc946b58427a2a40e7bfbda4a1d8",
+    "destination_seal": "4c51c854eb0521be0f1ccd8aa00479706f4367fd443b933cad479c16fe26cd10",
+    "step": 1,
+    "tile_columns": 4096,
+    "tiles": 16,
+    "target_files_checked": 32768,
+    "reference_tiled_compute_s": 7.91798747500161,
+    "load_and_integrity_s": 21.62742483799684,
+    "reference_total_s": 31.552864347999275,
+    "weight_max_abs": 0.0,
+    "bias_max_abs": 0.0,
+    "weight_bit_equal": 4194304,
+    "bias_bit_equal": 65536,
+    "burhan_loss_before": 0.17486258610664085,
+    "torch_loss_before": 0.17486258610664085,
+    "actual_burhan_weights_loss_after": 0.17486256603852637,
+    "max_rss_kib_including_audit": 758960,
+    "weight_and_bias_threshold": 7e-18,
+    "pass": true
+  },
+  "baseline_commit": "a4d82b18fdf66bdfb2b312535126ce599254e24b",
+  "controlled_full_shape": {
+    "cpu": 0,
+    "runs": [
+      {
+        "round": 0,
+        "kind": "old",
+        "seconds": 5.477848207000534
+      },
+      {
+        "round": 0,
+        "kind": "candidate",
+        "seconds": 3.6099997020000956
+      },
+      {
+        "round": 1,
+        "kind": "candidate",
+        "seconds": 3.588446664000003
+      },
+      {
+        "round": 1,
+        "kind": "old",
+        "seconds": 4.9623469859998295
+      },
+      {
+        "round": 2,
+        "kind": "old",
+        "seconds": 4.899554913000429
+      },
+      {
+        "round": 2,
+        "kind": "candidate",
+        "seconds": 3.5456379209999795
+      },
+      {
+        "round": 3,
+        "kind": "candidate",
+        "seconds": 3.578829668000253
+      },
+      {
+        "round": 3,
+        "kind": "old",
+        "seconds": 4.968297585000073
+      }
+    ],
+    "old_median": 4.9623469859998295,
+    "candidate_median": 3.578829668000253,
+    "speedup": 1.3865837288569942,
+    "all_four_files_exact_all_four_rounds": true
+  },
+  "controlled_small_shape": {
+    "cpu": 0,
+    "runs": [
+      {
+        "round": 0,
+        "kind": "old",
+        "seconds": 2.9030258950001553
+      },
+      {
+        "round": 0,
+        "kind": "native-comp",
+        "seconds": 1.274479799999881
+      },
+      {
+        "round": 1,
+        "kind": "native-comp",
+        "seconds": 1.1889443939999182
+      },
+      {
+        "round": 1,
+        "kind": "old",
+        "seconds": 2.407276150999678
+      },
+      {
+        "round": 2,
+        "kind": "old",
+        "seconds": 2.3512814430000617
+      },
+      {
+        "round": 2,
+        "kind": "native-comp",
+        "seconds": 1.0937469200002852
+      },
+      {
+        "round": 3,
+        "kind": "native-comp",
+        "seconds": 1.0915239830001155
+      },
+      {
+        "round": 3,
+        "kind": "old",
+        "seconds": 2.2782310160000634
+      }
+    ],
+    "old_median": 2.3512814430000617,
+    "native_median": 1.0937469200002852,
+    "all_four_files_exact_all_four_rounds": true
+  },
+  "optional_vector_small_shape": {
+    "cpu": 0,
+    "runs": [
+      {
+        "round": 0,
+        "kind": "train",
+        "seconds": 1.226430315000016,
+        "exact": true
+      },
+      {
+        "round": 0,
+        "kind": "train_vector",
+        "seconds": 1.0518537210000432,
+        "exact": true
+      },
+      {
+        "round": 1,
+        "kind": "train_vector",
+        "seconds": 1.0672143629999482,
+        "exact": true
+      },
+      {
+        "round": 1,
+        "kind": "train",
+        "seconds": 1.0930283080001573,
+        "exact": true
+      },
+      {
+        "round": 2,
+        "kind": "train",
+        "seconds": 1.1251410009999745,
+        "exact": true
+      },
+      {
+        "round": 2,
+        "kind": "train_vector",
+        "seconds": 1.0562441450001643,
+        "exact": true
+      },
+      {
+        "round": 3,
+        "kind": "train_vector",
+        "seconds": 1.0559148800002731,
+        "exact": true
+      },
+      {
+        "round": 3,
+        "kind": "train",
+        "seconds": 1.1161452060000556,
+        "exact": true
+      }
+    ],
+    "ordered_median": 1.1161452060000556,
+    "vector_median": 1.0562441450001643
+  },
+  "full_pipeline": {
+    "time": {
+      "train-start": "2026-12-25T18:35:49+02:00",
+      "train-end": "2026-12-25T18:49:09+02:00",
+      "audit-end": "2026-12-25T18:50:45+02:00",
+      "publish-end": "2026-12-25T18:50:54+02:00"
+    },
+    "elapsed_seconds": {
+      "resume_and_remaining_workers": 800.0,
+      "audit": 96.0,
+      "publication": 9.0,
+      "total": 905.0
+    },
+    "first_block_reused_from_controlled_run": true,
+    "remaining_workers": 1023,
+    "worker_parallelism": 7,
+    "seconds": {
+      "min": 3.3517346290000205,
+      "median": 5.426966290999189,
+      "max": 9.377131401000042
+    },
+    "child_max_rss_kib": {
+      "min": 77360,
+      "median": 77616,
+      "max": 77616
+    },
+    "audit_groups": 128,
+    "audit_parallelism": 6,
+    "resume": {
+      "seconds": 2.629182466000202,
+      "child_max_rss_kib": 37568,
+      "exit": 0
+    },
+    "prepare": {
+      "seconds": 2.6754946860000928,
+      "child_max_rss_kib": 37808,
+      "exit": 0
+    },
+    "publish": {
+      "seconds": 6.674636404000012,
+      "child_max_rss_kib": 154672,
+      "exit": 0
+    },
+    "resume_prefix_byte_exact": true
+  },
+  "regression": {
+    "shape": [
+      3,
+      130
+    ],
+    "parts": [
+      1,
+      2
+    ],
+    "blocks_per_run": 3,
+    "paths": [
+      "old",
+      "ordered_native",
+      "optional_vector"
+    ],
+    "files_per_path": 12,
+    "all_files_byte_identical": true
+  }
+}

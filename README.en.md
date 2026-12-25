@@ -74,3 +74,5 @@ The [unified gradient and functional SGD guide](أدلة/unified-gradient.md) do
 [Production scale stage 3](أدلة/production-repeat-1024.md) repeats the full 1,024-row update from the sealed model, audits resume byte-for-byte and measures all 512 worker processes.
 
 [Production scale stage 4](أدلة/production-2048-flow.md) measures 4,259,840 parameters × 2,048 rows in one SGD update (8,724,152,320 parameter-row products), with two-stage strict publication and FP64 parity.
+
+[Decisive 7e-18 FP64 gate](أدلة/decisive-fp64-round.md): one full update from a newly initialized 4,259,840-parameter model on 2,048 rows; zero difference against independent PyTorch FP64 and bit identity of every parameter. Controlled full-shape worker latency improved 1.39× against the previous implementation. This is a workload-specific experimental CPU result, not a general performance claim.
