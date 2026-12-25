@@ -1,0 +1,293 @@
+{
+  "onnx": "1.24.0",
+  "onnxruntime": "1.32.0",
+  "device": "CPUExecutionProvider",
+  "fixtures": [
+    {
+      "fixture": "branch-0--NPU-FP16",
+      "profile": "NPU-FP16",
+      "sha256": "4bf3eaf4d7830437b028d08d2037fe4138607ce925f0500bb55b77f29890e09a",
+      "outputs": 4,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "branch-0--NPU-FP32",
+      "profile": "NPU-FP32",
+      "sha256": "45b8d7bc30024bad751c59a60cdb0094e4e927b53d48e5d87821050c77b1e339",
+      "outputs": 4,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "branch-1--NPU-FP16",
+      "profile": "NPU-FP16",
+      "sha256": "6debf04e8bf261ed6986e0f54df63db473be0861e713f11e2a6e5da83766f984",
+      "outputs": 6,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "branch-1--NPU-FP32",
+      "profile": "NPU-FP32",
+      "sha256": "a4a056cd8ff4f712f15bd3194e76e4f2c3b8a01e8a09ba65d896a1c974c02fef",
+      "outputs": 6,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "branch-2--NPU-FP16",
+      "profile": "NPU-FP16",
+      "sha256": "83edb5ad1a5f3d41cd6b81d800dcce2ce00230d827eaba1ae4cc168464f8abc8",
+      "outputs": 3,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "branch-2--NPU-FP32",
+      "profile": "NPU-FP32",
+      "sha256": "95a65f2f382ed724447c5d2f66329fa54f37886187d7f0d853611dd02fd36464",
+      "outputs": 3,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "branch-3--NPU-FP16",
+      "profile": "NPU-FP16",
+      "sha256": "cc32ef621bfd56878339a57e97f74fd0493a2938cb5f85e10b7fc60a5ca01d66",
+      "outputs": 6,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "branch-3--NPU-FP32",
+      "profile": "NPU-FP32",
+      "sha256": "893c8da5bf6aa3566099a02cf1a96afd61ba4b0e2e3babed260b8f4fa6fcd003",
+      "outputs": 6,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "disconnected--NPU-FP32",
+      "profile": "NPU-FP32",
+      "sha256": "c6621b0653688d91b7c4c48f76593190e840af7dc41fee1ca34794a8e96fa5b6",
+      "outputs": 3,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "left-0--NPU-FP32",
+      "profile": "NPU-FP32",
+      "sha256": "4bf3fdcefb32969923eb04577ab7d9dd23d0ef9686957b4a1656508dd376a2c4",
+      "outputs": 6,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "left-1--NPU-FP32",
+      "profile": "NPU-FP32",
+      "sha256": "8bc065677f40d414dd11308b2497984c7d55d6ac57b45546d69b170a41bda321",
+      "outputs": 4,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "limit--NPU-FP16",
+      "profile": "NPU-FP16",
+      "sha256": "799702bf66d34593087fb03e1ddf0f7f7d29eb960e2ed8d322e384a498546e09",
+      "outputs": 4096,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "limit--NPU-FP32",
+      "profile": "NPU-FP32",
+      "sha256": "0cac1c637a1e9d7e1fa16f90e93e4c5c985a0fdbab4ac1c2b0bc6d0ec357edb6",
+      "outputs": 4096,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "right-0--NPU-FP32",
+      "profile": "NPU-FP32",
+      "sha256": "5b97cd98a0c8568c7a2f3b895b327e2ff4a07d873cb13239b5b5913d031168d8",
+      "outputs": 6,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "right-1--NPU-FP32",
+      "profile": "NPU-FP32",
+      "sha256": "d8c8be5187bbd55eb8170c099bb9b465392d1b229484a31b96207493be5a43aa",
+      "outputs": 6,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "shared--NPU-FP32",
+      "profile": "NPU-FP32",
+      "sha256": "8a421505a8ab3447281137406999c48e50f5869eb1f487a239492b80b7130ce9",
+      "outputs": 3,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-1--NPU-FP16",
+      "profile": "NPU-FP16",
+      "sha256": "7cb2d8a626aea3f08b9e87e3a4ea0992d08303fea3bf0f2901033a93bac7d847",
+      "outputs": 4,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-1--NPU-FP32",
+      "profile": "NPU-FP32",
+      "sha256": "bd450bb4f95a5026c20c45eb4b1474697ab83a009ff992124574e5b52b1b3a99",
+      "outputs": 4,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-2--NPU-FP16",
+      "profile": "NPU-FP16",
+      "sha256": "27666e5a9f3c4a09010a99545fa4869d40637a5b857298b43a073c9e4d0a9afd",
+      "outputs": 2,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-2--NPU-FP32",
+      "profile": "NPU-FP32",
+      "sha256": "71ff2f959ae28436f4900a47277d1153865141dd53ea307847b7c9f39e35eebf",
+      "outputs": 2,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-3--NPU-FP16",
+      "profile": "NPU-FP16",
+      "sha256": "87407a3f2a83e9f46d8a1cede60b49ecf6bedc03f2d62b5b9b80261a98f6737b",
+      "outputs": 2,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-3--NPU-FP32",
+      "profile": "NPU-FP32",
+      "sha256": "5251ce657bc4dda09712826abce9f73fd8fac8b7bcbe4429c42d84dfef16c97b",
+      "outputs": 2,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-4--NPU-FP16",
+      "profile": "NPU-FP16",
+      "sha256": "69c86896835cacfd503491e7cb27498a994fce5cbefeb8eca583a38ef9888750",
+      "outputs": 1,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-4--NPU-FP32",
+      "profile": "NPU-FP32",
+      "sha256": "d74c3f6e3c369460ecb8be7c5efc4c121d9a2313e653cb75d769324e076d45a6",
+      "outputs": 1,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-loss--NPU-FP16",
+      "profile": "NPU-FP16",
+      "sha256": "2cc79b02486b2538d3ee7345e5fb05ff3ddeb1fd5a0c732403999eb33dd493b6",
+      "outputs": 1,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-loss--NPU-FP32",
+      "profile": "NPU-FP32",
+      "sha256": "cb875c1eb762813cf7dc5a969bd710b243ba2f8c43bc872956bb68cb147983da",
+      "outputs": 1,
+      "equal": true,
+      "max_abs": 0.0
+    }
+  ],
+  "training": [
+    {
+      "profile": "NPU-FP16",
+      "steps": 12,
+      "loss_before": 0.3125,
+      "loss_after": 0.03973388671875,
+      "final_parameters": [
+        [
+          [
+            1.0751953125,
+            -1.0751953125
+          ],
+          [
+            -1.0751953125,
+            1.0751953125
+          ]
+        ],
+        [
+          [
+            0.003688812255859375,
+            0.003688812255859375
+          ]
+        ],
+        [
+          [
+            0.7529296875
+          ],
+          [
+            0.7529296875
+          ]
+        ],
+        [
+          [
+            0.115478515625
+          ]
+        ]
+      ],
+      "device": "CPUExecutionProvider"
+    },
+    {
+      "profile": "NPU-FP32",
+      "steps": 12,
+      "loss_before": 0.3125,
+      "loss_after": 0.03937768191099167,
+      "final_parameters": [
+        [
+          [
+            1.0763847827911377,
+            -1.0758352279663086
+          ],
+          [
+            -1.0758352279663086,
+            1.0763847827911377
+          ]
+        ],
+        [
+          [
+            0.0035125641152262688,
+            0.0035125641152262688
+          ]
+        ],
+        [
+          [
+            0.7533341646194458
+          ],
+          [
+            0.7533341646194458
+          ]
+        ],
+        [
+          [
+            0.11509920656681061
+          ]
+        ]
+      ],
+      "device": "CPUExecutionProvider"
+    }
+  ]
+}

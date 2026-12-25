@@ -1,0 +1,267 @@
+{
+  "openvino": "2026.5.1-23908-ab249a03430-releases/2026/5.1",
+  "device": "CPU",
+  "precision_hint": "f32",
+  "fixtures": [
+    {
+      "fixture": "branch-0--NPU-FP16",
+      "profile": "NPU-FP16",
+      "outputs": 4,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "branch-0--NPU-FP32",
+      "profile": "NPU-FP32",
+      "outputs": 4,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "branch-1--NPU-FP16",
+      "profile": "NPU-FP16",
+      "outputs": 6,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "branch-1--NPU-FP32",
+      "profile": "NPU-FP32",
+      "outputs": 6,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "branch-2--NPU-FP16",
+      "profile": "NPU-FP16",
+      "outputs": 3,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "branch-2--NPU-FP32",
+      "profile": "NPU-FP32",
+      "outputs": 3,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "branch-3--NPU-FP16",
+      "profile": "NPU-FP16",
+      "outputs": 6,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "branch-3--NPU-FP32",
+      "profile": "NPU-FP32",
+      "outputs": 6,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "disconnected--NPU-FP32",
+      "profile": "NPU-FP32",
+      "outputs": 3,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "left-0--NPU-FP32",
+      "profile": "NPU-FP32",
+      "outputs": 6,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "left-1--NPU-FP32",
+      "profile": "NPU-FP32",
+      "outputs": 4,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "limit--NPU-FP16",
+      "profile": "NPU-FP16",
+      "outputs": 4096,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "limit--NPU-FP32",
+      "profile": "NPU-FP32",
+      "outputs": 4096,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "right-0--NPU-FP32",
+      "profile": "NPU-FP32",
+      "outputs": 6,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "right-1--NPU-FP32",
+      "profile": "NPU-FP32",
+      "outputs": 6,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "shared--NPU-FP32",
+      "profile": "NPU-FP32",
+      "outputs": 3,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-1--NPU-FP16",
+      "profile": "NPU-FP16",
+      "outputs": 4,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-1--NPU-FP32",
+      "profile": "NPU-FP32",
+      "outputs": 4,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-2--NPU-FP16",
+      "profile": "NPU-FP16",
+      "outputs": 2,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-2--NPU-FP32",
+      "profile": "NPU-FP32",
+      "outputs": 2,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-3--NPU-FP16",
+      "profile": "NPU-FP16",
+      "outputs": 2,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-3--NPU-FP32",
+      "profile": "NPU-FP32",
+      "outputs": 2,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-4--NPU-FP16",
+      "profile": "NPU-FP16",
+      "outputs": 1,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-4--NPU-FP32",
+      "profile": "NPU-FP32",
+      "outputs": 1,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-loss--NPU-FP16",
+      "profile": "NPU-FP16",
+      "outputs": 1,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-loss--NPU-FP32",
+      "profile": "NPU-FP32",
+      "outputs": 1,
+      "equal": true,
+      "max_abs": 0.0
+    }
+  ],
+  "training": [
+    {
+      "profile": "NPU-FP16",
+      "steps": 12,
+      "loss_before": 0.3125,
+      "loss_after": 0.03973388671875,
+      "final_parameters": [
+        [
+          [
+            1.0751953125,
+            -1.0751953125
+          ],
+          [
+            -1.0751953125,
+            1.0751953125
+          ]
+        ],
+        [
+          [
+            0.003688812255859375,
+            0.003688812255859375
+          ]
+        ],
+        [
+          [
+            0.7529296875
+          ],
+          [
+            0.7529296875
+          ]
+        ],
+        [
+          [
+            0.115478515625
+          ]
+        ]
+      ],
+      "device": "OpenVINO CPU"
+    },
+    {
+      "profile": "NPU-FP32",
+      "steps": 12,
+      "loss_before": 0.3125,
+      "loss_after": 0.03937768191099167,
+      "final_parameters": [
+        [
+          [
+            1.0763847827911377,
+            -1.0758352279663086
+          ],
+          [
+            -1.0758352279663086,
+            1.0763847827911377
+          ]
+        ],
+        [
+          [
+            0.0035125641152262688,
+            0.0035125641152262688
+          ]
+        ],
+        [
+          [
+            0.7533341646194458
+          ],
+          [
+            0.7533341646194458
+          ]
+        ],
+        [
+          [
+            0.11509920656681061
+          ]
+        ]
+      ],
+      "device": "OpenVINO CPU"
+    }
+  ]
+}

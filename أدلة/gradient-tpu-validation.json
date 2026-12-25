@@ -1,0 +1,293 @@
+{
+  "jax": "0.12.2",
+  "jaxlib": "0.12.2",
+  "device": "cpu:0",
+  "fixtures": [
+    {
+      "fixture": "branch-0--TPU-BF16",
+      "profile": "TPU-BF16",
+      "sha256": "6ba194bba6dfe4b66bc037d4be925144a241fa27f96d875d4b164c48a05a398b",
+      "outputs": 4,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "branch-0--TPU-FP32",
+      "profile": "TPU-FP32",
+      "sha256": "1a5de1480942bd5382dc623d903386eedce87fac15e0ddf9834e51f4c2272322",
+      "outputs": 4,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "branch-1--TPU-BF16",
+      "profile": "TPU-BF16",
+      "sha256": "8dfa2e2698ddf67b4c2935cb61744a00216426aa3636340b87c895e5f646d787",
+      "outputs": 6,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "branch-1--TPU-FP32",
+      "profile": "TPU-FP32",
+      "sha256": "b81f354a870705daa00b7e6cce7a7d4c5d3411d519e23ffa75ddbcc7e8a0818e",
+      "outputs": 6,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "branch-2--TPU-BF16",
+      "profile": "TPU-BF16",
+      "sha256": "a09d726eec7a84ec05e2e944d35770eac31bcf51b5ae1823f3bb13260b71a7a0",
+      "outputs": 3,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "branch-2--TPU-FP32",
+      "profile": "TPU-FP32",
+      "sha256": "80146f000f2b796c40a1ac07cfdab0a49f98fb87f93086b47374ed677cb12424",
+      "outputs": 3,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "branch-3--TPU-BF16",
+      "profile": "TPU-BF16",
+      "sha256": "58ecc466cd784ef270bfb884c71a7d71f965efa963877759e40fc403da21aa31",
+      "outputs": 6,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "branch-3--TPU-FP32",
+      "profile": "TPU-FP32",
+      "sha256": "2f59e7f25f7fcf9e09d8de0877dd909682b2fee93b228080cd632cdbe46b4645",
+      "outputs": 6,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "disconnected--TPU-FP32",
+      "profile": "TPU-FP32",
+      "sha256": "831968e99a2211a9f82233bb75d71cb37d4187550f9dea1ac6fcf75882d0b482",
+      "outputs": 3,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "left-0--TPU-FP32",
+      "profile": "TPU-FP32",
+      "sha256": "b6e1a2d9083f21ca927747353e7fa59ff00640565a3f62bbf45e64e3d1edba31",
+      "outputs": 6,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "left-1--TPU-FP32",
+      "profile": "TPU-FP32",
+      "sha256": "28dd9e313015a2151eb562560f27082406d4cad49020c28183d977bb1bed2388",
+      "outputs": 4,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "limit--TPU-BF16",
+      "profile": "TPU-BF16",
+      "sha256": "cc3328298c96a4c303e102592b9114721f38de0bf0729861f23e243ebe24b8d8",
+      "outputs": 4096,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "limit--TPU-FP32",
+      "profile": "TPU-FP32",
+      "sha256": "18b41f6b5d969052e462e2718c48967f33e938c86062e07847945e667dbfc54a",
+      "outputs": 4096,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "right-0--TPU-FP32",
+      "profile": "TPU-FP32",
+      "sha256": "a51c12c7ccee7214e9c8a8f953c31fe2eb30e9884a9d54218e82704e458d952a",
+      "outputs": 6,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "right-1--TPU-FP32",
+      "profile": "TPU-FP32",
+      "sha256": "0272bf96022ed5a23d3b0b5a02c1088c197222d6e7c76f4a4d0adb955d5197fa",
+      "outputs": 6,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "shared--TPU-FP32",
+      "profile": "TPU-FP32",
+      "sha256": "6112feae9721f103b239fcf9b1948582d78582bfe350dc45cb8d49dd3876ae46",
+      "outputs": 3,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-1--TPU-BF16",
+      "profile": "TPU-BF16",
+      "sha256": "b6b2a0230e69c36b9bb617b71ca4da2a11bc925c1a97c1b1bc1a15c715293b87",
+      "outputs": 4,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-1--TPU-FP32",
+      "profile": "TPU-FP32",
+      "sha256": "27581b4f1197afd128fa272934289f309f6bf996564d0040e3b3fb47eb639299",
+      "outputs": 4,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-2--TPU-BF16",
+      "profile": "TPU-BF16",
+      "sha256": "d049f7e096c3a7e6c104ac496bf80706692434ef591a99a0942672cc37aeba10",
+      "outputs": 2,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-2--TPU-FP32",
+      "profile": "TPU-FP32",
+      "sha256": "660344fd958f1a60761b1fad92b3d7cdb9665447326926a192b2ed3c57f797bf",
+      "outputs": 2,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-3--TPU-BF16",
+      "profile": "TPU-BF16",
+      "sha256": "5a629815330db6336432398bf3e3ab8b58975e17872e9e1d5e7a1959a1880c07",
+      "outputs": 2,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-3--TPU-FP32",
+      "profile": "TPU-FP32",
+      "sha256": "0b359544423adff8c5759690c9fee51c4500f87ebfc1be93c5ea8dcf1fe188d3",
+      "outputs": 2,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-4--TPU-BF16",
+      "profile": "TPU-BF16",
+      "sha256": "87ee7e1c45519829486e428c3f2b29839cf44ca3e2db35720b81be4d59126809",
+      "outputs": 1,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-4--TPU-FP32",
+      "profile": "TPU-FP32",
+      "sha256": "765a76cf2cb84e7fcbc34bc357d306ccab139ee1f65ddf4553a1d379152bdd79",
+      "outputs": 1,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-loss--TPU-BF16",
+      "profile": "TPU-BF16",
+      "sha256": "afe57708bc405b8b6998ae6ef5555c64dd7c48b2db75e8e291a3a3ab5b7c5795",
+      "outputs": 1,
+      "equal": true,
+      "max_abs": 0.0
+    },
+    {
+      "fixture": "xor-loss--TPU-FP32",
+      "profile": "TPU-FP32",
+      "sha256": "0fa913676cfd751f88b8e4e775c8225076c1db65bf28e951e1a091ca2c3fc76f",
+      "outputs": 1,
+      "equal": true,
+      "max_abs": 0.0
+    }
+  ],
+  "training": [
+    {
+      "profile": "TPU-FP32",
+      "steps": 12,
+      "loss_before": 0.3125,
+      "loss_after": 0.03937768191099167,
+      "final_parameters": [
+        [
+          [
+            1.0763847827911377,
+            -1.0758352279663086
+          ],
+          [
+            -1.0758352279663086,
+            1.0763847827911377
+          ]
+        ],
+        [
+          [
+            0.0035125641152262688,
+            0.0035125641152262688
+          ]
+        ],
+        [
+          [
+            0.7533341646194458
+          ],
+          [
+            0.7533341646194458
+          ]
+        ],
+        [
+          [
+            0.11509920656681061
+          ]
+        ]
+      ],
+      "device": "cpu:0"
+    },
+    {
+      "profile": "TPU-BF16",
+      "steps": 12,
+      "loss_before": 0.3125,
+      "loss_after": 0.03955078125,
+      "final_parameters": [
+        [
+          [
+            1.0703125,
+            -1.078125
+          ],
+          [
+            -1.078125,
+            1.0703125
+          ]
+        ],
+        [
+          [
+            0.00439453125,
+            0.00439453125
+          ]
+        ],
+        [
+          [
+            0.75390625
+          ],
+          [
+            0.75390625
+          ]
+        ],
+        [
+          [
+            0.11865234375
+          ]
+        ]
+      ],
+      "device": "cpu:0"
+    }
+  ]
+}

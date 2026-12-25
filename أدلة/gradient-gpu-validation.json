@@ -1,0 +1,569 @@
+{
+  "validated_unique_modules": 84,
+  "module_instances": 225,
+  "fixtures": [
+    {
+      "fixture": "branch-0--GPU-FP32-IEEE-ordered",
+      "contract": "GPU-FP32-IEEE-ordered",
+      "modules": 10,
+      "module_sha256": [
+        "80ff7dc180e75038da7390e7b4af3acb9723f1b8076d2e16a1ef1b065c039c0d",
+        "bfeb72849233fda67bcda331244ed3c4ddcef7db91cfa381644edbb144a57420",
+        "1b10deeeb81f95f7dadf87a733e9155aa766052fe814d0c2e4a5f5c20b1a3a86",
+        "69e76ebaf4e71a2e919628b01d4589b328b0999634a30743925fbe9222616cfa",
+        "830fca02653e4da557fff699fc92ed894e0bf104c1799fa960f686736e36bf1b",
+        "830fca02653e4da557fff699fc92ed894e0bf104c1799fa960f686736e36bf1b",
+        "69e76ebaf4e71a2e919628b01d4589b328b0999634a30743925fbe9222616cfa",
+        "71ff7e0d6ac3ab88588ab87845c850ff393d636795ac20dcb045f2f470687ca7",
+        "d2806ee24a09ee83113735e7702370295afceafe568a63ba86cfb79abb105fde",
+        "f07380d6d2e33e1aa3e10aa9d86120ec76cd4b51244888053235c4ecaab2e4e4"
+      ],
+      "outputs": 4,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "branch-0--GPU-FP64-IEEE-ordered",
+      "contract": "GPU-FP64-IEEE-ordered",
+      "modules": 10,
+      "module_sha256": [
+        "3c70995fd49408c45bc302b62d32023c1e7239369615d9e47ce29dd962b86819",
+        "e7fd9b3bd7d82bb33dde25bc075cbeaca5960723e6c146d04789a1ea7eb305ae",
+        "ff03e2ffd70411cc231aafa37b6c9d5a385b09df9ee2346e91e93e70b5b9e719",
+        "6136de98c52f6cde4f0c88f9e76bdb8416a4b40870fffcb9b2265ed38042e4dc",
+        "1fadf45bc44cbd0b16896b1bd600aafb401d1d53aa376e669b723211505f4129",
+        "1fadf45bc44cbd0b16896b1bd600aafb401d1d53aa376e669b723211505f4129",
+        "6136de98c52f6cde4f0c88f9e76bdb8416a4b40870fffcb9b2265ed38042e4dc",
+        "fb04da6187392a35810ee7faa5c3636a1299453484867e3cb7761e49e1b0aa2d",
+        "01c20f24c6124c04edd02799f6ac3df67127fd351864a3e1bdd3f9a38a13353a",
+        "33aff6d6bdc130574c902634b8763717af2d7cb1685090e43ac8cbca0e7afcbb"
+      ],
+      "outputs": 4,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "branch-1--GPU-FP32-IEEE-ordered",
+      "contract": "GPU-FP32-IEEE-ordered",
+      "modules": 10,
+      "module_sha256": [
+        "80ff7dc180e75038da7390e7b4af3acb9723f1b8076d2e16a1ef1b065c039c0d",
+        "bfeb72849233fda67bcda331244ed3c4ddcef7db91cfa381644edbb144a57420",
+        "1b10deeeb81f95f7dadf87a733e9155aa766052fe814d0c2e4a5f5c20b1a3a86",
+        "69e76ebaf4e71a2e919628b01d4589b328b0999634a30743925fbe9222616cfa",
+        "830fca02653e4da557fff699fc92ed894e0bf104c1799fa960f686736e36bf1b",
+        "830fca02653e4da557fff699fc92ed894e0bf104c1799fa960f686736e36bf1b",
+        "69e76ebaf4e71a2e919628b01d4589b328b0999634a30743925fbe9222616cfa",
+        "71ff7e0d6ac3ab88588ab87845c850ff393d636795ac20dcb045f2f470687ca7",
+        "d2806ee24a09ee83113735e7702370295afceafe568a63ba86cfb79abb105fde",
+        "a781894783f53bca7fe0ce1e602ac09b12706f3a7370639bb001fed03b330833"
+      ],
+      "outputs": 6,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "branch-1--GPU-FP64-IEEE-ordered",
+      "contract": "GPU-FP64-IEEE-ordered",
+      "modules": 10,
+      "module_sha256": [
+        "3c70995fd49408c45bc302b62d32023c1e7239369615d9e47ce29dd962b86819",
+        "e7fd9b3bd7d82bb33dde25bc075cbeaca5960723e6c146d04789a1ea7eb305ae",
+        "ff03e2ffd70411cc231aafa37b6c9d5a385b09df9ee2346e91e93e70b5b9e719",
+        "6136de98c52f6cde4f0c88f9e76bdb8416a4b40870fffcb9b2265ed38042e4dc",
+        "1fadf45bc44cbd0b16896b1bd600aafb401d1d53aa376e669b723211505f4129",
+        "1fadf45bc44cbd0b16896b1bd600aafb401d1d53aa376e669b723211505f4129",
+        "6136de98c52f6cde4f0c88f9e76bdb8416a4b40870fffcb9b2265ed38042e4dc",
+        "fb04da6187392a35810ee7faa5c3636a1299453484867e3cb7761e49e1b0aa2d",
+        "01c20f24c6124c04edd02799f6ac3df67127fd351864a3e1bdd3f9a38a13353a",
+        "3fcd1c0c8ede567225154d344ab0bcc38b2f43753704fae09b1796ab5f8a1b4d"
+      ],
+      "outputs": 6,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "branch-2--GPU-FP32-IEEE-ordered",
+      "contract": "GPU-FP32-IEEE-ordered",
+      "modules": 8,
+      "module_sha256": [
+        "80ff7dc180e75038da7390e7b4af3acb9723f1b8076d2e16a1ef1b065c039c0d",
+        "bfeb72849233fda67bcda331244ed3c4ddcef7db91cfa381644edbb144a57420",
+        "1b10deeeb81f95f7dadf87a733e9155aa766052fe814d0c2e4a5f5c20b1a3a86",
+        "69e76ebaf4e71a2e919628b01d4589b328b0999634a30743925fbe9222616cfa",
+        "830fca02653e4da557fff699fc92ed894e0bf104c1799fa960f686736e36bf1b",
+        "69e76ebaf4e71a2e919628b01d4589b328b0999634a30743925fbe9222616cfa",
+        "71ff7e0d6ac3ab88588ab87845c850ff393d636795ac20dcb045f2f470687ca7",
+        "54973da95879fdd0092c86cd3ddecabbe12f2d47b56f6601ef4764c34ef393ed"
+      ],
+      "outputs": 3,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "branch-2--GPU-FP64-IEEE-ordered",
+      "contract": "GPU-FP64-IEEE-ordered",
+      "modules": 8,
+      "module_sha256": [
+        "3c70995fd49408c45bc302b62d32023c1e7239369615d9e47ce29dd962b86819",
+        "e7fd9b3bd7d82bb33dde25bc075cbeaca5960723e6c146d04789a1ea7eb305ae",
+        "ff03e2ffd70411cc231aafa37b6c9d5a385b09df9ee2346e91e93e70b5b9e719",
+        "6136de98c52f6cde4f0c88f9e76bdb8416a4b40870fffcb9b2265ed38042e4dc",
+        "1fadf45bc44cbd0b16896b1bd600aafb401d1d53aa376e669b723211505f4129",
+        "6136de98c52f6cde4f0c88f9e76bdb8416a4b40870fffcb9b2265ed38042e4dc",
+        "fb04da6187392a35810ee7faa5c3636a1299453484867e3cb7761e49e1b0aa2d",
+        "9ce241266409126a50ccbb31a58d2f53f1bbd220a5a598aea0008394476e8e5d"
+      ],
+      "outputs": 3,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "branch-3--GPU-FP32-IEEE-ordered",
+      "contract": "GPU-FP32-IEEE-ordered",
+      "modules": 6,
+      "module_sha256": [
+        "80ff7dc180e75038da7390e7b4af3acb9723f1b8076d2e16a1ef1b065c039c0d",
+        "bfeb72849233fda67bcda331244ed3c4ddcef7db91cfa381644edbb144a57420",
+        "1b10deeeb81f95f7dadf87a733e9155aa766052fe814d0c2e4a5f5c20b1a3a86",
+        "69e76ebaf4e71a2e919628b01d4589b328b0999634a30743925fbe9222616cfa",
+        "830fca02653e4da557fff699fc92ed894e0bf104c1799fa960f686736e36bf1b",
+        "69e76ebaf4e71a2e919628b01d4589b328b0999634a30743925fbe9222616cfa"
+      ],
+      "outputs": 6,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "branch-3--GPU-FP64-IEEE-ordered",
+      "contract": "GPU-FP64-IEEE-ordered",
+      "modules": 6,
+      "module_sha256": [
+        "3c70995fd49408c45bc302b62d32023c1e7239369615d9e47ce29dd962b86819",
+        "e7fd9b3bd7d82bb33dde25bc075cbeaca5960723e6c146d04789a1ea7eb305ae",
+        "ff03e2ffd70411cc231aafa37b6c9d5a385b09df9ee2346e91e93e70b5b9e719",
+        "6136de98c52f6cde4f0c88f9e76bdb8416a4b40870fffcb9b2265ed38042e4dc",
+        "1fadf45bc44cbd0b16896b1bd600aafb401d1d53aa376e669b723211505f4129",
+        "6136de98c52f6cde4f0c88f9e76bdb8416a4b40870fffcb9b2265ed38042e4dc"
+      ],
+      "outputs": 6,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "disconnected--GPU-FP64-IEEE-ordered",
+      "contract": "GPU-FP64-IEEE-ordered",
+      "modules": 1,
+      "module_sha256": [
+        "a670aa15f6560c2c4e5741fbaa22470a3f244adf3a8296cb29db2fc00ccac39d"
+      ],
+      "outputs": 3,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "left-0--GPU-FP64-IEEE-ordered",
+      "contract": "GPU-FP64-IEEE-ordered",
+      "modules": 1,
+      "module_sha256": [
+        "656cd9666cca99a44f3660375e3b97eafa65bf2cc4d5a9fb0b901b1110803aba"
+      ],
+      "outputs": 6,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "left-1--GPU-FP64-IEEE-ordered",
+      "contract": "GPU-FP64-IEEE-ordered",
+      "modules": 1,
+      "module_sha256": [
+        "d8ccaf769b4ef1a29d83fe7de751132f619f6ad24164758066a164cbf80ba5dc"
+      ],
+      "outputs": 4,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "limit--GPU-FP32-IEEE-ordered",
+      "contract": "GPU-FP32-IEEE-ordered",
+      "modules": 1,
+      "module_sha256": [
+        "8a8c3aa68a1eb413b4ac06902e56e720133d501c9797c47096c33afd27a42206"
+      ],
+      "outputs": 4096,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "limit--GPU-FP64-IEEE-ordered",
+      "contract": "GPU-FP64-IEEE-ordered",
+      "modules": 1,
+      "module_sha256": [
+        "22724517aaf68c134499228c234a8656000c193d07633a1f4959db32f9bd36d0"
+      ],
+      "outputs": 4096,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "right-0--GPU-FP64-IEEE-ordered",
+      "contract": "GPU-FP64-IEEE-ordered",
+      "modules": 1,
+      "module_sha256": [
+        "3c70995fd49408c45bc302b62d32023c1e7239369615d9e47ce29dd962b86819"
+      ],
+      "outputs": 6,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "right-1--GPU-FP64-IEEE-ordered",
+      "contract": "GPU-FP64-IEEE-ordered",
+      "modules": 1,
+      "module_sha256": [
+        "3fcd1c0c8ede567225154d344ab0bcc38b2f43753704fae09b1796ab5f8a1b4d"
+      ],
+      "outputs": 6,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "shared--GPU-FP64-IEEE-ordered",
+      "contract": "GPU-FP64-IEEE-ordered",
+      "modules": 6,
+      "module_sha256": [
+        "b31ce6e9e4d63b17d984f424c0b11cfa6dd2452602b2f74fe9d8f9903973f72d",
+        "62ed8d736a2f030d4a400d4d7f1ea169dcb5a9ab52b032b25863174495ccb1af",
+        "8b98e0e67aec5b192173c8beb4c5672b109d1a3c26dc65af21c91f056fb90af5",
+        "62ed8d736a2f030d4a400d4d7f1ea169dcb5a9ab52b032b25863174495ccb1af",
+        "8b98e0e67aec5b192173c8beb4c5672b109d1a3c26dc65af21c91f056fb90af5",
+        "62ed8d736a2f030d4a400d4d7f1ea169dcb5a9ab52b032b25863174495ccb1af"
+      ],
+      "outputs": 3,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "xor-1--GPU-FP32-IEEE-ordered",
+      "contract": "GPU-FP32-IEEE-ordered",
+      "modules": 17,
+      "module_sha256": [
+        "4a2d2929529a51ed96266a634c4cedd24eb47948f38ee67f5cbfea7bcd0f4c01",
+        "7c24fea7dd6affaf7b69caf5bbe59041b3a984d20b328e378c8aa6d63675eb89",
+        "4651b5b7890e2fa56efe87651b3225b3098f50ceb529377e75e07b3919fab600",
+        "63c87a75b36dce3127134994cc0cdabb662f4eedf1af619c51002cdff1891ddc",
+        "8c56f35f535222a9dbf6ba83f6020ee9a458f1678e08fd491fb1a707b20c4dfb",
+        "1647705bb70986eb2bb3389b9479580d0962d68a66d34e48fdba56ba0729a99e",
+        "2ed851dac76be12f31aad6666e10c8d64bb1f4623db2d17972a8a2e8f22e8a81",
+        "98f07cb6e06201002d7e47cf1d830b2a7c3da01a09e1918533845da09ca71a15",
+        "2ed851dac76be12f31aad6666e10c8d64bb1f4623db2d17972a8a2e8f22e8a81",
+        "2ed851dac76be12f31aad6666e10c8d64bb1f4623db2d17972a8a2e8f22e8a81",
+        "d1f4bcc00fc551444dfec92eb06946d8d72cc5b191cfaff71676951d4cca8b26",
+        "563de7270bc1fd7e2c9aca03cbfd1bd4e6e1da2864e6bfbd970b336de7057d71",
+        "5ad68006958baeaa2f0e7451f63f2b6ef14ec655c98e7783fafa5b75a52ae2e2",
+        "ee45f2c852855cc8cfb988fcca0c80ef6798cdfc32e8ee41c0caa141cc24edd8",
+        "ddd54038a528f7cb69646f0aa78f401cdc2b107bcde6b8afefe1a75506521e8b",
+        "f78e4b0aae34a2a37a80969bd0bd599e8023598cb200bf4ecc16be63cbee67d4",
+        "545c82ba3bfe91770defe892772f54d9ba57996bafa9b731ab25917ba920f47e"
+      ],
+      "outputs": 4,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "xor-1--GPU-FP64-IEEE-ordered",
+      "contract": "GPU-FP64-IEEE-ordered",
+      "modules": 17,
+      "module_sha256": [
+        "de91f81ee533010addab5bf222f4a09334990b1a5103ffd3bcca319f3286e8ef",
+        "d4fc52db611d6a87642362e1cb264462e9bd289b0540d1b2400a5ad2a6cf35dc",
+        "44db6c8b8fdb52ba1bead46768aa67d90d465d097fb7c1bb843428864923f11f",
+        "d06e2081360ffc47b26b21a887395365e0fc5948c8a79fb1d61e478f896b1447",
+        "5666e7dfb55a52d6ae60e4379fa33fcbf1696e5b85ca7780dfd0c2a167f6ec2c",
+        "1384c170e2f4cf5e429af941a93aa0e1a5b110eaf4da5122ad24cbb5812a713c",
+        "6303eb6d193c82e9d10f76d4441f61156b5bcfcb1b8efc5000a7897aa02dd14a",
+        "69cb5f52c4fba4339afdb01a2cbfb1b85fafec59192ecf64969c7136193485b3",
+        "6303eb6d193c82e9d10f76d4441f61156b5bcfcb1b8efc5000a7897aa02dd14a",
+        "6303eb6d193c82e9d10f76d4441f61156b5bcfcb1b8efc5000a7897aa02dd14a",
+        "60ea2849f52bc521e03e2d63b21769f6a0d3e9668c456d8d87f9c1a2d5c955ba",
+        "c4ccc430473fcb458fb5062089b0105b20a7ecd0cd2b1c5aca48b36c6bcf0adf",
+        "ed3cd3874afc9e83216567fa43e3e0c1c07b8c98c711c603c00a10f7c5283b6e",
+        "73571ad70443f319ee19c585e0b5c651ae31280d2b29b147d5bb5e89eef245eb",
+        "3b62217b769723bace85739c48654302b47c65ee7ece91945f937d14ba8a8638",
+        "f7d107606216b7f9d6f1df146e4e618ae82e3035ea014dceb1f0343837b722cb",
+        "088b6818fd8c92c6249b6f02ba9be51ccf96d638d95463430042019afdaa2658"
+      ],
+      "outputs": 4,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "xor-2--GPU-FP32-IEEE-ordered",
+      "contract": "GPU-FP32-IEEE-ordered",
+      "modules": 17,
+      "module_sha256": [
+        "4a2d2929529a51ed96266a634c4cedd24eb47948f38ee67f5cbfea7bcd0f4c01",
+        "7c24fea7dd6affaf7b69caf5bbe59041b3a984d20b328e378c8aa6d63675eb89",
+        "4651b5b7890e2fa56efe87651b3225b3098f50ceb529377e75e07b3919fab600",
+        "63c87a75b36dce3127134994cc0cdabb662f4eedf1af619c51002cdff1891ddc",
+        "8c56f35f535222a9dbf6ba83f6020ee9a458f1678e08fd491fb1a707b20c4dfb",
+        "1647705bb70986eb2bb3389b9479580d0962d68a66d34e48fdba56ba0729a99e",
+        "2ed851dac76be12f31aad6666e10c8d64bb1f4623db2d17972a8a2e8f22e8a81",
+        "98f07cb6e06201002d7e47cf1d830b2a7c3da01a09e1918533845da09ca71a15",
+        "2ed851dac76be12f31aad6666e10c8d64bb1f4623db2d17972a8a2e8f22e8a81",
+        "2ed851dac76be12f31aad6666e10c8d64bb1f4623db2d17972a8a2e8f22e8a81",
+        "d1f4bcc00fc551444dfec92eb06946d8d72cc5b191cfaff71676951d4cca8b26",
+        "563de7270bc1fd7e2c9aca03cbfd1bd4e6e1da2864e6bfbd970b336de7057d71",
+        "5ad68006958baeaa2f0e7451f63f2b6ef14ec655c98e7783fafa5b75a52ae2e2",
+        "0d28b68e9857de6f9a4600dbb25dcc94fced1d1ace980cc53c89bad02df6ee26",
+        "6e13e9265d3d63b2f64f8cda718bb5e645a7921113354253af4841b69e5b321b",
+        "d497b3fc8199ece6ce5c0bc673a91f43cc274625a5bff981149eed20df7c3895",
+        "8a4fda1b7cd9c5069398b05b3d7b34f1437da973b106a0b6dd967467a0efd092"
+      ],
+      "outputs": 2,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "xor-2--GPU-FP64-IEEE-ordered",
+      "contract": "GPU-FP64-IEEE-ordered",
+      "modules": 17,
+      "module_sha256": [
+        "de91f81ee533010addab5bf222f4a09334990b1a5103ffd3bcca319f3286e8ef",
+        "d4fc52db611d6a87642362e1cb264462e9bd289b0540d1b2400a5ad2a6cf35dc",
+        "44db6c8b8fdb52ba1bead46768aa67d90d465d097fb7c1bb843428864923f11f",
+        "d06e2081360ffc47b26b21a887395365e0fc5948c8a79fb1d61e478f896b1447",
+        "5666e7dfb55a52d6ae60e4379fa33fcbf1696e5b85ca7780dfd0c2a167f6ec2c",
+        "1384c170e2f4cf5e429af941a93aa0e1a5b110eaf4da5122ad24cbb5812a713c",
+        "6303eb6d193c82e9d10f76d4441f61156b5bcfcb1b8efc5000a7897aa02dd14a",
+        "69cb5f52c4fba4339afdb01a2cbfb1b85fafec59192ecf64969c7136193485b3",
+        "6303eb6d193c82e9d10f76d4441f61156b5bcfcb1b8efc5000a7897aa02dd14a",
+        "6303eb6d193c82e9d10f76d4441f61156b5bcfcb1b8efc5000a7897aa02dd14a",
+        "60ea2849f52bc521e03e2d63b21769f6a0d3e9668c456d8d87f9c1a2d5c955ba",
+        "c4ccc430473fcb458fb5062089b0105b20a7ecd0cd2b1c5aca48b36c6bcf0adf",
+        "ed3cd3874afc9e83216567fa43e3e0c1c07b8c98c711c603c00a10f7c5283b6e",
+        "39ab55bf717196de621868082c327ce03ae9285efb890e3a41aa85a7db00e374",
+        "b8361831790deccc4cc7c72db2ce80e57dd4ee81b7311f749b072c0a4ea3f8a1",
+        "133845f9e307cce613c871e63c4088c823c937c32520885931448045c3bfb5fe",
+        "afa9f031620a50f936499c15a8c7433122febcadbdc0c2dfe85c6ccff5a56870"
+      ],
+      "outputs": 2,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "xor-3--GPU-FP32-IEEE-ordered",
+      "contract": "GPU-FP32-IEEE-ordered",
+      "modules": 15,
+      "module_sha256": [
+        "4a2d2929529a51ed96266a634c4cedd24eb47948f38ee67f5cbfea7bcd0f4c01",
+        "7c24fea7dd6affaf7b69caf5bbe59041b3a984d20b328e378c8aa6d63675eb89",
+        "4651b5b7890e2fa56efe87651b3225b3098f50ceb529377e75e07b3919fab600",
+        "63c87a75b36dce3127134994cc0cdabb662f4eedf1af619c51002cdff1891ddc",
+        "8c56f35f535222a9dbf6ba83f6020ee9a458f1678e08fd491fb1a707b20c4dfb",
+        "1647705bb70986eb2bb3389b9479580d0962d68a66d34e48fdba56ba0729a99e",
+        "2ed851dac76be12f31aad6666e10c8d64bb1f4623db2d17972a8a2e8f22e8a81",
+        "98f07cb6e06201002d7e47cf1d830b2a7c3da01a09e1918533845da09ca71a15",
+        "2ed851dac76be12f31aad6666e10c8d64bb1f4623db2d17972a8a2e8f22e8a81",
+        "2ed851dac76be12f31aad6666e10c8d64bb1f4623db2d17972a8a2e8f22e8a81",
+        "d1f4bcc00fc551444dfec92eb06946d8d72cc5b191cfaff71676951d4cca8b26",
+        "1a73b490f43776b4588402c4f5e931917429f6691c21acc60ea79bcafa0af96f",
+        "e61ef69fd696f360529401b59b8ef2b248d998349f4861f6c98500e7775ac890",
+        "1de3a20151a16ddfae5498a8d254dfdba8956605f4b1405ef62b25577aa479b2",
+        "1de1cc2cb18c32657b4adaf6e60cd8277f0a38cf426423ab50bc6a716226b6f9"
+      ],
+      "outputs": 2,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "xor-3--GPU-FP64-IEEE-ordered",
+      "contract": "GPU-FP64-IEEE-ordered",
+      "modules": 15,
+      "module_sha256": [
+        "de91f81ee533010addab5bf222f4a09334990b1a5103ffd3bcca319f3286e8ef",
+        "d4fc52db611d6a87642362e1cb264462e9bd289b0540d1b2400a5ad2a6cf35dc",
+        "44db6c8b8fdb52ba1bead46768aa67d90d465d097fb7c1bb843428864923f11f",
+        "d06e2081360ffc47b26b21a887395365e0fc5948c8a79fb1d61e478f896b1447",
+        "5666e7dfb55a52d6ae60e4379fa33fcbf1696e5b85ca7780dfd0c2a167f6ec2c",
+        "1384c170e2f4cf5e429af941a93aa0e1a5b110eaf4da5122ad24cbb5812a713c",
+        "6303eb6d193c82e9d10f76d4441f61156b5bcfcb1b8efc5000a7897aa02dd14a",
+        "69cb5f52c4fba4339afdb01a2cbfb1b85fafec59192ecf64969c7136193485b3",
+        "6303eb6d193c82e9d10f76d4441f61156b5bcfcb1b8efc5000a7897aa02dd14a",
+        "6303eb6d193c82e9d10f76d4441f61156b5bcfcb1b8efc5000a7897aa02dd14a",
+        "60ea2849f52bc521e03e2d63b21769f6a0d3e9668c456d8d87f9c1a2d5c955ba",
+        "82888362f50d61436896cef6545734b5f1ad75e2ebbcf9984e02dae14dcdce26",
+        "6e7ee83a0e9165433daf803b0d5c347e5d86cb4d6021f217da822b93d98625b5",
+        "69af8def726f7dc8f5b66d13ec1cff0a7d9ebf36c27b9050553170ae470f30bb",
+        "41ca85293b2f09e56cc744d1183e20be14ab3e891488ca777d4356002f174501"
+      ],
+      "outputs": 2,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "xor-4--GPU-FP32-IEEE-ordered",
+      "contract": "GPU-FP32-IEEE-ordered",
+      "modules": 15,
+      "module_sha256": [
+        "4a2d2929529a51ed96266a634c4cedd24eb47948f38ee67f5cbfea7bcd0f4c01",
+        "7c24fea7dd6affaf7b69caf5bbe59041b3a984d20b328e378c8aa6d63675eb89",
+        "4651b5b7890e2fa56efe87651b3225b3098f50ceb529377e75e07b3919fab600",
+        "63c87a75b36dce3127134994cc0cdabb662f4eedf1af619c51002cdff1891ddc",
+        "8c56f35f535222a9dbf6ba83f6020ee9a458f1678e08fd491fb1a707b20c4dfb",
+        "1647705bb70986eb2bb3389b9479580d0962d68a66d34e48fdba56ba0729a99e",
+        "2ed851dac76be12f31aad6666e10c8d64bb1f4623db2d17972a8a2e8f22e8a81",
+        "98f07cb6e06201002d7e47cf1d830b2a7c3da01a09e1918533845da09ca71a15",
+        "2ed851dac76be12f31aad6666e10c8d64bb1f4623db2d17972a8a2e8f22e8a81",
+        "2ed851dac76be12f31aad6666e10c8d64bb1f4623db2d17972a8a2e8f22e8a81",
+        "d1f4bcc00fc551444dfec92eb06946d8d72cc5b191cfaff71676951d4cca8b26",
+        "07fd9008d129c40c6dfc0122f55f082a633f5fc68971d286b44d52d681946116",
+        "e9a5659ea96c3848f96ecafc94fd13489f9e5effa599900b6724a1c6fba30cce",
+        "2b2fa13ecadfa6f0e21ee56bece3f95d5e2fd9e3a4f22ea6e3ba3736c0b71049",
+        "53e7d3a97ad6eb22ab58613b92946b92e71e103f5319a4928278cd3068d2e127"
+      ],
+      "outputs": 1,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "xor-4--GPU-FP64-IEEE-ordered",
+      "contract": "GPU-FP64-IEEE-ordered",
+      "modules": 15,
+      "module_sha256": [
+        "de91f81ee533010addab5bf222f4a09334990b1a5103ffd3bcca319f3286e8ef",
+        "d4fc52db611d6a87642362e1cb264462e9bd289b0540d1b2400a5ad2a6cf35dc",
+        "44db6c8b8fdb52ba1bead46768aa67d90d465d097fb7c1bb843428864923f11f",
+        "d06e2081360ffc47b26b21a887395365e0fc5948c8a79fb1d61e478f896b1447",
+        "5666e7dfb55a52d6ae60e4379fa33fcbf1696e5b85ca7780dfd0c2a167f6ec2c",
+        "1384c170e2f4cf5e429af941a93aa0e1a5b110eaf4da5122ad24cbb5812a713c",
+        "6303eb6d193c82e9d10f76d4441f61156b5bcfcb1b8efc5000a7897aa02dd14a",
+        "69cb5f52c4fba4339afdb01a2cbfb1b85fafec59192ecf64969c7136193485b3",
+        "6303eb6d193c82e9d10f76d4441f61156b5bcfcb1b8efc5000a7897aa02dd14a",
+        "6303eb6d193c82e9d10f76d4441f61156b5bcfcb1b8efc5000a7897aa02dd14a",
+        "60ea2849f52bc521e03e2d63b21769f6a0d3e9668c456d8d87f9c1a2d5c955ba",
+        "fff3c7e2be59e61b1c2a2f856c48c5cf3651c2ca749ce1593489f9e4e03986b0",
+        "8fcecc878a347741a1bdd0620c6eb1594c805e91dbffd6b46bc4fb0886f3e6f0",
+        "b988fed158a56b5a36997d862fa1ac40ef7d05439522c3af950dc1422d302775",
+        "3bc50c322fb6a4c5a06e2a080ca380f742f7e311b47966ceece581ce9839a77b"
+      ],
+      "outputs": 1,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "xor-loss--GPU-FP32-IEEE-ordered",
+      "contract": "GPU-FP32-IEEE-ordered",
+      "modules": 8,
+      "module_sha256": [
+        "4a2d2929529a51ed96266a634c4cedd24eb47948f38ee67f5cbfea7bcd0f4c01",
+        "7c24fea7dd6affaf7b69caf5bbe59041b3a984d20b328e378c8aa6d63675eb89",
+        "4651b5b7890e2fa56efe87651b3225b3098f50ceb529377e75e07b3919fab600",
+        "63c87a75b36dce3127134994cc0cdabb662f4eedf1af619c51002cdff1891ddc",
+        "8c56f35f535222a9dbf6ba83f6020ee9a458f1678e08fd491fb1a707b20c4dfb",
+        "1647705bb70986eb2bb3389b9479580d0962d68a66d34e48fdba56ba0729a99e",
+        "2ed851dac76be12f31aad6666e10c8d64bb1f4623db2d17972a8a2e8f22e8a81",
+        "4b179d60e610d6c901599c36cfb02925d5f506f212df7d0b7ae2a40cab51ff4d"
+      ],
+      "outputs": 1,
+      "max_abs": 0.0,
+      "equal": true
+    },
+    {
+      "fixture": "xor-loss--GPU-FP64-IEEE-ordered",
+      "contract": "GPU-FP64-IEEE-ordered",
+      "modules": 8,
+      "module_sha256": [
+        "de91f81ee533010addab5bf222f4a09334990b1a5103ffd3bcca319f3286e8ef",
+        "d4fc52db611d6a87642362e1cb264462e9bd289b0540d1b2400a5ad2a6cf35dc",
+        "44db6c8b8fdb52ba1bead46768aa67d90d465d097fb7c1bb843428864923f11f",
+        "d06e2081360ffc47b26b21a887395365e0fc5948c8a79fb1d61e478f896b1447",
+        "5666e7dfb55a52d6ae60e4379fa33fcbf1696e5b85ca7780dfd0c2a167f6ec2c",
+        "1384c170e2f4cf5e429af941a93aa0e1a5b110eaf4da5122ad24cbb5812a713c",
+        "6303eb6d193c82e9d10f76d4441f61156b5bcfcb1b8efc5000a7897aa02dd14a",
+        "93b921dc1b3b1493f4507f21d580118b920d4f24f2028ffe6515864b2a394684"
+      ],
+      "outputs": 1,
+      "max_abs": 0.0,
+      "equal": true
+    }
+  ],
+  "training": [
+    {
+      "profile": "GPU-FP64-IEEE-ordered",
+      "steps": 12,
+      "loss_before": 0.3125,
+      "loss_after": 0.039377702498320635,
+      "final_parameters": [
+        [
+          [
+            1.0763848279607815,
+            -1.0758351967444681
+          ],
+          [
+            -1.0758351967444681,
+            1.0763848279607815
+          ]
+        ],
+        [
+          [
+            0.0035125503764030317,
+            0.0035125503764030317
+          ]
+        ],
+        [
+          [
+            0.7533341411909356
+          ],
+          [
+            0.7533341411909356
+          ]
+        ],
+        [
+          [
+            0.11509920155924108
+          ]
+        ]
+      ],
+      "device": "independent CPU instruction interpreter, no Vulkan hardware execution"
+    },
+    {
+      "profile": "GPU-FP32-IEEE-ordered",
+      "steps": 12,
+      "loss_before": 0.3125,
+      "loss_after": 0.03937768191099167,
+      "final_parameters": [
+        [
+          [
+            1.0763847827911377,
+            -1.0758352279663086
+          ],
+          [
+            -1.0758352279663086,
+            1.0763847827911377
+          ]
+        ],
+        [
+          [
+            0.0035125641152262688,
+            0.0035125641152262688
+          ]
+        ],
+        [
+          [
+            0.7533341646194458
+          ],
+          [
+            0.7533341646194458
+          ]
+        ],
+        [
+          [
+            0.11509920656681061
+          ]
+        ]
+      ],
+      "device": "independent CPU instruction interpreter, no Vulkan hardware execution"
+    }
+  ]
+}

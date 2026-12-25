@@ -51,3 +51,6 @@ The [device contract and processor-neutral graph](أدلة/unified-device-engine
 
 ### Experimental accelerator lowering
 The [GPU / TPU / NPU lowering guide](أدلة/accelerator-lowering.md) documents the actual Burhan-native SPIR-V/Vulkan, StableHLO and ONNX emitters from the same graph. Generated artifacts passed external validation and CPU reference checks. **Artifact export is validated; physical accelerator execution, training and performance are not.** The device execution registry remains fail-closed.
+
+### Experimental graph differentiation
+The [unified gradient and functional SGD guide](أدلة/unified-gradient.md) documents first-order VJP and functional weight-update graphs compiled from the same Burhan graph, with six explicit precision profiles across GPU/TPU/NPU formats. Numerical validation is CPU-only; physical accelerator execution and larger graph limits are not qualified.
