@@ -20,3 +20,5 @@
 **English:** The current experimental repeated-batch CPU FP64 SGD/MSE path is capped at 4,259,840 parameters, 2,048 physical base rows, 128× exact explicit repetition, 262,144 logical rows, and 1,116,691,496,960 logical parameter-row products per update. Ordinary non-repeated flow retains its 2,048-row limit. Qualification requires maximum absolute W and B error ≤ 7e-18 and pre-update loss difference ≤ 1e-12 against an independent FP64 reference, strict checkpoint and publication validation, regression tests, and measured runtime and memory. No automatic capacity increase, claim of distinct rows, trillion physical Jadhwa products, or universal accelerator/network qualification. Existing stable release is unchanged.
 
 دليل الاعتماد / Qualification evidence: [raw results](trillion-repeated-flow.json), [full report](trillion-repeated-flow.md), tested commit [e8ff0cfe](https://github.com/VALCRYPTIA/jadhwa/commit/e8ff0cfe962259f2b3eb3a33ff95a995e38fbabf).
+
+**ترقية 1.1.0 / Stable promotion:** اعتُمد العقد نفسه في الإصدار 1.1.0 لنطاق CPU FP64 دون أي توسعة أو تغيير حسابي. See [release qualification](release-1.1.0.md).

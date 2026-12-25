@@ -1,10 +1,10 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 1.1.0-rc.1 release candidate (CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 1.1.0 stable release (CPU FP64)**
 
-[العربية](README.md) · [Release and setup guide](أدلة/release-1.1.0-rc.1.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [Release and setup guide](أدلة/release-1.1.0.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. This candidate qualifies CPU paths only; unqualified accelerator export remains on the experimental branch. Release 1.0.0 remains the stable version until candidate promotion.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. This stable release qualifies CPU paths only; unqualified accelerator export remains on the experimental branch.
 
 ## Entry points
 
@@ -45,4 +45,4 @@ Numerical output: [58,64,139,154]. Native IEEE/vector use is explicit; the porta
 
 [Previous release 1.0.0](أدلة/release-1.0.0.md) · [Changelog](CHANGELOG.md) · [Evidence](أدلة) · [Masfufa license](اعتماديات/مصفوفة-LICENSE.txt).
 
-**Candidate gate:** 105 successful test programs and one expected overflow rejection; the public CLI repeated the full qualified update in 246 seconds with all 4,356 destination files byte-identical and the independent FP64 gate passed. [Qualification evidence](أدلة/release-1.1.0-rc.1-tests.json).
+**Release gate:** 105 successful test programs and one expected overflow rejection; the public CLI repeated the full qualified update in 246 seconds with all 4,356 destination files byte-identical and the independent FP64 gate passed. [Qualification evidence](أدلة/release-1.1.0-rc.1-tests.json).

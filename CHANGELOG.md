@@ -1,15 +1,15 @@
 # سجل الإصدارات | Changelog
 
-## 1.1.0-rc.1 — 2026-12-25 (release candidate)
+## 1.1.0 — 2026-12-25 (qualified CPU stable)
 
 - تثبيت اعتماد مصفوفة MIT بالنسخة العامة المؤهلة داخل الشجرة، دون حساب أو مستودع خاص (Vendor exact pinned public MIT dependency).
 - واجهتا رسم خفيفتان لتجنب حد حجم الشيفرة في المترجم المحمول، مع وحدات الاشتقاق والتدريب والتجزئة الاختيارية (Lightweight graph imports, optional modules).
 - واجهات عامة للبيانات الملفية FP64 والتدفق العادي والتكرار الصريح؛ لا مولد بيانات اصطناعية داخل واجهة التشغيل (Public file-backed ingest, training, resume, audit and strict publication).
 - دمج انتقائي للوظائف المؤهلة على CPU فقط، وإبقاء خفض GPU/TPU/NPU التجريبي خارج المرشح (Selective promotion, unqualified accelerator export left experimental).
 - اعتماد السقف التشغيلي للتريليون المنطقي وبوابة 7e-18، وخط عمل 902→246 ثانية في قياس التحسين السابق مع تطابق الوجهة (Fixed operating envelope, qualified efficiency).
-- حفظ الواجهات السابقة دون إزالة مسارات أو تغيير صيغ حفظها. مرشح للإصدار، لا إعلان استقرار نهائي أو إصدار جديد على main بعد.
+- حفظ الواجهات السابقة دون إزالة مسارات أو تغيير صيغ حفظها. ترقية مرشح الإصدار المؤهل دون تعديل الشيفرة المختبرة. نطاق الاستقرار CPU FP64 فقط.
 
-[دليل المرشح | Candidate qualification](أدلة/release-1.1.0-rc.1.md)
+[دليل الإصدار | Release qualification](أدلة/release-1.1.0.md)
 
 ## 1.0.0 — 2026-12-25
 
