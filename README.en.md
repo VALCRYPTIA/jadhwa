@@ -66,3 +66,6 @@ The [expanded resident engine](أدلة/expanded-resident-2026-12-24.md) increas
 
 ## ×99 initiative: stage 1
 The optional [stage 1 resident expansion](أدلة/x99-stage1.md) demonstrates 65,536 parameters in one model, 4,194,304 parameter-row products in one update, and 1,024 rows at 4,096 parameters. The compact v2 FP64 checkpoint restores the complete state byte-identically. The strict independent PyTorch two-step tolerance was not met on the very deep synthetic network; details and raw errors are reported. This is 4× of the previous experimental limits, not completion of the ×99 target.
+
+## ×99 initiative: stage 2
+The [wide resident stage](أدلة/x99-stage2.md) demonstrates 262,144 trained parameters (16× the original base), width 256, and byte-identical fresh-process segmented checkpoint restoration. An independent two-step FP64 comparison passes the 1e-10 threshold. The work and row axes remain at 4×; not a claim of completing ×99.

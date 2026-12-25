@@ -1,0 +1,101 @@
+{
+  "torch": "2.9.1+cpu",
+  "host": "Intel Xeon Platinum 8573C virtual host, FP64 CPU one thread, identical synthetic inputs",
+  "records": {
+    "wide-boundary": {
+      "shape": [
+        245,
+        231,
+        253,
+        256,
+        254,
+        64
+      ],
+      "parameters": 262144,
+      "rows": 16,
+      "steps": 1,
+      "comparisons": {
+        "eager": {
+          "max_abs_weight_first_second": [
+            5.726755875068434e-16,
+            1.734723475976807e-18,
+            1.2705494208814505e-21
+          ],
+          "strict_1e_10_pass": true,
+          "max_abs_probability": 1.0408340855860843e-17
+        },
+        "fused": {
+          "max_abs_weight_first_second": [
+            5.726755875068434e-16,
+            1.734723475976807e-18,
+            1.2705494208814505e-21
+          ],
+          "strict_1e_10_pass": true,
+          "max_abs_probability": 1.0408340855860843e-17
+        }
+      }
+    },
+    "wide-first": {
+      "shape": [
+        245,
+        231,
+        253,
+        256,
+        254,
+        64
+      ],
+      "parameters": 262144,
+      "rows": 8,
+      "steps": 1,
+      "comparisons": {
+        "eager": {
+          "max_abs_weight_first_second": [
+            9.749145934989656e-16,
+            1.734723475976807e-18,
+            3.3881317890172014e-21
+          ],
+          "strict_1e_10_pass": true
+        },
+        "fused": {
+          "max_abs_weight_first_second": [
+            9.749145934989656e-16,
+            1.734723475976807e-18,
+            3.3881317890172014e-21
+          ],
+          "strict_1e_10_pass": true
+        }
+      }
+    },
+    "wide-fresh2": {
+      "shape": [
+        245,
+        231,
+        253,
+        256,
+        254,
+        64
+      ],
+      "parameters": 262144,
+      "rows": 8,
+      "steps": 2,
+      "comparisons": {
+        "eager": {
+          "max_abs_weight_first_second": [
+            2.0157226582329102e-13,
+            6.911788849595091e-18,
+            6.776263578034403e-21
+          ],
+          "strict_1e_10_pass": true
+        },
+        "fused": {
+          "max_abs_weight_first_second": [
+            2.0157226582329102e-13,
+            6.911788849595091e-18,
+            6.776263578034403e-21
+          ],
+          "strict_1e_10_pass": true
+        }
+      }
+    }
+  }
+}
