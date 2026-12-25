@@ -45,3 +45,6 @@ These are separate workloads, not simultaneous maxima. [Stage 3](أدلة/x99-st
 This is a bounded operational release, not full PyTorch compatibility. GPU, qualified distributed training, and higher-order autodiff are not supported. Batched matmul and explicit backward are separate from the general tensor tape. Large workloads require the native path and local checkpoint files; integrity seals do not authenticate origin or guarantee power-loss durability. Older multi-target experiments do not qualify this release on those targets.
 
 [Historical README](https://github.com/VALCRYPTIA/jadhwa/blob/acc228f05d4a65073d4bff0ee6afcd1037358e2a/README.en.md) · [Backend guide](أدلة/integrated.md) · [Evidence](أدلة) · [Dependency license](اعتماديات/مصفوفة-LICENSE.txt).
+
+### Post-1.0.0 experimental unified execution engine
+The [device contract and processor-neutral graph](أدلة/unified-device-engine.md) feature qualified CPU providers, explicit numerical profiles, fail-closed GPU/TPU/NPU requests, and actual native/batched lowering. The same graph source ran on Linux x86-64 and the Burhan Wasm interpreter; builds for i386, AArch64 and RV32IMFD are compile-only. No accelerator support or native-speed parity is claimed.
