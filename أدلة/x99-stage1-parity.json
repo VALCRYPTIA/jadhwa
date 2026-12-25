@@ -1,0 +1,75 @@
+{
+  "torch": "2.9.1+cpu; FP64; one thread; same initialization and synthetic inputs; not a speed comparison",
+  "host": "Intel Xeon Platinum 8573C (virtual host)",
+  "records": {
+    "deep-1": {
+      "parameters": 65536,
+      "rows": 64,
+      "steps": 1,
+      "comparisons": {
+        "eager": {
+          "max_abs_weight_first_second": [
+            6.938893901499816e-12,
+            3.4694469519536134e-19,
+            1.5509636485369269e-24
+          ],
+          "strict_1e_10_pass": true
+        },
+        "fused": {
+          "max_abs_weight_first_second": [
+            6.938893901499816e-12,
+            3.4694469519536134e-19,
+            1.5509636485369269e-24
+          ],
+          "strict_1e_10_pass": true
+        }
+      }
+    },
+    "deep-2": {
+      "parameters": 65536,
+      "rows": 64,
+      "steps": 2,
+      "comparisons": {
+        "eager": {
+          "max_abs_weight_first_second": [
+            8.227666169896564e-10,
+            2.245287302131795e-15,
+            7.120461993529527e-22
+          ],
+          "strict_1e_10_pass": false
+        },
+        "fused": {
+          "max_abs_weight_first_second": [
+            8.227666169896564e-10,
+            2.245287302131795e-15,
+            7.120461993529527e-22
+          ],
+          "strict_1e_10_pass": false
+        }
+      }
+    },
+    "rows": {
+      "parameters": 4096,
+      "rows": 1024,
+      "steps": 1,
+      "comparisons": {
+        "eager": {
+          "max_abs_weight_first_second": [
+            1.329405335814826e-13,
+            9.75781955236954e-19,
+            1.1249656330721176e-22
+          ],
+          "strict_1e_10_pass": true
+        },
+        "fused": {
+          "max_abs_weight_first_second": [
+            1.329405335814826e-13,
+            9.75781955236954e-19,
+            1.1249656330721176e-22
+          ],
+          "strict_1e_10_pass": true
+        }
+      }
+    }
+  }
+}
