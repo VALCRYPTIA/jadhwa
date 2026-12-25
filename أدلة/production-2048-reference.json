@@ -1,0 +1,41 @@
+{
+  "torch": "2.9.1+cpu",
+  "cpu_threads": 1,
+  "dtype": "float64",
+  "shape": [
+    [
+      64,
+      65536
+    ],
+    [
+      2048,
+      64
+    ],
+    [
+      2048,
+      65536
+    ]
+  ],
+  "params": 4259840,
+  "rows": 2048,
+  "parameter_row_products": 8724152320,
+  "source_seal": "f9e6fee2f30b6e3dec593b25d8f74191fab8871552aa029da2152f01631ddca2",
+  "flow_seal": "b5bdb8d9bcbc2bdcff4cfb488638d1519131fc946b58427a2a40e7bfbda4a1d8",
+  "destination_seal": "190e0032dd2f13048ecf2d72da827b37376bdd1e3b1b0291f713521926898d2e",
+  "step": 6,
+  "tile_columns": 4096,
+  "tiles": 16,
+  "target_files_checked": 32768,
+  "reference_tiled_compute_s": 14.702397132001352,
+  "load_and_integrity_s": 53.01202424400253,
+  "reference_total_s": 70.48855342200113,
+  "weight_max_abs": 6.938893903907228e-18,
+  "bias_max_abs": 1.734723475976807e-18,
+  "weight_bit_equal": 4062785,
+  "bias_bit_equal": 61214,
+  "burhan_loss_before": 0.17486248616209385,
+  "torch_loss_before": 0.17486248616209385,
+  "actual_burhan_weights_loss_after": 0.17486246609509556,
+  "max_rss_kib_including_audit": 757676,
+  "tolerance": 1e-12
+}

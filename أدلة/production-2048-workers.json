@@ -1,0 +1,79 @@
+{
+  "training": {
+    "workers": 1024,
+    "seconds": {
+      "min": 9.51215238900113,
+      "median": 14.330799374500202,
+      "max": 23.18125900299856
+    },
+    "child_max_rss_kib": {
+      "min": 102088,
+      "median": 102472.0,
+      "max": 102600
+    }
+  },
+  "audit": {
+    "workers": 128,
+    "seconds": {
+      "min": 6.810437926000304,
+      "median": 7.741875210000217,
+      "max": 11.112699221001094
+    },
+    "child_max_rss_kib": {
+      "min": 39752,
+      "median": 39880.0,
+      "max": 40008
+    }
+  },
+  "resume": {
+    "seconds": 5.674174832998688,
+    "child_max_rss_kib": 37292,
+    "exit": 0
+  },
+  "direct_publish_failed": {
+    "seconds": 19.10471097499976,
+    "child_max_rss_kib": 162120,
+    "exit": 1
+  },
+  "lean_publish_failed": {
+    "seconds": 19.384882700996968,
+    "child_max_rss_kib": 163464,
+    "exit": 1
+  },
+  "prepare_first_success": {
+    "seconds": 5.662534319999395,
+    "child_max_rss_kib": 35084,
+    "exit": 0
+  },
+  "publish_first_success": {
+    "seconds": 12.53732153799865,
+    "child_max_rss_kib": 154892,
+    "exit": 0
+  },
+  "prepare_final_replay": {
+    "seconds": 4.758727037999051,
+    "child_max_rss_kib": 37644,
+    "exit": 0
+  },
+  "publish_final_replay": {
+    "seconds": 12.771938632002275,
+    "child_max_rss_kib": 155020,
+    "exit": 0
+  },
+  "timestamp": {
+    "data-start": "2026-12-25T14:01:32+02:00",
+    "data-end": "2026-12-25T14:04:57+02:00",
+    "train-start": "2026-12-25T14:11:17+02:00",
+    "train-end": "2026-12-25T14:47:31+02:00",
+    "audit-end": "2026-12-25T14:50:27+02:00",
+    "contract-start": "2026-12-25T14:57:36+02:00",
+    "publish-end": "2026-12-25T14:57:55+02:00"
+  },
+  "prefix_sha256_identical": true,
+  "final_contract_byte_identical": true,
+  "final_rejections_without_model": {
+    "corrupt_weight": true,
+    "corrupt_data": true,
+    "corrupt_contract": true
+  }
+}
