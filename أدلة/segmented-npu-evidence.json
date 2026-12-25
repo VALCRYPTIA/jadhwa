@@ -1,0 +1,28 @@
+[
+  {
+    "profile": "NPU-FP32",
+    "device": "ONNX Runtime CPU",
+    "pieces_executed": 40,
+    "sha256": "6ce064963e4f72649c5be60acd6236881fe556d16d6b1608cb6ef0d48a800182",
+    "output": [
+      81.0,
+      2.0,
+      163.0,
+      4.0
+    ],
+    "max_abs": 0
+  },
+  {
+    "profile": "NPU-FP16",
+    "device": "ONNX Runtime CPU",
+    "pieces_executed": 40,
+    "sha256": "2b5cdf2ec545b1769d9b3929d976f7df81efc0ea0d0c2b37a99eeca7811963a5",
+    "output": [
+      81.0,
+      2.0,
+      163.0,
+      4.0
+    ],
+    "max_abs": 0
+  }
+]

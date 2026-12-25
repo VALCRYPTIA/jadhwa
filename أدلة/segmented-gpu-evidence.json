@@ -1,0 +1,28 @@
+[
+  {
+    "profile": "GPU-FP64-IEEE-ordered",
+    "device": "independent CPU SPIR-V interpreter",
+    "pieces_executed": 40,
+    "sha256": "d05193a5b51e81853be2805feb1ddad17e1d7e24e41b1f6ab72cddc0aaddc031",
+    "output": [
+      81.0,
+      2.0,
+      163.0,
+      4.0
+    ],
+    "max_abs": 0
+  },
+  {
+    "profile": "GPU-FP32-IEEE-ordered",
+    "device": "independent CPU SPIR-V interpreter",
+    "pieces_executed": 40,
+    "sha256": "e8a1a44886db4f035dbabdc3d2d1078f34a02e0a45ae35e2e05625cab5dbb763",
+    "output": [
+      81.0,
+      2.0,
+      163.0,
+      4.0
+    ],
+    "max_abs": 0
+  }
+]

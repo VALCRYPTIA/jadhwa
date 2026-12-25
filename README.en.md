@@ -54,3 +54,6 @@ The [GPU / TPU / NPU lowering guide](أدلة/accelerator-lowering.md) documents
 
 ### Experimental graph differentiation
 The [unified gradient and functional SGD guide](أدلة/unified-gradient.md) documents first-order VJP and functional weight-update graphs compiled from the same Burhan graph, with six explicit precision profiles across GPU/TPU/NPU formats. Numerical validation is CPU-only; physical accelerator execution and larger graph limits are not qualified.
+
+### Experimental segmented graph
+[Segmented graph and ordered contraction tiling](أدلة/segmented-unified-graph.md) extend the logical graph through independently validated pieces and bounded CPU tiling. Accelerator artifact replay was performed on CPU references only.

@@ -1,0 +1,28 @@
+[
+  {
+    "profile": "TPU-FP32",
+    "device": "XLA CPU",
+    "pieces_executed": 40,
+    "sha256": "d36e62134415f7224a6e1a8dac070be0ec20a2c0bee643434062fc9c966c6b45",
+    "output": [
+      81.0,
+      2.0,
+      163.0,
+      4.0
+    ],
+    "max_abs": 0
+  },
+  {
+    "profile": "TPU-BF16",
+    "device": "XLA CPU",
+    "pieces_executed": 40,
+    "sha256": "3aa818217646f6c4cdddd3bde53ed4085f70425caa0453ee1c74426271d89696",
+    "output": [
+      81.0,
+      2.0,
+      163.0,
+      4.0
+    ],
+    "max_abs": 0
+  }
+]
