@@ -1,0 +1,21 @@
+{
+  "physical_accelerators": [],
+  "vulkan_reference": {
+    "name": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "device_type": "PHYSICAL_DEVICE_TYPE_CPU",
+    "driver": "Mesa 25.0.7-2+deb13u1",
+    "api_version": "1.4.305",
+    "shaderFloat64": true,
+    "shaderDenormPreserveFloat64": false,
+    "shaderSignedZeroInfNanPreserveFloat64": true,
+    "shaderRoundingModeRTEFloat64": true,
+    "shaderDenormPreserveFloat32": false,
+    "shaderSignedZeroInfNanPreserveFloat32": true,
+    "shaderRoundingModeRTEFloat32": true,
+    "strict_dispatch": "rejected: CPU device and required denorm preservation absent"
+  },
+  "xla_devices": ["CPU:0"],
+  "openvino_devices": ["CPU"],
+  "onnxruntime_execution_provider": "CPUExecutionProvider",
+  "accelerator_dispatches": 0
+}

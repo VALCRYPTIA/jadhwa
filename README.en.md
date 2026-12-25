@@ -48,3 +48,6 @@ This is a bounded operational release, not full PyTorch compatibility. GPU, qual
 
 ### Post-1.0.0 experimental unified execution engine
 The [device contract and processor-neutral graph](أدلة/unified-device-engine.md) feature qualified CPU providers, explicit numerical profiles, fail-closed GPU/TPU/NPU requests, and actual native/batched lowering. The same graph source ran on Linux x86-64 and the Burhan Wasm interpreter; builds for i386, AArch64 and RV32IMFD are compile-only. No accelerator support or native-speed parity is claimed.
+
+### Experimental accelerator lowering
+The [GPU / TPU / NPU lowering guide](أدلة/accelerator-lowering.md) documents the actual Burhan-native SPIR-V/Vulkan, StableHLO and ONNX emitters from the same graph. Generated artifacts passed external validation and CPU reference checks. **Artifact export is validated; physical accelerator execution, training and performance are not.** The device execution registry remains fail-closed.

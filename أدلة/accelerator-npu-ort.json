@@ -1,0 +1,180 @@
+{
+  "onnx": "1.24.0",
+  "onnxruntime": "1.32.0",
+  "tests": [
+    {
+      "fixture": "حد-NPU-FP32",
+      "profile": "NPU-FP32",
+      "sha256": "8bdb43a89931e5a2fee4d4bf0924e045195f19f99807b57451b25342d8c4169b",
+      "ops": [
+        "MatMul"
+      ],
+      "shape": [
+        64,
+        64
+      ],
+      "dtype": "float32",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_providers": [
+        "CPUExecutionProvider"
+      ]
+    },
+    {
+      "fixture": "حد-NPU",
+      "profile": "NPU-FP16",
+      "sha256": "5529202943df67771bf75d66b3912bf1b025ea694b75076960f35b133e05f3a0",
+      "ops": [
+        "MatMul"
+      ],
+      "shape": [
+        64,
+        64
+      ],
+      "dtype": "float16",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_providers": [
+        "CPUExecutionProvider"
+      ]
+    },
+    {
+      "fixture": "كامل-NPU-FP32",
+      "profile": "NPU-FP32",
+      "sha256": "100d8ae519bd36b3d767aebf68f415b53d52459619c087f03c16cfc5daf74263",
+      "ops": [
+        "MatMul",
+        "Add",
+        "Relu",
+        "Transpose",
+        "ReduceSum"
+      ],
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "float32",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_providers": [
+        "CPUExecutionProvider"
+      ]
+    },
+    {
+      "fixture": "كامل-NPU",
+      "profile": "NPU-FP16",
+      "sha256": "9c4982c3cbc2b07786f805be3a1443435e58092f58041af5cd35fdd2c35419dd",
+      "ops": [
+        "MatMul",
+        "Add",
+        "Relu",
+        "Transpose",
+        "ReduceSum"
+      ],
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "float16",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_providers": [
+        "CPUExecutionProvider"
+      ]
+    },
+    {
+      "fixture": "مختلط-NPU-FP32",
+      "profile": "NPU-FP32",
+      "sha256": "19eeb9d28792df02a685ed889c71438044ea6b0164f5e88279466d9b7db096f2",
+      "ops": [
+        "Transpose",
+        "MatMul",
+        "Transpose",
+        "MatMul",
+        "Add",
+        "Sub",
+        "Mul",
+        "Add",
+        "Relu",
+        "Transpose",
+        "ReduceSum"
+      ],
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "float32",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_providers": [
+        "CPUExecutionProvider"
+      ]
+    },
+    {
+      "fixture": "مختلط-NPU",
+      "profile": "NPU-FP16",
+      "sha256": "f74dbb4cbbf73d51335bc8113980a046671a19d636c884fff52c71a3af65dfeb",
+      "ops": [
+        "Transpose",
+        "MatMul",
+        "Transpose",
+        "MatMul",
+        "Add",
+        "Sub",
+        "Mul",
+        "Add",
+        "Relu",
+        "Transpose",
+        "ReduceSum"
+      ],
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "float16",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_providers": [
+        "CPUExecutionProvider"
+      ]
+    },
+    {
+      "fixture": "يسار-NPU-FP32",
+      "profile": "NPU-FP32",
+      "sha256": "8a4cca056f53592b99ae254d37906f7bfe67f5ee40968ca4be7151e995c1df58",
+      "ops": [
+        "Transpose",
+        "MatMul"
+      ],
+      "shape": [
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_providers": [
+        "CPUExecutionProvider"
+      ]
+    },
+    {
+      "fixture": "يسار-NPU",
+      "profile": "NPU-FP16",
+      "sha256": "5ea4d7f19ca94e710afb0d7a4ba30aa109a28c540222cabd83debe47253eaf8d",
+      "ops": [
+        "Transpose",
+        "MatMul"
+      ],
+      "shape": [
+        3,
+        2
+      ],
+      "dtype": "float16",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_providers": [
+        "CPUExecutionProvider"
+      ]
+    }
+  ]
+}

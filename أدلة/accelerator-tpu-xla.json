@@ -1,0 +1,113 @@
+{
+  "jax": "0.12.2",
+  "jaxlib": "0.12.2",
+  "devices": [
+    "cpu:0"
+  ],
+  "tests": [
+    {
+      "fixture": "حد-TPU-BF16",
+      "profile": "TPU-BF16",
+      "sha256": "4cd251a26390d53bb793188a05a4fe184b2a87b7cdc75e76b5506da1a11c4663",
+      "shape": [
+        64,
+        64
+      ],
+      "dtype": "bfloat16",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_device": "cpu:0"
+    },
+    {
+      "fixture": "حد-TPU",
+      "profile": "TPU-FP32",
+      "sha256": "e68457cfc0ce9a30fb056a20c0da7c24b2f36aaddde24c121f2b36fa07f87f6b",
+      "shape": [
+        64,
+        64
+      ],
+      "dtype": "float32",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_device": "cpu:0"
+    },
+    {
+      "fixture": "كامل-TPU-BF16",
+      "profile": "TPU-BF16",
+      "sha256": "09d6f0109d86f8d6bf705546dae62ae0b315bbe4c16e1b74f285833a788845db",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "bfloat16",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_device": "cpu:0"
+    },
+    {
+      "fixture": "كامل-TPU",
+      "profile": "TPU-FP32",
+      "sha256": "ac62ac23e82b4f3972447b6d59fe6b95144011087fd8479506114642067a3587",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "float32",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_device": "cpu:0"
+    },
+    {
+      "fixture": "مختلط-TPU-BF16",
+      "profile": "TPU-BF16",
+      "sha256": "af2247f15450528aa1c27f0b78714159fce4e1f1d1ec5a118deb95d0db28b447",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "bfloat16",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_device": "cpu:0"
+    },
+    {
+      "fixture": "مختلط-TPU",
+      "profile": "TPU-FP32",
+      "sha256": "aa4f11972770ef565806cf4e002db16c206f67ef57b9eb61a9ebb0809a2078a7",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "float32",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_device": "cpu:0"
+    },
+    {
+      "fixture": "يسار-TPU-BF16",
+      "profile": "TPU-BF16",
+      "sha256": "c77323ef909a00fa73f1233f121413b23335fe86eff1e819257b3c993592deb7",
+      "shape": [
+        3,
+        2
+      ],
+      "dtype": "bfloat16",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_device": "cpu:0"
+    },
+    {
+      "fixture": "يسار-TPU",
+      "profile": "TPU-FP32",
+      "sha256": "e275ca74e188e8d3e70e6ced812c9be35100681ca8908ef0716c84ceb12797d6",
+      "shape": [
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_device": "cpu:0"
+    }
+  ]
+}

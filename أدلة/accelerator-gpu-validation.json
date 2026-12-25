@@ -1,0 +1,180 @@
+[
+  {
+    "fixture": "ترتيب",
+    "contract": "GPU-FP64-IEEE-ordered",
+    "shader_modules": 1,
+    "result_values": 1,
+    "sha256": [
+      "770a795bad4554cf2c92c3b74b1cf04907a5835c18ffd99ed6a24ca1b7a01442"
+    ],
+    "bit_exact_reference": true,
+    "execution": "independent CPU instruction interpreter of emitted SPIR-V, not Vulkan hardware execution"
+  },
+  {
+    "fixture": "ترتيب",
+    "contract": "GPU-FP32-IEEE-ordered",
+    "shader_modules": 1,
+    "result_values": 1,
+    "sha256": [
+      "8c5db7d7d6de9895276bf88b91f234952dfbb9dcc855e46398bc9f0ed4984bfe"
+    ],
+    "bit_exact_reference": true,
+    "execution": "independent CPU instruction interpreter of emitted SPIR-V, not Vulkan hardware execution"
+  },
+  {
+    "fixture": "حد",
+    "contract": "GPU-FP64-IEEE-ordered",
+    "shader_modules": 1,
+    "result_values": 4096,
+    "sha256": [
+      "4b6e72c2f71f7fe0677738ce1e58ea6ee89ba3ff1157e201a2e73f45ae484e09"
+    ],
+    "bit_exact_reference": true,
+    "execution": "independent CPU instruction interpreter of emitted SPIR-V, not Vulkan hardware execution"
+  },
+  {
+    "fixture": "حد",
+    "contract": "GPU-FP32-IEEE-ordered",
+    "shader_modules": 1,
+    "result_values": 4096,
+    "sha256": [
+      "a1438f5d692cc64f3dfb981ffad1c230a9fc304f3e1ae4f824b01031447f0e0c"
+    ],
+    "bit_exact_reference": true,
+    "execution": "independent CPU instruction interpreter of emitted SPIR-V, not Vulkan hardware execution"
+  },
+  {
+    "fixture": "شبه",
+    "contract": "GPU-FP64-IEEE-ordered",
+    "shader_modules": 1,
+    "result_values": 1,
+    "sha256": [
+      "8abcb988d28c9aafc29f5ef85e2edf3104cb36d64f35c589e73015aaaba46785"
+    ],
+    "bit_exact_reference": true,
+    "execution": "independent CPU instruction interpreter of emitted SPIR-V, not Vulkan hardware execution"
+  },
+  {
+    "fixture": "شبه",
+    "contract": "GPU-FP32-IEEE-ordered",
+    "shader_modules": 1,
+    "result_values": 1,
+    "sha256": [
+      "74a180d097ff69898d0e2958547077c8598e3595eb5bbd7ea453b18ca4e35710"
+    ],
+    "bit_exact_reference": true,
+    "execution": "independent CPU instruction interpreter of emitted SPIR-V, not Vulkan hardware execution"
+  },
+  {
+    "fixture": "فصل",
+    "contract": "GPU-FP64-IEEE-ordered",
+    "shader_modules": 1,
+    "result_values": 1,
+    "sha256": [
+      "0cdf630f8aef4f9314dd7e10697d1958a5667e7e10fdc16d1e5a800935f428fa"
+    ],
+    "bit_exact_reference": true,
+    "execution": "independent CPU instruction interpreter of emitted SPIR-V, not Vulkan hardware execution"
+  },
+  {
+    "fixture": "فصل",
+    "contract": "GPU-FP32-IEEE-ordered",
+    "shader_modules": 1,
+    "result_values": 1,
+    "sha256": [
+      "1ad8f3b29b42f835a62ddaaec1e82a358c01ac4ef198b70c73bbfdf3ca6558bd"
+    ],
+    "bit_exact_reference": true,
+    "execution": "independent CPU instruction interpreter of emitted SPIR-V, not Vulkan hardware execution"
+  },
+  {
+    "fixture": "كامل",
+    "contract": "GPU-FP64-IEEE-ordered",
+    "shader_modules": 5,
+    "result_values": 1,
+    "sha256": [
+      "d8ccaf769b4ef1a29d83fe7de751132f619f6ad24164758066a164cbf80ba5dc",
+      "3867bb49834ec1a6fe89f3fdb9f3cad0a05c1ceee19f44c6b37b130b4e45ebed",
+      "7738cc08c15f7cf8c6e50b5c4b60622ed70029470b9dc341669a4211ba1f31db",
+      "e1e40950c447d9773b58d3d5f0f25d961b2b7998b5641046a4037f1b430b97fe",
+      "ecf61fbc7836f29dd55b13e2b38182a71c617c708e387af4f6c60beb09d04c69"
+    ],
+    "bit_exact_reference": true,
+    "execution": "independent CPU instruction interpreter of emitted SPIR-V, not Vulkan hardware execution"
+  },
+  {
+    "fixture": "كامل",
+    "contract": "GPU-FP32-IEEE-ordered",
+    "shader_modules": 5,
+    "result_values": 1,
+    "sha256": [
+      "2e3d4dd980fb93e72c5c86ae5c334d2c134ec4f6ddbab8ca3a7c2bd0e8f42d3d",
+      "6f77058d86fdce4eb635d56f7d703b5961d17b160e4767e2a354119a9783291f",
+      "80abfed2de87bf401c25e2019510bcd7da0220a7f17b501830eb69159c202918",
+      "7823ccefc92f84a5f6a467100ca27a53711f6042fc5893b2adb32b2f1a5876c2",
+      "18fdb8471a9334431632a702d134e29f3040a32349ed87182060ef65d3a409da"
+    ],
+    "bit_exact_reference": true,
+    "execution": "independent CPU instruction interpreter of emitted SPIR-V, not Vulkan hardware execution"
+  },
+  {
+    "fixture": "مختلط",
+    "contract": "GPU-FP64-IEEE-ordered",
+    "shader_modules": 9,
+    "result_values": 1,
+    "sha256": [
+      "33aff6d6bdc130574c902634b8763717af2d7cb1685090e43ac8cbca0e7afcbb",
+      "33aff6d6bdc130574c902634b8763717af2d7cb1685090e43ac8cbca0e7afcbb",
+      "0d720ee1326794f6c5d6e258404d9a2153f797b61d45ff3b8fefce5d6fcceed2",
+      "088b6818fd8c92c6249b6f02ba9be51ccf96d638d95463430042019afdaa2658",
+      "f7d107606216b7f9d6f1df146e4e618ae82e3035ea014dceb1f0343837b722cb",
+      "3867bb49834ec1a6fe89f3fdb9f3cad0a05c1ceee19f44c6b37b130b4e45ebed",
+      "7738cc08c15f7cf8c6e50b5c4b60622ed70029470b9dc341669a4211ba1f31db",
+      "e1e40950c447d9773b58d3d5f0f25d961b2b7998b5641046a4037f1b430b97fe",
+      "ecf61fbc7836f29dd55b13e2b38182a71c617c708e387af4f6c60beb09d04c69"
+    ],
+    "bit_exact_reference": true,
+    "execution": "independent CPU instruction interpreter of emitted SPIR-V, not Vulkan hardware execution"
+  },
+  {
+    "fixture": "مختلط",
+    "contract": "GPU-FP32-IEEE-ordered",
+    "shader_modules": 9,
+    "result_values": 1,
+    "sha256": [
+      "f07380d6d2e33e1aa3e10aa9d86120ec76cd4b51244888053235c4ecaab2e4e4",
+      "f07380d6d2e33e1aa3e10aa9d86120ec76cd4b51244888053235c4ecaab2e4e4",
+      "66836be3044eeadc41b3d90acf2056479efb59e00359c35e1d222f08074e247f",
+      "545c82ba3bfe91770defe892772f54d9ba57996bafa9b731ab25917ba920f47e",
+      "f78e4b0aae34a2a37a80969bd0bd599e8023598cb200bf4ecc16be63cbee67d4",
+      "6f77058d86fdce4eb635d56f7d703b5961d17b160e4767e2a354119a9783291f",
+      "80abfed2de87bf401c25e2019510bcd7da0220a7f17b501830eb69159c202918",
+      "7823ccefc92f84a5f6a467100ca27a53711f6042fc5893b2adb32b2f1a5876c2",
+      "18fdb8471a9334431632a702d134e29f3040a32349ed87182060ef65d3a409da"
+    ],
+    "bit_exact_reference": true,
+    "execution": "independent CPU instruction interpreter of emitted SPIR-V, not Vulkan hardware execution"
+  },
+  {
+    "fixture": "يسار",
+    "contract": "GPU-FP64-IEEE-ordered",
+    "shader_modules": 1,
+    "result_values": 6,
+    "sha256": [
+      "ecc871ac34a8f960d463a225d7b7edee7362d0619d57fe5ab651a51ac3d905c0"
+    ],
+    "bit_exact_reference": true,
+    "execution": "independent CPU instruction interpreter of emitted SPIR-V, not Vulkan hardware execution"
+  },
+  {
+    "fixture": "يسار",
+    "contract": "GPU-FP32-IEEE-ordered",
+    "shader_modules": 1,
+    "result_values": 6,
+    "sha256": [
+      "af99a4fcdfe5db2383374daa0135606bf218a5090f8be2d51a471bb606dad09b"
+    ],
+    "bit_exact_reference": true,
+    "execution": "independent CPU instruction interpreter of emitted SPIR-V, not Vulkan hardware execution"
+  }
+]

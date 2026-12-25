@@ -1,0 +1,121 @@
+{
+  "openvino": "2026.5.1-23908-ab249a03430-releases/2026/5.1",
+  "available_devices": [
+    "CPU"
+  ],
+  "cpu_inference_precision_hint": "f32",
+  "tests": [
+    {
+      "fixture": "حد-NPU-FP32",
+      "profile": "NPU-FP32",
+      "shape": [
+        64,
+        64
+      ],
+      "dtype": "float32",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_devices": [
+        "CPU"
+      ]
+    },
+    {
+      "fixture": "حد-NPU",
+      "profile": "NPU-FP16",
+      "shape": [
+        64,
+        64
+      ],
+      "dtype": "float16",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_devices": [
+        "CPU"
+      ]
+    },
+    {
+      "fixture": "كامل-NPU-FP32",
+      "profile": "NPU-FP32",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "float32",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_devices": [
+        "CPU"
+      ]
+    },
+    {
+      "fixture": "كامل-NPU",
+      "profile": "NPU-FP16",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "float16",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_devices": [
+        "CPU"
+      ]
+    },
+    {
+      "fixture": "مختلط-NPU-FP32",
+      "profile": "NPU-FP32",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "float32",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_devices": [
+        "CPU"
+      ]
+    },
+    {
+      "fixture": "مختلط-NPU",
+      "profile": "NPU-FP16",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "float16",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_devices": [
+        "CPU"
+      ]
+    },
+    {
+      "fixture": "يسار-NPU-FP32",
+      "profile": "NPU-FP32",
+      "shape": [
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_devices": [
+        "CPU"
+      ]
+    },
+    {
+      "fixture": "يسار-NPU",
+      "profile": "NPU-FP16",
+      "shape": [
+        3,
+        2
+      ],
+      "dtype": "float16",
+      "max_abs_vs_dtype_cast_reference": 0.0,
+      "equal": true,
+      "execution_devices": [
+        "CPU"
+      ]
+    }
+  ]
+}
