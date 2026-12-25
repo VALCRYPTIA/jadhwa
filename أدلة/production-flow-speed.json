@@ -1,0 +1,61 @@
+{
+  "cpu": 0,
+  "runs": [
+    {
+      "round": 0,
+      "path": "old",
+      "seconds": 6.135774858999866,
+      "files": 32,
+      "identical": true
+    },
+    {
+      "round": 0,
+      "path": "new",
+      "seconds": 5.498840054000539,
+      "files": 32,
+      "identical": true
+    },
+    {
+      "round": 1,
+      "path": "new",
+      "seconds": 6.546444820000033,
+      "files": 32,
+      "identical": true
+    },
+    {
+      "round": 1,
+      "path": "old",
+      "seconds": 6.655880996000633,
+      "files": 32,
+      "identical": true
+    },
+    {
+      "round": 2,
+      "path": "old",
+      "seconds": 5.8787543660000665,
+      "files": 32,
+      "identical": true
+    },
+    {
+      "round": 2,
+      "path": "new",
+      "seconds": 5.4766960440010735,
+      "files": 32,
+      "identical": true
+    },
+    {
+      "round": 3,
+      "path": "new",
+      "seconds": 5.442328293000173,
+      "files": 32,
+      "identical": true
+    },
+    {
+      "round": 3,
+      "path": "old",
+      "seconds": 6.071403842001018,
+      "files": 32,
+      "identical": true
+    }
+  ]
+}

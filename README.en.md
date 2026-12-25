@@ -66,3 +66,5 @@ The [unified gradient and functional SGD guide](أدلة/unified-gradient.md) do
 
 ### Experimental combined sharded flow
 [Combined flow evidence](أدلة/combined-sharded-flow.md) measures a single SGD update of 4,259,840 parameters on 256 rows (1,090,519,040 parameter-row products), with maximum weight difference 6.94e-18 against independent PyTorch FP64. CPU-only; other axis maxima are independent workloads.
+
+[Production flow and worker resume](أدلة/production-flow-resume.md) records a 9.8% multi-part group latency reduction with byte-identical output and explicit validated prefix resume.
