@@ -1,0 +1,172 @@
+{
+  "status": "diagnostic-only; strict peer weight gate failed",
+  "axes": {
+    "independent_parameters": 16384,
+    "physical_rows": 64,
+    "chunks": 4,
+    "steps_for_values": 1,
+    "steps_for_trace": 4
+  },
+  "gate": 7e-18,
+  "reference": {
+    "pytorch": {
+      "logits": {
+        "max_abs": 1.0164395367051604e-20,
+        "bit_equal": 419,
+        "count": 4096,
+        "argmax": 347,
+        "native_at_max": -0.000020186290914882427,
+        "peer_at_max": -0.000020186290914882417
+      },
+      "delta_same_native_logits": {
+        "max_abs": 6.938893903907228e-18,
+        "bit_equal": 1165,
+        "count": 4096,
+        "argmax": 2925,
+        "native_at_max": -0.06152343783724319,
+        "peer_at_max": -0.061523437837243185
+      },
+      "gradient_standard": {
+        "max_abs": 4.607859233063394e-18,
+        "bit_equal": 5031,
+        "count": 16384,
+        "argmax": 16342,
+        "native_at_max": -3.717027245269929e-8,
+        "peer_at_max": -3.717027244809143e-8
+      },
+      "standard_step_weights": {
+        "max_abs": 3.532725327548558e-12,
+        "bit_equal": 8490,
+        "count": 16384,
+        "argmax": 16361,
+        "native_at_max": -0.0025901289225690968,
+        "peer_at_max": -0.0025901289190363714
+      },
+      "first_step_sensitive_coordinate": {
+        "index": 16361,
+        "native_gradient": 1.4877358431026992e-9,
+        "peer_gradient": 1.4877358407716645e-9,
+        "delta_gradient": 2.3310346708438345e-18,
+        "theoretical_local_slope": 1515518.0546638253,
+        "first_order_estimate": 3.532725129711178e-12
+      },
+      "same_native_gradient_step_weights": {
+        "max_abs": 1.3877787807814457e-17,
+        "bit_equal": 10373,
+        "count": 16384,
+        "argmax": 244,
+        "native_at_max": -0.03363040868262433,
+        "peer_at_max": -0.03363040868262432
+      },
+      "same_native_gradient_m": {
+        "max_abs": 0,
+        "bit_equal": 16384,
+        "count": 16384,
+        "argmax": 0,
+        "native_at_max": 4.4309831645266325e-10,
+        "peer_at_max": 4.4309831645266325e-10
+      },
+      "same_native_gradient_v": {
+        "max_abs": 1.0339757656912846e-25,
+        "bit_equal": 12088,
+        "count": 16384,
+        "argmax": 12192,
+        "native_at_max": 8.53508174686576e-10,
+        "peer_at_max": 8.535081746865759e-10
+      }
+    },
+    "jax": {
+      "logits": {
+        "max_abs": 1.0164395367051604e-20,
+        "bit_equal": 436,
+        "count": 4096,
+        "argmax": 2356,
+        "native_at_max": -0.0000022906984228327417,
+        "peer_at_max": -0.0000022906984228327316
+      },
+      "delta_same_native_logits": {
+        "max_abs": 6.938893903907228e-18,
+        "bit_equal": 1267,
+        "count": 4096,
+        "argmax": 780,
+        "native_at_max": -0.06152344080831223,
+        "peer_at_max": -0.06152344080831222
+      },
+      "gradient_standard": {
+        "max_abs": 4.336808689942018e-18,
+        "bit_equal": 5040,
+        "count": 16384,
+        "argmax": 16338,
+        "native_at_max": 6.652869316298854e-8,
+        "peer_at_max": 6.652869315865173e-8
+      },
+      "standard_step_weights": {
+        "max_abs": 4.8472276539812675e-12,
+        "bit_equal": 8113,
+        "count": 16384,
+        "argmax": 16361,
+        "native_at_max": -0.0025901289225690968,
+        "peer_at_max": -0.002590128917721869
+      },
+      "first_step_sensitive_coordinate": {
+        "index": 16361,
+        "native_gradient": 1.4877358431026992e-9,
+        "peer_gradient": 1.4877358399043028e-9,
+        "delta_gradient": 3.198396408832238e-18,
+        "theoretical_local_slope": 1515518.0546638253,
+        "first_order_estimate": 4.8472275035571984e-12
+      },
+      "same_native_gradient_step_weights": {
+        "max_abs": 6.938893903907228e-18,
+        "bit_equal": 9914,
+        "count": 16384,
+        "argmax": 30,
+        "native_at_max": 0.03320121197749034,
+        "peer_at_max": 0.03320121197749035
+      },
+      "same_native_gradient_m": {
+        "max_abs": 0,
+        "bit_equal": 16384,
+        "count": 16384,
+        "argmax": 0,
+        "native_at_max": 4.4309831645266325e-10,
+        "peer_at_max": 4.4309831645266325e-10
+      },
+      "same_native_gradient_v": {
+        "max_abs": 0,
+        "bit_equal": 16384,
+        "count": 16384,
+        "argmax": 0,
+        "native_at_max": 1.9633611804318478e-20,
+        "peer_at_max": 1.9633611804318478e-20
+      }
+    }
+  },
+  "trace_microseconds_excluding_first_step": {
+    "coarse": {
+      "prepare": 19.666666666666668,
+      "aggregation_finish": 1382.6666666666667,
+      "adam": 66.33333333333333
+    },
+    "fine": {
+      "prepare": 26.333333333333332,
+      "aggregation_finish": 1565.3333333333333,
+      "adam": 76,
+      "within_aggregation": {
+        "forward": 106.33333333333333,
+        "delta": 622,
+        "backprop": 92.33333333333333,
+        "gradient_aggregation": 657
+      }
+    }
+  },
+  "parity": {
+    "first_step_values_dump_matches_baseline_bytewise": true,
+    "coarse_and_fine_training_state_loss_predictions_match_stage9_bytewise": true
+  },
+  "runtime_sha256": {
+    "values": "c3f488bd2d2b185d0e538c1b683f263a48b577f282f107164df4f703201f93f7",
+    "coarse": "2e1027a2726f469c1d851a5837c28de174408792812a10adb8618ea54c034555",
+    "fine": "6a81ab681862cd23ab028efe977a55ede4e34c284eaf4ed8b866a2bf59d40530"
+  }
+}
