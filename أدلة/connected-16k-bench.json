@@ -1,0 +1,590 @@
+{
+  "date": "2026-12-27",
+  "shape": [
+    60,
+    64,
+    64,
+    64,
+    64
+  ],
+  "physical_parameters": 16384,
+  "rows": 64,
+  "parts": 4,
+  "seed": 17,
+  "optimizer": "AdamW CE FP64, lr.02 betas.9,.999 eps1e-8 wd.01",
+  "native_binary_sha256": "ddb9af2b6ed08c23fd4a62b21008e1bb4a29ee145e2c48a0514f48089dbfb60b",
+  "fixture_sha256": "dfba00a95990a69b941346b32a5df37c0427deb49275ea8ab04bce053bf45288",
+  "timing_scope": "One warm update then 3 timed updates, 5 interleaved rounds per mode, CPU0, one thread, ready/start/done handshake inside process, framework startup and checkpoints excluded, no RSS or end-to-end timing claim.",
+  "strict_parameter_gate": 7e-18,
+  "strict_standard_peer_gate_pass": false,
+  "timings": [
+    {
+      "round": 1,
+      "mode": "block",
+      "elapsed": 0.007272814,
+      "per_step_ms": 2.424271333333333
+    },
+    {
+      "round": 1,
+      "mode": "single",
+      "elapsed": 0.008517041,
+      "per_step_ms": 2.8390136666666663
+    },
+    {
+      "round": 1,
+      "mode": "torch",
+      "elapsed": 0.003366881,
+      "per_step_ms": 1.1222936666666667
+    },
+    {
+      "round": 1,
+      "mode": "jax",
+      "elapsed": 0.001791818,
+      "per_step_ms": 0.5972726666666667
+    },
+    {
+      "round": 2,
+      "mode": "jax",
+      "elapsed": 0.001800734,
+      "per_step_ms": 0.6002446666666666
+    },
+    {
+      "round": 2,
+      "mode": "torch",
+      "elapsed": 0.003997828,
+      "per_step_ms": 1.3326093333333333
+    },
+    {
+      "round": 2,
+      "mode": "single",
+      "elapsed": 0.00829451,
+      "per_step_ms": 2.7648366666666666
+    },
+    {
+      "round": 2,
+      "mode": "block",
+      "elapsed": 0.004806206,
+      "per_step_ms": 1.6020686666666668
+    },
+    {
+      "round": 3,
+      "mode": "block",
+      "elapsed": 0.004758127,
+      "per_step_ms": 1.5860423333333333
+    },
+    {
+      "round": 3,
+      "mode": "single",
+      "elapsed": 0.009605396,
+      "per_step_ms": 3.201798666666667
+    },
+    {
+      "round": 3,
+      "mode": "torch",
+      "elapsed": 0.004897213,
+      "per_step_ms": 1.6324043333333333
+    },
+    {
+      "round": 3,
+      "mode": "jax",
+      "elapsed": 0.00176652,
+      "per_step_ms": 0.58884
+    },
+    {
+      "round": 4,
+      "mode": "jax",
+      "elapsed": 0.001393536,
+      "per_step_ms": 0.464512
+    },
+    {
+      "round": 4,
+      "mode": "torch",
+      "elapsed": 0.002567533,
+      "per_step_ms": 0.8558443333333333
+    },
+    {
+      "round": 4,
+      "mode": "single",
+      "elapsed": 0.011897157,
+      "per_step_ms": 3.9657190000000004
+    },
+    {
+      "round": 4,
+      "mode": "block",
+      "elapsed": 0.005287739,
+      "per_step_ms": 1.7625796666666664
+    },
+    {
+      "round": 5,
+      "mode": "block",
+      "elapsed": 0.009986148,
+      "per_step_ms": 3.328716
+    },
+    {
+      "round": 5,
+      "mode": "single",
+      "elapsed": 0.006720591,
+      "per_step_ms": 2.2401969999999998
+    },
+    {
+      "round": 5,
+      "mode": "torch",
+      "elapsed": 0.004480625,
+      "per_step_ms": 1.4935416666666668
+    },
+    {
+      "round": 5,
+      "mode": "jax",
+      "elapsed": 0.002780146,
+      "per_step_ms": 0.9267153333333333
+    }
+  ],
+  "stats": {
+    "block": {
+      "median_ms": 1.7625796666666664,
+      "mean_ms": 2.1407355999999997,
+      "min_ms": 1.5860423333333333,
+      "max_ms": 3.328716
+    },
+    "single": {
+      "median_ms": 2.8390136666666663,
+      "mean_ms": 3.002313,
+      "min_ms": 2.2401969999999998,
+      "max_ms": 3.9657190000000004
+    },
+    "torch": {
+      "median_ms": 1.3326093333333333,
+      "mean_ms": 1.2873386666666666,
+      "min_ms": 0.8558443333333333,
+      "max_ms": 1.6324043333333333
+    },
+    "jax": {
+      "median_ms": 0.5972726666666667,
+      "mean_ms": 0.6355169333333334,
+      "min_ms": 0.464512,
+      "max_ms": 0.9267153333333333
+    }
+  },
+  "parity": [
+    {
+      "round": 1,
+      "mode": "single",
+      "w": {
+        "max_abs": 0,
+        "bit_equal": 16384,
+        "count": 16384
+      },
+      "m": {
+        "max_abs": 0,
+        "bit_equal": 16384,
+        "count": 16384
+      },
+      "v": {
+        "max_abs": 0,
+        "bit_equal": 16384,
+        "count": 16384
+      },
+      "pred": {
+        "max_abs": 0,
+        "bit_equal": 1024,
+        "count": 1024
+      },
+      "loss_native": 4.0208705333412,
+      "loss_peer": 4.0208705333412,
+      "loss_abs": 0,
+      "class_agreement": 16
+    },
+    {
+      "round": 1,
+      "mode": "torch",
+      "w": {
+        "max_abs": 4.666163341132679e-10,
+        "bit_equal": 4867,
+        "count": 16384
+      },
+      "m": {
+        "max_abs": 7.92582552323548e-13,
+        "bit_equal": 3716,
+        "count": 16384
+      },
+      "v": {
+        "max_abs": 4.0528580997317547e-17,
+        "bit_equal": 3197,
+        "count": 16384
+      },
+      "pred": {
+        "max_abs": 6.616755754418335e-13,
+        "bit_equal": 0,
+        "count": 1024
+      },
+      "loss_native": 4.0208705333412,
+      "loss_peer": 4.020870533340022,
+      "loss_abs": 1.177724584522366e-12,
+      "class_agreement": 16
+    },
+    {
+      "round": 1,
+      "mode": "jax",
+      "w": {
+        "max_abs": 3.6640357414796654e-11,
+        "bit_equal": 3295,
+        "count": 16384
+      },
+      "m": {
+        "max_abs": 3.086875373370379e-14,
+        "bit_equal": 3739,
+        "count": 16384
+      },
+      "v": {
+        "max_abs": 1.5556818867509294e-18,
+        "bit_equal": 3406,
+        "count": 16384
+      },
+      "pred": {
+        "max_abs": 2.4376854701468886e-13,
+        "bit_equal": 0,
+        "count": 1024
+      },
+      "loss_native": 4.0208705333412,
+      "loss_peer": 4.020870533341826,
+      "loss_abs": 6.261657858885883e-13,
+      "class_agreement": 16
+    },
+    {
+      "round": 2,
+      "mode": "single",
+      "w": {
+        "max_abs": 0,
+        "bit_equal": 16384,
+        "count": 16384
+      },
+      "m": {
+        "max_abs": 0,
+        "bit_equal": 16384,
+        "count": 16384
+      },
+      "v": {
+        "max_abs": 0,
+        "bit_equal": 16384,
+        "count": 16384
+      },
+      "pred": {
+        "max_abs": 0,
+        "bit_equal": 1024,
+        "count": 1024
+      },
+      "loss_native": 4.0208705333412,
+      "loss_peer": 4.0208705333412,
+      "loss_abs": 0,
+      "class_agreement": 16
+    },
+    {
+      "round": 2,
+      "mode": "torch",
+      "w": {
+        "max_abs": 4.666163341132679e-10,
+        "bit_equal": 4867,
+        "count": 16384
+      },
+      "m": {
+        "max_abs": 7.92582552323548e-13,
+        "bit_equal": 3716,
+        "count": 16384
+      },
+      "v": {
+        "max_abs": 4.0528580997317547e-17,
+        "bit_equal": 3197,
+        "count": 16384
+      },
+      "pred": {
+        "max_abs": 6.616755754418335e-13,
+        "bit_equal": 0,
+        "count": 1024
+      },
+      "loss_native": 4.0208705333412,
+      "loss_peer": 4.020870533340022,
+      "loss_abs": 1.177724584522366e-12,
+      "class_agreement": 16
+    },
+    {
+      "round": 2,
+      "mode": "jax",
+      "w": {
+        "max_abs": 3.6640357414796654e-11,
+        "bit_equal": 3295,
+        "count": 16384
+      },
+      "m": {
+        "max_abs": 3.086875373370379e-14,
+        "bit_equal": 3739,
+        "count": 16384
+      },
+      "v": {
+        "max_abs": 1.5556818867509294e-18,
+        "bit_equal": 3406,
+        "count": 16384
+      },
+      "pred": {
+        "max_abs": 2.4376854701468886e-13,
+        "bit_equal": 0,
+        "count": 1024
+      },
+      "loss_native": 4.0208705333412,
+      "loss_peer": 4.020870533341826,
+      "loss_abs": 6.261657858885883e-13,
+      "class_agreement": 16
+    },
+    {
+      "round": 3,
+      "mode": "single",
+      "w": {
+        "max_abs": 0,
+        "bit_equal": 16384,
+        "count": 16384
+      },
+      "m": {
+        "max_abs": 0,
+        "bit_equal": 16384,
+        "count": 16384
+      },
+      "v": {
+        "max_abs": 0,
+        "bit_equal": 16384,
+        "count": 16384
+      },
+      "pred": {
+        "max_abs": 0,
+        "bit_equal": 1024,
+        "count": 1024
+      },
+      "loss_native": 4.0208705333412,
+      "loss_peer": 4.0208705333412,
+      "loss_abs": 0,
+      "class_agreement": 16
+    },
+    {
+      "round": 3,
+      "mode": "torch",
+      "w": {
+        "max_abs": 4.666163341132679e-10,
+        "bit_equal": 4867,
+        "count": 16384
+      },
+      "m": {
+        "max_abs": 7.92582552323548e-13,
+        "bit_equal": 3716,
+        "count": 16384
+      },
+      "v": {
+        "max_abs": 4.0528580997317547e-17,
+        "bit_equal": 3197,
+        "count": 16384
+      },
+      "pred": {
+        "max_abs": 6.616755754418335e-13,
+        "bit_equal": 0,
+        "count": 1024
+      },
+      "loss_native": 4.0208705333412,
+      "loss_peer": 4.020870533340022,
+      "loss_abs": 1.177724584522366e-12,
+      "class_agreement": 16
+    },
+    {
+      "round": 3,
+      "mode": "jax",
+      "w": {
+        "max_abs": 3.6640357414796654e-11,
+        "bit_equal": 3295,
+        "count": 16384
+      },
+      "m": {
+        "max_abs": 3.086875373370379e-14,
+        "bit_equal": 3739,
+        "count": 16384
+      },
+      "v": {
+        "max_abs": 1.5556818867509294e-18,
+        "bit_equal": 3406,
+        "count": 16384
+      },
+      "pred": {
+        "max_abs": 2.4376854701468886e-13,
+        "bit_equal": 0,
+        "count": 1024
+      },
+      "loss_native": 4.0208705333412,
+      "loss_peer": 4.020870533341826,
+      "loss_abs": 6.261657858885883e-13,
+      "class_agreement": 16
+    },
+    {
+      "round": 4,
+      "mode": "single",
+      "w": {
+        "max_abs": 0,
+        "bit_equal": 16384,
+        "count": 16384
+      },
+      "m": {
+        "max_abs": 0,
+        "bit_equal": 16384,
+        "count": 16384
+      },
+      "v": {
+        "max_abs": 0,
+        "bit_equal": 16384,
+        "count": 16384
+      },
+      "pred": {
+        "max_abs": 0,
+        "bit_equal": 1024,
+        "count": 1024
+      },
+      "loss_native": 4.0208705333412,
+      "loss_peer": 4.0208705333412,
+      "loss_abs": 0,
+      "class_agreement": 16
+    },
+    {
+      "round": 4,
+      "mode": "torch",
+      "w": {
+        "max_abs": 4.666163341132679e-10,
+        "bit_equal": 4867,
+        "count": 16384
+      },
+      "m": {
+        "max_abs": 7.92582552323548e-13,
+        "bit_equal": 3716,
+        "count": 16384
+      },
+      "v": {
+        "max_abs": 4.0528580997317547e-17,
+        "bit_equal": 3197,
+        "count": 16384
+      },
+      "pred": {
+        "max_abs": 6.616755754418335e-13,
+        "bit_equal": 0,
+        "count": 1024
+      },
+      "loss_native": 4.0208705333412,
+      "loss_peer": 4.020870533340022,
+      "loss_abs": 1.177724584522366e-12,
+      "class_agreement": 16
+    },
+    {
+      "round": 4,
+      "mode": "jax",
+      "w": {
+        "max_abs": 3.6640357414796654e-11,
+        "bit_equal": 3295,
+        "count": 16384
+      },
+      "m": {
+        "max_abs": 3.086875373370379e-14,
+        "bit_equal": 3739,
+        "count": 16384
+      },
+      "v": {
+        "max_abs": 1.5556818867509294e-18,
+        "bit_equal": 3406,
+        "count": 16384
+      },
+      "pred": {
+        "max_abs": 2.4376854701468886e-13,
+        "bit_equal": 0,
+        "count": 1024
+      },
+      "loss_native": 4.0208705333412,
+      "loss_peer": 4.020870533341826,
+      "loss_abs": 6.261657858885883e-13,
+      "class_agreement": 16
+    },
+    {
+      "round": 5,
+      "mode": "single",
+      "w": {
+        "max_abs": 0,
+        "bit_equal": 16384,
+        "count": 16384
+      },
+      "m": {
+        "max_abs": 0,
+        "bit_equal": 16384,
+        "count": 16384
+      },
+      "v": {
+        "max_abs": 0,
+        "bit_equal": 16384,
+        "count": 16384
+      },
+      "pred": {
+        "max_abs": 0,
+        "bit_equal": 1024,
+        "count": 1024
+      },
+      "loss_native": 4.0208705333412,
+      "loss_peer": 4.0208705333412,
+      "loss_abs": 0,
+      "class_agreement": 16
+    },
+    {
+      "round": 5,
+      "mode": "torch",
+      "w": {
+        "max_abs": 4.666163341132679e-10,
+        "bit_equal": 4867,
+        "count": 16384
+      },
+      "m": {
+        "max_abs": 7.92582552323548e-13,
+        "bit_equal": 3716,
+        "count": 16384
+      },
+      "v": {
+        "max_abs": 4.0528580997317547e-17,
+        "bit_equal": 3197,
+        "count": 16384
+      },
+      "pred": {
+        "max_abs": 6.616755754418335e-13,
+        "bit_equal": 0,
+        "count": 1024
+      },
+      "loss_native": 4.0208705333412,
+      "loss_peer": 4.020870533340022,
+      "loss_abs": 1.177724584522366e-12,
+      "class_agreement": 16
+    },
+    {
+      "round": 5,
+      "mode": "jax",
+      "w": {
+        "max_abs": 3.6640357414796654e-11,
+        "bit_equal": 3295,
+        "count": 16384
+      },
+      "m": {
+        "max_abs": 3.086875373370379e-14,
+        "bit_equal": 3739,
+        "count": 16384
+      },
+      "v": {
+        "max_abs": 1.5556818867509294e-18,
+        "bit_equal": 3406,
+        "count": 16384
+      },
+      "pred": {
+        "max_abs": 2.4376854701468886e-13,
+        "bit_equal": 0,
+        "count": 1024
+      },
+      "loss_native": 4.0208705333412,
+      "loss_peer": 4.020870533341826,
+      "loss_abs": 6.261657858885883e-13,
+      "class_agreement": 16
+    }
+  ]
+}
