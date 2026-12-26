@@ -54,7 +54,7 @@
     "temporary_group_receipt_seal_creations_old": 62,
     "temporary_group_receipt_seal_creations_new": 0
   },
-  "status": "source_initialization_verified_strict_publication_running",
+  "status": "source_initialization_verified_parallel_strict_publication_running",
   "billion_materialized_and_updated": false,
   "first_stage_initialization": {
     "mode": "init",
@@ -131,5 +131,24 @@
       }
     ],
     "wall_s": 1009.450132480
+  },
+  "promotion_recovery": {
+    "sequential_error": "تجاوز حد خطوات التنفيذ",
+    "manifest_created_by_sequential_attempt": false,
+    "all_1b_initialized_payloads_reused": true,
+    "compiler_commit": "51f8123aeda5235eae640b3403be4e10d062c135",
+    "seed_sha256": "197b5d134877265f09139233d32460a9c6b9ba806851fbfb6aa048e15b542e12",
+    "worker_vm_limits_unchanged": true,
+    "worker_count_max": 7,
+    "experts_per_worker_max": 32,
+    "all_payloads_rehashed": true,
+    "worker_exit_aggregation": true,
+    "primitive_tests_pass": true,
+    "healthy_33m_manifest_bit_identical": true,
+    "healthy_33m_wall_s": 73.877808896,
+    "missing_child_rejected": true,
+    "wrong_root_rejected": true,
+    "physical_hosts": 1,
+    "distributed_atomicity_claim": false
   }
 }
