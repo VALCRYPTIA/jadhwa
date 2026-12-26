@@ -41,10 +41,14 @@ Numerical output: [58,64,139,154]. Native IEEE/vector use is explicit; the porta
 | Prior → optimized file pipeline, same sealed model and data | 902 → 246 s |
 | Prior → optimized peak RSS per worker | 77,772 → 43,736 KiB |
 
-[Full numerical verification](أدلة/trillion-repeated-flow.md) · [Measured speed and memory](أدلة/operating-efficiency.md). The trillion figure measures logical repeated-batch work, not distinct rows or a trillion materialized Jadhwa operations. Physically expanded tiled PyTorch remains faster in this workload (181.385 s in the latest comparison). No generalized superiority or qualified GPU/TPU/NPU training is claimed. The operating ceiling is unchanged.
+[Full numerical verification](أدلة/trillion-repeated-flow.md) · [Measured speed and memory](أدلة/operating-efficiency.md). The trillion figure measures logical repeated-batch work, not distinct rows or a trillion materialized Jadhwa operations. The earlier physically expanded tiled PyTorch reference took 181.385 s. In the [newer comparison](أدلة/comparison-1.1.0.md), the mathematically equivalent compressed PyTorch baseline took 10.117 s including verification but without sealed publication. Neither has the same execution/publication contract as Jadhwa's 246 s file pipeline; neither is a matched speed ratio. No generalized superiority or qualified GPU/TPU/NPU training is claimed. The operating ceiling is unchanged.
 
 [Previous release 1.0.0](أدلة/release-1.0.0.md) · [Changelog](CHANGELOG.md) · [Evidence](أدلة) · [Masfufa license](اعتماديات/مصفوفة-LICENSE.txt).
 
 **Release gate:** 105 successful test programs and one expected overflow rejection; the public CLI repeated the full qualified update in 246 seconds with all 4,356 destination files byte-identical and the independent FP64 gate passed. [Qualification evidence](أدلة/release-1.1.0-rc.1-tests.json).
 
 [1.1.0 competitor comparison](أدلة/comparison-1.1.0.md): five warm rounds on two workloads and three compressed full-shape runs per reference, including numerical parity and explicit performance limitations.
+
+## Experimental packed bank (not the stable release ceiling)
+
+This branch contains an independently verified 128-million-parameter FP64 bank of 128 linear experts, with every stored parameter updated. It is not a connected trillion-parameter model. The maximum weight discrepancy against the PyTorch reference is 6.938893903907228e-18; the two generations occupy 2.048 GB of raw payload in 256 binary files. [Experiment evidence](أدلة/packed-parameter-bank.md) · [Readiness and two-host qualification gate](أدلة/packed-bank-readiness.md). The qualified 1.1.0 operating envelope remains unchanged.

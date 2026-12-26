@@ -1,0 +1,81 @@
+{
+  "schema": "packed-bank-readiness-v1",
+  "date": "2026-12-26",
+  "packed_bank_evidence_commit": "2663ee16bf990866969f2ee9e4edc06f17d11411",
+  "compiler_commit": "5beadb41ff8f0cfc55f0c95f6be8cdec55d7a599",
+  "rebuilt_seed_sha256": "3b649481000b9a952657aed72e5882cfb6844dd47a8ac3fbdd9a95deef64187e",
+  "environment": {
+    "cpu": "AMD EPYC 9V74",
+    "logical_cores_visible": 9,
+    "parallel_workers": 2,
+    "physical_hosts": 1,
+    "physical_volumes_distinct": false
+  },
+  "fault": {
+    "partial_payload_bytes": 32768,
+    "group_expected_bytes": 262144,
+    "exit_code": 137,
+    "group_receipt_absent": true,
+    "bank_manifest_absent": true,
+    "rejections": [
+      "leaf",
+      "node",
+      "publish",
+      "read"
+    ],
+    "source_hashes_before_after_equal": [
+      "30884644d99aa07dd93d88281f936c9cfdb56a9518069c601b84d9b21b70209b",
+      "541af5dc8eae0a2b468f603affc22a93af238117434f2d69b8f10e55f61192a1"
+    ],
+    "boundary_reads_bit_equal": 4,
+    "generation_rebuild_new_root": true,
+    "generation_link_test": true,
+    "automatic_resume_claim": false,
+    "power_loss_verified": false
+  },
+  "phase_wall_s": {
+    "data": 0.966901248,
+    "init_groups": 41.132244992,
+    "source_audit": 3.877385984,
+    "source_publish_and_test": 1.824112640,
+    "fault": 0.441854208,
+    "rebuild_groups": 34.014041344,
+    "rebuilt_audit": 3.702372096,
+    "rebuilt_publish_and_test": 1.613403904,
+    "fresh_rebuild_total": 39.349723392
+  },
+  "reference": {
+    "materialized_parameters": 2000000,
+    "changed": 2000000,
+    "bit_equal": 1997410,
+    "weight_max_abs": 6.938893903907228E-18,
+    "bias_max_abs": 0.0,
+    "post_loss_max_abs": 0.0,
+    "mean_mse_before": 17.575360904823643,
+    "mean_mse_after": 17.56387289051137,
+    "physical_payload_bytes_two_generations": 32000000,
+    "physical_payload_files_two_generations": 4,
+    "source_seal": "93bafe4bdc684d9f742210642c22fa78d0d7d18fe784acdc9faa06a17829a50e",
+    "rebuilt_seal": "1f022a12e0b812c4de100072334d70f22984bda949aebc81c730266c2212f4ed",
+    "data_seal": "fec92aa4b8cb8a6f8df22a1c6ea2a6eed2003630c642cf79701e4f8be9af0f7b",
+    "torch": "2.9.1+cpu",
+    "dtype": "FP64",
+    "reference_threads": 1,
+    "elapsed_s": 1.2334488760000113,
+    "pass": true
+  },
+  "qualified_stage128_parameters": 128000000,
+  "full_trillion_materialized": false,
+  "actual_two_hosts_verified": false,
+  "planning": {
+    "weights_bytes_per_parameter": 8,
+    "groups_per_expert": 31,
+    "group_receipt_and_seal_creations_per_expert": 62,
+    "trillion_sgd_two_generations_raw_bytes": 16000000000000,
+    "trillion_sgd_three_pass_application_payload_bytes": 24000000000000,
+    "trillion_sgd_one_hour_aggregate_application_throughput_bytes_per_s": 6666666666.666667,
+    "hypothetical_adamw_two_generations_raw_bytes": 48000000000000,
+    "hypothetical_adamw_three_pass_application_payload_bytes": 72000000000000,
+    "adamw_packed_bank_implemented": false
+  }
+}
