@@ -6,28 +6,52 @@
 
 Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. This stable release qualifies CPU paths only and adds an optional local packed parameter bank. Unqualified accelerator export and network transport remain experimental.
 
-## Entry points
+## Which entry point should I choose?
 
-The pinned MIT Masfufa source is vendored here; no private repository or separate account is needed to resolve it. Use the separately pinned Burhan compilers in the [1.2.0 setup guide](أدلة/release-1.2.0.md). Existing 1.1.0 paths retain their compiler pins; the bank uses a specific native extension.
+- **First neural network or learning experiment:** [portable runtime](جذوة_تشغيل.برهان).
+- **Native FP64 training and checkpoint/restart on Linux x86-64:** [native runtime](جذوة_أصلية.برهان).
+- **Operation graphs or plan transport:** pick either portable or native graph runtime, not both.
+- **Larger file-backed data:** pick the flow and file interfaces.
+- **Physically stored independent experts:** use the packed bank within its separate qualification envelope.
+
+## Getting started
+
+The pinned MIT Masfufa source is vendored here; no private repository or separate account is needed to resolve it. Use the separately pinned Burhan compilers in the [1.2.0 setup guide](أدلة/release-1.2.0.md). Existing 1.1.0 paths retain their compiler pins; the bank uses a specific native extension. [Running tests](اختبارات/README.md) · [Ecosystem review](أدلة/ecosystem-2026-12-26.md).
 
 | Entry point | Use |
-|---|---|
-| `جذوة_تشغيل.برهان` | Portable tensor, differentiation and training; existing API retained |
-| `جذوة_أصلية.برهان` | Native Linux x86-64 CPU FP64 training and checkpoint/restart |
-| `جذوة_رسم.برهان` / `جذوة_رسم_أصلية.برهان` | Lightweight graph execution and plan transport; training, differentiation, tiling and accumulation are separate opt-in modules |
-| `جذوة_تدفق.برهان` | File-backed sharded layers and explicit repeated-batch flow library |
-| `واجهة_دفعات.برهان` | JSON batch matmul and explicit backward integration |
-| `واجهة_طبقة_ملفية.برهان` / `واجهة_تدفق_ملفي.برهان` | Ingest actual FP64 data, initialize, train, resume, audit and strictly publish |
-| `واجهة_بنك_ثنائي.برهان` | Optional local independent-expert bank: initialize, one-row SGD update, strictly seal |
+| :--- | :--- |
+| [`جذوة_تشغيل.برهان`](جذوة_تشغيل.برهان) | Portable tensor, autodiff and training |
+| [`جذوة_أصلية.برهان`](جذوة_أصلية.برهان) | Native Linux x86-64 FP64 training and checkpoints |
+| [`جذوة_رسم.برهان`](جذوة_رسم.برهان) | Portable graph runtime |
+| [`جذوة_رسم_أصلية.برهان`](جذوة_رسم_أصلية.برهان) | Native FP64 graph runtime |
+| [`جذوة_تدفق.برهان`](جذوة_تدفق.برهان) | Sharded layers and file-backed flow |
+| [`واجهة_دفعات.برهان`](واجهة_دفعات.برهان) | JSON batch matmul and explicit backward |
+| [`واجهة_طبقة_ملفية.برهان`](واجهة_طبقة_ملفية.برهان) | Real FP64 ingest, initialize, train and checkpoint |
+| [`واجهة_تدفق_ملفي.برهان`](واجهة_تدفق_ملفي.برهان) | Flow, resume, audit and strict publication |
+| [`واجهة_بنك_ثنائي.برهان`](واجهة_بنك_ثنائي.برهان) | Independent expert bank, one-row SGD, strict sealing |
 
-```text
+### Portable graph example
+
+```burhan
 استورد "جذوة_رسم.برهان"
+
 اجعل خطة = محرك_خطة([[2،3]،[3،2]]،[["ضرب"،0،1]]،2)
-اجعل ر = محرك_نفذ(محرك_اختر("CPU"،"FP64-ordered"،باطل)،خطة،[[2،3،[1،2،3،4،5،6]]،[3،2،[7،8،9،10،11،12]]])
+اجعل مزود = محرك_اختر("CPU"،"FP64-ordered"،باطل)
+اجعل أ = [2،3،[1،2،3،4،5،6]]
+اجعل ب = [3،2،[7،8،9،10،11،12]]
+اجعل ر = محرك_نفذ(مزود،خطة،[أ،ب])
+
 اطبع_سطر ر
 ```
 
 Numerical output: [58,64,139,154]. Native IEEE/vector use is explicit; the portable and native graph providers are mutually exclusive imports.
+
+## Repository layout
+
+- Root: public entry points and compatible library module imports.
+- [اختبارات/](اختبارات): Burhan tests and their helpers.
+- [اعتماديات/](اعتماديات): pinned Masfufa dependency and license.
+- [أدلة/](أدلة): qualification evidence, measurements and operational contracts.
 
 ## Qualified operating envelope and performance
 

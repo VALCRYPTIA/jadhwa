@@ -22,14 +22,14 @@
 **للبنك الثنائي** (الخدمات 1044–1047 والنشر الشجري بعوامل مستقلة): [برهان عند 51f8123aeda5235eae640b3403be4e10d062c135](https://github.com/LeaderX404/Burhan/tree/51f8123aeda5235eae640b3403be4e10d062c135).
 بصمة SHA-256 للبذرة المبنية المؤهلة:
 `197b5d134877265f09139233d32460a9c6b9ba806851fbfb6aa048e15b542e12`.
-من جذر ذلك الالتزام شغّل `./tools/burhan build ../jadhwa-bank-seed` في هدف جديد وتحقق من بصمة `seed`. ثم من جذر جذوة:
+من جذر ذلك الالتزام شغّل `./tools/burhan build ../jadhwa-bank-seed` في هدف جديد وتحقق من بصمة `seed`. ثم من جذر جذوة جهّز مساحة البناء الموضحة في [دليل الاختبارات](../اختبارات/README.md)؛ نفّذ الأوامر التالية داخلها باستخدام المسار المطلق لبذرة البنك:
 
 ```text
-../jadhwa-bank-seed/seed واجهة_بنك_ثنائي.برهان -o jadhwa-bank
-../jadhwa-bank-seed/seed اختبار_حد_بنك_مستقر.برهان -o bank-limit-test
+/path/to/jadhwa-bank-seed/seed واجهة_بنك_ثنائي.برهان -o jadhwa-bank
+/path/to/jadhwa-bank-seed/seed اختبار_حد_بنك_مستقر.برهان -o bank-limit-test
 ./bank-limit-test
-../jadhwa-bank-seed/seed اختبار_جيل_بنك_ثنائي.برهان -o bank-generation-test
-../jadhwa-bank-seed/seed اختبار_بيانات_بنك.برهان -o bank-data-test
+/path/to/jadhwa-bank-seed/seed اختبار_جيل_بنك_ثنائي.برهان -o bank-generation-test
+/path/to/jadhwa-bank-seed/seed اختبار_بيانات_بنك.برهان -o bank-data-test
 ```
 
 لا تستخدم البذرة الأولى 42bef6de / 7d594cd9 الواردة في السجل التاريخي؛ تجاوز النشر حد خطوات العملية الواحدة معها. إصلاح النشر النهائي يقسم القراءة الكاملة إلى عمليات عادية، حتى 7 عمال في الدفعة، ويشترط نجاح كل عامل قبل البيان؛ لا يرفع حد التنفيذ.
