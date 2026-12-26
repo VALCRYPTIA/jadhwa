@@ -55,5 +55,5 @@ This branch contains an independently verified 128-million-parameter FP64 bank o
 
 [Strict promotion gate](أدلة/packed-bank-strict-promotion.md): traverses the sealed tree and re-verifies each binary payload before publication; requires the new experimental compiler extension.
 
-## Experimental billion-parameter target
-[Whole-expert packed bank](أدلة/billion-packed-bank.md) is an ongoing physical FP64 qualification, not a completed billion-parameter result or stable release.
+## Experimental billion-parameter qualification
+[Whole-expert packed bank](أدلة/billion-packed-bank.md): **1,000,000,000 independent physical FP64 parameters updated, sealed and verified** (1,000 independent experts, one SGD update per expert). Maximum weight difference versus PyTorch: 6.9389e-18; post-update loss difference: zero. Single CPU host experimental qualification, not a connected model or stable release.
