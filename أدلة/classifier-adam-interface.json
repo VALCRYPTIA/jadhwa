@@ -1,0 +1,94 @@
+{
+  "small": {
+    "shape": [
+      4,
+      8,
+      8,
+      3
+    ],
+    "physical_parameters": 139,
+    "rows": 8,
+    "updates": 6,
+    "lines": 21,
+    "checkpoint_direct_exact": true,
+    "resume_exact": true,
+    "predict_direct_exact": true,
+    "independent_seal_exact": true,
+    "loss_before": 1.0981905539008392,
+    "loss_after": 1.0693293535041763,
+    "seal": "dbfaf8227c91902aefb6d0d7e939225b474622e8ceb8cc2627dd1381cbbadf6a"
+  },
+  "rejections": {
+    "bad_seal": {
+      "exit": 1,
+      "diagnostic": "checkpoint digest\n"
+    },
+    "tampered_checkpoint_line": {
+      "exit": 1,
+      "diagnostic": "checkpoint digest\n"
+    },
+    "modified_dataset": {
+      "exit": 1,
+      "diagnostic": "checkpoint digest\n"
+    },
+    "wrong_checkpoint_count": {
+      "exit": 1,
+      "diagnostic": "checkpoint bounds\n"
+    },
+    "wrong_shape": {
+      "exit": 1,
+      "diagnostic": "checkpoint bounds\n"
+    },
+    "all_zero_label": {
+      "exit": 1,
+      "diagnostic": "one hot\n"
+    },
+    "step9": {
+      "exit": 1,
+      "diagnostic": "step limit\n"
+    },
+    "part9": {
+      "exit": 1,
+      "diagnostic": "part count\n"
+    },
+    "seed0": {
+      "exit": 1,
+      "diagnostic": "seed\n"
+    },
+    "optimizer_invalid": {
+      "exit": 1,
+      "diagnostic": "optimizer\n"
+    },
+    "bad_operation": {
+      "exit": 1,
+      "diagnostic": "operation\n"
+    },
+    "missing_line": {
+      "exit": 1,
+      "diagnostic": "checkpoint line\n"
+    }
+  },
+  "large": {
+    "shape": [
+      60,
+      64,
+      64,
+      64,
+      64
+    ],
+    "physical_parameters": 16384,
+    "rows": 64,
+    "updates": 2,
+    "lines": 2051,
+    "checkpoint_direct_exact": true,
+    "resume_exact": true,
+    "predict_direct_exact": true,
+    "independent_seal_exact": true,
+    "loss_before": 4.158883307945452,
+    "loss_after": 4.155698829263109,
+    "seal": "9afd51a519f9ba974b4dba1bdaf7ec9fc467c8c5dc994a9df9ee4b53ea907a39"
+  },
+  "cli_sha256": "26aa54bfbe47266e133fd5f58a2168f9082faf52c76f83cc7484389c38401ecd",
+  "reference_sha256": "67f1afe94a13809993596f89767b6249c4343d2d33f02a54a7e57daa44d6dc63",
+  "note": "Direct Burhan resident AdamW checkpoint parity, exact inference and independent checksum; no new claims on peer FP64 or speed"
+}
