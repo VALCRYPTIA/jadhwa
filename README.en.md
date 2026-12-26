@@ -54,3 +54,6 @@ Numerical output: [58,64,139,154]. Native IEEE/vector use is explicit; the porta
 This branch contains an independently verified 128-million-parameter FP64 bank of 128 linear experts, with every stored parameter updated. It is not a connected trillion-parameter model. The maximum weight discrepancy against the PyTorch reference is 6.938893903907228e-18; the two generations occupy 2.048 GB of raw payload in 256 binary files. [Experiment evidence](أدلة/packed-parameter-bank.md) · [Readiness and two-host qualification gate](أدلة/packed-bank-readiness.md). The qualified 1.1.0 operating envelope remains unchanged.
 
 [Strict promotion gate](أدلة/packed-bank-strict-promotion.md): traverses the sealed tree and re-verifies each binary payload before publication; requires the new experimental compiler extension.
+
+## Experimental billion-parameter target
+[Whole-expert packed bank](أدلة/billion-packed-bank.md) is an ongoing physical FP64 qualification, not a completed billion-parameter result or stable release.

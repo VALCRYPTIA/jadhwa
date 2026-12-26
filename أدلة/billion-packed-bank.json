@@ -1,0 +1,72 @@
+{
+  "schema": "billion-packed-bank-v1",
+  "date": "2026-12-26",
+  "target_independent_parameters": 1000000000,
+  "target_experts": 1000,
+  "compiler_commit": "42bef6deb28753d47a88158eb85536ecfc2bb881",
+  "seed_sha256": "7d594cd9b3cb80d29db5f85962c79466e24a4e91283f04064853d77079ece709",
+  "smoke": {
+    "materialized_parameters": 2000000,
+    "changed": 2000000,
+    "bit_equal": 1997410,
+    "weight_max_abs": 6.938893903907228E-18,
+    "bias_max_abs": 0.0,
+    "post_loss_max_abs": 0.0,
+    "mean_mse_before": 17.575360904823643,
+    "mean_mse_after": 17.56387289051137,
+    "physical_payload_bytes_two_generations": 32000000,
+    "physical_payload_files_two_generations": 4,
+    "source_seal": "f2fa84834953e19f8517ff118c27de322209cdc6f679832a8d9cb9ac0b1ed8e0",
+    "rebuilt_seal": "6366649e55532eac230144d9912a59a87e82a73b1756903952d07f0062559059",
+    "data_seal": "fec92aa4b8cb8a6f8df22a1c6ea2a6eed2003630c642cf79701e4f8be9af0f7b",
+    "torch": "2.9.1+cpu",
+    "dtype": "FP64",
+    "reference_threads": 1,
+    "elapsed_s": 2.715292975000011,
+    "pass": true
+  },
+  "qualification": {
+    "source_and_destination_byte_identical_to_legacy": true,
+    "expert999_exact_all_values": true,
+    "higher_id_native_test_pass": true,
+    "strict_promotion_retained": true,
+    "legacy_init_and_leaf_s": 45.009630976,
+    "whole_expert_init_and_leaf_s": 6.086800384,
+    "legacy_train_and_leaf_s": 37.716413440,
+    "whole_expert_train_and_leaf_s": 10.087722752,
+    "workers": 2,
+    "not_including_promotion": true
+  },
+  "plan": {
+    "physical_hosts": 1,
+    "local_roots": 4,
+    "stage_expert_counts": [
+      128,
+      256,
+      512,
+      1000
+    ],
+    "target_raw_payload_bytes_two_generations": 16000000000,
+    "target_payload_files_two_generations": 2000,
+    "strict_sgd_application_payload_bytes": 32000000000,
+    "group_invocations_old_per_expert": 31,
+    "whole_expert_invocations": 1,
+    "temporary_group_receipt_seal_creations_old": 62,
+    "temporary_group_receipt_seal_creations_new": 0
+  },
+  "status": "running",
+  "billion_materialized_and_updated": false,
+  "first_stage_initialization": {
+    "mode": "init",
+    "lo": 0,
+    "hi": 128,
+    "parameters": 128000000,
+    "initialized_all_exact": true,
+    "payload_bytes": 1024000000,
+    "unique_inodes_in_range": 128,
+    "allocated_bytes": 1024458752,
+    "pass": true,
+    "elapsed_s": 5.1711676860004445,
+    "per_expert_evidence_sha256": "cc9634e14631eb6eca915570ef4653fa642ff7fa4e5a5d981769410b941b295b"
+  }
+}
