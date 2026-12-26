@@ -1,10 +1,14 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 1.2.0 stable release (CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.1 release candidate (CPU FP64)**
 
 [العربية](README.md) · [Release and setup guide](أدلة/release-1.2.0.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. This stable release qualifies CPU paths only and adds an optional local packed parameter bank. Unqualified accelerator export and network transport remain experimental.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. The 1.2.0 stable release on main qualifies CPU paths only and adds an optional local packed parameter bank. Unqualified accelerator export and network transport remain experimental.
+
+## 2.0.0 candidate status
+
+This is a qualification branch, not a stable release. It adds the [unified bank entry point](واجهة_بنك_موحدة.برهان) and canonical metadata path with general JSON fallback while retaining legacy entry points. [Qualification report](أدلة/release-2.0.0-rc.1.md) · [Prior matched billion-parameter evidence](أدلة/resident-final-jump.md). Ordered-reference bit parity is not equivalent to all external reduction orders; the multi-step PyTorch strict gate remains open. Unselected vector research and accelerators are not in the qualified runtime profile.
 
 ## Which entry point should I choose?
 
@@ -15,6 +19,8 @@ Jadhwa brings together dense tensors, reverse-mode differentiation, numerical ke
 - **Physically stored independent experts:** use the packed bank within its separate qualification envelope.
 
 ## Getting started
+
+The unified bank entry point requires the pinned native Burhan build described in the [2.0.0 qualification report](أدلة/release-2.0.0-rc.1.md); other Burhan binaries must not be assumed to include those optimizations.
 
 The pinned MIT Masfufa source is vendored here; no private repository or separate account is needed to resolve it. Use the separately pinned Burhan compilers in the [1.2.0 setup guide](أدلة/release-1.2.0.md). Existing 1.1.0 paths retain their compiler pins; the bank uses a specific native extension. [Running tests](اختبارات/README.md) · [Ecosystem review](أدلة/ecosystem-2026-12-26.md).
 
@@ -29,6 +35,7 @@ The pinned MIT Masfufa source is vendored here; no private repository or separat
 | [`واجهة_طبقة_ملفية.برهان`](واجهة_طبقة_ملفية.برهان) | Real FP64 ingest, initialize, train and checkpoint |
 | [`واجهة_تدفق_ملفي.برهان`](واجهة_تدفق_ملفي.برهان) | Flow, resume, audit and strict publication |
 | [`واجهة_بنك_ثنائي.برهان`](واجهة_بنك_ثنائي.برهان) | Independent expert bank, one-row SGD, strict sealing |
+| [`واجهة_بنك_موحدة.برهان`](واجهة_بنك_موحدة.برهان) | Resident worker, shared strict publisher and bounded node-range candidate |
 
 ### Portable graph example
 
