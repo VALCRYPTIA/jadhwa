@@ -1,0 +1,270 @@
+{
+  "experiment": "resident-packed-bank-final-jump",
+  "date": "2026-12-26",
+  "scope": "1000 independent linear experts x 1,000,000 FP64 weights and biases each; one synthetic row per expert, SGD/MSE; 1B distinct physical parameters, not a connected dense neural net",
+  "hardware": {
+    "cpu": "AMD EPYC 9V74",
+    "workers": 7,
+    "pinned_cpus": "0-6",
+    "memory_gib": 9.7,
+    "precision": "FP64"
+  },
+  "source": {
+    "pack_bank": "7ff0c6efe7c340b6808727670dcda6f666ea440ab9a059171cb1dddb7c65f455",
+    "pack_plan": "8b2b86d6447a6a53425c9be29a828224cfd8a9bef60886ef64d07bef4542445a",
+    "reference_bank": "dbe32d6572c3d575c6525724dca280a126e405252cb9699b28761c28165c8198",
+    "reference_plan": "e3a11baaac333c14c3dd58cb8330400e9326fc24dc2f50f8163a62671ffebe6c"
+  },
+  "unified_sha256": "67b9f6dc836133c67fcc494c952f84ffa572aeb7d5beeec20ce8189e535e4c55",
+  "generator_blob": "d946dcf45afe7d5be5fbc4dfdd5326f394a7ac74",
+  "order": [
+    "Jadhwa-r1",
+    "PyTorch-r1",
+    "JAX-r1",
+    "JAX-r2",
+    "PyTorch-r2",
+    "Jadhwa-r2",
+    "TensorFlow-r1",
+    "NumPy-r1"
+  ],
+  "gate": {
+    "max_weight_and_bias_abs": 7e-18,
+    "max_loss_abs": 1e-12
+  },
+  "historical_stable_1_2_0": {
+    "total_s": 2652.661549783,
+    "worker_s": 1772.035497513,
+    "nodes_s": 308.664260982,
+    "publish_s": 571.937194244,
+    "comparison": "historical measurement, not contemporaneous paired old stack"
+  },
+  "note": "Timed wall from worker start until successful strict publication. Manifest inventory, normalized-leaf checks and generation validation after publication not included. Worker timing includes data access, verification, framework setup, computation and payload output; native reference byte-compare vs peer numerical decode/compare are not identical adapters. No RSS claim. All arms 32 audited subtrees and 1000 distinct payload inodes, 8 GB each. Original retained input and reference untouched. Fresh outputs disposed after manifest; catalog seals differ because destination plan paths differ. Node-pair separately measures 32 level-one nodes and root on identical metadata; every generated node and seal byte-identical.",
+  "arms": {
+    "JAX-r1": {
+      "worker": 53.274123458,
+      "nodes": 5.988638683,
+      "publish": 16.217556011,
+      "total": 75.502699739,
+      "status": "complete",
+      "timestamps_ns": {
+        "workers-start": 1798317854853732400,
+        "workers-end": 1798317908127855900,
+        "nodes-start": 1798317908150237400,
+        "publish-start": 1798317914138876200,
+        "publish-end": 1798317930356432100
+      },
+      "manifest": "61fb4ed1e14635590266d9041b66feae40341b94e11fec54e4a68eaf80561b5d",
+      "seal": "63aabda9ba48c8b907c8d2212087a049f9c78a9b4031849d232e4951e4b16810",
+      "files": 1000,
+      "publish_subtrees": 32,
+      "version": "0.12.2",
+      "all_pass": true,
+      "max_weight_abs": 6.938893903907228e-18,
+      "max_bias_abs": 1.3552527156068805e-20,
+      "loss_diff": 0,
+      "changed": 1000000000,
+      "equal": 998714197
+    },
+    "JAX-r2": {
+      "worker": 51.455133082,
+      "nodes": 5.11163405,
+      "publish": 11.255886517,
+      "total": 67.833924092,
+      "status": "complete",
+      "timestamps_ns": {
+        "workers-start": 1798317971381508600,
+        "workers-end": 1798318022836641800,
+        "nodes-start": 1798318022847912200,
+        "publish-start": 1798318027959546000,
+        "publish-end": 1798318039215432700
+      },
+      "manifest": "61fb4ed1e14635590266d9041b66feae40341b94e11fec54e4a68eaf80561b5d",
+      "seal": "b25364604f94c6013f386564c2d2df7ce8ba12a6034d6dc51a0e09bb09bb9f1f",
+      "files": 1000,
+      "publish_subtrees": 32,
+      "version": "0.12.2",
+      "all_pass": true,
+      "max_weight_abs": 6.938893903907228e-18,
+      "max_bias_abs": 1.3552527156068805e-20,
+      "loss_diff": 0,
+      "changed": 1000000000,
+      "equal": 998714197
+    },
+    "Jadhwa-r1": {
+      "worker": 40.578624144,
+      "nodes": 6.767255983,
+      "publish": 14.981262864,
+      "total": 62.334197832,
+      "status": "complete",
+      "timestamps_ns": {
+        "workers-start": 1798317589191565300,
+        "workers-end": 1798317629770189600,
+        "nodes-start": 1798317629777244400,
+        "publish-start": 1798317636544500500,
+        "publish-end": 1798317651525763300
+      },
+      "manifest": "3a76aa42f4c82288527c5d93d27659db60402464e60d3969908c03c77d8129cf",
+      "seal": "0cbc63275da2a25bac5d27b0242b50c82f1729518d8196e7356516e33beef8af",
+      "files": 1000,
+      "publish_subtrees": 32,
+      "exact_raw_vs_reference": 1000
+    },
+    "Jadhwa-r2": {
+      "worker": 62.899374907,
+      "nodes": 8.562064128,
+      "publish": 14.926599815,
+      "total": 86.419639453,
+      "status": "complete",
+      "timestamps_ns": {
+        "workers-start": 1798318210382580000,
+        "workers-end": 1798318273281954800,
+        "nodes-start": 1798318273313555500,
+        "publish-start": 1798318281875619600,
+        "publish-end": 1798318296802219500
+      },
+      "manifest": "3a76aa42f4c82288527c5d93d27659db60402464e60d3969908c03c77d8129cf",
+      "seal": "d54d7fa4815a3e882cf04a0ecd8467b5ee325fac775c2c44842702887795cb26",
+      "files": 1000,
+      "publish_subtrees": 32,
+      "exact_raw_vs_reference": 1000
+    },
+    "NumPy-r1": {
+      "worker": 46.748129169,
+      "nodes": 5.303208905,
+      "publish": 9.327437231,
+      "total": 61.396618376,
+      "status": "complete",
+      "timestamps_ns": {
+        "workers-start": 1798318477541767200,
+        "workers-end": 1798318524289896400,
+        "nodes-start": 1798318524307739400,
+        "publish-start": 1798318529610948400,
+        "publish-end": 1798318538938385400
+      },
+      "manifest": "61fb4ed1e14635590266d9041b66feae40341b94e11fec54e4a68eaf80561b5d",
+      "seal": "7217e763ee46ff98290ba01b0fccbe67debffdc40ba68077c0999e7fd4ae8b14",
+      "files": 1000,
+      "publish_subtrees": 32,
+      "version": "2.5.5",
+      "all_pass": true,
+      "max_weight_abs": 6.938893903907228e-18,
+      "max_bias_abs": 1.3552527156068805e-20,
+      "loss_diff": 0,
+      "changed": 1000000000,
+      "equal": 998714197
+    },
+    "PyTorch-r1": {
+      "worker": 65.861790598,
+      "nodes": 7.406452656,
+      "publish": 15.620029813,
+      "total": 88.916673121,
+      "status": "complete",
+      "timestamps_ns": {
+        "workers-start": 1798317726835394800,
+        "workers-end": 1798317792697185500,
+        "nodes-start": 1798317792725585400,
+        "publish-start": 1798317800132038100,
+        "publish-end": 1798317815752068000
+      },
+      "manifest": "61fb4ed1e14635590266d9041b66feae40341b94e11fec54e4a68eaf80561b5d",
+      "seal": "44819c8a0e56f9c8deaf1902796e87dd44b48f3969efd32c4f8b718560bd71fc",
+      "files": 1000,
+      "publish_subtrees": 32,
+      "version": "2.9.1+cpu",
+      "all_pass": true,
+      "max_weight_abs": 6.938893903907228e-18,
+      "max_bias_abs": 1.3552527156068805e-20,
+      "loss_diff": 0,
+      "changed": 1000000000,
+      "equal": 998714197
+    },
+    "PyTorch-r2": {
+      "worker": 57.772210144,
+      "nodes": 4.303540975,
+      "publish": 15.299889822,
+      "total": 77.39507685,
+      "status": "complete",
+      "timestamps_ns": {
+        "workers-start": 1798318089587115800,
+        "workers-end": 1798318147359326000,
+        "nodes-start": 1798318147378762000,
+        "publish-start": 1798318151682303000,
+        "publish-end": 1798318166982192600
+      },
+      "manifest": "61fb4ed1e14635590266d9041b66feae40341b94e11fec54e4a68eaf80561b5d",
+      "seal": "56462276cc78a7b950406a90169276467cb3bbf019428d311fe66ba851c67ebb",
+      "files": 1000,
+      "publish_subtrees": 32,
+      "version": "2.9.1+cpu",
+      "all_pass": true,
+      "max_weight_abs": 6.938893903907228e-18,
+      "max_bias_abs": 1.3552527156068805e-20,
+      "loss_diff": 0,
+      "changed": 1000000000,
+      "equal": 998714197
+    },
+    "TensorFlow-r1": {
+      "worker": 54.97262598,
+      "nodes": 5.540589311,
+      "publish": 14.508610447,
+      "total": 75.054149226,
+      "status": "complete",
+      "timestamps_ns": {
+        "workers-start": 1798318358689663500,
+        "workers-end": 1798318413662289700,
+        "nodes-start": 1798318413694613000,
+        "publish-start": 1798318419235202300,
+        "publish-end": 1798318433743812900
+      },
+      "manifest": "61fb4ed1e14635590266d9041b66feae40341b94e11fec54e4a68eaf80561b5d",
+      "seal": "1f018fda38ec5cb5f1fa17929d04414730a67917263caf14bdc7935348238886",
+      "files": 1000,
+      "publish_subtrees": 32,
+      "version": "2.22.1",
+      "all_pass": true,
+      "max_weight_abs": 6.938893903907228e-18,
+      "max_bias_abs": 1.3552527156068805e-20,
+      "loss_diff": 0,
+      "changed": 1000000000,
+      "equal": 998714197
+    }
+  },
+  "avg": {
+    "Jadhwa": {
+      "worker": 51.738999525500006,
+      "nodes": 7.6646600555,
+      "publish": 14.953931339499999,
+      "total": 74.3769186425
+    },
+    "PyTorch": {
+      "worker": 61.817000371,
+      "nodes": 5.8549968155,
+      "publish": 15.4599598175,
+      "total": 83.15587498549999
+    },
+    "JAX": {
+      "worker": 52.36462827,
+      "nodes": 5.5501363665,
+      "publish": 13.736721264,
+      "total": 71.6683119155
+    },
+    "TensorFlow": {
+      "worker": 54.97262598,
+      "nodes": 5.540589311,
+      "publish": 14.508610447,
+      "total": 75.054149226
+    },
+    "NumPy": {
+      "worker": 46.748129169,
+      "nodes": 5.303208905,
+      "publish": 9.327437231,
+      "total": 61.396618376
+    }
+  },
+  "nodes": {
+    "parallel-r2": 4.31899512,
+    "parallel-r1": 4.887077536,
+    "serial-r2": 16.097700263,
+    "serial-r1": 30.105641623
+  }
+}
