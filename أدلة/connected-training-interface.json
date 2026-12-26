@@ -1,0 +1,66 @@
+{
+  "state_shape": [
+    4,
+    8,
+    8,
+    2
+  ],
+  "parameters": 130,
+  "updates": 12,
+  "checkpoint_resume_exact": true,
+  "previous_rc_parameters_bit_exact": true,
+  "previous_rc_predictions_bit_exact": true,
+  "losses_exact": true,
+  "canonical_sha256_exact": true,
+  "rejections": {
+    "incorrect_seal": {
+      "exit": 1,
+      "stderr": "state or digest\n"
+    },
+    "modified_state": {
+      "exit": 1,
+      "stderr": "state or digest\n"
+    },
+    "steps17": {
+      "exit": 1,
+      "stderr": "training contract\n"
+    },
+    "rows0": {
+      "exit": 1,
+      "stderr": "training contract\n"
+    },
+    "rate0": {
+      "exit": 1,
+      "stderr": "training contract\n"
+    },
+    "wrong_input_size": {
+      "exit": 1,
+      "stderr": "training contract\n"
+    },
+    "wrong_target_size": {
+      "exit": 1,
+      "stderr": "training contract\n"
+    },
+    "wrong_shape": {
+      "exit": 1,
+      "stderr": "initial state\n"
+    },
+    "wrong_weights": {
+      "exit": 1,
+      "stderr": "initial state\n"
+    },
+    "unknown_op": {
+      "exit": 1,
+      "stderr": "operation\n"
+    },
+    "too_large": {
+      "exit": 1,
+      "stderr": "request size\n"
+    }
+  },
+  "seal": "f4a854ec822c5ab53dbaf74d7820fcca75c52c1c69e2f77b13fd2870b9520194",
+  "binary_sha256": "5a61f74f50269e9fdb5c8e8bc527725c47b30990b3cb639079149df836fcad2f",
+  "burhan_assertions": 14,
+  "burhan_test_sha256": "f5d92de0c6a675c517916eedbbee95a81d6774432fbcf9504517f1aa75dadb97",
+  "note": "External CLI verification, exact reference outputs from prior RC connected fixture; not new peer speed or accuracy generalization"
+}
