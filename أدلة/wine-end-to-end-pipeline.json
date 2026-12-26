@@ -1,0 +1,258 @@
+{
+  "shape": [
+    13,
+    8,
+    8,
+    3
+  ],
+  "parameters": 211,
+  "training_rows": 141,
+  "holdout_rows": 37,
+  "updates": 112,
+  "train_steps": [
+    {
+      "step": 8,
+      "loss_before": 1.0985377159997838,
+      "loss_after": 0.9848969457201913,
+      "seal": "18fab534d7c54a3c2e0ac65319724130f9b6e819214ca90e470e09fbaac9869a"
+    },
+    {
+      "step": 16,
+      "loss_before": 0.9848969457201913,
+      "loss_after": 0.6427542122710005,
+      "seal": "884ca2bbc18b5b0ed2d8b4ca381e09686d6dfa5af797e7841e8f2e8de9878b24"
+    },
+    {
+      "step": 24,
+      "loss_before": 0.6427542122710005,
+      "loss_after": 0.29798285136654007,
+      "seal": "09b4c0f2fb03955c64ed1564cfaa5293f9212f9ad980b3692cc40b1daeea5c69"
+    },
+    {
+      "step": 32,
+      "loss_before": 0.29798285136654007,
+      "loss_after": 0.11481790977153816,
+      "seal": "38bff3bac1fbbaa65a5a08db5a2ae7f458867b57f92ee55d0fe666cfe36f255f"
+    },
+    {
+      "step": 40,
+      "loss_before": 0.11481790977153816,
+      "loss_after": 0.04043483477723958,
+      "seal": "fc0d32ab37b49a5278d22952844765bf0358754432d5e4c77712afd909a4746f"
+    },
+    {
+      "step": 48,
+      "loss_before": 0.04043483477723958,
+      "loss_after": 0.01815139499712955,
+      "seal": "5141c1f700c289b822aba713b69a2990d9ec1cbb2ce9c8022a222a986762d75b"
+    },
+    {
+      "step": 56,
+      "loss_before": 0.01815139499712955,
+      "loss_after": 0.009930969675442958,
+      "seal": "6953cfbcd9a74923ca93bbd3327e7a6c6934f41d2b5e5a5b2e76f96158576ce8"
+    },
+    {
+      "step": 64,
+      "loss_before": 0.009930969675442958,
+      "loss_after": 0.0062437538634973555,
+      "seal": "d91c150d6e14fedebca5c0b3a98ed3bfb127f8c6a3f0bd381a4fce417e0a6e28"
+    },
+    {
+      "step": 72,
+      "loss_before": 0.0062437538634973555,
+      "loss_after": 0.004424598203028755,
+      "seal": "9b676ec08f2c497cd7a114e4dbd8c842d0b2a4e46af3afc470c322f2f2386b1f"
+    },
+    {
+      "step": 80,
+      "loss_before": 0.004424598203028755,
+      "loss_after": 0.003383779490207654,
+      "seal": "57dcbf689a5ba9fca14fcebeb0c338bda032a9895c6a3f040929f0649f07736d"
+    },
+    {
+      "step": 88,
+      "loss_before": 0.003383779490207654,
+      "loss_after": 0.002730588129490749,
+      "seal": "48b321200a92e348a12fcdb7274c26c098885a3dcbcd45ce37ba7142b90813ad"
+    },
+    {
+      "step": 96,
+      "loss_before": 0.002730588129490749,
+      "loss_after": 0.002302039546718196,
+      "seal": "2610b5b1f4395a5dac8e702309bfbed492df13260d18b58e39d261b8e6a9875a"
+    },
+    {
+      "step": 104,
+      "loss_before": 0.002302039546718196,
+      "loss_after": 0.002000502975773148,
+      "seal": "16b0903f6189be48ef5ec464332e1f4304e58aa3ff846995ac063cb01a7444b7"
+    },
+    {
+      "step": 112,
+      "loss_before": 0.002000502975773148,
+      "loss_after": 0.0017732872507318542,
+      "seal": "911f4cb9db08d74572836503ae1b3f30bbc386b092ff92acb9c1e21cb080886b"
+    }
+  ],
+  "train_wall_seconds_includes_checkpoint_and_processes": 5.155359559001226,
+  "normalization_seal": "f4a4b1265d6def8aa5f9c11b3d95fa21cbe12b5f578bd241434ddd31d5e70ac3",
+  "checkpoint_seal": "911f4cb9db08d74572836503ae1b3f30bbc386b092ff92acb9c1e21cb080886b",
+  "model_seal": "aa443feebb20af03f3b9961ae820bdcfa7825ec218945cd055ef98790683cc8a",
+  "eval": {
+    "accuracy_loss": "000000000000f03ff5ef232e32d3793f",
+    "classes": 3,
+    "confusion": [
+      [
+        0,
+        0,
+        12
+      ],
+      [
+        1,
+        1,
+        15
+      ],
+      [
+        2,
+        2,
+        10
+      ]
+    ],
+    "confusion_format": "coo",
+    "correct": 37,
+    "ok": true,
+    "rows": 37,
+    "seal": "aa443feebb20af03f3b9961ae820bdcfa7825ec218945cd055ef98790683cc8a",
+    "support": [
+      12,
+      15,
+      10
+    ]
+  },
+  "prediction": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "holdout_labels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "holdout_accuracy": 1,
+  "heldout_cross_entropy": 0.006304927841707543,
+  "dataset_profile_default_rejected": {
+    "exit": 1,
+    "diagnostic": "part count\n"
+  },
+  "unknown_profile_rejected": {
+    "exit": 1,
+    "diagnostic": "profile\n"
+  },
+  "initial_weight_sha256": "f62be3cf90d0279cef80f8df45c8a4fec752ca90b5225e3d1efe34c1fe3118fa",
+  "final_weight_sha256": "66d6251a4c87451eb754d705caa52fa95f0a0a9ac8ea791ef0076f6719ab4b55",
+  "torch": {
+    "name": "PyTorch",
+    "version": "2.9.1+cpu",
+    "correct": 37,
+    "rows": 37,
+    "decision_agreement": 37,
+    "max_parameter_abs": 3.6637359812630166e-15,
+    "bit_equal": 13,
+    "parameters": 211,
+    "loss_holdout": 0.006304927841707548,
+    "training_wall_seconds_in_process_not_comparable_to_cli": 0.08114720199955627
+  },
+  "jax": {
+    "name": "JAX/Optax",
+    "version": "0.12.2",
+    "correct": 37,
+    "rows": 37,
+    "decision_agreement": 37,
+    "max_parameter_abs": 3.469446951953614e-15,
+    "bit_equal": 8,
+    "parameters": 211,
+    "loss_holdout": 0.006304927841707655,
+    "training_wall_seconds_in_process_not_comparable_to_cli": 0.7470345229958184
+  },
+  "baseline": {
+    "nearest_centroid_correct": 37,
+    "ridge_1e_6_correct": 37,
+    "rows": 37
+  },
+  "old_profile_regression_exact": true,
+  "classifier_sha256": "b43692871c218111e9ee08aaae85ed59c19f6f0eb0af4ea5311288399448abde",
+  "strict_parameter_gate": 7e-18,
+  "torch_strict_gate_pass": false,
+  "jax_strict_gate_pass": false,
+  "note": "Fixed Wine fold 0; no hyperparameter selection on held-out data, transform from training only; heldout evaluated once after 112 steps; 37/37 in Jadhwa, peers, and two classical baselines, so no unique superiority. End-to-end checkpoint/process time and in-process peer times not comparable."
+}
