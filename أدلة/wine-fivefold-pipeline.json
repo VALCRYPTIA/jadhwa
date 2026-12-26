@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "scope": "All 5 fixed folds of vendored Wine, 178 distinct heldout rows by split, no tuning, 112 AdamW SGD steps per fold (AdamW, CE), same 211-parameter connected shape, same train-only fit per fold, actual CLI chain. External peer frameworks as measurement only.",
+  "scope": "All 5 fixed folds of vendored Wine, 178 distinct heldout rows by split, no tuning, 112 AdamW updates with cross-entropy per fold, same 211-parameter connected shape, same train-only fit per fold, actual CLI chain. External peer frameworks as measurement only.",
   "strict_gate_weight_bias": 7e-18,
   "strict_gate_pass": false,
   "warning": "Accuracy parity, not new generalization or speed superiority. All train times include separate processes or in-process peer timings, not directly comparable.",
