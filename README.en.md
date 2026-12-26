@@ -1,14 +1,14 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 1.1.0 stable release (CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 1.2.0 stable release (CPU FP64)**
 
-[العربية](README.md) · [Release and setup guide](أدلة/release-1.1.0.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [Release and setup guide](أدلة/release-1.2.0.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. This stable release qualifies CPU paths only; unqualified accelerator export remains on the experimental branch.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. This stable release qualifies CPU paths only and adds an optional local packed parameter bank. Unqualified accelerator export and network transport remain experimental.
 
 ## Entry points
 
-The pinned MIT Masfufa source is vendored here; no private repository or separate account is needed to resolve it. Use the pinned Burhan compiler described in the [setup guide](أدلة/release-1.1.0-rc.1.md).
+The pinned MIT Masfufa source is vendored here; no private repository or separate account is needed to resolve it. Use the separately pinned Burhan compilers in the [1.2.0 setup guide](أدلة/release-1.2.0.md). Existing 1.1.0 paths retain their compiler pins; the bank uses a specific native extension.
 
 | Entry point | Use |
 |---|---|
@@ -18,6 +18,7 @@ The pinned MIT Masfufa source is vendored here; no private repository or separat
 | `جذوة_تدفق.برهان` | File-backed sharded layers and explicit repeated-batch flow library |
 | `واجهة_دفعات.برهان` | JSON batch matmul and explicit backward integration |
 | `واجهة_طبقة_ملفية.برهان` / `واجهة_تدفق_ملفي.برهان` | Ingest actual FP64 data, initialize, train, resume, audit and strictly publish |
+| `واجهة_بنك_ثنائي.برهان` | Optional local independent-expert bank: initialize, one-row SGD update, strictly seal |
 
 ```text
 استورد "جذوة_رسم.برهان"
@@ -41,19 +42,16 @@ Numerical output: [58,64,139,154]. Native IEEE/vector use is explicit; the porta
 | Prior → optimized file pipeline, same sealed model and data | 902 → 246 s |
 | Prior → optimized peak RSS per worker | 77,772 → 43,736 KiB |
 
-[Full numerical verification](أدلة/trillion-repeated-flow.md) · [Measured speed and memory](أدلة/operating-efficiency.md). The trillion figure measures logical repeated-batch work, not distinct rows or a trillion materialized Jadhwa operations. The earlier physically expanded tiled PyTorch reference took 181.385 s. In the [newer comparison](أدلة/comparison-1.1.0.md), the mathematically equivalent compressed PyTorch baseline took 10.117 s including verification but without sealed publication. Neither has the same execution/publication contract as Jadhwa's 246 s file pipeline; neither is a matched speed ratio. No generalized superiority or qualified GPU/TPU/NPU training is claimed. The operating ceiling is unchanged.
+[Full numerical verification](أدلة/trillion-repeated-flow.md) · [Measured speed and memory](أدلة/operating-efficiency.md). The trillion figure measures logical repeated-batch work, not distinct rows or a trillion materialized Jadhwa operations. The earlier physically expanded tiled PyTorch reference took 181.385 s. In the [newer comparison](أدلة/comparison-1.1.0.md), the mathematically equivalent compressed PyTorch baseline took 10.117 s including verification but without sealed publication. Neither has the same execution/publication contract as Jadhwa's 246 s file pipeline; neither is a matched speed ratio. No generalized superiority or qualified GPU/TPU/NPU training is claimed. The previous layer/flow ceiling is unchanged; the local packed bank has a separate qualification envelope.
 
 [Previous release 1.0.0](أدلة/release-1.0.0.md) · [Changelog](CHANGELOG.md) · [Evidence](أدلة) · [Masfufa license](اعتماديات/مصفوفة-LICENSE.txt).
 
-**Release gate:** 105 successful test programs and one expected overflow rejection; the public CLI repeated the full qualified update in 246 seconds with all 4,356 destination files byte-identical and the independent FP64 gate passed. [Qualification evidence](أدلة/release-1.1.0-rc.1-tests.json).
+**Historical 1.1.0 release gate:** 105 successful test programs and one expected overflow rejection; the public CLI repeated the full qualified update in 246 seconds with all 4,356 destination files byte-identical and the independent FP64 gate passed. [Qualification evidence](أدلة/release-1.1.0-rc.1-tests.json).
 
 [1.1.0 competitor comparison](أدلة/comparison-1.1.0.md): five warm rounds on two workloads and three compressed full-shape runs per reference, including numerical parity and explicit performance limitations.
 
-## Experimental packed bank (not the stable release ceiling)
+## Local physical billion-parameter bank (1.2.0)
 
-This branch contains an independently verified 128-million-parameter FP64 bank of 128 linear experts, with every stored parameter updated. It is not a connected trillion-parameter model. The maximum weight discrepancy against the PyTorch reference is 6.938893903907228e-18; the two generations occupy 2.048 GB of raw payload in 256 binary files. [Experiment evidence](أدلة/packed-parameter-bank.md) · [Readiness and two-host qualification gate](أدلة/packed-bank-readiness.md). The qualified 1.1.0 operating envelope remains unchanged.
+[Setup and release scope](أدلة/release-1.2.0.md) · [Physical billion evidence](أدلة/billion-packed-bank.md). **1,000,000,000 independent physical FP64 parameters** were updated, sealed and independently verified in one experiment across 1,000 linear experts, one SGD step on one synthetic row per expert. Maximum weight discrepancy against PyTorch: 6.938893903907228e-18; post-update loss difference: zero; 998,714,197 bit-identical values. Two generations occupy 16 GB raw across 2,000 physical payload files.
 
-[Strict promotion gate](أدلة/packed-bank-strict-promotion.md): traverses the sealed tree and re-verifies each binary payload before publication; requires the new experimental compiler extension.
-
-## Experimental billion-parameter qualification
-[Whole-expert packed bank](أدلة/billion-packed-bank.md): **1,000,000,000 independent physical FP64 parameters updated, sealed and verified** (1,000 independent experts, one SGD update per expert). Maximum weight difference versus PyTorch: 6.9389e-18; post-update loss difference: zero. Single CPU host experimental qualification, not a connected model or stable release.
+The trillion-address space is not materialized storage. Bank plans are capped at 1,000 experts and four distinct real local storage roots per generation, on one CPU host with exclusive file ownership during execution. This envelope is not a connected billion-parameter model, is separate from the earlier connected-layer bound, and does not qualify accelerator training, distributed publishing or power-loss durability. Historical 64M, 128M and loopback research evidence remains available; the network transport is not shipped in this release.

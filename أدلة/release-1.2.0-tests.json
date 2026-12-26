@@ -1,0 +1,742 @@
+{
+  "schema": "jadhwa-release-1.2.0-qualification-v1",
+  "version": "1.2.0",
+  "date": "2026-12-26",
+  "scope": "Linux x86-64 CPU FP64; local exclusive-root independent linear expert bank",
+  "main_base": "b327a1dc2ffeec635b45c4292106c85471899538",
+  "billion_evidence_commit": "2b0bd4ac91ee53bc0d96d4652375f04c37218ced",
+  "compiler_pins": {
+    "bank": {
+      "commit": "51f8123aeda5235eae640b3403be4e10d062c135",
+      "seed_sha256": "197b5d134877265f09139233d32460a9c6b9ba806851fbfb6aa048e15b542e12"
+    },
+    "portable": {
+      "commit": "231ffa78d6d3877f9cf6b2a3fa534a867ebcdb0f",
+      "seed_sha256": "f35f71b8fcb29ff8908a5dad80ac323d0db5e39dfcee281314a5ff57b62d0255"
+    },
+    "native": {
+      "commit": "aedc756829a7fe62fcbc1e11f3e25eb1fe483c0a",
+      "seed_sha256": "51f15c76e224813b1d5ab64f9c0c70ad15791637c49124044c6c909e146ce5ab"
+    }
+  },
+  "regression": {
+    "successful": 105,
+    "expected_rejection": 1,
+    "extra_subchecks": 7,
+    "program_records": [
+      {
+        "tier": "portable",
+        "program": "اختبار_اشتقاق.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_اشتقاق_مرجع.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_الثابت.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_التحديث_المباشر.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_التقييم.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_التجميع.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_التجميع_الثابت.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_الموتر.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_الدفعة.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_الرجوع_المحدد.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_تدريب_رسم.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_تراكم_رسم.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_الدمج.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_الشبكة.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_تشغيل.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_تصنيف.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_رسم_إصدار_محمول.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_عرض_الميزات.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_السوسن.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_مجزأ.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_مجزأ_فيض.برهان",
+        "result": "EXPECTED_REJECTION",
+        "exit": 1,
+        "verified_message": "عدد غير صالح أو خارج المجال"
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_دفعي_تصنيف.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_محرك_رسم.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_محرك_نقل.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_مستطيل.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_هامش.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_محرك_محمول.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_99_ترميز.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_بلاطات.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_نهضة.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_اشتقاق_أصلي.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_دافئ.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_واسع.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_اشتقاق_حد.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_99_عريض_تهيئة.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_التحديث_المباشر.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "portable",
+        "program": "اختبار_واسع_سعة.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_التجميع.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_التجميع_الثابت.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_الثابت.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_الدفعة.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_الموتر.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_التقييم.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_الرجوع_المحدد.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_الدمج.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_الشبكة.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_انتقائي_رفض.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_بلاطات_أصلي.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_انتقائي.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_تدريب_أصلي.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_السوسن.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_تراكم_رسم_أصلي.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_تدفق_رسم.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_تصنيف.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_تراكم_رسم_حد.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_تشغيل_أصلي.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_تطابق_صفوف.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_خام.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_خام_رفض.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_رسم_إصدار_أصلي.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_ضرب_دفعي.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_دفعي_تصنيف.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_دافئ.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_بلاطات_حد.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_عرض_الميزات.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_مجزأ_أصلي.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_مجزأ_انكماش.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_متكامل_رفض.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_مستطيل.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_محرك_متجه.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_دقة_تصنيف.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_محرك_أصلي.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_مقيم_استعادة.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_مقيم_أشكال.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_تبديل_محرك.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_مقيم_رفض.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_مقيم_صفر.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_نهضة.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_نواة_مشتركة.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_هامش.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_متكامل.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_مصفوفي.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_واسع.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_منصهر.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_هرمي_مرجع.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_واسع_سعة.برهان",
+        "result": "PASS",
+        "exit": 0
+      },
+      {
+        "tier": "native",
+        "program": "اختبار_مقيم_موسع_حدود.برهان",
+        "result": "PASS",
+        "exit": 0
+      }
+    ],
+    "legacy_input_records": [
+      {
+        "program": "اختبار_99_رفض.برهان",
+        "result": "PASS"
+      },
+      {
+        "program": "اختبار_99_استعادة.برهان",
+        "result": "PASS"
+      },
+      {
+        "program": "اختبار_99_مرحلة1.برهان",
+        "result": "PASS"
+      },
+      {
+        "program": "اختبار_99_صفوف.برهان",
+        "result": "PASS"
+      },
+      {
+        "program": "اختبار_السعة.برهان",
+        "result": "PASS"
+      },
+      {
+        "program": "اختبار_انتقائي_سعة.برهان",
+        "result": "PASS"
+      },
+      {
+        "program": "اختبار_خام_طويل_مرجع.برهان",
+        "result": "PASS"
+      },
+      {
+        "program": "اختبار_خام_طويل.برهان",
+        "result": "PASS"
+      },
+      {
+        "program": "اختبار_متجه_سعة.برهان",
+        "result": "PASS"
+      },
+      {
+        "program": "اختبار_مقيم_سعة.برهان",
+        "result": "PASS"
+      },
+      {
+        "program": "اختبار_خام_سعة.برهان",
+        "result": "PASS"
+      },
+      {
+        "program": "اختبار_مقيم_موسع_استعادة.برهان",
+        "result": "PASS"
+      },
+      {
+        "program": "اختبار_متكامل_سعة.برهان",
+        "result": "PASS"
+      },
+      {
+        "program": "اختبار_مقيم_موسع_دفعات.برهان",
+        "result": "PASS"
+      },
+      {
+        "program": "اختبار_منصهر_سعة.برهان",
+        "result": "PASS"
+      },
+      {
+        "program": "اختبار_نهضة_سعة.برهان",
+        "result": "PASS"
+      },
+      {
+        "program": "اختبار_نهضة_قصوى.برهان",
+        "result": "PASS"
+      }
+    ],
+    "subchecks": [
+      {
+        "program": "اختبار_خام_سعة.برهان",
+        "mode": "استعد",
+        "result": "PASS"
+      },
+      {
+        "program": "اختبار_خام_سعة.برهان",
+        "mode": "استعد_أصلي",
+        "result": "PASS"
+      },
+      {
+        "program": "اختبار_متكامل_سعة.برهان",
+        "mode": "استعد",
+        "result": "PASS"
+      },
+      {
+        "program": "اختبار_متكامل_سعة.برهان",
+        "mode": "استعد_أصلي",
+        "result": "PASS"
+      },
+      {
+        "program": "اختبار_مقيم_موسع_دفعات.برهان",
+        "mode": "single_equals_batch",
+        "result": "PASS"
+      },
+      {
+        "program": "اختبار_نهضة_سعة.برهان",
+        "mode": "restore_exact",
+        "result": "PASS"
+      },
+      {
+        "program": "اختبار_نهضة_قصوى.برهان",
+        "mode": "restore_exact",
+        "result": "PASS"
+      }
+    ],
+    "ci_ran": false,
+    "initial_harness_invocation_error_corrected": true
+  },
+  "bank_admission": {
+    "max_experts": 1000,
+    "parameters_per_expert": 1000000,
+    "max_storage_roots": 4,
+    "local_only": true,
+    "max_valid_plan_pass": true,
+    "over_limit_plan_rejected_without_manifest": true,
+    "five_roots_rejected": true,
+    "minimum_plan_pass": true,
+    "legacy_hex_address_helper_not_new_stable_interface": true
+  },
+  "full_billion_prior": {
+    "materialized_and_changed": 1000000000,
+    "bit_equal": 998714197,
+    "W_max_abs": 6.938893903907228e-18,
+    "B_max_abs": 1.3552527156068805e-20,
+    "post_loss_difference": 0,
+    "physical_payload_bytes_two_generations": 16000000000,
+    "unique_payload_files": 2000,
+    "actual_update_count_per_expert": 1
+  },
+  "candidate_read_only_audit": {
+    "source_subtrees_passed": 32,
+    "destination_subtrees_passed": 32,
+    "all_64_distinct": true,
+    "workers": 4,
+    "physical_hosts": 1,
+    "source_and_destination_boundary_tests_pass": true,
+    "generation_link_test_pass": true,
+    "wall_s": 1795.251864508,
+    "source_seal": "7ff0c6efe7c340b6808727670dcda6f666ea440ab9a059171cb1dddb7c65f455",
+    "destination_seal": "dbe32d6572c3d575c6525724dca280a126e405252cb9699b28761c28165c8198",
+    "full_billion_retraining_performed": false
+  },
+  "fresh_two_expert_smoke": {
+    "materialized_parameters": 2000000,
+    "both_strict_publishes_pass": true,
+    "all_four_raw_files_byte_identical_to_prior_verified_smoke": true,
+    "generation_link_pass": true,
+    "first_invocation_missing_required_expert_directories_corrected": true
+  },
+  "second_step_small": {
+    "pass_gate": true,
+    "changed": 2000000,
+    "bit_equal": 1996988,
+    "weight_max_abs": 6.938893903907228e-18,
+    "bias_max_abs": 0,
+    "post_update_loss_abs_diff": 0,
+    "mean_loss_before": 17.56387289051137,
+    "mean_loss_after": 17.552392385260994,
+    "source_generation": 1,
+    "dest_generation": 2,
+    "parent_seal": "b01079d3398def80681c1ea10a3fdb6c54780b48a482cdb844fa74aaeaa18c02",
+    "destination_seal": "c1f3c634daad728893966462c7e4337243ce0448a9096845a3aa661edac96ff1",
+    "torch": "2.9.1+cpu",
+    "dtype": "FP64",
+    "reference_threads": 1,
+    "unique_inodes": 4
+  },
+  "excluded": [
+    "TCP transport",
+    "hardware GPU/TPU/NPU training",
+    "multi-host atomicity",
+    "power-loss durability",
+    "physical trillion parameters",
+    "connected billion-parameter model",
+    "general training quality claim"
+  ],
+  "pass": true
+}
