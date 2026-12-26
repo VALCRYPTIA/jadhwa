@@ -40,5 +40,27 @@
     "power_loss_verified": false,
     "atomic_promotion_verified": false
   },
-  "strict_tree33_status": "running"
+  "strict_tree33_status": "complete",
+  "strict_tree33": {
+    "actual_materialized_parameters": 33000000,
+    "experts": 33,
+    "tree_depth": 2,
+    "roots": 4,
+    "physical_payload_files": 33,
+    "physical_payload_bytes": 264000000,
+    "all_initial_fp64_values_exact": true,
+    "all_block_digests_match": true,
+    "unique_file_inodes": 33,
+    "source_bank_seal": "a700e2e20e19334d091e69c9c82de554a06e5a06db9c4d9e669111a660c8c8d5",
+    "verification_s": 1.2807133589999466,
+    "trained_parameters": 0,
+    "pass": true,
+    "init_and_leaf_audit_wall_s": 229.444909312,
+    "strict_publish_wall_s": 77.549943808,
+    "lost_child_node_rejected": true,
+    "lost_child_node_exit": 1,
+    "lost_child_node_manifest_absent": true,
+    "lost_child_node_seal_absent": true,
+    "cli_boundaries_pass": true
+  }
 }
