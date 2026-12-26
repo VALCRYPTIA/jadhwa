@@ -1,0 +1,83 @@
+{
+  "small": {
+    "parameters": 139,
+    "rows": 8,
+    "correct": 3,
+    "classes": 3,
+    "accuracy": 0.375,
+    "cross_entropy": 1.0693293535041763,
+    "confusion_exact": true,
+    "support_exact": true,
+    "accuracy_bits_exact": true,
+    "loss_bits_exact": true,
+    "repeat_exact": true
+  },
+  "rejections": {
+    "label_negative": {
+      "exit": 1,
+      "diagnostic": "evaluation contract\n"
+    },
+    "label_oob": {
+      "exit": 1,
+      "diagnostic": "evaluation contract\n"
+    },
+    "label_float": {
+      "exit": 1,
+      "diagnostic": "evaluation contract\n"
+    },
+    "label_count_mismatch": {
+      "exit": 1,
+      "diagnostic": "evaluation contract\n"
+    },
+    "bad_label_json": {
+      "exit": 1,
+      "diagnostic": "label JSON\n"
+    },
+    "bad_input": {
+      "exit": 1,
+      "diagnostic": "evaluation contract\n"
+    },
+    "bad_seal": {
+      "exit": 1,
+      "diagnostic": "model or digest\n"
+    },
+    "modified_weight": {
+      "exit": 1,
+      "diagnostic": "model or digest\n"
+    },
+    "batches_zero": {
+      "exit": 1,
+      "diagnostic": "model or batch header\n"
+    },
+    "batches_nine": {
+      "exit": 1,
+      "diagnostic": "model or batch header\n"
+    },
+    "bad_parameters": {
+      "exit": 1,
+      "diagnostic": "model or batch header\n"
+    },
+    "missing_data": {
+      "exit": 1,
+      "diagnostic": "label size\n"
+    }
+  },
+  "large": {
+    "parameters": 16384,
+    "rows": 64,
+    "correct": 1,
+    "classes": 64,
+    "accuracy": 0.015625,
+    "cross_entropy": 4.155698829263109,
+    "confusion_exact": true,
+    "support_exact": true,
+    "accuracy_bits_exact": true,
+    "loss_bits_exact": true,
+    "repeat_exact": true
+  },
+  "binary_sha256": "9a47c0e95b7a528b80d9d1bc4f8bb065c8f731497256f869f31c42dd3bbc3c1a",
+  "test_sha256": "c5076c44486078f9fdda64188999d136f4136bde1b046cff46fc6710a49e4b74",
+  "burhan_checks": 9,
+  "confusion_encoding": "ordered sparse COO [true_class, prediction, count], absent=0",
+  "note": "Synthetic training fixtures are not generalization evidence. Dense 64x64 output exceeded current JSON serialization limit; sparse exact encoding fixed. Exact accuracy/counts verified against independent class counts; loss separately matched direct Burhan ordered loss."
+}
