@@ -1,0 +1,44 @@
+{
+  "schema": "packed-bank-strict-promotion-v1",
+  "date": "2026-12-26",
+  "compiler_commit": "fe1da2617ad91524cd52bc4dcd0045f789f41def",
+  "seed_sha256": "e4976d07ae7ae49d954c7b58c05f83c8e9b2493aa15024f85bd00910a20b428f",
+  "experiment": {
+    "physical_hosts": 1,
+    "fixture_parameters": 2000000,
+    "legacy_publish_with_missing_shard_exit": 0,
+    "legacy_missing_shard_read_exit": 1,
+    "prior_generation_readable": true,
+    "strict_rejections": [
+      "shard-lost",
+      "payload-lost",
+      "truncated",
+      "extra",
+      "interior-corrupt",
+      "leaf-lost",
+      "leaf-corrupt",
+      "root-corrupt"
+    ],
+    "rejected_manifest_and_seal_absent": true,
+    "healthy_manifest_bit_identical_to_legacy": true,
+    "prior_payload_hashes_unchanged": true,
+    "prior_boundary_reads_unchanged": true,
+    "healthy_promotion_wall_s": 7.104429056,
+    "healthy_promotion_read_payload_bytes": 16000000,
+    "compiler_primitive_pass": true,
+    "legacy_io_pass": true,
+    "fp64_encoding_regression_pass": true,
+    "native_training_regression_pass": true,
+    "generation_link_pass": true
+  },
+  "planning": {
+    "sgd_payload_passes": 4,
+    "trillion_raw_two_generations_bytes": 16000000000000,
+    "trillion_four_pass_application_payload_bytes": 32000000000000,
+    "hypothetical_adamw_four_pass_application_payload_bytes": 96000000000000,
+    "physical_multi_host_verified": false,
+    "power_loss_verified": false,
+    "atomic_promotion_verified": false
+  },
+  "strict_tree33_status": "running"
+}
