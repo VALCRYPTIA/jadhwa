@@ -1,0 +1,75 @@
+{
+  "dataset": "Wine fixed fold0 from vendored fixture, features only",
+  "training_rows": 141,
+  "holdout_rows": 37,
+  "features": 13,
+  "training_bounds_bit_exact": true,
+  "python_training_values": {
+    "count": 1833,
+    "bit_equal": 1831,
+    "max_abs": 5.551115123125783e-17
+  },
+  "python_holdout_values": {
+    "count": 481,
+    "bit_equal": 481,
+    "max_abs": 0
+  },
+  "ordered_burhan_reference": true,
+  "train_values_bit_exact": true,
+  "holdout_values_bit_exact": true,
+  "holdout_seal_unchanged": true,
+  "independent_canonical_sha256_exact": true,
+  "holdout_values_outside_0_1": 6,
+  "constant_column_and_no_clipping": true,
+  "repeat_exact": true,
+  "seal": "f4a4b1265d6def8aa5f9c11b3d95fa21cbe12b5f578bd241434ddd31d5e70ac3",
+  "rejections": {
+    "bad_seal": {
+      "exit": 1,
+      "diagnostic": "state or digest\n"
+    },
+    "modified_state": {
+      "exit": 1,
+      "diagnostic": "state or digest\n"
+    },
+    "reversed_bounds": {
+      "exit": 1,
+      "diagnostic": "state or digest\n"
+    },
+    "width_zero": {
+      "exit": 1,
+      "diagnostic": "width\n"
+    },
+    "parts0": {
+      "exit": 1,
+      "diagnostic": "part count\n"
+    },
+    "parts17": {
+      "exit": 1,
+      "diagnostic": "part count\n"
+    },
+    "bad_hex": {
+      "exit": 1,
+      "diagnostic": "fit data\n"
+    },
+    "bad_size": {
+      "exit": 1,
+      "diagnostic": "part size\n"
+    },
+    "too_many_rows": {
+      "exit": 1,
+      "diagnostic": "part size\n"
+    },
+    "missing_part": {
+      "exit": 1,
+      "diagnostic": "part size\n"
+    },
+    "unknown_op": {
+      "exit": 1,
+      "diagnostic": "operation\n"
+    }
+  },
+  "cli_sha256": "3fe5343d7acca66fad8229d4ff0f80697b27c04e0d384d5637bb8d85f47ed2fa",
+  "burhan_assertions": 9,
+  "note": "Only 141 training rows used for bounds; fixed holdout fold0 not used in fitting. Direct ordered Burhan reference exact for all 2314 values. Ordinary Python comparison 2 differing training values max 5.551e-17; do not claim cross-engine bit equality or trained parameter strict gate closure."
+}
