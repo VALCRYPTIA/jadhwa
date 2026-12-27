@@ -1,0 +1,537 @@
+{
+  "guards": {
+    "bad-policy": {
+      "exit": 1,
+      "err": "schedule"
+    },
+    "width": {
+      "exit": 1,
+      "err": "workers"
+    },
+    "affinity-insufficient": {
+      "exit": 1,
+      "err": "resident bank failed"
+    },
+    "bad-profile": {
+      "exit": 1,
+      "err": "optimizer profile"
+    },
+    "worker-data": {
+      "exit": 1,
+      "err": "map data seal"
+    },
+    "weight-corrupt": {
+      "exit": 1,
+      "err": "resident bank failed"
+    },
+    "map-occupied": {
+      "exit": 1,
+      "err": "Linux: تعذّر فتح الملف.\nresident bank failed"
+    },
+    "catalog-occupied": {
+      "exit": 1,
+      "err": "Linux: تعذّر فتح الملف.\ncatalog worker failed"
+    }
+  },
+  "records": [
+    {
+      "model": "W0",
+      "round": 1,
+      "arm": "base",
+      "receipt": {
+        "catalog_seal": "39fa8790c541e5914acc36fdd1ad2ae85c81d07eccc799d69768f8b232bb203f",
+        "event": "train-compressed",
+        "gradient_seal": "5c7cc8cb349632c7054f83aef6d5cac6098457ca605fd499f7a519562053f2b1",
+        "model_seal": "2d54cd106fa59716352d0115fbb31cf0f955e8d43e4ba0b257e9b11c33222d0a",
+        "ok": true,
+        "plan_seal": "52bedd3721aa0431673ba55b4c99c90472ab52bd40010fcd893ad8c40512b5ac",
+        "profile": "default",
+        "rows": 64,
+        "state_seal": "c385c25439bbdfd1a731a1f34bc801a14936413287d0288191edbabb7d27d457",
+        "step": 1,
+        "updated_seal": "ba172fbb8be30f15bd6e52958f959c798ddfe0b3d93e97c9e7ccdce221f2bb41"
+      },
+      "seconds": 13.218869617001474,
+      "rss_kib": 338320,
+      "pss_kib": 211883,
+      "milestones_seconds": {
+        "maps": 4.846607405001123,
+        "catalog": 7.084347869000339,
+        "next": 10.569136702000833,
+        "gradient": 11.161710983000376,
+        "updated": 13.02632323600119
+      },
+      "max_children": 4,
+      "multi_child_affinity_samples": 538,
+      "masks_observed": [
+        [
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "transient_non_single_or_duplicate_samples": 1,
+      "all_packed_map_catalog_state_G_W_M_V_exact": true
+    },
+    {
+      "model": "W0",
+      "round": 1,
+      "arm": "canonical",
+      "receipt": {
+        "catalog_seal": "39fa8790c541e5914acc36fdd1ad2ae85c81d07eccc799d69768f8b232bb203f",
+        "event": "train-compressed",
+        "gradient_seal": "5c7cc8cb349632c7054f83aef6d5cac6098457ca605fd499f7a519562053f2b1",
+        "model_seal": "2d54cd106fa59716352d0115fbb31cf0f955e8d43e4ba0b257e9b11c33222d0a",
+        "ok": true,
+        "plan_seal": "52bedd3721aa0431673ba55b4c99c90472ab52bd40010fcd893ad8c40512b5ac",
+        "profile": "default",
+        "rows": 64,
+        "state_seal": "c385c25439bbdfd1a731a1f34bc801a14936413287d0288191edbabb7d27d457",
+        "step": 1,
+        "updated_seal": "ba172fbb8be30f15bd6e52958f959c798ddfe0b3d93e97c9e7ccdce221f2bb41"
+      },
+      "seconds": 8.305888713999593,
+      "rss_kib": 338320,
+      "pss_kib": 211855,
+      "milestones_seconds": {
+        "maps": 2.161308452999947,
+        "catalog": 2.47683217300073,
+        "next": 5.904734710002231,
+        "gradient": 6.379433007001353,
+        "updated": 8.099849063000875
+      },
+      "max_children": 4,
+      "multi_child_affinity_samples": 475,
+      "masks_observed": [
+        [
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "transient_non_single_or_duplicate_samples": 1,
+      "all_packed_map_catalog_state_G_W_M_V_exact": true
+    },
+    {
+      "model": "W0",
+      "round": 2,
+      "arm": "canonical",
+      "receipt": {
+        "catalog_seal": "39fa8790c541e5914acc36fdd1ad2ae85c81d07eccc799d69768f8b232bb203f",
+        "event": "train-compressed",
+        "gradient_seal": "5c7cc8cb349632c7054f83aef6d5cac6098457ca605fd499f7a519562053f2b1",
+        "model_seal": "2d54cd106fa59716352d0115fbb31cf0f955e8d43e4ba0b257e9b11c33222d0a",
+        "ok": true,
+        "plan_seal": "52bedd3721aa0431673ba55b4c99c90472ab52bd40010fcd893ad8c40512b5ac",
+        "profile": "default",
+        "rows": 64,
+        "state_seal": "c385c25439bbdfd1a731a1f34bc801a14936413287d0288191edbabb7d27d457",
+        "step": 1,
+        "updated_seal": "ba172fbb8be30f15bd6e52958f959c798ddfe0b3d93e97c9e7ccdce221f2bb41"
+      },
+      "seconds": 8.720420519999607,
+      "rss_kib": 338340,
+      "pss_kib": 211875,
+      "milestones_seconds": {
+        "maps": 2.534203309001896,
+        "catalog": 2.9157400360018073,
+        "next": 6.199335966000945,
+        "gradient": 6.741893905000325,
+        "updated": 8.451055360001192
+      },
+      "max_children": 4,
+      "multi_child_affinity_samples": 487,
+      "masks_observed": [
+        [
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "transient_non_single_or_duplicate_samples": 3,
+      "all_packed_map_catalog_state_G_W_M_V_exact": true
+    },
+    {
+      "model": "W0",
+      "round": 2,
+      "arm": "base",
+      "receipt": {
+        "catalog_seal": "39fa8790c541e5914acc36fdd1ad2ae85c81d07eccc799d69768f8b232bb203f",
+        "event": "train-compressed",
+        "gradient_seal": "5c7cc8cb349632c7054f83aef6d5cac6098457ca605fd499f7a519562053f2b1",
+        "model_seal": "2d54cd106fa59716352d0115fbb31cf0f955e8d43e4ba0b257e9b11c33222d0a",
+        "ok": true,
+        "plan_seal": "52bedd3721aa0431673ba55b4c99c90472ab52bd40010fcd893ad8c40512b5ac",
+        "profile": "default",
+        "rows": 64,
+        "state_seal": "c385c25439bbdfd1a731a1f34bc801a14936413287d0288191edbabb7d27d457",
+        "step": 1,
+        "updated_seal": "ba172fbb8be30f15bd6e52958f959c798ddfe0b3d93e97c9e7ccdce221f2bb41"
+      },
+      "seconds": 10.987215426997864,
+      "rss_kib": 338300,
+      "pss_kib": 214973,
+      "milestones_seconds": {
+        "maps": 3.53141770000002,
+        "catalog": 5.281680564999988,
+        "next": 8.53726093899968,
+        "gradient": 9.015905869997368,
+        "updated": 10.79455036699801
+      },
+      "max_children": 4,
+      "multi_child_affinity_samples": 481,
+      "masks_observed": [
+        [
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "transient_non_single_or_duplicate_samples": 1,
+      "all_packed_map_catalog_state_G_W_M_V_exact": true
+    },
+    {
+      "model": "W2",
+      "round": 1,
+      "arm": "base",
+      "receipt": {
+        "catalog_seal": "1e3eb756efa97a3e227bda965e27da5aa365eea7ae6efc50858c1aaea2357132",
+        "event": "train-compressed",
+        "gradient_seal": "b599edbd0cc4dfe6982a3723c4ecb65e5ff99798c5f4b824ae2678d9775b8b92",
+        "model_seal": "1dd2e79f9804fb4bfb365e32718df9663676309af4b5da4398314b742165e851",
+        "ok": true,
+        "plan_seal": "d79861de29427d14b3f8467c808d79e367febe736f3ec4d440279215acebe704",
+        "profile": "extended-compensated",
+        "rows": 64,
+        "state_seal": "cd0243dcd3222ba60058858216ac388ac07eac118b18f468c98dfd0460e5ac95",
+        "step": 3,
+        "updated_seal": "7b4371415d3fb512c63cbd40299f6e196fc3b3e4111baf4c624fbeb10e034494"
+      },
+      "seconds": 13.41752622200147,
+      "rss_kib": 338400,
+      "pss_kib": 211870,
+      "milestones_seconds": {
+        "maps": 3.396319346000382,
+        "catalog": 5.14291262199913,
+        "next": 8.31211704100133,
+        "gradient": 8.79308874400158,
+        "updated": 13.236302821002027
+      },
+      "max_children": 4,
+      "multi_child_affinity_samples": 755,
+      "masks_observed": [
+        [
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "transient_non_single_or_duplicate_samples": 1,
+      "all_packed_map_catalog_state_G_W_M_V_exact": true
+    },
+    {
+      "model": "W2",
+      "round": 1,
+      "arm": "canonical",
+      "receipt": {
+        "catalog_seal": "1e3eb756efa97a3e227bda965e27da5aa365eea7ae6efc50858c1aaea2357132",
+        "event": "train-compressed",
+        "gradient_seal": "b599edbd0cc4dfe6982a3723c4ecb65e5ff99798c5f4b824ae2678d9775b8b92",
+        "model_seal": "1dd2e79f9804fb4bfb365e32718df9663676309af4b5da4398314b742165e851",
+        "ok": true,
+        "plan_seal": "d79861de29427d14b3f8467c808d79e367febe736f3ec4d440279215acebe704",
+        "profile": "extended-compensated",
+        "rows": 64,
+        "state_seal": "cd0243dcd3222ba60058858216ac388ac07eac118b18f468c98dfd0460e5ac95",
+        "step": 3,
+        "updated_seal": "7b4371415d3fb512c63cbd40299f6e196fc3b3e4111baf4c624fbeb10e034494"
+      },
+      "seconds": 10.034649790999538,
+      "rss_kib": 338400,
+      "pss_kib": 211870,
+      "milestones_seconds": {
+        "maps": 1.9211387249997642,
+        "catalog": 2.2358715339978517,
+        "next": 5.054766870998719,
+        "gradient": 5.471732568999869,
+        "updated": 9.826100583999505
+      },
+      "max_children": 4,
+      "multi_child_affinity_samples": 747,
+      "masks_observed": [
+        [
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "transient_non_single_or_duplicate_samples": 1,
+      "all_packed_map_catalog_state_G_W_M_V_exact": true
+    },
+    {
+      "model": "W2",
+      "round": 2,
+      "arm": "canonical",
+      "receipt": {
+        "catalog_seal": "1e3eb756efa97a3e227bda965e27da5aa365eea7ae6efc50858c1aaea2357132",
+        "event": "train-compressed",
+        "gradient_seal": "b599edbd0cc4dfe6982a3723c4ecb65e5ff99798c5f4b824ae2678d9775b8b92",
+        "model_seal": "1dd2e79f9804fb4bfb365e32718df9663676309af4b5da4398314b742165e851",
+        "ok": true,
+        "plan_seal": "d79861de29427d14b3f8467c808d79e367febe736f3ec4d440279215acebe704",
+        "profile": "extended-compensated",
+        "rows": 64,
+        "state_seal": "cd0243dcd3222ba60058858216ac388ac07eac118b18f468c98dfd0460e5ac95",
+        "step": 3,
+        "updated_seal": "7b4371415d3fb512c63cbd40299f6e196fc3b3e4111baf4c624fbeb10e034494"
+      },
+      "seconds": 11.079003720999026,
+      "rss_kib": 338420,
+      "pss_kib": 212948,
+      "milestones_seconds": {
+        "maps": 2.1320704329991713,
+        "catalog": 2.459369684998819,
+        "next": 5.4621454879998055,
+        "gradient": 5.939403156997287,
+        "updated": 10.903216187998623
+      },
+      "max_children": 4,
+      "multi_child_affinity_samples": 741,
+      "masks_observed": [
+        [
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "transient_non_single_or_duplicate_samples": 1,
+      "all_packed_map_catalog_state_G_W_M_V_exact": true
+    },
+    {
+      "model": "W2",
+      "round": 2,
+      "arm": "base",
+      "receipt": {
+        "catalog_seal": "1e3eb756efa97a3e227bda965e27da5aa365eea7ae6efc50858c1aaea2357132",
+        "event": "train-compressed",
+        "gradient_seal": "b599edbd0cc4dfe6982a3723c4ecb65e5ff99798c5f4b824ae2678d9775b8b92",
+        "model_seal": "1dd2e79f9804fb4bfb365e32718df9663676309af4b5da4398314b742165e851",
+        "ok": true,
+        "plan_seal": "d79861de29427d14b3f8467c808d79e367febe736f3ec4d440279215acebe704",
+        "profile": "extended-compensated",
+        "rows": 64,
+        "state_seal": "cd0243dcd3222ba60058858216ac388ac07eac118b18f468c98dfd0460e5ac95",
+        "step": 3,
+        "updated_seal": "7b4371415d3fb512c63cbd40299f6e196fc3b3e4111baf4c624fbeb10e034494"
+      },
+      "seconds": 13.788695170998835,
+      "rss_kib": 337836,
+      "pss_kib": 211354,
+      "milestones_seconds": {
+        "maps": 3.4951176039976417,
+        "catalog": 5.196332825998979,
+        "next": 8.27867194099963,
+        "gradient": 8.75254808200043,
+        "updated": 13.603072852998594
+      },
+      "max_children": 4,
+      "multi_child_affinity_samples": 761,
+      "masks_observed": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "transient_non_single_or_duplicate_samples": 0,
+      "all_packed_map_catalog_state_G_W_M_V_exact": true
+    }
+  ],
+  "medians": {
+    "W0": {
+      "base": {
+        "seconds": 12.103042521999669,
+        "rss_kib": 338310.0,
+        "pss_kib": 213428.0
+      },
+      "canonical": {
+        "seconds": 8.5131546169996,
+        "rss_kib": 338330.0,
+        "pss_kib": 211865.0
+      }
+    },
+    "W2": {
+      "base": {
+        "seconds": 13.603110696500153,
+        "rss_kib": 338118.0,
+        "pss_kib": 211612.0
+      },
+      "canonical": {
+        "seconds": 10.556826755999282,
+        "rss_kib": 338410.0,
+        "pss_kib": 212409.0
+      }
+    }
+  },
+  "map_phase_medians": {
+    "W0": {
+      "base": 4.1890125525005715,
+      "canonical": 2.3477558810009214
+    },
+    "W2": {
+      "base": 3.445718474999012,
+      "canonical": 2.0266045789994678
+    }
+  },
+  "seed_sha256": "32114e24198a6cc2e582fe3d89dd804bc0cab4bae0396b8031c143ba2e3e54b3",
+  "executable_sha256": "1b6b794ae8335c2a271509781aad4b70aee9b8b6f68c3c2df385d278263aa85e",
+  "duplicate_cleanup_count": 384,
+  "self_actual": {
+    "receipt": {
+      "catalog_seal": "39fa8790c541e5914acc36fdd1ad2ae85c81d07eccc799d69768f8b232bb203f",
+      "event": "train-compressed",
+      "gradient_seal": "5c7cc8cb349632c7054f83aef6d5cac6098457ca605fd499f7a519562053f2b1",
+      "model_seal": "2d54cd106fa59716352d0115fbb31cf0f955e8d43e4ba0b257e9b11c33222d0a",
+      "ok": true,
+      "plan_seal": "52bedd3721aa0431673ba55b4c99c90472ab52bd40010fcd893ad8c40512b5ac",
+      "profile": "default",
+      "rows": 64,
+      "state_seal": "c385c25439bbdfd1a731a1f34bc801a14936413287d0288191edbabb7d27d457",
+      "step": 1,
+      "updated_seal": "ba172fbb8be30f15bd6e52958f959c798ddfe0b3d93e97c9e7ccdce221f2bb41"
+    },
+    "seconds": 8.656145151999226,
+    "rss_kib": 349700,
+    "pss_kib": 214145,
+    "milestones_seconds": {
+      "maps": 2.7492251399999077,
+      "catalog": 3.072081108999555,
+      "next": 6.332164288996864,
+      "gradient": 6.7580107639987546,
+      "updated": 8.477137868998398
+    },
+    "max_children": 4,
+    "multi_child_affinity_samples": 513,
+    "masks_observed": [
+      [
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "transient_non_single_or_duplicate_samples": 2,
+    "all_exact": true
+  },
+  "self_check_executed_separately": true
+}
