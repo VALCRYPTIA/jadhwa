@@ -1,10 +1,18 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.25 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.26 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC25 guide](أدلة/release-2.0.0-rc.25.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC26 guide](أدلة/release-2.0.0-rc.26.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC25 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC26 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.26 operational candidate
+
+Optional packed FP64 AdamW state with reversible V1/V2 conversion and exactly matching weights, moments and converted seals. 132 direct checks and 15 malformed requests rejected. On a connected 16,384-parameter × 64-row model: sealed update 6.320→1.503 s (4.21×), sampled memory −72.86%, checkpoint lines 2,051→385. [Format](أدلة/packed-adamw-state.md) · [16K qualification](أدلة/packed-adamw-state-16k.md).
+
+Full Digits retraining: 112 real updates in 28 packed requests in 71.54 s versus 991.40 s historical reference (13.86× across separate runs), plus 53.06 s for separately verifying all 28 conversions back to V1. Every converted seal, weight and loss endpoint matches. [Full replay](أدلة/packed-digits-full-replay.md).
+
+In `واجهة_تصنيف_آدم.برهان`, select optional `state_format: packed-fp64-v2` or keep default V1; `convert` with `target_state_format` converts either way. Integrity seals, domains and fuel bounds preserved. Independent rebuild, 27 exact direct/regression tests, 13 other builds and four true optimizer profiles. Natural peer W gate ≤7×10⁻¹⁸ remains open; no general stable, accelerator or multi-host qualification. [Qualification](أدلة/release-2.0.0-rc.26.md).
 
 ## 2.0.0-rc.25 operational candidate
 
