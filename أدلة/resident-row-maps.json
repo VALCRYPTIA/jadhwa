@@ -1,0 +1,132 @@
+{
+  "guards": {
+    "empty": {
+      "exit": 1,
+      "err": "indices\n"
+    },
+    "duplicate": {
+      "exit": 1,
+      "err": "map index\n"
+    },
+    "reordered": {
+      "exit": 1,
+      "err": "map data seal\n"
+    },
+    "too-many": {
+      "exit": 1,
+      "err": "indices\n"
+    },
+    "wrong-data": {
+      "exit": 1,
+      "err": "map data seal\n"
+    },
+    "trailing": {
+      "exit": 1,
+      "err": "trailing request\n"
+    },
+    "wrong-plan": {
+      "exit": 1,
+      "err": "plan seal\n"
+    }
+  },
+  "single_exact": true,
+  "results": [
+    {
+      "round": 1,
+      "mode": "old",
+      "map_wall_seconds": 8.485625078999874,
+      "catalog_reduce_finish_seconds": 8.422763796999789,
+      "total_compute_publication_seconds": 16.908388875999663,
+      "worker_peak_rss_kib": 59352,
+      "all_64_maps_exact": true,
+      "state_and_gradient_exact": true,
+      "map_processes": 64
+    },
+    {
+      "round": 1,
+      "mode": "new",
+      "map_wall_seconds": 6.103441330000351,
+      "catalog_reduce_finish_seconds": 8.481797889000518,
+      "total_compute_publication_seconds": 14.585239219000869,
+      "worker_peak_rss_kib": 59596,
+      "all_64_maps_exact": true,
+      "state_and_gradient_exact": true,
+      "map_processes": 32
+    },
+    {
+      "round": 2,
+      "mode": "new",
+      "map_wall_seconds": 6.099131978999139,
+      "catalog_reduce_finish_seconds": 8.63209004700002,
+      "total_compute_publication_seconds": 14.731222025999159,
+      "worker_peak_rss_kib": 59596,
+      "all_64_maps_exact": true,
+      "state_and_gradient_exact": true,
+      "map_processes": 32
+    },
+    {
+      "round": 2,
+      "mode": "old",
+      "map_wall_seconds": 8.343371634000505,
+      "catalog_reduce_finish_seconds": 8.544664797998848,
+      "total_compute_publication_seconds": 16.888036431999353,
+      "worker_peak_rss_kib": 59352,
+      "all_64_maps_exact": true,
+      "state_and_gradient_exact": true,
+      "map_processes": 64
+    },
+    {
+      "round": 3,
+      "mode": "old",
+      "map_wall_seconds": 8.77008001700051,
+      "catalog_reduce_finish_seconds": 8.401891364999756,
+      "total_compute_publication_seconds": 17.171971382000265,
+      "worker_peak_rss_kib": 59352,
+      "all_64_maps_exact": true,
+      "state_and_gradient_exact": true,
+      "map_processes": 64
+    },
+    {
+      "round": 3,
+      "mode": "new",
+      "map_wall_seconds": 6.0303610429982655,
+      "catalog_reduce_finish_seconds": 8.969395069998427,
+      "total_compute_publication_seconds": 14.999756112996693,
+      "worker_peak_rss_kib": 59596,
+      "all_64_maps_exact": true,
+      "state_and_gradient_exact": true,
+      "map_processes": 32
+    }
+  ],
+  "medians": {
+    "old": {
+      "map_wall_seconds": 8.485625078999874,
+      "total_compute_publication_seconds": 16.908388875999663,
+      "worker_peak_rss_kib": 59352
+    },
+    "new": {
+      "map_wall_seconds": 6.099131978999139,
+      "total_compute_publication_seconds": 14.731222025999159,
+      "worker_peak_rss_kib": 59596
+    }
+  },
+  "source_preserved": true,
+  "seed_sha256": "149efc1612dfcd8c85e3d5b60286aa94a7ea65b9335b01ff85f681c22bcb6ec7",
+  "fail_closed": {
+    "tampered-weight": {
+      "exit": 1,
+      "stderr": "map resident",
+      "no_published_seal": true
+    },
+    "occupied-second": {
+      "exit": 1,
+      "stderr": "Linux: تعذّر فتح الملف.",
+      "no_published_seal": true
+    },
+    "missing-second": {
+      "exit": 1,
+      "stderr": "Linux: تعذّر فتح الملف.",
+      "no_published_seal": true
+    }
+  }
+}
