@@ -1,0 +1,209 @@
+{
+  "records": [
+    {
+      "model": "W0",
+      "round": 1,
+      "mode": "raw",
+      "map_seconds": 6.660051192999163,
+      "catalog_seconds": 1.9539684299998044,
+      "reduce_seconds": 2.9317328660017665,
+      "publish_finish_seconds": 1.4085001119983644,
+      "total_seconds": 12.954252600999098,
+      "map_peak_child_rss_kib": 59668,
+      "reduce_peak_child_rss_kib": 53556,
+      "raw_map_bytes": 830472192,
+      "stored_map_bytes": 830472192,
+      "positive_zero_coordinates": 62566929,
+      "all_maps_sha_and_state_G_exact": true
+    },
+    {
+      "model": "W0",
+      "round": 1,
+      "mode": "compressed",
+      "map_seconds": 7.427244608999899,
+      "catalog_seconds": 2.1471496049998677,
+      "reduce_seconds": 3.4010181489993556,
+      "publish_finish_seconds": 1.0182674119987496,
+      "total_seconds": 13.993679774997872,
+      "map_peak_child_rss_kib": 60120,
+      "reduce_peak_child_rss_kib": 53556,
+      "raw_map_bytes": 830472192,
+      "stored_map_bytes": 342919544,
+      "positive_zero_coordinates": 62566929,
+      "all_maps_sha_and_state_G_exact": true
+    },
+    {
+      "model": "W0",
+      "round": 2,
+      "mode": "compressed",
+      "map_seconds": 5.845364033999431,
+      "catalog_seconds": 1.9975485459999618,
+      "reduce_seconds": 4.371476721998988,
+      "publish_finish_seconds": 1.4960662619996583,
+      "total_seconds": 13.710455563998039,
+      "map_peak_child_rss_kib": 60120,
+      "reduce_peak_child_rss_kib": 53556,
+      "raw_map_bytes": 830472192,
+      "stored_map_bytes": 342919544,
+      "positive_zero_coordinates": 62566929,
+      "all_maps_sha_and_state_G_exact": true
+    },
+    {
+      "model": "W0",
+      "round": 2,
+      "mode": "raw",
+      "map_seconds": 5.615580134999618,
+      "catalog_seconds": 2.331104820999826,
+      "reduce_seconds": 2.646969811001327,
+      "publish_finish_seconds": 1.1976629250002588,
+      "total_seconds": 11.79131769200103,
+      "map_peak_child_rss_kib": 59668,
+      "reduce_peak_child_rss_kib": 53556,
+      "raw_map_bytes": 830472192,
+      "stored_map_bytes": 830472192,
+      "positive_zero_coordinates": 62566929,
+      "all_maps_sha_and_state_G_exact": true
+    },
+    {
+      "model": "W2",
+      "round": 1,
+      "mode": "raw",
+      "map_seconds": 5.206341434000933,
+      "catalog_seconds": 2.230766336999295,
+      "reduce_seconds": 2.9652833899999678,
+      "publish_finish_seconds": 1.24077843500163,
+      "total_seconds": 11.643169596001826,
+      "map_peak_child_rss_kib": 59668,
+      "reduce_peak_child_rss_kib": 53556,
+      "raw_map_bytes": 830472192,
+      "stored_map_bytes": 830472192,
+      "positive_zero_coordinates": 90033046,
+      "all_maps_sha_and_state_G_exact": true
+    },
+    {
+      "model": "W2",
+      "round": 1,
+      "mode": "compressed",
+      "map_seconds": 6.323935786998845,
+      "catalog_seconds": 2.1215203600004315,
+      "reduce_seconds": 3.21845132999988,
+      "publish_finish_seconds": 1.1454667190009786,
+      "total_seconds": 12.809374196000135,
+      "map_peak_child_rss_kib": 60120,
+      "reduce_peak_child_rss_kib": 53556,
+      "raw_map_bytes": 830472192,
+      "stored_map_bytes": 123190608,
+      "positive_zero_coordinates": 90033046,
+      "all_maps_sha_and_state_G_exact": true
+    },
+    {
+      "model": "W2",
+      "round": 2,
+      "mode": "compressed",
+      "map_seconds": 5.78698495000026,
+      "catalog_seconds": 2.1621168559995567,
+      "reduce_seconds": 3.4065232189987,
+      "publish_finish_seconds": 1.1074598409995815,
+      "total_seconds": 12.463084865998098,
+      "map_peak_child_rss_kib": 60120,
+      "reduce_peak_child_rss_kib": 53556,
+      "raw_map_bytes": 830472192,
+      "stored_map_bytes": 123190608,
+      "positive_zero_coordinates": 90033046,
+      "all_maps_sha_and_state_G_exact": true
+    },
+    {
+      "model": "W2",
+      "round": 2,
+      "mode": "raw",
+      "map_seconds": 6.604533835999973,
+      "catalog_seconds": 2.2659448029990017,
+      "reduce_seconds": 2.8036567750004906,
+      "publish_finish_seconds": 1.2712640999998257,
+      "total_seconds": 12.945399513999291,
+      "map_peak_child_rss_kib": 59668,
+      "reduce_peak_child_rss_kib": 53556,
+      "raw_map_bytes": 830472192,
+      "stored_map_bytes": 830472192,
+      "positive_zero_coordinates": 90033046,
+      "all_maps_sha_and_state_G_exact": true
+    }
+  ],
+  "medians": {
+    "W0": {
+      "raw": {
+        "map_seconds": 6.13781566399939,
+        "reduce_seconds": 2.7893513385015467,
+        "total_seconds": 12.372785146500064,
+        "map_peak_child_rss_kib": 59668.0,
+        "reduce_peak_child_rss_kib": 53556.0,
+        "stored_map_bytes": 830472192.0
+      },
+      "compressed": {
+        "map_seconds": 6.636304321499665,
+        "reduce_seconds": 3.886247435499172,
+        "total_seconds": 13.852067669497956,
+        "map_peak_child_rss_kib": 60120.0,
+        "reduce_peak_child_rss_kib": 53556.0,
+        "stored_map_bytes": 342919544.0
+      }
+    },
+    "W2": {
+      "raw": {
+        "map_seconds": 5.905437635000453,
+        "reduce_seconds": 2.884470082500229,
+        "total_seconds": 12.294284555000559,
+        "map_peak_child_rss_kib": 59668.0,
+        "reduce_peak_child_rss_kib": 53556.0,
+        "stored_map_bytes": 830472192.0
+      },
+      "compressed": {
+        "map_seconds": 6.055460368499553,
+        "reduce_seconds": 3.31248727449929,
+        "total_seconds": 12.636229530999117,
+        "map_peak_child_rss_kib": 60120.0,
+        "reduce_peak_child_rss_kib": 53556.0,
+        "stored_map_bytes": 123190608.0
+      }
+    }
+  },
+  "seed_sha256": "ad6d76971f548c02a08affa19edceb2dbe65536e59dc288f06c483c0b217090f",
+  "guards": {
+    "offset-first": {
+      "exit": 1,
+      "stderr": "reduce-compressed"
+    },
+    "offset-last": {
+      "exit": 1,
+      "stderr": "reduce-compressed"
+    },
+    "offset-negative": {
+      "exit": 1,
+      "stderr": "reduce-compressed"
+    },
+    "truncate": {
+      "exit": 1,
+      "stderr": "reduce-compressed"
+    },
+    "trailing": {
+      "exit": 1,
+      "stderr": "reduce-compressed"
+    },
+    "bitmap": {
+      "exit": 1,
+      "stderr": "reduce-compressed"
+    },
+    "packed-byte": {
+      "exit": 1,
+      "stderr": "reduce-compressed"
+    },
+    "missing": {
+      "exit": 1,
+      "stderr": "Linux: تعذّر فتح الملف."
+    },
+    "symlink": {
+      "exit": 1,
+      "stderr": "Linux: تعذّر فتح الملف."
+    }
+  }
+}
