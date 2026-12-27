@@ -1,9 +1,9 @@
 # سجل الإصدارات | Changelog
 
-## بعد RC19 — 2026-12-27 (integration; not a new stable release)
+## 2.0.0-rc.20 — 2026-12-27 (optional fused row weighting, CPU FP64 operational candidate, not stable)
 
 - دمج المرشح التشغيلي والعمل المؤهل في الفرع الرئيسي؛ تجميد 1.2.0 في [release/1.2.0-stable](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable).
-- الجولتان 136–137: وزن الصف المنصهر مع تطابق البتات والأختام. سلسلة فعلية أسرع 7.39% في زوج قياس واحد؛ المسار اختياري. [الأدلة](أدلة/single-fused-training.md).
+- الجولتان 136–137: وزن الصف المنصهر مع تطابق البتات والأختام. سلسلة فعلية أسرع 7.39% في زوج قياس واحد؛ المسار اختياري. إعادة بناء مستقلة للبذرة والواجهتين، 20 اختبارًا مطابقًا، 13 بناءً وأربعة ملفات محسن فعلية. بوابة التطابق الطبيعي لا تزال غير مجتازة. [دليل المرشح](أدلة/release-2.0.0-rc.20.md) · [الأدلة](أدلة/single-fused-training.md).
 
 ## 2.0.0-rc.19 — 2026-12-27 (optional single-zero-row CPU FP64 operational candidate, not stable)
 
