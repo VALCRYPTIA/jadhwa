@@ -1,0 +1,181 @@
+{
+  "parameters": 1622016,
+  "blocks": 25,
+  "rejections": {
+    "model/رأس-symlink": {
+      "exit": 1,
+      "stderr": "Linux: تعذّر فتح الملف.",
+      "seconds": 0.005009016
+    },
+    "model/ختم-fifo": {
+      "exit": 1,
+      "stderr": "model seal",
+      "seconds": 0.005359527
+    },
+    "model/رأس-directory": {
+      "exit": 1,
+      "stderr": "model seal",
+      "seconds": 0.004754712
+    },
+    "model/رأس-oversize": {
+      "exit": 1,
+      "stderr": "model seal",
+      "seconds": 0.004993358
+    },
+    "model/ختم-empty": {
+      "exit": 1,
+      "stderr": "model seal",
+      "seconds": 0.005872602
+    },
+    "model/وزن0-symlink": {
+      "exit": 1,
+      "stderr": "Linux: تعذّر فتح الملف.",
+      "seconds": 0.090593828
+    },
+    "model/وزن0-fifo": {
+      "exit": 1,
+      "stderr": "model audit",
+      "seconds": 0.093703499
+    },
+    "model/وزن0-directory": {
+      "exit": 1,
+      "stderr": "model audit",
+      "seconds": 0.114397611
+    },
+    "model/وزن0-truncated": {
+      "exit": 1,
+      "stderr": "model audit",
+      "seconds": 0.088977325
+    },
+    "model/وزن0-trailing": {
+      "exit": 1,
+      "stderr": "model audit",
+      "seconds": 0.092167265
+    },
+    "model/وزن0-tampered": {
+      "exit": 1,
+      "stderr": "model audit",
+      "seconds": 0.084104645
+    },
+    "model/وزن0-missing": {
+      "exit": 1,
+      "stderr": "Linux: تعذّر فتح الملف.",
+      "seconds": 0.095099924
+    },
+    "gradient/رأس-symlink": {
+      "exit": 1,
+      "stderr": "Linux: تعذّر فتح الملف.",
+      "seconds": 0.114656036
+    },
+    "gradient/تدرج0-symlink": {
+      "exit": 1,
+      "stderr": "Linux: تعذّر فتح الملف.",
+      "seconds": 0.123907656
+    },
+    "gradient/تدرج0-fifo": {
+      "exit": 1,
+      "stderr": "block update",
+      "seconds": 0.127923506
+    },
+    "next/جزء0-symlink": {
+      "exit": 1,
+      "stderr": "Linux: تعذّر فتح الملف.",
+      "seconds": 0.231922713
+    },
+    "next/جزء0-fifo": {
+      "exit": 1,
+      "stderr": "publish audit",
+      "seconds": 0.259619403
+    },
+    "next/وزن0-symlink": {
+      "exit": 1,
+      "stderr": "Linux: تعذّر فتح الملف.",
+      "seconds": 0.281255268
+    },
+    "next/وزن0-trailing": {
+      "exit": 1,
+      "stderr": "publish audit",
+      "seconds": 0.239272189
+    }
+  },
+  "records": [
+    {
+      "round": 1,
+      "mode": "old",
+      "worker_seconds": 1.023989623,
+      "publish_seconds": 0.666768315,
+      "audit_seconds": 0.191698639,
+      "total_seconds": 1.882456577,
+      "exact": true
+    },
+    {
+      "round": 1,
+      "mode": "new",
+      "worker_seconds": 1.13038001,
+      "publish_seconds": 0.735934973,
+      "audit_seconds": 0.204212511,
+      "total_seconds": 2.0705274940000002,
+      "exact": true
+    },
+    {
+      "round": 2,
+      "mode": "new",
+      "worker_seconds": 1.051222879,
+      "publish_seconds": 0.726545702,
+      "audit_seconds": 0.275565443,
+      "total_seconds": 2.053334024,
+      "exact": true
+    },
+    {
+      "round": 2,
+      "mode": "old",
+      "worker_seconds": 1.144149036,
+      "publish_seconds": 0.755993478,
+      "audit_seconds": 0.218312398,
+      "total_seconds": 2.1184549120000002,
+      "exact": true
+    },
+    {
+      "round": 3,
+      "mode": "old",
+      "worker_seconds": 1.1414491569999998,
+      "publish_seconds": 0.773374005,
+      "audit_seconds": 0.275283889,
+      "total_seconds": 2.190107051,
+      "exact": true
+    },
+    {
+      "round": 3,
+      "mode": "new",
+      "worker_seconds": 1.5271071330000001,
+      "publish_seconds": 0.933451271,
+      "audit_seconds": 0.245823834,
+      "total_seconds": 2.706382238,
+      "exact": true
+    }
+  ],
+  "medians": {
+    "old": {
+      "worker_seconds": 1.1414491569999998,
+      "publish_seconds": 0.755993478,
+      "audit_seconds": 0.218312398,
+      "total_seconds": 2.1184549120000002
+    },
+    "new": {
+      "worker_seconds": 1.13038001,
+      "publish_seconds": 0.735934973,
+      "audit_seconds": 0.245823834,
+      "total_seconds": 2.0705274940000002
+    }
+  },
+  "all_files_exact": true,
+  "source_model_gradient_unchanged": true,
+  "seed_sha256": "f9b75584739ef1d106b5156c6e433c5d52ce9d85e9bf68245165793c5c17a86a",
+  "binary_sha256": "4874372530c1538fa1025b6bbeca05f570f3b37f1f63859c70c2c78c1797c4f0",
+  "optional_protected_library_sha256": "2aa4f798f400424d7c0f404831d53e4d8abe434e0c765c8f6804e64ed01ae182",
+  "scope": "leaf-only no-follow, nonblocking, regular size; private parent directory remains required, no filesystem sandbox or power-cut guarantee",
+  "runtime_sha256": "5ebbef348fbbba3cb4835b7325e49d5c76d8362e7444ad6721aaab8e2035b861",
+  "compiler_sha256": "e5e53ebc49eeaa15a3520f0c7553c8d6185fb6191c33ed66387c379099ea68c4",
+  "runtime_regenerated_exact": true,
+  "compiler_regenerated_exact": true
+}
