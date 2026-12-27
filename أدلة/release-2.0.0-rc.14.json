@@ -1,0 +1,208 @@
+{
+  "version": "2.0.0-rc.14",
+  "qualified_base": "198c0c703e79066afc565d37ca99621ce1e44072",
+  "main_unchanged": "1.2.0",
+  "platform": "Linux x86-64 CPU AVX2",
+  "seed_sha256": "d6316246377e148b248c0db61cee8bc9d8c854ee916567172aec2ba9103b9f3e",
+  "rebuilds": {
+    "101": {
+      "executable_sha256": "abbdb90c130afd1f4e4ed904d20fd1f1086e399c1321a6077c88caabc116c2cb",
+      "source_sha256": "b13761fa5457b8372b42b40dbc0e36349ccd7188708ce8af2807dd8ed0c8dd6a",
+      "all_exact": true,
+      "seed_sha256": "32114e24198a6cc2e582fe3d89dd804bc0cab4bae0396b8031c143ba2e3e54b3"
+    },
+    "102": {
+      "executable_sha256": "1b6b794ae8335c2a271509781aad4b70aee9b8b6f68c3c2df385d278263aa85e",
+      "source_sha256": "690fa636b8814ac9197e3d298c690410601c93e6d972b69443283f63c5226047",
+      "all_exact": true
+    },
+    "103": {
+      "executable_sha256": "621ea6169e3ccd952ba475c1bdccf93d2383dc14ee13d1997fb6146ab00e8e3f",
+      "source_sha256": "ceeb25e9565b31b746286889bbda59659cbdf2b74f0e4bb5c430fb1976fcdd5d",
+      "all_exact": true,
+      "seed_sha256": "d6316246377e148b248c0db61cee8bc9d8c854ee916567172aec2ba9103b9f3e"
+    },
+    "104": {
+      "executable_sha256": "222d635f28933d441d1c1e27a84e2c5782ab1b729625355ae5233d329634ca07",
+      "source_sha256": "f86c226401c2a7ea6831b48f0558f9797cd7c3f7702c7423d07e712da0558710",
+      "all_exact": true
+    },
+    "105": {
+      "executable_sha256": "ac69a74c96da53fde99c68b0847fa4fa89559b1af25f9b033d2ee9dad543a44c",
+      "source_sha256": "8f44cfb404ca9a0e4a31b8faca40980978f49602470e849d1ad3c6c9923d3795",
+      "all_exact": true
+    }
+  },
+  "chain_executable_sha256": "ac69a74c96da53fde99c68b0847fa4fa89559b1af25f9b033d2ee9dad543a44c",
+  "independent_rebuild_all_exact": true,
+  "regressions_exact": [
+    "اختبار_احتمالات_حد",
+    "اختبار_احتمالات_صفوف",
+    "اختبار_استدلال_منصهر",
+    "اختبار_استعادة_محزومة",
+    "اختبار_انكماش_استدلال",
+    "اختبار_بوابة_وحدة",
+    "اختبار_تصنيف",
+    "اختبار_جلسة_عميل",
+    "اختبار_حزمة_استدلال_تصنيف",
+    "اختبار_خام",
+    "اختبار_دفعة_استدلال",
+    "اختبار_دفعة_بوابة",
+    "اختبار_عميل_ثنائي",
+    "اختبار_فك_استدلال_أصلي",
+    "اختبار_مقيم_صفر",
+    "اختبار_مقيم_موسع_حدود",
+    "direct-test-atomic",
+    "direct-test-normal",
+    "direct-test-receipt",
+    "direct-test-train"
+  ],
+  "entrypoints_built": [
+    "direct-test-normal",
+    "direct-test-train",
+    "direct-test-receipt",
+    "direct-test-atomic",
+    "session",
+    "service",
+    "receipt",
+    "receipt-basic",
+    "trainer",
+    "normalize",
+    "raw-train",
+    "accumulated",
+    "data"
+  ],
+  "profile_results": {
+    "first": {
+      "all_files_exact": true,
+      "seal": "fd8f20957a2bd4d2fbcd96583bea1f48c4a3170b63134f1c644834c45042af58",
+      "executable_sha256": "fb2b846717a0daaf5028b0cb2b6f660ad16efa5f74fbf555805e5317921015d7"
+    },
+    "second": {
+      "all_files_exact": true,
+      "seal": "1dd2e79f9804fb4bfb365e32718df9663676309af4b5da4398314b742165e851",
+      "executable_sha256": "cc6646f7d54784afd17e017421dd79bca282c928c816f58c3b9b9ceb4afbe3fb"
+    },
+    "extended": {
+      "all_files_exact": true,
+      "seal": "b9d98aa82308e2b94d8d4c5872fddcc26acd35f41931fe3dfbc0aa34026e6814",
+      "executable_sha256": "83881b76bb37bd48f2b94bcb09e4ab6ee6d530834e5f69ea89a46e1a9bd9e49c"
+    },
+    "parallel": {
+      "all_files_exact": true,
+      "seal": "8d3197c68707ba33c40266b0070dff50047eb0c1e3a2aad4ad2906de68af4bec",
+      "executable_sha256": "b89a871c14620b3e98719ef1d8f02057aa68133fb5081e714bf2cd142bcd45e9"
+    }
+  },
+  "canonical_catalog": {
+    "W0": {
+      "base": {
+        "seconds": 2.1145509259986284,
+        "rss_kib": 19068
+      },
+      "canonical": {
+        "seconds": 0.3194576810019498,
+        "rss_kib": 3664
+      }
+    },
+    "W2": {
+      "base": {
+        "seconds": 1.915723287002038,
+        "rss_kib": 19048
+      },
+      "canonical": {
+        "seconds": 0.27803674599999795,
+        "rss_kib": 3744
+      }
+    }
+  },
+  "canonical_training": {
+    "W0": {
+      "base": {
+        "seconds": 12.103042521999669,
+        "rss_kib": 338310.0,
+        "pss_kib": 213428.0
+      },
+      "canonical": {
+        "seconds": 8.5131546169996,
+        "rss_kib": 338330.0,
+        "pss_kib": 211865.0
+      }
+    },
+    "W2": {
+      "base": {
+        "seconds": 13.603110696500153,
+        "rss_kib": 338118.0,
+        "pss_kib": 211612.0
+      },
+      "canonical": {
+        "seconds": 10.556826755999282,
+        "rss_kib": 338410.0,
+        "pss_kib": 212409.0
+      }
+    }
+  },
+  "resident_reduction": {
+    "W0": {
+      "base": {
+        "seconds": 3.5825625689976732,
+        "rss_kib": 19504,
+        "pss_kib": 15839
+      },
+      "resident": {
+        "seconds": 1.6725877030003176,
+        "rss_kib": 19208,
+        "pss_kib": 10183
+      }
+    },
+    "W2": {
+      "base": {
+        "seconds": 3.453929388000688,
+        "rss_kib": 18844,
+        "pss_kib": 15179
+      },
+      "resident": {
+        "seconds": 1.5343309359996056,
+        "rss_kib": 18532,
+        "pss_kib": 9457
+      }
+    }
+  },
+  "one_step_peer_comparison": {
+    "jadhwa": {
+      "seconds": 6.6066029775010975,
+      "rss_kib": 338390.0,
+      "pss_kib": 211471.5
+    },
+    "peers": {
+      "torch": {
+        "seconds": 5.315435286001957,
+        "rss_kib": 455618.0,
+        "pss_kib": 450583.5
+      },
+      "jax": {
+        "seconds": 4.410194324000258,
+        "rss_kib": 500558.0,
+        "pss_kib": 493929.0
+      }
+    }
+  },
+  "chain_comparison": {
+    "legacy": {
+      "seconds": 64.1552139689993,
+      "rss_kib": 377732,
+      "pss_kib": 241181
+    },
+    "reduction": {
+      "seconds": 42.877638427999045,
+      "rss_kib": 377228,
+      "pss_kib": 244024
+    }
+  },
+  "chain_samples_each": 1,
+  "natural_peer_gate": "not passed; see compensated-extended.md and resident-reduction-training-peers.json",
+  "fp64_threshold": 7e-18,
+  "connected_parameters": 1622016,
+  "physical_rows": 64,
+  "physical_gpu_tpu_npu_qualified": false
+}
