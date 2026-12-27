@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.21 — 2026-12-27 (optional power-of-two outer-product CPU FP64 operational candidate, not stable)
+
+- الجولات 140–142: وزن الصف الخارجي لقوى الاثنين، تطابق كامل للبتات والأختام؛ ذاكرة التدريب أقل حتى 31.28%، وسلسلة الأجيال أقل 21.30% في وسيط ثلاثة أزواج، وزمن السلسلة شبه متعادل. المسار اختياري.
+- إعادة بناء مستقلة للبذرة والواجهات، 20 اختبارًا مطابقًا و13 بناءً وأربع حالات محسن فعلية؛ حد التطابق الطبيعي غير مجتاز. تبقى النسخة المستقرة السابقة 1.2.0 محفوظة. [دليل المرشح](أدلة/release-2.0.0-rc.21.md) · [الأدلة](أدلة/single-outer-training.md).
+
 ## 2.0.0-rc.20 — 2026-12-27 (optional fused row weighting, CPU FP64 operational candidate, not stable)
 
 - دمج المرشح التشغيلي والعمل المؤهل في الفرع الرئيسي؛ تجميد 1.2.0 في [release/1.2.0-stable](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable).
