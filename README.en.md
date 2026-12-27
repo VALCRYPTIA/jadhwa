@@ -1,18 +1,18 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.3 operational candidate (CPU FP64 streaming inference)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.4 operational candidate (CPU FP64 streaming inference)**
 
-[العربية](README.md) · [Operational candidate guide](أدلة/release-2.0.0-rc.3.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [Operational candidate guide](أدلة/release-2.0.0-rc.4.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
 Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. The 1.2.0 stable release on main qualifies CPU paths only and adds an optional local packed parameter bank. Unqualified accelerator export and network transport remain experimental.
 
-## 2.0.0-rc.3 operational candidate
+## 2.0.0-rc.4 operational candidate
 
-Qualified local CPU FP64 inference candidate, not a full stable release. The sealed file-streaming path has physically exercised 16,777,216 independent connected coefficients, an eight-row batch at 4,194,304 independent coefficients, and a strict session client withholding partial results. [Build and entry points](أدلة/release-2.0.0-rc.3.md) · [Clean rebuild](أدلة/clean-rebuild-stream-session.md) · [Matched peer measurements](أدلة/stream-peer-comparison.md). Independent coefficients and parameter×row work are distinct. Connected multi-step training against PyTorch at 7e-18 remains unqualified, as do GPU/TPU/NPU and billion-parameter connected training. Stable main remains 1.2.0.
+Qualified local sealed FP64 inference candidate on x86-64 CPU, not a full stable release. The preferred path reuses a per-file SHA context without changing the seal or numerical operations. Sixteen regression tests were rebuilt and produced byte-identical output; two previously trained models (211 and 16,384 parameters) and 40 matched sessions passed. At 4,194,304 coefficients × 8 rows, Jadhwa median was 0.478 s total, 0.313 s request, 14,588 KiB RSS, with 392 bit-identical probabilities. RC3 retains its earlier qualified 16,777,216-coefficient streaming path; RC4 did not remeasure that limit. [Qualification and build](أدلة/release-2.0.0-rc.4.md) · [Matched peer measurements](أدلة/stream-sha-peer-comparison.md). Natural training at 7e-18 and physical GPU/TPU/NPU remain unqualified; stable main remains 1.2.0.
 
 ## Which entry point should I choose?
 
-- **Sealed file-backed inference and multi-request sessions:** [streaming session service](واجهة_خدمة_جلسة_متدفقة.برهان) and [strict client](واجهة_عميل_جلسة_متدفقة.برهان); follow the [fixture and operating guide](أدلة/release-2.0.0-rc.3.md).
+- **Sealed file-backed inference and multi-request sessions:** [streaming session service](واجهة_خدمة_جلسة_متدفقة.برهان) and [strict client](واجهة_عميل_جلسة_متدفقة.برهان); follow the [fixture and operating guide](أدلة/release-2.0.0-rc.4.md).
 - **Small resident classifier (up to 16,384 parameters):** [duplex service](واجهة_خدمة_تصنيف_ثنائي.برهان) and [session client](واجهة_جلسة_عميل.برهان).
 - **First neural network or learning experiment:** [portable runtime](جذوة_تشغيل.برهان).
 - **Native FP64 training and checkpoint/restart on Linux x86-64:** [native runtime](جذوة_أصلية.برهان).
