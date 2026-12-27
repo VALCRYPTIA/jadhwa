@@ -1,0 +1,187 @@
+{
+  "peer_records": [
+    {
+      "mode": "torch",
+      "round": 1,
+      "seconds": 3.326259393001237,
+      "rss_kib": 455384,
+      "pss_kib": 450374,
+      "info": {
+        "mode": "torch",
+        "version": "2.9.1+cpu",
+        "loss": 4.158883053349178,
+        "parameters": 1622016,
+        "rows": 64,
+        "gradient_seal": "af5b17ec622714aa84be0b2be7542256ea1afd9e17a47fee83a6534340e5d711",
+        "model_seal": "780ead8594ccf33e42d641a4654ae24e151e66a4224e2cc3231ffa9dd6bd8cce",
+        "audited_payload_bytes": 51904512,
+        "source_audited_bytes": 38928384,
+        "all_payloads_audited": true
+      },
+      "diffs": {
+        "تدرج": {
+          "max_abs": 5.800481622797449e-18,
+          "outside_gate": 0,
+          "bit_exact": 361524
+        },
+        "وزن": {
+          "max_abs": 4.698890582188753e-12,
+          "outside_gate": 214153,
+          "bit_exact": 667156
+        },
+        "أول": {
+          "max_abs": 5.800488240242349e-19,
+          "outside_gate": 0,
+          "bit_exact": 383579
+        },
+        "ثان": {
+          "max_abs": 6.462348535570529e-27,
+          "outside_gate": 0,
+          "bit_exact": 327689
+        }
+      }
+    },
+    {
+      "mode": "jax",
+      "round": 1,
+      "seconds": 3.3430416409973986,
+      "rss_kib": 494356,
+      "pss_kib": 490546,
+      "info": {
+        "mode": "jax",
+        "version": "0.12.2 / optax 0.2.9",
+        "loss": 4.158883053349179,
+        "parameters": 1622016,
+        "rows": 64,
+        "gradient_seal": "ffacdcc2fc0b8bb4c2589feb8faf87f910c26572a22415d9b40869fbaf7a8ab5",
+        "model_seal": "5b7cabbc9ed7288d6f9f5a15088186060f0c6925133a4c1c417a8e6d9b7dd777",
+        "audited_payload_bytes": 51904512,
+        "source_audited_bytes": 38928384,
+        "all_payloads_audited": true
+      },
+      "diffs": {
+        "تدرج": {
+          "max_abs": 3.984442983884229e-18,
+          "outside_gate": 0,
+          "bit_exact": 321714
+        },
+        "وزن": {
+          "max_abs": 4.314524865850489e-12,
+          "outside_gate": 286572,
+          "bit_exact": 661262
+        },
+        "أول": {
+          "max_abs": 3.9844380208005535e-19,
+          "outside_gate": 0,
+          "bit_exact": 334326
+        },
+        "ثان": {
+          "max_abs": 4.8467614016778965e-27,
+          "outside_gate": 0,
+          "bit_exact": 321715
+        }
+      }
+    },
+    {
+      "mode": "jax",
+      "round": 2,
+      "seconds": 2.7741307450014574,
+      "rss_kib": 486964,
+      "pss_kib": 482910,
+      "info": {
+        "mode": "jax",
+        "version": "0.12.2 / optax 0.2.9",
+        "loss": 4.158883053349179,
+        "parameters": 1622016,
+        "rows": 64,
+        "gradient_seal": "ffacdcc2fc0b8bb4c2589feb8faf87f910c26572a22415d9b40869fbaf7a8ab5",
+        "model_seal": "5b7cabbc9ed7288d6f9f5a15088186060f0c6925133a4c1c417a8e6d9b7dd777",
+        "audited_payload_bytes": 51904512,
+        "source_audited_bytes": 38928384,
+        "all_payloads_audited": true
+      },
+      "diffs": {
+        "تدرج": {
+          "max_abs": 3.984442983884229e-18,
+          "outside_gate": 0,
+          "bit_exact": 321714
+        },
+        "وزن": {
+          "max_abs": 4.314524865850489e-12,
+          "outside_gate": 286572,
+          "bit_exact": 661262
+        },
+        "أول": {
+          "max_abs": 3.9844380208005535e-19,
+          "outside_gate": 0,
+          "bit_exact": 334326
+        },
+        "ثان": {
+          "max_abs": 4.8467614016778965e-27,
+          "outside_gate": 0,
+          "bit_exact": 321715
+        }
+      }
+    },
+    {
+      "mode": "torch",
+      "round": 2,
+      "seconds": 2.483930276001047,
+      "rss_kib": 455856,
+      "pss_kib": 450796,
+      "info": {
+        "mode": "torch",
+        "version": "2.9.1+cpu",
+        "loss": 4.158883053349178,
+        "parameters": 1622016,
+        "rows": 64,
+        "gradient_seal": "af5b17ec622714aa84be0b2be7542256ea1afd9e17a47fee83a6534340e5d711",
+        "model_seal": "780ead8594ccf33e42d641a4654ae24e151e66a4224e2cc3231ffa9dd6bd8cce",
+        "audited_payload_bytes": 51904512,
+        "source_audited_bytes": 38928384,
+        "all_payloads_audited": true
+      },
+      "diffs": {
+        "تدرج": {
+          "max_abs": 5.800481622797449e-18,
+          "outside_gate": 0,
+          "bit_exact": 361524
+        },
+        "وزن": {
+          "max_abs": 4.698890582188753e-12,
+          "outside_gate": 214153,
+          "bit_exact": 667156
+        },
+        "أول": {
+          "max_abs": 5.800488240242349e-19,
+          "outside_gate": 0,
+          "bit_exact": 383579
+        },
+        "ثان": {
+          "max_abs": 6.462348535570529e-27,
+          "outside_gate": 0,
+          "bit_exact": 327689
+        }
+      }
+    }
+  ],
+  "peer_medians": {
+    "torch": {
+      "seconds": 2.905094834501142,
+      "rss_kib": 455620.0,
+      "pss_kib": 450585.0
+    },
+    "jax": {
+      "seconds": 3.058586192999428,
+      "rss_kib": 490660.0,
+      "pss_kib": 486728.0
+    }
+  },
+  "jadhwa_resident": {
+    "seconds": 3.85876827050015,
+    "rss_kib": 287902.0,
+    "pss_kib": 162277.0
+  },
+  "scope": "same physical fixture, FP64 CPU0-3, peers save and audit final G/W/M/V, Jadhwa additionally maps/catalog/state; peer pairs after Jadhwa pairs, no identical-contract claim",
+  "natural_gate_passed": false
+}
