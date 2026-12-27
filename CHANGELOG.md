@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## بعد RC19 — 2026-12-27 (integration; not a new stable release)
+
+- دمج المرشح التشغيلي والعمل المؤهل في الفرع الرئيسي؛ تجميد 1.2.0 في [release/1.2.0-stable](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable).
+- الجولتان 136–137: وزن الصف المنصهر مع تطابق البتات والأختام. سلسلة فعلية أسرع 7.39% في زوج قياس واحد؛ المسار اختياري. [الأدلة](أدلة/single-fused-training.md).
+
 ## 2.0.0-rc.19 — 2026-12-27 (optional single-zero-row CPU FP64 operational candidate, not stable)
 
 - جمع الصف الصفري يختصر تعويض المجموع الأول وحده مع الحفاظ على FP64 والوقود والأختام؛ لا تغيير لترتيب الصفوف.
