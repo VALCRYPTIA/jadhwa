@@ -1,0 +1,79 @@
+{
+  "large": {
+    "receipt_bytes": 7104,
+    "median_save_seconds": 0.106423152,
+    "all_saves_exact": true,
+    "restores_exact": true,
+    "receipt_sha256": "a934b647c05f9fb0ebd34385f80619a54cc660380c1f8e17c1c4300b8cc88e70"
+  },
+  "wine": {
+    "receipt_bytes": 1205,
+    "median_save_seconds": 0.044286655,
+    "all_saves_exact": true,
+    "restores_exact": true,
+    "receipt_sha256": "3bb2e0120cf025cc6cb8601821ff6a3bf3c8c7a0093cba9d917c0ea9210e47a4"
+  },
+  "kill_phase_1": {
+    "exit": -9,
+    "final_exists_at_kill": false,
+    "pending_count_at_kill": 1,
+    "ack_absent": true,
+    "recovery_exact_or_retry_exact": true
+  },
+  "kill_phase_2": {
+    "exit": -9,
+    "final_exists_at_kill": false,
+    "pending_count_at_kill": 1,
+    "ack_absent": true,
+    "recovery_exact_or_retry_exact": true
+  },
+  "kill_phase_3": {
+    "exit": -9,
+    "final_exists_at_kill": true,
+    "pending_count_at_kill": 0,
+    "ack_absent": true,
+    "recovery_exact_or_retry_exact": true
+  },
+  "kill_phase_4": {
+    "exit": -9,
+    "final_exists_at_kill": true,
+    "pending_count_at_kill": 0,
+    "ack_absent": true,
+    "recovery_exact_or_retry_exact": true
+  },
+  "concurrent_writers": {
+    "success_count": 1,
+    "rejected_count": 1,
+    "exact": true
+  },
+  "existing": {
+    "rejected": true,
+    "original_unchanged": true
+  },
+  "symlink": {
+    "rejected": true,
+    "original_unchanged": true
+  },
+  "incomplete": {
+    "rejected": true,
+    "no_files": true
+  },
+  "sha256": {
+    "runtime/seed": "255fae5c137db0be937679f261915f63dbd6363a70637673e91439063c2d0434",
+    "runtime/receipt": "95b179a4cddcacc59751f9c363f0930698b1d44911003becabb61170fd8a471e",
+    "fault/seed": "97e9aaae01cc5f7a69c5ca193016f5c9d64133ae131c8a54e386d3d828a7fd41",
+    "fault/receipt": "d374531b648da3a8f907e74e66fc993e8545fcebc328c29fc3c2525ccab355d6",
+    "runtime/runtime.\u0628\u0631\u0647\u0627\u0646": "160a3a801c82aa2c1d98eb48635b27974a743a8393a9caaba76a80f019b18af8",
+    "fault/runtime.\u0628\u0631\u0647\u0627\u0646": "8f0f3f5304aefb9d4ce3fd54ca8385b0869232fe142087860bee8fbca24d51aa",
+    "test": "8a4935c8c47be7e2d9a25ec4c08557febcd64c8adaba58dd20baf926c4983f74"
+  },
+  "scope": "process crash tests and actual fsync syscalls; no physical power cut or unsupported filesystem claim; caller must retain external expected digest",
+  "source_compression": {
+    "marker": "F",
+    "pattern": "A0f95c0O",
+    "production_application_identical": true,
+    "old_seed_sha256": "2a62111a4478aba1283a0f0c8f0586ec8fad74e46809e5b8ab945305cc317fc4",
+    "new_seed_sha256": "255fae5c137db0be937679f261915f63dbd6363a70637673e91439063c2d0434"
+  },
+  "direct_burhan_test": "exclusive atomic publication; exact readback; replacement refused"
+}
