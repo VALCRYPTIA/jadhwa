@@ -1,0 +1,16 @@
+دالة بدل_وحيد(متن،أصل،بديل)
+    اجعل أ = قسم(متن،أصل)
+    إن طول(أ)!=2
+        ارفض("direct finish chain anchor")
+    نهاية
+    أرجع أ[0]+بديل+أ[1]
+نهاية
+اجعل متن = لينكس_اقرأ_ملف(لينكس_وسيط(1))
+إن متن==لاشيء
+    ارفض("source")
+نهاية
+اجعل س = "إن وضع==\"train-chain\" أو وضع==\"train-chain-resident\" أو وضع==\"train-chain-resident-reduce\" أو وضع==\"train-chain-resident-optimizer\"\n    تدريب_سلسلة(طلب،نموذج)"
+اجعل متن = بدل_وحيد(متن،س،"إن وضع==\"train-chain\" أو وضع==\"train-chain-resident\" أو وضع==\"train-chain-resident-reduce\" أو وضع==\"train-chain-resident-optimizer\" أو وضع==\"train-chain-resident-finish-direct\"\n    تدريب_سلسلة(طلب،نموذج)")
+اجعل س = "        وإلا إن طلب[\"op\"]==\"train-chain-resident-optimizer\"\n            اجعل أمر = \"train-rows-resident-optimizer\"\n        نهاية"
+اجعل متن = بدل_وحيد(متن،س،"        وإلا إن طلب[\"op\"]==\"train-chain-resident-optimizer\"\n            اجعل أمر = \"train-rows-resident-optimizer\"\n        وإلا إن طلب[\"op\"]==\"train-chain-resident-finish-direct\"\n            اجعل أمر = \"train-rows-resident-finish-direct\"\n        نهاية")
+اطبع متن
