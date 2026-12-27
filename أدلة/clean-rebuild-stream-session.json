@@ -1,0 +1,108 @@
+{
+  "input_refs": {
+    "burhan": "51f8123aeda5235eae640b3403be4e10d062c135",
+    "jadhwa": "9c8dd29b255684fb853518254b2ea508c03632d6"
+  },
+  "base_seed": "197b5d134877265f09139233d32460a9c6b9ba806851fbfb6aa048e15b542e12",
+  "bank": {
+    "seed": "3756e61199ec58bc164aad74826978aa19e8586963e5f1c7f2becd35b9c43d13",
+    "core": "4549dff66fbcac07921c96c0240b1c831eae26e6c8e48c2b5f7c0453daec064e",
+    "core.برهان": "98c5120013c787a3f2f95386fcdd38c5689d7e04820e848229ae3d56f4e1458c",
+    "runtime.برهان": "4a75d49569116c9b24bd022942b5f59bf6007e30f87ddced0e583ed787d1e63f",
+    "compiler.برهان": "29b2307f9985cc80bb8b7d9b1d481d05a268e60e0e8f0a5f4338c25a518d2b2a"
+  },
+  "seeds": {
+    "14": "be0af131f606041b7ffd1ec27c5ff972cf225a7bbd5770d589e800a3f48d9574",
+    "16": "c20bff9972709f41da7b48a20c0cb88544b618f1d52878894f180aef53bdd32e",
+    "18": "6d82237dccc3dbcf859700a3b4a4efa05db2e3b12e7bb5dce4395d7a360d4c8c",
+    "20": "21f8dba9ee3d86b35e8d9c84e984e257a48fade4d06065403b181e7d3bb3d815",
+    "28": "7807add26ccedb53997ae4249e44d3637b118490e3ed30ab524b37bed155585d",
+    "29a": "aba1162cdb51699dc54cdbfebd6905fb6bb928c01cae68021f372c13ff9d938a",
+    "29b": "3577bdd70a8b126136d84c53c8651f45a178fd860db399321ddc4cf792c000d0",
+    "30": "dc5ffb40094175c1bea07adbc945e3334546d9cbddca6f53b2499ce0bc830650",
+    "31": "a8248ded167f25d51f457c5a969621226f1a159cbb88500974693cea4a57d302",
+    "32": "121b51f128cc2956fb10d9519f2d4f453989eca43c7241f048e079ddb0bf89cf",
+    "33": "d2fc262563d35a66911a416929657d991d5da45a86b5ef0c99b38c84afdc2455"
+  },
+  "rc2_suite_passed": 16,
+  "rc2_binaries": {
+    "واجهة_عميل_ثنائي": "65e1004b4dde2966b3d2ae7f525147d31d532071312bfbf267f025a023f5741f",
+    "واجهة_خدمة_تصنيف_ثنائي": "b51a2f9399ea8bc2cd4604853db2c71922e6a3e31207c5f52ba34f695c544999",
+    "واجهة_جلسة_عميل": "9c9e75c689fbd810a18fce92e154d82231bc83480eeb9175a579f83df9b62e89"
+  },
+  "session_binaries": {
+    "service": "d883d1ddb9df82e958affa1aed4f51d914438368305e2153fd3bc6fe0b0e42ed",
+    "client": "0391c12943416b281e473e1a51090b49ebc46f27f54cc517e4065b69db0bd38e",
+    "test": "cac5b1cd25b5659d0ab7773eaad31fcf2d4a834ff8307d3b9b7631c291f211de",
+    "fixture-gen": "cf1054df6d85e9085bc0648619fc7bf35ff056c83704ac0aca50a835a0c3694c"
+  },
+  "session_checks": {
+    "parameters": 17,
+    "distinct_parameters": 17,
+    "seal": "7658e6b8a3f1f01ca5a5c7856c9822c9ad6b05eb4993257fb7ab82e361fc0d29",
+    "valid_rejected_valid_exact": true,
+    "partial_verified_not_all_accepted": true,
+    "strict_all_good": true,
+    "all_bad_no_predictions": true,
+    "accepted": 2,
+    "rows": 2,
+    "rejects": {
+      "strict_partial": {
+        "exit": 1,
+        "stderr": "transcript partial or invalid",
+        "stdout_bytes": 0
+      },
+      "strict_all_bad": {
+        "exit": 1,
+        "stderr": "transcript partial or invalid",
+        "stdout_bytes": 0
+      },
+      "trailing": {
+        "exit": 1,
+        "stderr": "trailing transcript",
+        "stdout_bytes": 0
+      },
+      "bad_id": {
+        "exit": 1,
+        "stderr": "transcript partial or invalid",
+        "stdout_bytes": 0
+      },
+      "false_count": {
+        "exit": 1,
+        "stderr": "transcript partial or invalid",
+        "stdout_bytes": 0
+      },
+      "ready_not_configured": {
+        "exit": 1,
+        "stderr": "transcript partial or invalid",
+        "stdout_bytes": 0
+      },
+      "wrong_class": {
+        "exit": 1,
+        "stderr": "transcript partial or invalid",
+        "stdout_bytes": 0
+      },
+      "wrong_seal": {
+        "exit": 1,
+        "stderr": "transcript partial or invalid",
+        "stdout_bytes": 0
+      },
+      "wrong_hex_length": {
+        "exit": 1,
+        "stderr": "transcript partial or invalid",
+        "stdout_bytes": 0
+      },
+      "malformed_probability": {
+        "exit": 1,
+        "stderr": "transcript partial or invalid",
+        "stdout_bytes": 0
+      },
+      "truncated": {
+        "exit": 1,
+        "stderr": "transcript partial or invalid",
+        "stdout_bytes": 0
+      }
+    },
+    "direct_burhan": "mixed transcript exact; strict, false count, extra line and wrong ID rejected"
+  }
+}
