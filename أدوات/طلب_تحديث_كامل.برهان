@@ -1,0 +1,52 @@
+        إن وضع=="train-compressed"
+            اجعل ملف_محسن = طلب["profile"]
+            اجعل حزمة = 1
+            إن ملف_محسن=="default" أو ملف_محسن=="first-math"
+                اجعل حزمة = 4
+            نهاية
+            اجعل ف = 0
+            طالما ف<كتل
+                اجعل طلبات = []
+                لكل عامل في مدى(0،عرض)
+                    إن ف<كتل
+                        اجعل فهارس = []
+                        لكل ي في مدى(ف،ف+حزمة)
+                            إن ي<كتل
+                                أضف(فهارس،ي)
+                            نهاية
+                        نهاية
+                        اجعل سطر = نهضة_سطر({"op":"train-block"،"model_seal":نموذج[1]،"plan_seal":خطة[1]،"state_seal":ختم_حالة،"gradient_seal":ختم_تدرج،"profile":ملف_محسن،"indices":فهارس})
+                        إن سطر==لاشيء
+                            ارفض("optimizer request")
+                        نهاية
+                        أضف(طلبات،سطر+"\n")
+                        اجعل ف = ف+حزمة
+                    نهاية
+                نهاية
+                إن ليس شغل_عمال_اختزال(طلبات)
+                    ارفض("optimizer worker failed")
+                نهاية
+            نهاية
+            اجعل سطر = نهضة_سطر({"op":"train-publish"،"model_seal":نموذج[1]،"plan_seal":خطة[1]،"state_seal":ختم_حالة،"gradient_seal":ختم_تدرج،"profile":ملف_محسن})
+            إن سطر==لاشيء أو ليس شغل_عمال_اختزال([سطر+"\n"])
+                ارفض("optimizer publish failed")
+            نهاية
+            اجعل جديد = ضخم_قراءة_نموذج("updated")
+            إن جديد==لاشيء أو جديد[0][1]!=نموذج[0][1] أو جديد[0][2]!=نموذج[0][2]+1 أو نهضة_سطر(جديد[0][3])!=نهضة_سطر(نموذج[0][3])
+                ارفض("updated model receipt")
+            نهاية
+            اجعل مصدر = [نموذج[1]،ختم_تدرج،كل]
+            إن ملف_محسن=="first-math"
+                أضف(مصدر،"AdamW-first-math-avx2-v1")
+            وإلا إن ملف_محسن=="second-compensated"
+                أضف(مصدر،"AdamW-compensated-second-v1")
+            وإلا إن ملف_محسن=="extended-compensated"
+                أضف(مصدر،"AdamW-compensated-extended-v1")
+            نهاية
+            إن نهضة_سطر(مصدر)!=نهضة_سطر(جديد[0][6])
+                ارفض("updated provenance")
+            نهاية
+            جواب_خرائط({"ok":حق،"event":"train-compressed"،"model_seal":نموذج[1]،"plan_seal":خطة[1]،"catalog_seal":ختم_كتالوج،"state_seal":ختم_حالة،"gradient_seal":ختم_تدرج،"updated_seal":جديد[1]،"step":جديد[0][2]،"profile":ملف_محسن،"rows":كل})
+        وإلا
+            جواب_خرائط({"ok":حق،"event":"gradient-compressed"،"model_seal":نموذج[1]،"plan_seal":خطة[1]،"catalog_seal":ختم_كتالوج،"state_seal":ختم_حالة،"gradient_seal":ختم_تدرج،"rows":كل})
+        نهاية
