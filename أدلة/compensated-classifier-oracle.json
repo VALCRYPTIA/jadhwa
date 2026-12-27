@@ -1,0 +1,72 @@
+{
+  "results": {
+    "digits": {
+      "standard_W": {
+        "max_abs": 4.440892098500626e-16,
+        "mean_abs": 2.0285587754133607e-17,
+        "outside_7e_18": 252,
+        "bit_exact": 708
+      },
+      "compensated_W": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "outside_7e_18": 0,
+        "bit_exact": 985
+      },
+      "M_unchanged": true,
+      "V_unchanged": true,
+      "gradient_exact": true,
+      "ordinary_default_exact": true,
+      "gradient_sha256": "5a873396fdba930f1cf40c90e68c2d215b5fa3ebf4f4c269996fbfc399612da1",
+      "oracle_sha256": "72431f84cf7827cd65e3e7eea37d5e6b482056b87ff7a5951ac0d68c0f390c42",
+      "compensated_state_seal": "ec9e0b06dd2283a8576ce86a95b59619b61f4a4d9b1bd67d803cb1ddcd62456b",
+      "losses": [
+        0.04291053384748113,
+        0.042296795319612314
+      ],
+      "diagnostic_seconds": 2.192952299999888,
+      "ordinary_seconds": 2.1396557629996096
+    },
+    "16k": {
+      "standard_W": {
+        "max_abs": 1.457167719820518e-16,
+        "mean_abs": 7.31489616155187e-17,
+        "outside_7e_18": 12976,
+        "bit_exact": 2810
+      },
+      "compensated_W": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "outside_7e_18": 0,
+        "bit_exact": 16384
+      },
+      "M_unchanged": true,
+      "V_unchanged": true,
+      "gradient_exact": true,
+      "ordinary_default_exact": true,
+      "gradient_sha256": "4004dc05472d4834c7ebedfb11c2e5e8df4b15da2046baba96d8e652de0f9e24",
+      "oracle_sha256": "c5555a74e416ab83e72590e2a02dec71349495e9dfc3cb38522d4d8cfb52770c",
+      "compensated_state_seal": "4fc60dc95cc33d583230cd1ab03846abee60c764d70f3c9dfa2ef7bd40b14b8f",
+      "losses": [
+        4.15895196972399,
+        4.155698829263109
+      ],
+      "diagnostic_seconds": 1.639948619005736,
+      "ordinary_seconds": 1.5065897690001293
+    }
+  },
+  "seed_sha256": "6a434f203e6e1c4c54b341a7e229b8271fb30107f873443a70445d61cda67d63",
+  "runtime_hex_sha256": "5bfbf95f500a007c1b3990da2bc4b50789909ad9f057658114f5ed570a528d5b",
+  "compiler_sha256": "3c0a3ac932c574397be784357478fcb746a86485429df04d0984b954fb7baee9",
+  "compiler_unicode_chars": 522827,
+  "diagnostic_sha256": "6bda0ab19c314a28488e49f0b60defa8861ad94a8a78ba929fd76f33633679de",
+  "ordinary_classifier_sha256": "135f5ab424f76955773c8bfe8718e3da1dc9cf9b297bd22f263ca1a30f765f46",
+  "mathematical_gate": 7e-18,
+  "natural_peer_gate_pass": false,
+  "compensation_step_bound": [
+    1,
+    128
+  ],
+  "fuel_extra_per_vector": "1024*n + 64*step",
+  "output_weight_bits_exact_total": 17369
+}
