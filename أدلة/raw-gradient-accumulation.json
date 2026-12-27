@@ -1,0 +1,155 @@
+{
+  "qualification": {
+    "parameters": 1622016,
+    "baseline2": {
+      "seal": "4610079818f4f947cc9c262e337a1568437d058050bf15c49132267058d11d93",
+      "seconds": 0.414507569,
+      "rss_kib": 59636
+    },
+    "split2": {
+      "parts": [
+        1,
+        1
+      ],
+      "accumulations": [
+        {
+          "seal": "609e5932a9153452514bd2c5f702ab49726395c498f0413cd258fa2e35154aed",
+          "seconds": 0.649696975,
+          "rss_kib": 58996
+        },
+        {
+          "seal": "e74fe01c35fecc2548874342b9ca898f77b1cd676b8c683cc26c3971210f0cb8",
+          "seconds": 0.717511366,
+          "rss_kib": 59380
+        }
+      ],
+      "finish": {
+        "seal": "4610079818f4f947cc9c262e337a1568437d058050bf15c49132267058d11d93",
+        "seconds": 0.486883381,
+        "rss_kib": 27892
+      }
+    },
+    "split2_matches_baseline": true,
+    "four_single": {
+      "parts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accumulations": [
+        {
+          "seal": "a959a7d1812a8b3bdee29739b9e2a184a5356c7a3d99eba10cfcd40619d6e094",
+          "seconds": 0.520487118,
+          "rss_kib": 59380
+        },
+        {
+          "seal": "730d822c7dade74713f6e81a94d9cd1f6a3f9bbf98ab5806081c715209f75530",
+          "seconds": 0.628862438,
+          "rss_kib": 59892
+        },
+        {
+          "seal": "c9ef238de37627b475e041ce442d8fe563d48f241fc7c6ef82b913fe2bcef7a0",
+          "seconds": 0.706518911,
+          "rss_kib": 59892
+        },
+        {
+          "seal": "c0e28b547712cba5b062a33d75473b1c544b654f461353008a0fbd539dc6e507",
+          "seconds": 0.718186712,
+          "rss_kib": 59892
+        }
+      ],
+      "finish": {
+        "seal": "7165fb17c8fcf1df876761a2185e01abcfd8382e491133012880e80e45af2765",
+        "seconds": 0.364919892,
+        "rss_kib": 28276
+      }
+    },
+    "four_pair": {
+      "parts": [
+        2,
+        2
+      ],
+      "accumulations": [
+        {
+          "seal": "730d822c7dade74713f6e81a94d9cd1f6a3f9bbf98ab5806081c715209f75530",
+          "seconds": 0.55678708,
+          "rss_kib": 59508
+        },
+        {
+          "seal": "c0e28b547712cba5b062a33d75473b1c544b654f461353008a0fbd539dc6e507",
+          "seconds": 0.714526816,
+          "rss_kib": 59892
+        }
+      ],
+      "finish": {
+        "seal": "7165fb17c8fcf1df876761a2185e01abcfd8382e491133012880e80e45af2765",
+        "seconds": 0.503903421,
+        "rss_kib": 28276
+      }
+    },
+    "four_exact_across_partitions": true,
+    "four_rows_products": 6488064,
+    "rejects": {
+      "single_process_4_rows": {
+        "exit": 1,
+        "stderr": "baseline"
+      },
+      "wrong_previous_seal": {
+        "exit": 1,
+        "stderr": "previous seal"
+      },
+      "early_finish": {
+        "exit": 1,
+        "stderr": "previous context"
+      }
+    },
+    "source_unchanged": true,
+    "seed_sha256": "4e9ca945cf5dbc2b80f4b53b24480218de9104ebe60e1ef5679d71191dc417cc",
+    "program_sha256": "a1c50f360d91e502bd008038ba17dedbca1e9059e59f154921d44f0c0345bd38"
+  },
+  "comparison": {
+    "pytorch": {
+      "version": "2.9.1+cpu",
+      "rows": [
+        {
+          "rows": 2,
+          "gradient_max_abs": 6.938893903907228E-18,
+          "gradient_bit_exact": 883696,
+          "count": 1622016,
+          "loss": 4.158881237756386,
+          "data_seal": "73e07e946e81b2e975a710bd74491bccac40a0d6448a22d2df299b884a523b64"
+        },
+        {
+          "rows": 4,
+          "gradient_max_abs": 6.938893903907228E-18,
+          "gradient_bit_exact": 725660,
+          "count": 1622016,
+          "loss": 4.158881902359484,
+          "data_seal": "c190eb72afda2595565c0c850639d35dee3c086611d7551c4fc3690625dea076"
+        }
+      ]
+    },
+    "jax": {
+      "version": "0.12.2",
+      "rows": [
+        {
+          "rows": 2,
+          "gradient_max_abs": 3.469446951953614E-18,
+          "gradient_bit_exact": 840014,
+          "count": 1622016,
+          "loss": 4.158881237756386,
+          "data_seal": "73e07e946e81b2e975a710bd74491bccac40a0d6448a22d2df299b884a523b64"
+        },
+        {
+          "rows": 4,
+          "gradient_max_abs": 3.469446951953614E-18,
+          "gradient_bit_exact": 697172,
+          "count": 1622016,
+          "loss": 4.158881902359484,
+          "data_seal": "c190eb72afda2595565c0c850639d35dee3c086611d7551c4fc3690625dea076"
+        }
+      ]
+    }
+  }
+}
