@@ -1,33 +1,33 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.21 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.22 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC21 guide](أدلة/release-2.0.0-rc.21.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC22 guide](أدلة/release-2.0.0-rc.22.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC21 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC22 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
 
-## 2.0.0-rc.21 operational candidate
+## 2.0.0-rc.22 operational candidate
 
-Linux x86-64 CPU FP64, not a general stable release. Independently rebuilt seed and interfaces; 20 exact regression/direct tests, 13 successful builds and four physical optimizer profiles. Optional power-of-two outer-product weighting reduces training PSS by 23.26% W0 and 31.28% W2; full-step median speed gains were 2.73% and 1.49% versus RC20 across two pairs. Chain PSS is 21.30% lower; three-pair median time was effectively tied. Four connected generations of 1,622,016 parameters and 64 actual rows per step, with all maps, catalog, state, G/W/M/V and seals byte-identical to the references. Natural peer FP64 agreement at ≤7e-18, physical accelerators and multi-host training remain unqualified. [Qualification and rebuild](أدلة/release-2.0.0-rc.21.md) · [Peer comparison](أدلة/single-outer-training.md).
+Linux x86-64 CPU FP64, not a general stable release. Independently rebuilt seed and interfaces; 20 exact regression/direct tests, 13 successful builds and four physical optimizer profiles. Optional row-scratch reuse reduces training PSS by 31.15% W0 and 31.55% W2 versus RC21; full-step median times increased by 1.42% and 1.26% across five pairs. Chain PSS is 26.11% lower; the three-pair median time improved by 2.80%, with only one paired win. The earlier outer-product path remains available for throughput-first use. Four connected generations of 1,622,016 parameters and 64 actual rows per step, with all maps, catalog, state, G/W/M/V and seals byte-identical to the references. Natural peer FP64 agreement at ≤7e-18, physical accelerators and multi-host training remain unqualified. [Qualification and rebuild](أدلة/release-2.0.0-rc.22.md) · [Peer comparison](أدلة/single-reuse-training.md).
 
-### RC21 optional outer-product path
+### RC22 optional memory-first path
 
-[Stages 140–142](أدلة/single-outer-training.md) add the [outer-product training interface](واجهة_تدريب_صف_خارجي.برهان). The same FP64 and sealed contract applies; three actual four-generation chain pairs were byte-exact. Median chain PSS decreased 21.30%, while time was effectively tied. No speedup is guaranteed for every run.
+[Stages 144–145](أدلة/single-reuse-training.md) add the [memory-first training interface](واجهة_تدريب_ذاكرة_صف.برهان). The same FP64 and sealed contract applies; 20 paired steps and three actual four-generation chain pairs were byte-exact. Median chain PSS decreased 26.11%. Earlier paths remain available; no speedup is guaranteed for every run.
 
 ## Which entry point should I choose?
 
 | Task | Qualified entry point |
 | :--- | :--- |
-| One audited training step from actual rows | [واجهة_تدريب_صف_خارجي.برهان](واجهة_تدريب_صف_خارجي.برهان), `train-rows-resident-single-outer` (opt-in; `train-rows-resident-single-fused` remains available) |
-| Four consecutive sealed steps | [واجهة_تدريب_صف_خارجي.برهان](واجهة_تدريب_صف_خارجي.برهان), `train-chain-resident-single-outer` (opt-in; `train-chain-resident-single-fused` remains available) |
+| One audited training step from actual rows | [واجهة_تدريب_ذاكرة_صف.برهان](واجهة_تدريب_ذاكرة_صف.برهان), `train-rows-resident-single-reuse` (memory-first; `train-rows-resident-single-outer` remains available) |
+| Four consecutive sealed steps | [واجهة_تدريب_ذاكرة_صف.برهان](واجهة_تدريب_ذاكرة_صف.برهان), `train-chain-resident-single-reuse` (memory-first; `train-chain-resident-single-outer` remains available) |
 | First small network or learning experiment | [Portable runtime](جذوة_تشغيل.برهان) |
 
 ### Getting started with sealed training
 
-Use the pinned seed in the [RC21 guide](أدلة/release-2.0.0-rc.21.md), invoke the interface in `coordinate` mode, inside a private non-shared directory. A sealed raw `model/` matching the contract is required. The request is one JSON header followed by a little-endian FP64 hexadecimal feature line and one-hot target line per actual row, in order.
+Use the pinned seed in the [RC22 guide](أدلة/release-2.0.0-rc.22.md), invoke the interface in `coordinate` mode, inside a private non-shared directory. A sealed raw `model/` matching the contract is required. The request is one JSON header followed by a little-endian FP64 hexadecimal feature line and one-hot target line per actual row, in order.
 
-- **Single step:** header fields `op=train-rows-resident-single-outer`, `model_seal` (the actual seal), `workers=4`, `profile=first-math` for a step-zero model, `schedule=dynamic`, and `rows=64` for the qualified example. Prepare `plan`, `catalog`, `next`, `gradient`, `updated`, `map0..map63`, and catalog subdirectories `0..24` per the [interface evidence](أدلة/single-outer-training.md). Do not overwrite existing files.
-- **Four-step replay:** `op=train-chain-resident-single-outer`, `model_seal`, `workers=4`, `profile_policy=compensated`, `schedule=dynamic`, `rows=64`, `steps=4`. Supply the same rows once, prepare `chain` and `chain0..chain3`, each step's private directories as above plus its sealed model link directory. [Chain contract and actual evidence](أدلة/single-outer-training.md). Final success requires the chain seal; a rejected later generation preserves the preceding sealed generation.
+- **Single step:** header fields `op=train-rows-resident-single-reuse`, `model_seal` (the actual seal), `workers=4`, `profile=first-math` for a step-zero model, `schedule=dynamic`, and `rows=64` for the qualified example. Prepare `plan`, `catalog`, `next`, `gradient`, `updated`, `map0..map63`, and catalog subdirectories `0..24` per the [interface evidence](أدلة/single-reuse-training.md). Do not overwrite existing files.
+- **Four-step replay:** `op=train-chain-resident-single-reuse`, `model_seal`, `workers=4`, `profile_policy=compensated`, `schedule=dynamic`, `rows=64`, `steps=4`. Supply the same rows once, prepare `chain` and `chain0..chain3`, each step's private directories as above plus its sealed model link directory. [Chain contract and actual evidence](أدلة/single-reuse-training.md). Final success requires the chain seal; a rejected later generation preserves the preceding sealed generation.
 
 The new route is opt-in, not faster in every run; the earlier operations remain available in the same interface. Qualified example: 1,622,016 connected parameters, 64 actual rows, four local workers. Do not assume arbitrary seed compatibility or enlarged limits. Power-loss durability and concurrent external writers are not qualified.
 
