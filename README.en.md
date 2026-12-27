@@ -1,18 +1,22 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.4 operational candidate (CPU FP64 streaming inference)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.5 operational candidate (unified CPU FP64)**
 
-[العربية](README.md) · [Operational candidate guide](أدلة/release-2.0.0-rc.4.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [Operational candidate guide](أدلة/release-2.0.0-rc.5.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
 Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. The 1.2.0 stable release on main qualifies CPU paths only and adds an optional local packed parameter bank. Unqualified accelerator export and network transport remain experimental.
 
-## 2.0.0-rc.4 operational candidate
+## 2.0.0-rc.5 operational candidate
 
-Qualified local sealed FP64 inference candidate on x86-64 CPU, not a full stable release. The preferred path reuses a per-file SHA context without changing the seal or numerical operations. Sixteen regression tests were rebuilt and produced byte-identical output; two previously trained models (211 and 16,384 parameters) and 40 matched sessions passed. At 4,194,304 coefficients × 8 rows, Jadhwa median was 0.478 s total, 0.313 s request, 14,588 KiB RSS, with 392 bit-identical probabilities. RC3 retains its earlier qualified 16,777,216-coefficient streaming path; RC4 did not remeasure that limit. [Qualification and build](أدلة/release-2.0.0-rc.4.md) · [Matched peer measurements](أدلة/stream-sha-peer-comparison.md). Natural training at 7e-18 and physical GPU/TPU/NPU remain unqualified; stable main remains 1.2.0.
+Unified local x86-64 CPU FP64 operating candidate, not a full stable release. Two identical seed builds, sixteen regression tests and four new direct tests; the 4,194,304-coefficient × 8-row serving response is bit-identical to RC4. Includes atomic session receipts, dataset-1024 normalization/training, and the staged 1,622,016-parameter connected training interface with two verified updates and file audits. RC4 matched peer measurements on that specific serving contract: 0.478 s total, 0.313 s request, 14,588 KiB. [Qualification and build](أدلة/release-2.0.0-rc.5.md) · [Matched peer measurements](أدلة/stream-sha-peer-comparison.md). Natural training at 7e-18 and physical GPU/TPU/NPU remain unqualified; stable main remains 1.2.0.
 
 ## Which entry point should I choose?
 
-- **Sealed file-backed inference and multi-request sessions:** [streaming session service](واجهة_خدمة_جلسة_متدفقة.برهان) and [strict client](واجهة_عميل_جلسة_متدفقة.برهان); follow the [fixture and operating guide](أدلة/release-2.0.0-rc.4.md).
+- **Atomic session receipt and recovery:** [receipt interface](واجهة_إيصال_جلسة_ذري.برهان).
+- **Training up to 1,024 rows:** [V2 normalization](واجهة_تهيئة_بيانات_متسعة.برهان) and [AdamW interface](واجهة_تصنيف_آدم.برهان) using dataset-1024.
+- **Staged connected raw training:** [sealed interface](واجهة_تدريب_خام_مرحلي.برهان) under its stated contract.
+
+- **Sealed file-backed inference and multi-request sessions:** [streaming session service](واجهة_خدمة_جلسة_متدفقة.برهان) and [strict client](واجهة_عميل_جلسة_متدفقة.برهان); follow the [fixture and operating guide](أدلة/release-2.0.0-rc.5.md).
 - **Small resident classifier (up to 16,384 parameters):** [duplex service](واجهة_خدمة_تصنيف_ثنائي.برهان) and [session client](واجهة_جلسة_عميل.برهان).
 - **First neural network or learning experiment:** [portable runtime](جذوة_تشغيل.برهان).
 - **Native FP64 training and checkpoint/restart on Linux x86-64:** [native runtime](جذوة_أصلية.برهان).
