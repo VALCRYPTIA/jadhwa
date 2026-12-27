@@ -1,0 +1,209 @@
+{
+  "checks": {
+    "valid": {
+      "response": "7ac9e54d11ee5b884b55371e2033406d3e7d9d4dd50f775d5ae838bd56a1da4a",
+      "file_sha256": "f2bf3d9b9e5ff15066c3b46af4b0aa8583e1d937aace9fc77355daec4db7ab9b",
+      "exact": true
+    },
+    "0-0": {
+      "response": "rejected exact",
+      "file_sha256": "f27317ef8ff9e3c0c4e0d5afb565bb8674d17b318b7022707a49ccd22939936a",
+      "exact": true
+    },
+    "0-1": {
+      "response": "rejected exact",
+      "file_sha256": "6364f48d0596938acf6ee63750ff6b8bb78a408b0a275cb3a30c13560b026c46",
+      "exact": true
+    },
+    "0-2": {
+      "response": "rejected exact",
+      "file_sha256": "719ef26a3b07c0d1cb656130c64fd0d38d18ba0e97baa7d38a78907e306fc2d1",
+      "exact": true
+    },
+    "0-3": {
+      "response": "rejected exact",
+      "file_sha256": "74fe1fffae9efcfa29b8d0128f1f041302f972f46b985077e8f254c843404328",
+      "exact": true
+    },
+    "511-0": {
+      "response": "rejected exact",
+      "file_sha256": "cda2c6cc315a977e8d0cd84b962c438bdf92a0aed1d04f6b6a961631202c634e",
+      "exact": true
+    },
+    "511-1": {
+      "response": "rejected exact",
+      "file_sha256": "63000b6abcaeab02cbbdaa3f9707950f46b4aadb8ee41d5d905b032c884d34d1",
+      "exact": true
+    },
+    "511-2": {
+      "response": "rejected exact",
+      "file_sha256": "524b008e69b8091f3a998155be4536cc7a322b6a76ea6bed4ccaeb85450f79fb",
+      "exact": true
+    },
+    "511-3": {
+      "response": "rejected exact",
+      "file_sha256": "e7ed4f6786cb6ec7df0d7b95f33611439637786844290b9cdc7b8c4d683e40ff",
+      "exact": true
+    },
+    "512-0": {
+      "response": "rejected exact",
+      "file_sha256": "81062e3fbbb84211b4fe327657d4f610cc669fa4a7cc71800e603d9a634eeb12",
+      "exact": true
+    },
+    "512-1": {
+      "response": "rejected exact",
+      "file_sha256": "2b5487406ff74a7e0a0081bddd9a6cf5e1d24fd08faae7164ec66890aeb06b73",
+      "exact": true
+    },
+    "512-2": {
+      "response": "rejected exact",
+      "file_sha256": "ea955c7839efcb39138e6c02527e5c0418e1bba1d7950d4b37f26a0088eda2b7",
+      "exact": true
+    },
+    "512-3": {
+      "response": "rejected exact",
+      "file_sha256": "15eb05223635912c3e4d025131252848aa291505bb2a56f1336b12f7fff06fc5",
+      "exact": true
+    },
+    "641-0": {
+      "response": "rejected exact",
+      "file_sha256": "5bee58791c402b7dbf7e41fa627927956d5a9ed277b13b8fd9e304bf46f7ca6f",
+      "exact": true
+    },
+    "641-1": {
+      "response": "rejected exact",
+      "file_sha256": "9783e21dded2b91ae2556ba1f160668a79ac81b93581195710ab4b239ffdfa97",
+      "exact": true
+    },
+    "641-2": {
+      "response": "rejected exact",
+      "file_sha256": "375e5fd508d02479d0c0914454fa20d50648270a221ff3b2adae29440549f950",
+      "exact": true
+    },
+    "641-3": {
+      "response": "rejected exact",
+      "file_sha256": "37ebf5c513ed2c6f05351a73350e64f025235bc56f8f5f3b938d588d342eb55f",
+      "exact": true
+    },
+    "wrong_seal_rejected_both": true,
+    "mixed_session_exact": true
+  },
+  "timings": [
+    {
+      "mode": "old",
+      "cold_seconds": 0.182214679,
+      "request_seconds": 0.924951464,
+      "total_seconds": 1.108944459,
+      "peak_rss_kib": 14080,
+      "exact": true,
+      "round": 1
+    },
+    {
+      "mode": "new",
+      "cold_seconds": 0.166935161,
+      "request_seconds": 0.907807611,
+      "total_seconds": 1.075843811,
+      "peak_rss_kib": 14080,
+      "exact": true,
+      "round": 1
+    },
+    {
+      "mode": "new",
+      "cold_seconds": 0.157173145,
+      "request_seconds": 0.850018677,
+      "total_seconds": 1.009750078,
+      "peak_rss_kib": 14080,
+      "exact": true,
+      "round": 2
+    },
+    {
+      "mode": "old",
+      "cold_seconds": 0.169275491,
+      "request_seconds": 1.076781148,
+      "total_seconds": 1.251697541,
+      "peak_rss_kib": 14080,
+      "exact": true,
+      "round": 2
+    },
+    {
+      "mode": "old",
+      "cold_seconds": 0.225251695,
+      "request_seconds": 1.118520083,
+      "total_seconds": 1.347020079,
+      "peak_rss_kib": 14080,
+      "exact": true,
+      "round": 3
+    },
+    {
+      "mode": "new",
+      "cold_seconds": 0.223960106,
+      "request_seconds": 1.401473759,
+      "total_seconds": 1.626542858,
+      "peak_rss_kib": 14080,
+      "exact": true,
+      "round": 3
+    },
+    {
+      "mode": "new",
+      "cold_seconds": 0.224284598,
+      "request_seconds": 1.687907958,
+      "total_seconds": 1.912608468,
+      "peak_rss_kib": 14080,
+      "exact": true,
+      "round": 4
+    },
+    {
+      "mode": "old",
+      "cold_seconds": 0.245326673,
+      "request_seconds": 1.14748752,
+      "total_seconds": 1.395437524,
+      "peak_rss_kib": 14080,
+      "exact": true,
+      "round": 4
+    },
+    {
+      "mode": "old",
+      "cold_seconds": 0.226493368,
+      "request_seconds": 1.168971109,
+      "total_seconds": 1.39784509,
+      "peak_rss_kib": 14080,
+      "exact": true,
+      "round": 5
+    },
+    {
+      "mode": "new",
+      "cold_seconds": 0.201889318,
+      "request_seconds": 1.012053196,
+      "total_seconds": 1.214672718,
+      "peak_rss_kib": 14080,
+      "exact": true,
+      "round": 5
+    },
+    {
+      "mode": "new",
+      "cold_seconds": 0.23353588,
+      "request_seconds": 0.966027945,
+      "total_seconds": 1.201590908,
+      "peak_rss_kib": 14080,
+      "exact": true,
+      "round": 6
+    },
+    {
+      "mode": "old",
+      "cold_seconds": 0.188492287,
+      "request_seconds": 1.108177636,
+      "total_seconds": 1.296806044,
+      "peak_rss_kib": 14080,
+      "exact": true,
+      "round": 6
+    }
+  ],
+  "hashes": {
+    "seed": "40c8adfd77f8b03e83ffa6d3a299b17a7ce4dd1bf2a8ffa3e2c9cd1ac24cd162",
+    "core": "eae2a1f5a738ccade632bd49db98c326c46ae3c601c587c5d6a9ac569d153b82",
+    "runtime.\u0628\u0631\u0647\u0627\u0646": "f6dfb7c8bf499a7776a64795936ff4f2d9fb2bf17f8513fbcd51119672c7f2f0",
+    "compiler.\u0628\u0631\u0647\u0627\u0646": "639203dd589e4563419de2e9ae564b2d0e172a74705ffebb3ed9062f7d672400",
+    "service": "c85fdefb12432159a4e0e87459320fb509d0e93aec4fc9a2c6192b8ed66e4ef8",
+    "session": "8f732e5cefa59ff425a6b04e3357874f5360fcad01765a70e9d60291c77424f7"
+  }
+}
