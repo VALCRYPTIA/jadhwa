@@ -185,7 +185,7 @@
     اجعل ت = خام_مشتق(نموذج،طلب["gradient_seal"])
     إن وضع=="block"
         خام_حقول(طلب،["index"])
-        إن ليس ضخم_آدم_جزء("model"،"gradient"،"next"،طلب["index"])
+        إن ليس ضخم_آدم_جزء_بمراجع("model"،"gradient"،"next"،طلب["index"]،نموذج،ت)
             ارفض("block update")
         نهاية
         خام_جواب({"ok":حق،"event":"block"،"index":طلب["index"]،"model_seal":نموذج[1]،"gradient_seal":ت[1]})
@@ -207,7 +207,7 @@
             نهاية
         نهاية
         لكل فهرس في فهارس
-            إن ليس ضخم_آدم_جزء("model"،"gradient"،"next"،فهرس)
+            إن ليس ضخم_آدم_جزء_بمراجع("model"،"gradient"،"next"،فهرس،نموذج،ت)
                 ارفض("block group incomplete")
             نهاية
         نهاية
