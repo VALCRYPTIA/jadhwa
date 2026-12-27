@@ -1,0 +1,16 @@
+دالة بدل_وحيد(متن،أصل،بديل)
+    اجعل أ = قسم(متن،أصل)
+    إن طول(أ)!=2
+        ارفض("state audit training anchor")
+    نهاية
+    أرجع أ[0]+بديل+أ[1]
+نهاية
+اجعل متن = لينكس_اقرأ_ملف(لينكس_وسيط(1))
+إن متن==لاشيء
+    ارفض("source")
+نهاية
+اجعل س = "اجعل صفر_سريع = وضع==\"train-resident-map-zero\" أو وضع==\"train-rows-resident-map-zero\""
+اجعل متن = بدل_وحيد(متن،س،"اجعل تدقيق_مقيم = وضع==\"train-resident-state-audit\" أو وضع==\"train-rows-resident-state-audit\"\nإن وضع==\"train-resident-state-audit\"\n    اجعل وضع = \"train-resident-map-zero\"\nوإلا إن وضع==\"train-rows-resident-state-audit\"\n    اجعل وضع = \"train-rows-resident-map-zero\"\nنهاية\n"+س)
+اجعل س = "        اجعل سطر = نهضة_سطر({\"op\":\"publish\"،\"model_seal\":نموذج[1]،\"plan_seal\":خطة[1]،\"catalog_seal\":وث[1]})\n        إن سطر==لاشيء أو ليس شغل_عمال_اختزال([سطر+\"\\n\"])\n            ارفض(\"publish worker failed\")\n        نهاية"
+اجعل متن = بدل_وحيد(متن،س،"        إن تدقيق_مقيم\n            اجعل ختم_تدقيق = نشر_حالة_مشترك(نموذج،خطة،وث،عرض،سياسة،حق)\n            إن ليس تراكم_ختم(ختم_تدقيق)\n                ارفض(\"resident state audit failed\")\n            نهاية\n        وإلا\n"+س+"\n        نهاية")
+اطبع متن
