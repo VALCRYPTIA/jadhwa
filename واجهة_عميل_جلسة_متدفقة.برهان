@@ -1,0 +1,45 @@
+استورد "جلسة_عميل_متدفقة.برهان"
+دالة أخرج_رأس(خريطة)
+    اجعل سطر = استدلال_سطر(خريطة)
+    إن سطر==لاشيء
+        ارفض("transcript serialization")
+    نهاية
+    اطبع_سطر سطر
+نهاية
+اقرأ سياق
+اجعل سياق = عميل_خريطة(سياق)
+إن سياق==لاشيء
+    ارفض("transcript context")
+نهاية
+لكل مفتاح في ["seal"،"outputs"،"row_budget"،"request_rows"،"lines"،"all_or_nothing"]
+    إن ليس يحتوي(سياق،مفتاح)
+        ارفض("transcript context")
+    نهاية
+نهاية
+إن نوع(سياق["request_rows"])!=نوع([]) أو طول(سياق["request_rows"])<1 أو طول(سياق["request_rows"])>8 أو ليس عميل_صحيح(سياق["lines"]،طول(سياق["request_rows"])+2،2*طول(سياق["request_rows"])+2) أو نوع(سياق["all_or_nothing"])!=نوع(حق)
+    ارفض("transcript capacity")
+نهاية
+اجعل أسطر = []
+لكل ف في مدى(0،سياق["lines"])
+    اقرأ سطر
+    أضف(أسطر،سطر)
+نهاية
+# هذه واجهة نص كامل غير تفاعلية؛ يجب إنهاء stdin بعد الإطار الأخير.
+اقرأ زائد
+إن زائد!=لاشيء
+    ارفض("trailing transcript")
+نهاية
+اجعل نتيجة = جلسة_متدفقة_فك(سياق["seal"]،سياق["outputs"]،سياق["row_budget"]،سياق["request_rows"]،أسطر،سياق["all_or_nothing"])
+إن نتيجة==لاشيء
+    ارفض("transcript partial or invalid")
+نهاية
+أخرج_رأس({"verified":حق،"all_accepted":نتيجة["all_accepted"]،"event":"verified"،"seal":نتيجة["seal"]،"requests":نتيجة["requests"]،"accepted":نتيجة["accepted"]،"rows":نتيجة["rows"]})
+لكل رد في نتيجة["responses"]
+    إن رد["ok"]
+        أخرج_رأس({"ok":حق،"id":رد["id"]،"rows":رد["rows"]،"probability_hex_chars":طول(رد["probabilities"])،"classes":رد["classes"]،"seal":رد["seal"]})
+        اطبع_سطر رد["probabilities"]
+    وإلا
+        أخرج_رأس(رد)
+    نهاية
+نهاية
+أخرج_رأس({"verified":حق،"all_accepted":نتيجة["all_accepted"]،"event":"complete"،"seal":نتيجة["seal"]،"requests":نتيجة["requests"]،"accepted":نتيجة["accepted"]،"rows":نتيجة["rows"]})
