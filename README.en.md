@@ -1,17 +1,19 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.1 release candidate (CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.3 operational candidate (CPU FP64 streaming inference)**
 
-[العربية](README.md) · [Release and setup guide](أدلة/release-1.2.0.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [Operational candidate guide](أدلة/release-2.0.0-rc.3.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
 Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. The 1.2.0 stable release on main qualifies CPU paths only and adds an optional local packed parameter bank. Unqualified accelerator export and network transport remain experimental.
 
-## 2.0.0 candidate status
+## 2.0.0-rc.3 operational candidate
 
-This is a qualification branch, not a stable release. It adds the [unified bank entry point](واجهة_بنك_موحدة.برهان) and canonical metadata path with general JSON fallback while retaining legacy entry points. [Qualification report](أدلة/release-2.0.0-rc.1.md) · [Prior matched billion-parameter evidence](أدلة/resident-final-jump.md). Ordered-reference bit parity is not equivalent to all external reduction orders; the multi-step PyTorch strict gate remains open. Unselected vector research and accelerators are not in the qualified runtime profile.
+Qualified local CPU FP64 inference candidate, not a full stable release. The sealed file-streaming path has physically exercised 16,777,216 independent connected coefficients, an eight-row batch at 4,194,304 independent coefficients, and a strict session client withholding partial results. [Build and entry points](أدلة/release-2.0.0-rc.3.md) · [Clean rebuild](أدلة/clean-rebuild-stream-session.md) · [Matched peer measurements](أدلة/stream-peer-comparison.md). Independent coefficients and parameter×row work are distinct. Connected multi-step training against PyTorch at 7e-18 remains unqualified, as do GPU/TPU/NPU and billion-parameter connected training. Stable main remains 1.2.0.
 
 ## Which entry point should I choose?
 
+- **Sealed file-backed inference and multi-request sessions:** [streaming session service](واجهة_خدمة_جلسة_متدفقة.برهان) and [strict client](واجهة_عميل_جلسة_متدفقة.برهان); follow the [fixture and operating guide](أدلة/release-2.0.0-rc.3.md).
+- **Small resident classifier (up to 16,384 parameters):** [duplex service](واجهة_خدمة_تصنيف_ثنائي.برهان) and [session client](واجهة_جلسة_عميل.برهان).
 - **First neural network or learning experiment:** [portable runtime](جذوة_تشغيل.برهان).
 - **Native FP64 training and checkpoint/restart on Linux x86-64:** [native runtime](جذوة_أصلية.برهان).
 - **Operation graphs or plan transport:** pick either portable or native graph runtime, not both.
