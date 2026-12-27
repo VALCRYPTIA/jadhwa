@@ -1,0 +1,16 @@
+دالة بدل_وحيد(متن،أصل،بديل)
+    اجعل أ = قسم(متن،أصل)
+    إن طول(أ)!=2
+        ارفض("state audit chain anchor")
+    نهاية
+    أرجع أ[0]+بديل+أ[1]
+نهاية
+اجعل متن = لينكس_اقرأ_ملف(لينكس_وسيط(1))
+إن متن==لاشيء
+    ارفض("source")
+نهاية
+اجعل س = "إن وضع==\"train-chain\" أو وضع==\"train-chain-resident\" أو وضع==\"train-chain-resident-reduce\" أو وضع==\"train-chain-resident-optimizer\" أو وضع==\"train-chain-resident-finish-direct\" أو وضع==\"train-chain-resident-map-zero\"\n    تدريب_سلسلة(طلب،نموذج)"
+اجعل متن = بدل_وحيد(متن،س،"إن وضع==\"train-chain\" أو وضع==\"train-chain-resident\" أو وضع==\"train-chain-resident-reduce\" أو وضع==\"train-chain-resident-optimizer\" أو وضع==\"train-chain-resident-finish-direct\" أو وضع==\"train-chain-resident-map-zero\" أو وضع==\"train-chain-resident-state-audit\"\n    تدريب_سلسلة(طلب،نموذج)")
+اجعل س = "        وإلا إن طلب[\"op\"]==\"train-chain-resident-map-zero\"\n            اجعل أمر = \"train-rows-resident-map-zero\"\n        نهاية"
+اجعل متن = بدل_وحيد(متن،س،"        وإلا إن طلب[\"op\"]==\"train-chain-resident-map-zero\"\n            اجعل أمر = \"train-rows-resident-map-zero\"\n        وإلا إن طلب[\"op\"]==\"train-chain-resident-state-audit\"\n            اجعل أمر = \"train-rows-resident-state-audit\"\n        نهاية")
+اطبع متن
