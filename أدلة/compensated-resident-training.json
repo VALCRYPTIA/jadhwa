@@ -1,0 +1,362 @@
+{
+  "all_28_grouped_diagnostic_state_seals_exact": true,
+  "all_loss_endpoints_exact": true,
+  "final_weights_exact": true,
+  "final_state_lines_exact": true,
+  "math_profile": "compensated-w-v1",
+  "steps": 112,
+  "parameters": 985,
+  "rows": 1024,
+  "training_seconds": 52.61532938799792,
+  "diagnostic_training_seconds": 212.91751220294827,
+  "rejects": [
+    {
+      "case": "missing-profile",
+      "seconds": 0.010925589995167684
+    },
+    {
+      "case": "wrong-profile",
+      "seconds": 0.008688850997714326
+    },
+    {
+      "case": "cross-mode-seal",
+      "seconds": 0.1426105450009345
+    },
+    {
+      "case": "legacy",
+      "seconds": 0.008506593003403395
+    },
+    {
+      "case": "convert",
+      "seconds": 0.008833362997393124
+    },
+    {
+      "case": "above-128",
+      "seconds": 0.14133507900260156
+    },
+    {
+      "case": "compensated-to-default",
+      "seconds": 0.1409994759960682
+    }
+  ],
+  "updates": [
+    {
+      "step": 4,
+      "seconds": 1.304498023004271,
+      "losses": [
+        2.302617456994691,
+        2.2130879195533173
+      ],
+      "compensated_seal": "5fd6d3def6b3d8359f9ec8c43b125258888b4dfe5780c230554ee361027948a5",
+      "diagnostic_seal": "2e423f5343acdef29b30de721f3c293111b0efe287b80bc82e5521ba3c993724"
+    },
+    {
+      "step": 8,
+      "seconds": 1.319576333000441,
+      "losses": [
+        2.2130879195533173,
+        1.9396866674384998
+      ],
+      "compensated_seal": "d17655fd2deb394da9bf59106daeb68feba17310a251fd4511c1dc559308817a",
+      "diagnostic_seal": "fbaa52683a4330cbabb094148f0f33ab4984be48d76d5873c01177e9f0bb8a1f"
+    },
+    {
+      "step": 12,
+      "seconds": 1.335464999996475,
+      "losses": [
+        1.9396866674384998,
+        1.537043302716546
+      ],
+      "compensated_seal": "b42fc29541b98e29b517dd28745d5e51a895efdaabec834f9094919fec5d6414",
+      "diagnostic_seal": "81f4573a967d8042406ed58b918f0925cd5aaab06cb605c1f511580a611243c5"
+    },
+    {
+      "step": 16,
+      "seconds": 1.3854927330030478,
+      "losses": [
+        1.537043302716546,
+        1.1527949730573885
+      ],
+      "compensated_seal": "0449c07cc65c1c47daa3720325cf13f63ca255df7d78e048be1c2c30b02f63b0",
+      "diagnostic_seal": "e2617f73232043532e766eaddc673cbf9c865098b7fc3e95ccacddb5a6c171a1"
+    },
+    {
+      "step": 20,
+      "seconds": 1.4877797930021188,
+      "losses": [
+        1.1527949730573885,
+        0.8696395860380663
+      ],
+      "compensated_seal": "e2d502b049f614e7c269c6c3e9e468b4522ff50d419a199b11eca2fb2bc82475",
+      "diagnostic_seal": "dbb2332d4199ceb2be4811f77dd04d9c4c728d20ee149667956656a2aa9429ed"
+    },
+    {
+      "step": 24,
+      "seconds": 1.600354502996197,
+      "losses": [
+        0.8696395860380663,
+        0.660897056561858
+      ],
+      "compensated_seal": "5d95952322a1562a02788d268f870fea3b8ef3ea8f8450b11236d6cbdeb22faa",
+      "diagnostic_seal": "9855fbe5378121b5d22a184c12ef6934cbe95d6d4b298c70a6116e8d8402340d"
+    },
+    {
+      "step": 28,
+      "seconds": 1.7375374409966753,
+      "losses": [
+        0.660897056561858,
+        0.49633753533196806
+      ],
+      "compensated_seal": "22e2155e91991e4bef5eeb2a25c6b0185b68b5bde5626d0b65dcbe40d8d757f0",
+      "diagnostic_seal": "3f68f305df6b43f23e73559c8e1f3e07cddcc6287092292c36387746f6de9f9d"
+    },
+    {
+      "step": 32,
+      "seconds": 1.8076484860066557,
+      "losses": [
+        0.49633753533196806,
+        0.37315274036306273
+      ],
+      "compensated_seal": "61cc0dcfb81e1cea2420c5126daef2773b675e896787eab560af43a962b56561",
+      "diagnostic_seal": "f9f8a41cf7852c4186ecd0d44732620de0eaec9247c3bca1aca28407b537abe5"
+    },
+    {
+      "step": 36,
+      "seconds": 1.8977510249969782,
+      "losses": [
+        0.37315274036306273,
+        0.2873613118048451
+      ],
+      "compensated_seal": "94d02796d7923ab3d3b7abddc0d6adf36c4a7d7d2f1c4abccaa2915d0242aed0",
+      "diagnostic_seal": "ada9c0aa4767fe9957628a8c760cf147d27a38480218c0ed5233d45612835834"
+    },
+    {
+      "step": 40,
+      "seconds": 1.8807102760038106,
+      "losses": [
+        0.2873613118048451,
+        0.2305618243241129
+      ],
+      "compensated_seal": "2222941020dd8faea2e78de995d5477b3c58c656a1dd8e5785d2afd15c468d72",
+      "diagnostic_seal": "b4aa016341340f98c7217175d8b6706e3dbf03ff0a07b853e46fe14f602eff20"
+    },
+    {
+      "step": 44,
+      "seconds": 1.9875068230030593,
+      "losses": [
+        0.2305618243241129,
+        0.1921748676494228
+      ],
+      "compensated_seal": "5c5fd9bb5beb12e236bac4e584b487ba63123b3bd84359872505566a243e9cf5",
+      "diagnostic_seal": "c145a74f609ad8a00a9ced328ff48590d7cf029f304921bbbcab0abc843d136b"
+    },
+    {
+      "step": 48,
+      "seconds": 1.9877515059997677,
+      "losses": [
+        0.1921748676494228,
+        0.16392341722267045
+      ],
+      "compensated_seal": "ef57bf095f5b169904f734a9c871e460e06cd0c018ac3a99cca1da127c7654a9",
+      "diagnostic_seal": "53845f1f43f283c899722f8b6bd90c36bdbf03f554f00f328ab67af508ff3b1b"
+    },
+    {
+      "step": 52,
+      "seconds": 2.02981280899985,
+      "losses": [
+        0.16392341722267045,
+        0.14211838912527547
+      ],
+      "compensated_seal": "50be88c32f26de8b558a4a7328d65e88ab5fc5561f86bb04f4730466842e0dec",
+      "diagnostic_seal": "6e23996b94396882472fa2057217cab0f646bb1d6da9a62af20f14cb662bdd9a"
+    },
+    {
+      "step": 56,
+      "seconds": 2.028977940994082,
+      "losses": [
+        0.14211838912527547,
+        0.1246700677260425
+      ],
+      "compensated_seal": "e4d7ff682d55b4b6581a642295f0253631e2ed67d0b8c34ee26b5d4b89c953c4",
+      "diagnostic_seal": "e03ec81a360959e7ddf8551d08e0fd3593c8c100000191b4b0669f01240bf109"
+    },
+    {
+      "step": 60,
+      "seconds": 2.0492015699928743,
+      "losses": [
+        0.1246700677260425,
+        0.1105363413345565
+      ],
+      "compensated_seal": "2ec4d582fda5cd9c8de56344d21ba729c6ccd39ab72289efde1baf1405195e1e",
+      "diagnostic_seal": "76fdf8f708754122d7d2765962ebd713ccb1e2685887c08cd56e35eb1ae69aa3"
+    },
+    {
+      "step": 64,
+      "seconds": 2.054969083001197,
+      "losses": [
+        0.1105363413345565,
+        0.09890231443443215
+      ],
+      "compensated_seal": "34f712077cce1b0f87ce5973f687c2b0d09171dd92eaedc7d7a097379ab18ca2",
+      "diagnostic_seal": "10b77fc28fe19a76a2e70c395e726fffc1dc7c7747e08661002589333fa132f1"
+    },
+    {
+      "step": 68,
+      "seconds": 2.1259554460048093,
+      "losses": [
+        0.09890231443443215,
+        0.0895749834820154
+      ],
+      "compensated_seal": "c47bba048d75747a9c38dadb6d50657afdd2fb1aeebcbfd87f86bb931cba771c",
+      "diagnostic_seal": "d4d14a1c7e4a048a4dea925d33767fd9ff9697519f1567dc3eb15da80041ea06"
+    },
+    {
+      "step": 72,
+      "seconds": 2.079094388995145,
+      "losses": [
+        0.0895749834820154,
+        0.08206194911857391
+      ],
+      "compensated_seal": "32d20930c4d6eeaaf89df2d37ccaae3949ca92b7b8a441fd55a7cc9d2f3da576",
+      "diagnostic_seal": "1a492ec2ef352ea6e0e4529b2a6b46e3afbb10a6f4e8eefb3b54bec038c85036"
+    },
+    {
+      "step": 76,
+      "seconds": 2.090092853999522,
+      "losses": [
+        0.08206194911857391,
+        0.07580094542202669
+      ],
+      "compensated_seal": "11e65a3bee609b9d68e9a9ccb2d01a4ade9eb1d69541b0340d0365d5c3493d9e",
+      "diagnostic_seal": "590eac180ab2d006d421cf100767fec786c295a8bb6ce04c6c24b2bb2cacce8e"
+    },
+    {
+      "step": 80,
+      "seconds": 2.066118593000283,
+      "losses": [
+        0.07580094542202669,
+        0.07041399923372094
+      ],
+      "compensated_seal": "39522bc764f3f803720ed54414b31c726386c179902c747856d3e82c563fb4ce",
+      "diagnostic_seal": "3e3aa95ab2522e2c6169f7115ccbadf615446a5fac4534610f6ce21ecbf4bc40"
+    },
+    {
+      "step": 84,
+      "seconds": 2.0638913919974584,
+      "losses": [
+        0.07041399923372094,
+        0.06577096570032943
+      ],
+      "compensated_seal": "caa97f0eda872ce06c50bd3f664fad6cf73034307e742c04e5b304b6bc4d5a59",
+      "diagnostic_seal": "e505f340d7022339812e633f7d872c29be339e6a0336d5ebd279dc77480bd2be"
+    },
+    {
+      "step": 88,
+      "seconds": 2.043463702000736,
+      "losses": [
+        0.06577096570032943,
+        0.061576608562057
+      ],
+      "compensated_seal": "4914acacc6b389b6aef310e71247476f916e5a06c3066e1035eab0c5756e964e",
+      "diagnostic_seal": "c89ae5663fdc74e8b052709c1290656364a2fa16cfdac93be4aec290abeedbf3"
+    },
+    {
+      "step": 92,
+      "seconds": 2.053734025997983,
+      "losses": [
+        0.061576608562057,
+        0.05778405755066286
+      ],
+      "compensated_seal": "2cac9dc3a6466d3c4e1b8badf2b5af7aa9e68adac2d1ed2fea1dddd4d13de1e3",
+      "diagnostic_seal": "4b8fc1483c5385ba42d0bfe4d6c14b3c85da2764a9562c190ee79b8ec6e220e9"
+    },
+    {
+      "step": 96,
+      "seconds": 1.9985607790003996,
+      "losses": [
+        0.05778405755066286,
+        0.05437699435300146
+      ],
+      "compensated_seal": "2f3d3599a89a509485d68769fc3338509944cb7a193569361c0200d1344a8bdf",
+      "diagnostic_seal": "988ba76eccbd6bf48fe56b37d7ea5b5f4172fc092b3e12162d24d6e1b50fd623"
+    },
+    {
+      "step": 100,
+      "seconds": 2.009663201002695,
+      "losses": [
+        0.05437699435300146,
+        0.051147872956823257
+      ],
+      "compensated_seal": "dfcba021155dd04bd2a5da4e62abda1a3d5e167ae7a3dbd52e596f4cc13dd566",
+      "diagnostic_seal": "afa9f070e5040e6609416f7966e30db8c66766dbe69915f690eed135a28d8b2d"
+    },
+    {
+      "step": 104,
+      "seconds": 2.086857776994293,
+      "losses": [
+        0.051147872956823257,
+        0.048195271897389466
+      ],
+      "compensated_seal": "427aad2269adeeeb3cb372b0578bd7814879b4faa3a991a4b5e82c02dcce03c1",
+      "diagnostic_seal": "df38e1f3c67a2ac6257e848e9838583dd699e98f57cc0d1032a336a099b7c3b3"
+    },
+    {
+      "step": 108,
+      "seconds": 2.059979501005728,
+      "losses": [
+        0.048195271897389466,
+        0.04547217522988881
+      ],
+      "compensated_seal": "4372b35dbe93c7ac34e9491f80212da80cbaeca84df63e923d11093ba9869de3",
+      "diagnostic_seal": "d1aa671808e1741239e0c833fa30d784fbc154d9a1cc674bbdcb07f84097935f"
+    },
+    {
+      "step": 112,
+      "seconds": 2.0428843830013648,
+      "losses": [
+        0.04547217522988881,
+        0.042910533847481135
+      ],
+      "compensated_seal": "377afe8a84b15a94c1aac38711ac63a1004346e769e771564ea75abcf5d62f04",
+      "diagnostic_seal": "af68839d41f874a069a26ea1aa91e412430a5d9f1b68a6b090703246e621fe6c"
+    }
+  ],
+  "seed_sha256": "b582e11fd0edf36d54db0a0c3ccac9dcea44cf20fdf21794d0a53a19ab5668ec",
+  "regression": {
+    "digits": {
+      "parameter_count": 985,
+      "rows": 1024,
+      "default_exact": true,
+      "diagnostic_exact": true,
+      "resident_one_step_exact": true,
+      "default_seconds": 2.2465577260009013,
+      "diagnostic_seconds": 2.0753239300029236,
+      "resident_seconds": 2.1333530499978224
+    },
+    "16k": {
+      "parameter_count": 16384,
+      "rows": 64,
+      "default_exact": true,
+      "diagnostic_exact": true,
+      "resident_one_step_exact": true,
+      "default_seconds": 1.460313439994934,
+      "diagnostic_seconds": 1.5757072670021444,
+      "resident_seconds": 1.5557332149983267,
+      "two_step_exact": true,
+      "two_step_seconds": 1.6174943150035688
+    },
+    "lossless_runtime_compression": {
+      "compiler_unicode_chars": 515435,
+      "limit": 524288,
+      "runtime_binary_sha256": "d628109ca80b54cdfc46745b7571aac615eadefbd88187f11638c2d69ddfbdba"
+    }
+  },
+  "speedup_vs_diagnostic": 4.04668211107915,
+  "speedup_contract": "112 individual diagnostic subprocesses vs 28 four-step resident subprocesses. Identical intermediate state bytes at group boundaries. Not a matched competing framework timing.",
+  "runtime_profile": "optional, same existing work/fuel limits, step 0..128, packed FP64 only, distinct checkpoint seal domain",
+  "source_sha256": {
+    "ملف_آدم_تعويض_مقيم.برهان": "ac5d8df9f4c5fbad69b875082a9786d04e19de5d415d8c972ca166a08d967987",
+    "تدريب_آدم_تعويض_مقيم.برهان": "d2b3fe8146e9603ee6aa3f484f1775e6c6f04924b3450bf8fa9e731b7f4a38dd",
+    "واجهة_آدم_تعويض_مقيم.برهان": "83f612b34436c54fe28d785125784218b87220117baa3e2bcff5edaf528ce7d0"
+  }
+}
