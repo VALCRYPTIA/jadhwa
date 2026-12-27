@@ -1,0 +1,50 @@
+{
+  "parameters": 1622016,
+  "rows": 64,
+  "step": 1,
+  "same_gradient_only": true,
+  "natural_training_gate_unchanged": true,
+  "reference": "exact rational formula from FP64 input W0,G,lr,epsilon,weight decay; first AdamW step zero initial moments; final IEEE binary64 rounding; independent decimal precision110 cross-check at deterministic stride997",
+  "decimal_checked": 1627,
+  "reference_sha256": "ac92b2064cec6ae59e5a1a0f8bb2cf53690fcbaa91451fd8464c3cef81b2b807",
+  "records": {
+    "jadhwa": {
+      "max_abs": 1.0408340855860843E-17,
+      "coordinate": 13183,
+      "bit_exact": 998921,
+      "within_7e-18": 1621987,
+      "mean_abs": 1.1608060035904767E-18,
+      "rms": 2.0228022991086134E-18,
+      "worst_actual": 0.02024477779590151,
+      "worst_ideal": 0.0202447777959015
+    },
+    "torch": {
+      "max_abs": 1.0408340855860843E-17,
+      "coordinate": 581,
+      "bit_exact": 716386,
+      "within_7e-18": 1616584,
+      "mean_abs": 2.077420392165428E-18,
+      "rms": 3.09103680690278E-18,
+      "worst_actual": -0.019292201193848193,
+      "worst_ideal": -0.019292201193848203
+    },
+    "jax": {
+      "max_abs": 1.0408340855860843E-17,
+      "coordinate": 78346,
+      "bit_exact": 1030261,
+      "within_7e-18": 1621995,
+      "mean_abs": 1.1680351011546585E-18,
+      "rms": 2.0295911101542586E-18,
+      "worst_actual": 0.019066658210492162,
+      "worst_ideal": 0.019066658210492173
+    }
+  },
+  "pairwise_native": {
+    "torch": 1.3877787807814457E-17,
+    "jax": 6.938893903907228E-18
+  },
+  "peer_versions": {
+    "pytorch": "2.9.1+cpu",
+    "jax": "0.12.2 / optax 0.2.9"
+  }
+}
