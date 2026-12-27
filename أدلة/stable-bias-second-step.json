@@ -1,0 +1,145 @@
+{
+  "qualification": {
+    "correction_old": [
+      "0x1.851eb851eb850p-3",
+      "0x1.06034f3fd9300p-9"
+    ],
+    "correction_stable": [
+      "0x1.851eb851eb850p-3",
+      "0x1.06034f3fd9342p-9"
+    ],
+    "correction_exact_rounded": [
+      "0x1.851eb851eb850p-3",
+      "0x1.06034f3fd9342p-9"
+    ],
+    "M_V_exact": true,
+    "source_unchanged": true,
+    "records": [
+      {
+        "mode": "old",
+        "round": 1,
+        "blocks_seconds": 1.3151515779991314,
+        "publish_seconds": 0.6190517440008989,
+        "total_seconds": 1.9342033220000303,
+        "peak_rss_kib": 15308
+      },
+      {
+        "mode": "new",
+        "round": 1,
+        "blocks_seconds": 1.2923417199999676,
+        "publish_seconds": 0.4976766600011615,
+        "total_seconds": 1.7900183800011291,
+        "peak_rss_kib": 15308
+      },
+      {
+        "mode": "new",
+        "round": 2,
+        "blocks_seconds": 1.3865355780017126,
+        "publish_seconds": 0.5478488900007505,
+        "total_seconds": 1.934384468002463,
+        "peak_rss_kib": 15308
+      },
+      {
+        "mode": "old",
+        "round": 2,
+        "blocks_seconds": 1.540436810002575,
+        "publish_seconds": 0.6894992350007669,
+        "total_seconds": 2.229936045003342,
+        "peak_rss_kib": 15308
+      },
+      {
+        "mode": "old",
+        "round": 3,
+        "blocks_seconds": 1.480686003997107,
+        "publish_seconds": 0.6192994140001247,
+        "total_seconds": 2.0999854179972317,
+        "peak_rss_kib": 15308
+      },
+      {
+        "mode": "new",
+        "round": 3,
+        "blocks_seconds": 1.2880481240008521,
+        "publish_seconds": 0.5032820540000102,
+        "total_seconds": 1.7913301780008624,
+        "peak_rss_kib": 15308
+      },
+      {
+        "mode": "new",
+        "round": 4,
+        "blocks_seconds": 1.2825385380001535,
+        "publish_seconds": 0.526788035998834,
+        "total_seconds": 1.8093265739989874,
+        "peak_rss_kib": 15308
+      },
+      {
+        "mode": "old",
+        "round": 4,
+        "blocks_seconds": 1.474282660999961,
+        "publish_seconds": 0.7058952050010703,
+        "total_seconds": 2.1801778660010314,
+        "peak_rss_kib": 15308
+      },
+      {
+        "mode": "old",
+        "round": 5,
+        "blocks_seconds": 1.4663759599970945,
+        "publish_seconds": 0.6914369320002152,
+        "total_seconds": 2.1578128919973096,
+        "peak_rss_kib": 15308
+      },
+      {
+        "mode": "new",
+        "round": 5,
+        "blocks_seconds": 1.366639658999702,
+        "publish_seconds": 0.6047881390004477,
+        "total_seconds": 1.9714277980001498,
+        "peak_rss_kib": 15308
+      }
+    ],
+    "rejects": {
+      "wrong_step": {
+        "exit": 1,
+        "stderr": "second step only"
+      },
+      "incomplete": {
+        "exit": 1,
+        "stderr": "Linux: تعذّر فتح الملف."
+      }
+    },
+    "medians": {
+      "old": {
+        "blocks_seconds": 1.474282660999961,
+        "publish_seconds": 0.6894992350007669,
+        "total_seconds": 2.1578128919973096,
+        "peak_rss_kib": 15308
+      },
+      "new": {
+        "blocks_seconds": 1.2923417199999676,
+        "publish_seconds": 0.526788035998834,
+        "total_seconds": 1.8093265739989874,
+        "peak_rss_kib": 15308
+      }
+    }
+  },
+  "independent_oracle": {
+    "reference": "Decimal precision80 from exact FP64 inputs; real mathematical moment update, exact step2 bias corrections at precision80 and sqrt, rounded only final W. 110-digit deterministic cross-check stride997",
+    "checked110": 1627,
+    "oracle_sha256": "57cde76eef785cfcb3f671516ff9184f0f58770e8171e19f3d29fa39b041af25",
+    "records": {
+      "old": {
+        "max_abs": 1.5265566588595902E-16,
+        "mean_abs": 5.2052742507139557E-17,
+        "rms": 7.140092971116637E-17,
+        "bit_exact": 634667,
+        "over_7e-18": 876353
+      },
+      "stable": {
+        "max_abs": 1.3877787807814457E-17,
+        "mean_abs": 9.784832873890022E-19,
+        "rms": 2.328213103687395E-18,
+        "bit_exact": 1121157,
+        "over_7e-18": 142
+      }
+    }
+  }
+}
