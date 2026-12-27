@@ -1,0 +1,88 @@
+{
+  "records": [
+    {
+      "round": 1,
+      "workers": 1,
+      "seconds": 8.406604650999725,
+      "peak_tree_rss_kib": 6916,
+      "max_children_observed": 1,
+      "exit": 0,
+      "stdout": "8d3197c68707ba33c40266b0070dff50047eb0c1e3a2aad4ad2906de68af4bec",
+      "stderr": ""
+    },
+    {
+      "round": 1,
+      "workers": 4,
+      "seconds": 3.627892880998843,
+      "peak_tree_rss_kib": 22648,
+      "max_children_observed": 4,
+      "exit": 0,
+      "stdout": "8d3197c68707ba33c40266b0070dff50047eb0c1e3a2aad4ad2906de68af4bec",
+      "stderr": ""
+    },
+    {
+      "round": 2,
+      "workers": 4,
+      "seconds": 3.711409943000035,
+      "peak_tree_rss_kib": 22648,
+      "max_children_observed": 4,
+      "exit": 0,
+      "stdout": "8d3197c68707ba33c40266b0070dff50047eb0c1e3a2aad4ad2906de68af4bec",
+      "stderr": ""
+    },
+    {
+      "round": 2,
+      "workers": 1,
+      "seconds": 7.5262806589998945,
+      "peak_tree_rss_kib": 6916,
+      "max_children_observed": 1,
+      "exit": 0,
+      "stdout": "8d3197c68707ba33c40266b0070dff50047eb0c1e3a2aad4ad2906de68af4bec",
+      "stderr": ""
+    },
+    {
+      "round": 3,
+      "workers": 1,
+      "seconds": 7.480378363999989,
+      "peak_tree_rss_kib": 6916,
+      "max_children_observed": 1,
+      "exit": 0,
+      "stdout": "8d3197c68707ba33c40266b0070dff50047eb0c1e3a2aad4ad2906de68af4bec",
+      "stderr": ""
+    },
+    {
+      "round": 3,
+      "workers": 4,
+      "seconds": 3.4868613130001904,
+      "peak_tree_rss_kib": 22648,
+      "max_children_observed": 4,
+      "exit": 0,
+      "stdout": "8d3197c68707ba33c40266b0070dff50047eb0c1e3a2aad4ad2906de68af4bec",
+      "stderr": ""
+    }
+  ],
+  "medians": {
+    "1": {
+      "seconds": 7.5262806589998945,
+      "peak_tree_rss_kib": 6916,
+      "max_children_observed": 1
+    },
+    "4": {
+      "seconds": 3.627892880998843,
+      "peak_tree_rss_kib": 22648,
+      "max_children_observed": 4
+    }
+  },
+  "invalid_widths_rejected": 3,
+  "failed_child_rejected": {
+    "seconds": 0.8940137160006998,
+    "peak_tree_rss_kib": 21112,
+    "max_children_observed": 4,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "block\nworker failed"
+  },
+  "all_files_exact": true,
+  "source_unchanged": true,
+  "seed_sha256": "e9cdb32b95b630704d6f846aca1f05f69fe7a38ec12255e9d82483b42e94ed9e"
+}
