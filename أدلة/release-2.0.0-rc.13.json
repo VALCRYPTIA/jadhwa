@@ -1,0 +1,123 @@
+{
+  "version": "2.0.0-rc.13",
+  "qualified_base": "7ecbce8775f73dd496eceea6ad56e26e17a21376",
+  "main_unchanged": "1.2.0",
+  "platform": "Linux x86-64 CPU AVX2",
+  "seed_sha256": "1a0ce395f03d80d9590a7aec875c447e9e6dfe015775e8e7a2a3f83b3bf1d792",
+  "bank_executable_sha256": "808c1312a2663da31f6ed88af7bbee327eaaece9d9e81158773f9b9742c7ffbb",
+  "chain_executable_sha256": "58d169bbd6fc98df9487dc990d7ad4eaf51c2ff393fddbadf1b049cd80abddb9",
+  "generated_bank_source_sha256": "5d3b8dc1be299b814242826f8c48c2468420ccb121cdf7cef050e6560ec258c8",
+  "generated_chain_source_sha256": "43de16a33929c793153e47ca93e7b135f25464539893ea7b07b4b8343228b21b",
+  "independent_rebuild_all_exact": true,
+  "regressions_exact": [
+    "اختبار_احتمالات_حد",
+    "اختبار_احتمالات_صفوف",
+    "اختبار_استدلال_منصهر",
+    "اختبار_استعادة_محزومة",
+    "اختبار_انكماش_استدلال",
+    "اختبار_بوابة_وحدة",
+    "اختبار_تصنيف",
+    "اختبار_جلسة_عميل",
+    "اختبار_حزمة_استدلال_تصنيف",
+    "اختبار_خام",
+    "اختبار_دفعة_استدلال",
+    "اختبار_دفعة_بوابة",
+    "اختبار_عميل_ثنائي",
+    "اختبار_فك_استدلال_أصلي",
+    "اختبار_مقيم_صفر",
+    "اختبار_مقيم_موسع_حدود",
+    "direct-test-atomic",
+    "direct-test-normal",
+    "direct-test-receipt",
+    "direct-test-train"
+  ],
+  "entrypoints_built": [
+    "direct-test-normal",
+    "direct-test-train",
+    "direct-test-receipt",
+    "direct-test-atomic",
+    "session",
+    "service",
+    "receipt",
+    "receipt-basic",
+    "trainer",
+    "normalize",
+    "raw-train",
+    "accumulated",
+    "data"
+  ],
+  "profile_results": {
+    "first": {
+      "all_files_exact": true,
+      "seal": "fd8f20957a2bd4d2fbcd96583bea1f48c4a3170b63134f1c644834c45042af58",
+      "executable_sha256": "6ac13e32f75205f99015decb8b599712a05dd0b91b7a092c4f6dce7443bfa608"
+    },
+    "second": {
+      "all_files_exact": true,
+      "seal": "1dd2e79f9804fb4bfb365e32718df9663676309af4b5da4398314b742165e851",
+      "executable_sha256": "79030c227209ed1f59a1d460971275817201cc9e35024fc65bd41eb25de0f904"
+    },
+    "extended": {
+      "all_files_exact": true,
+      "seal": "b9d98aa82308e2b94d8d4c5872fddcc26acd35f41931fe3dfbc0aa34026e6814",
+      "executable_sha256": "b440a9313e79b55842374539a4f5c0efa378374477dcacede13759b2f29bd6a8"
+    },
+    "parallel": {
+      "all_files_exact": true,
+      "seal": "8d3197c68707ba33c40266b0070dff50047eb0c1e3a2aad4ad2906de68af4bec",
+      "executable_sha256": "1e51433607c7d8ec5dbe243c6caaf609e7966055c9098ec36c6102d77da411c5"
+    }
+  },
+  "map_bank_comparison": {
+    "W0": {
+      "base": {
+        "seconds": 12.67029547600032,
+        "rss_kib": 253754.0,
+        "pss_kib": 250199.0
+      },
+      "bank": {
+        "seconds": 11.12111485350033,
+        "rss_kib": 338278.0,
+        "pss_kib": 211583.0
+      }
+    },
+    "W2": {
+      "base": {
+        "seconds": 15.455626362998373,
+        "rss_kib": 253834.0,
+        "pss_kib": 250279.0
+      },
+      "bank": {
+        "seconds": 13.414391231999616,
+        "rss_kib": 337820.0,
+        "pss_kib": 212231.5
+      }
+    }
+  },
+  "map_phase_comparison": {
+    "W0": {
+      "base": 5.490772327500963,
+      "bank": 3.7172715494998556
+    },
+    "W2": {
+      "base": 5.3417970899990905,
+      "bank": 3.3043180064996704
+    }
+  },
+  "chain_comparison": {
+    "legacy": {
+      "seconds": 71.3315453810028,
+      "rss_kib": 292040
+    },
+    "resident": {
+      "seconds": 63.82718823200048,
+      "rss_kib": 377636
+    }
+  },
+  "chain_samples_each": 1,
+  "natural_peer_gate": "not passed; see compensated-extended.md and training-chain-comparison.json",
+  "fp64_threshold": 7e-18,
+  "connected_parameters": 1622016,
+  "physical_rows": 64,
+  "physical_gpu_tpu_npu_qualified": false
+}
