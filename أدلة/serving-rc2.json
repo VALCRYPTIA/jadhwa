@@ -1,0 +1,141 @@
+{
+  "status": "RC serving profile only, not stable or full training qualification",
+  "source_ref": "a28e0b25a0cf7401da524d99e18908818aa5782a",
+  "stable_main": "e39682c1e53608d556e972c126335e4a1c2296f4",
+  "source_pins": [
+    {
+      "path": "أدوات/ملف_احتمالات_صفوف.برهان",
+      "sha": "023905fa5066355be0c9e7e1546ebbae9a327f1a",
+      "error": false,
+      "local_sha": "023905fa5066355be0c9e7e1546ebbae9a327f1a",
+      "exact": true
+    },
+    {
+      "path": "أدوات/ملف_بوابة_وحدة.برهان",
+      "sha": "2bc3289c76f2c35160bce38c28a6c97ea96d21ca",
+      "error": false,
+      "local_sha": "2bc3289c76f2c35160bce38c28a6c97ea96d21ca",
+      "exact": true
+    },
+    {
+      "path": "أدوات/ملف_استعادة_محزومة.برهان",
+      "sha": "796d980cef8cca9a1d0b1ab4808bda0f1e22dd4f",
+      "error": false,
+      "local_sha": "796d980cef8cca9a1d0b1ab4808bda0f1e22dd4f",
+      "exact": true
+    },
+    {
+      "path": "أدوات/ملف_استدلال_منصهر.برهان",
+      "sha": "11463de9cda9b0fa8493a56dd6fe98b610ea7abb",
+      "error": false,
+      "local_sha": "11463de9cda9b0fa8493a56dd6fe98b610ea7abb",
+      "exact": true
+    },
+    {
+      "path": "واجهة_خدمة_تصنيف_ثنائي.برهان",
+      "sha": "69e62b5023cbbf5a58e73332dd0ae1bfb8d100cd",
+      "error": false,
+      "local_sha": "69e62b5023cbbf5a58e73332dd0ae1bfb8d100cd",
+      "exact": true
+    },
+    {
+      "path": "واجهة_عميل_ثنائي.برهان",
+      "sha": "04ae8ca331a52cb2a45ac9cd1f9b61ab1530556b",
+      "error": false,
+      "local_sha": "04ae8ca331a52cb2a45ac9cd1f9b61ab1530556b",
+      "exact": true
+    },
+    {
+      "path": "واجهة_جلسة_عميل.برهان",
+      "sha": "abf3f139f22df0a8fc05e2b4c04682ab647e6ae6",
+      "error": false,
+      "local_sha": "abf3f139f22df0a8fc05e2b4c04682ab647e6ae6",
+      "exact": true
+    },
+    {
+      "path": "عميل_استدلال_ثنائي.برهان",
+      "sha": "8fd9931248e1addbab9100f8c8e086769e3a5982",
+      "error": false,
+      "local_sha": "8fd9931248e1addbab9100f8c8e086769e3a5982",
+      "exact": true
+    },
+    {
+      "path": "جلسة_عميل_ثنائي.برهان",
+      "sha": "ba37cb5d90f416fa41cdfd6b74d603e4b3a0e647",
+      "error": false,
+      "local_sha": "ba37cb5d90f416fa41cdfd6b74d603e4b3a0e647",
+      "exact": true
+    },
+    {
+      "path": "استدلال_منصهر.برهان",
+      "sha": "a8db3c41c9017785a30815829e82a7ebf1724ebc",
+      "error": false,
+      "local_sha": "a8db3c41c9017785a30815829e82a7ebf1724ebc",
+      "exact": true
+    },
+    {
+      "path": "استدلال_انكماش_خام.برهان",
+      "sha": "815635b65fb897be6a5e160341cb4d9f45c9597c",
+      "error": false,
+      "local_sha": "815635b65fb897be6a5e160341cb4d9f45c9597c",
+      "exact": true
+    },
+    {
+      "path": "استعادة_استدلال_محزومة.برهان",
+      "sha": "a55b19ec86907c3b9e2aed4fb044daf8e33218ae",
+      "error": false,
+      "local_sha": "a55b19ec86907c3b9e2aed4fb044daf8e33218ae",
+      "exact": true
+    },
+    {
+      "path": "استدلال_فك_أصلي.برهان",
+      "sha": "1748aadb9e33312bcac2638a8da2a9a88cc1eda4",
+      "error": false,
+      "local_sha": "1748aadb9e33312bcac2638a8da2a9a88cc1eda4",
+      "exact": true
+    },
+    {
+      "path": "فك_استدلال_أصلي.برهان",
+      "sha": "f7808a17d1bce8a444619b85c9c5dd52345ca5ff",
+      "error": false,
+      "local_sha": "f7808a17d1bce8a444619b85c9c5dd52345ca5ff",
+      "exact": true
+    },
+    {
+      "path": "اختبارات/اختبار_استدلال_منصهر.برهان",
+      "sha": "ba1653133c814d19d580d22fbd484655e114423e",
+      "error": false,
+      "local_sha": "ba1653133c814d19d580d22fbd484655e114423e",
+      "exact": true
+    },
+    {
+      "path": "اختبارات/اختبار_عميل_ثنائي.برهان",
+      "sha": "08147661d0f271098267517ad5651654ea07e5c5",
+      "error": false,
+      "local_sha": "08147661d0f271098267517ad5651654ea07e5c5",
+      "exact": true
+    },
+    {
+      "path": "اختبارات/اختبار_جلسة_عميل.برهان",
+      "sha": "3dca123a16e5cd973345eb9c2e5031c025c4f063",
+      "error": false,
+      "local_sha": "3dca123a16e5cd973345eb9c2e5031c025c4f063",
+      "exact": true
+    }
+  ],
+  "base": {
+    "compiler_seed": "3756e61199ec58bc164aad74826978aa19e8586963e5f1c7f2becd35b9c43d13",
+    "core_binary": "4549dff66fbcac07921c96c0240b1c831eae26e6c8e48c2b5f7c0453daec064e",
+    "core_source": "98c5120013c787a3f2f95386fcdd38c5689d7e04820e848229ae3d56f4e1458c",
+    "runtime_source": "4a75d49569116c9b24bd022942b5f59bf6007e30f87ddced0e583ed787d1e63f",
+    "compiler_source": "29b2307f9985cc80bb8b7d9b1d481d05a268e60e0e8f0a5f4338c25a518d2b2a",
+    "link_seed": "7bc4520bb2bc5ecc13753562609c7d4496697fb8cfea36e84775c64b2d757e24",
+    "bootstrap": "c9b9bc32d757674d0c77b40e1b7e5aed26771ee0080fb9db26f1e6b34e8a930f",
+    "burhan_checkout": "5beadb41ff8f0cfc55f0c95f6be8cdec55d7a599",
+    "checkout_has_prior_local_modifications": true
+  },
+  "rebuild_log": "بُني: rebuild/14/generator\nبُني: seed\nstage 14 exact be0af131f606041b7ffd1ec27c5ff972cf225a7bbd5770d589e800a3f48d9574\nبُني: rebuild/16/generator\nبُني: seed\nstage 16 exact c20bff9972709f41da7b48a20c0cb88544b618f1d52878894f180aef53bdd32e\nبُني: rebuild/18/generator\nبُني: seed\nstage 18 exact 6d82237dccc3dbcf859700a3b4a4efa05db2e3b12e7bb5dce4395d7a360d4c8c\nبُني: rebuild/20/generator\nبُني: seed\nstage 20 exact 21f8dba9ee3d86b35e8d9c84e984e257a48fade4d06065403b181e7d3bb3d815\n",
+  "suite_log": "اختبار_مقيم_صفر PASS\nاختبار_حزمة_استدلال_تصنيف PASS\nاختبار_مقيم_موسع_حدود PASS\nاختبار_تصنيف PASS\nاختبار_خام PASS\nاختبار_احتمالات_صفوف PASS\nاختبار_احتمالات_حد PASS\nاختبار_دفعة_استدلال PASS\nاختبار_دفعة_بوابة PASS\nاختبار_بوابة_وحدة PASS\nاختبار_فك_استدلال_أصلي PASS\nاختبار_استعادة_محزومة PASS\nاختبار_انكماش_استدلال PASS\nاختبار_استدلال_منصهر PASS\nاختبار_عميل_ثنائي PASS\nاختبار_جلسة_عميل PASS\nبُني: rebuild/binaries/واجهة_خدمة_تصنيف_ثنائي\nواجهة_خدمة_تصنيف_ثنائي exact b51a2f9399ea8bc2cd4604853db2c71922e6a3e31207c5f52ba34f695c544999\nبُني: rebuild/binaries/واجهة_عميل_ثنائي\nواجهة_عميل_ثنائي exact 65e1004b4dde2966b3d2ae7f525147d31d532071312bfbf267f025a023f5741f\nبُني: rebuild/binaries/واجهة_جلسة_عميل\nواجهة_جلسة_عميل exact 9c9e75c689fbd810a18fce92e154d82231bc83480eeb9175a579f83df9b62e89\ncomplete\n",
+  "direct_test_programs_passed": 16,
+  "final_binaries_bit_exact": 3
+}
