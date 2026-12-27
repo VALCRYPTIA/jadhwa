@@ -1,10 +1,18 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.26 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.27 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC26 guide](أدلة/release-2.0.0-rc.26.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC27 guide](أدلة/release-2.0.0-rc.27.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC26 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC27 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.27 operational candidate
+
+Optional native seed moves FP64-symbol fingerprint composition into the Burhan runtime, using the same exact integer operations without a temporary symbol list. 93 direct assertions, 12 matched pairs, four rejection pairs. Digits export 3.16×, four sealed updates −22.96% time and −29.30% sampled memory. Connected 16K four-update time −3.99%; workload-specific. [Evidence](أدلة/native-fp64-symbol-fingerprint.md).
+
+112 real Digits updates: 53.99 s compared with historical 991.40 s (18.36× across sequential runs), plus 34.70 s for extra verification conversions. All packed and converted V1 seals, loss endpoints, final packed checkpoint, weights and model match exactly. [Full replay](أدلة/native-fingerprint-full-replay.md).
+
+RC26 remains the default source/seed. To opt in, use the Burhan generator `أدوات/ملف_بصمة_عشرية_أصلية.برهان` and helper with the optional pinned seed in the [RC27 guide](أدلة/release-2.0.0-rc.27.md), staging the generated library separately. Total fuel unchanged (128 units per cell for the new service). Independent qualification: 27 exact tests, 13 builds, four physical optimizer profiles. Natural peer W agreement at ≤7×10⁻¹⁸, physical accelerators and multi-host remain unqualified.
 
 ## 2.0.0-rc.26 operational candidate
 
