@@ -1,0 +1,97 @@
+{
+  "version": "2.0.0-rc.25",
+  "status": "operational_candidate_not_stable",
+  "qualified_integration_sha": "44f51abca8f7b02008ef688f2b6c60855531bd5b",
+  "seed_sha256": "d37113c60f83c03bd98a6509d1c9b5a41b751ebe5cdd48c88547c563ea7d2018",
+  "seed_rebuilt_byte_exact": true,
+  "classifier_sha256": "5950a1c37e543bc3136c1df91c85b62755d5641cde0121d1352cc85eb62284da",
+  "classifier_rebuilt_byte_exact": true,
+  "exact_regression_direct_count": 26,
+  "regression_logs": {
+    "اختبار_احتمالات_حد": "42d5e53a615bb7ed50563960076b792f9111325ff500f4e044c9daa473fdecca",
+    "اختبار_احتمالات_صفوف": "4c35a55372c631182feab25c04d98c480eba182627e4a7b489f557299d719ed2",
+    "اختبار_استدلال_منصهر": "8fdfdc8caaf5b8859ff36aa8ef38838c924cb1b650371a4d24f8800ea6b0b370",
+    "اختبار_استعادة_محزومة": "8f7970a38bb62420eb2861391fbe0e451ce08c01112437bbedadea58f23dea17",
+    "اختبار_انكماش_استدلال": "e7eae71c4ef958e0781eaeccdfed1dfdedcc4730f546f9ddc5e25b5e6a21acec",
+    "اختبار_بوابة_وحدة": "4d0ec5407945a9d8aa930cf4ce74feb283bc76df9ad5374701cf2d13d06e9157",
+    "اختبار_تصنيف": "d9a94b7458e66df5c2f054691cbf6c0c138f55f568876aa6ca02f9b05ec1ec5a",
+    "اختبار_جلسة_عميل": "c16865225fa7429169622480758e230851d6d64fbdf2c2111c7eb887055d70ab",
+    "اختبار_حزمة_استدلال_تصنيف": "21da2f3ab519a47207e2b9de6f77ce7bdf56f25cc8bbf09efa3b0bddf3f2b1d8",
+    "اختبار_خام": "6ac5aa38e127ceb4b516dbabb64c5b2e25edd9b69d5bfddac011ddf5aa2dbd8e",
+    "اختبار_دفعة_استدلال": "aec7f279c0d588a027ccd85db850bff4169d3b4f1e47b8c6cf7d2d79ebe6c0e8",
+    "اختبار_دفعة_بوابة": "aec7f279c0d588a027ccd85db850bff4169d3b4f1e47b8c6cf7d2d79ebe6c0e8",
+    "اختبار_عميل_ثنائي": "0570d70073c2cac6d9c6362a3b2f71e847dd0f511a15a2293f1550ea131c5096",
+    "اختبار_فك_استدلال_أصلي": "8733de4bdc7381f95debd8ad77c9c198b88edfe518f38aef12a2b18b6c388ac2",
+    "اختبار_مقيم_صفر": "9ebaf7deaa37f8519c092e15a8b82221d635cef941e4a9a5cb1adc52ee7569e1",
+    "اختبار_مقيم_موسع_حدود": "3fb4334d7638e5fe4420a13485d8067b75226883e7ebf6257cb898359d84384e",
+    "direct-test-atomic": "757a8d051b0d2cbd20463a2b127f80dbf62382d0fc3867abdf53cbd107943f65",
+    "direct-test-normal": "92faf712ac86a6a4fb0f2782701e357b103f5fcb7ecbbc2545594647b0a2ead1",
+    "direct-test-receipt": "3b2a409ed7e8e1e43b4419550c69b5c7c9c719492e7ad41d0baf9aed100165c2",
+    "direct-test-train": "38731e5463de1b112b3e64067ccc1ad0e9859a01575eb19d8789e29a49165d39"
+  },
+  "additional_direct_logs": {
+    "decoder-guard": "5493650c93f82c850f8c46f1bcf20e7af21191176ee3bf9a0cd32508f73de20a",
+    "copy-guard": "9aa9564a52621660ba361462491fe92cf521090f9d07fcd84732560094a1c2ca",
+    "restore-guard": "4894ea8f2b41bbda1d7166582f9c5c9abe15bdb2cd37939d0ca4f880668d19b6",
+    "fingerprint-guard": "ab9de552c02d2007dd38924dda482ed9c30198ba83965c9b8969e25974db736d",
+    "integrated": "114c7104b29fe67ffc0c4ef163020acd4cb211a58f6119509d8159aa80c25864",
+    "reject": "5717423541fb53df143d7dba87fd463291aa90aafe292d6557d4b5ceb00040da"
+  },
+  "additional_direct_executables": {
+    "decoder-guard": "9ea7cd2f980197d1fbff5d44a98f0639cd83b7a3769abfe0a3c48522fd1284fa",
+    "copy-guard": "774ecd7f922d6cb15534829a7ccc4ebe567c9aff551efa95ea8cc5660238a7f7",
+    "restore-guard": "c7dd508f2ca8a6f8c0a732d1cec8ee28c37b6c1ccc02361238bce1bdcb0a6cff",
+    "fingerprint-guard": "ea1b96928a345b33b334b8c20596526656e64d73bcd3463f96f8c71f759fb0cd",
+    "integrated": "c846f416bc3da94dbedb5b19f9f6e146e4c2f3fe59b3575fbb492891e67771d4",
+    "reject": "f9f46156dead66fb75cfa4cff04f2fb34e25c388a8750c6e1bf89f6b45aec790"
+  },
+  "successful_interface_builds": {
+    "direct-test-normal": "8f62059091de35e8ceb66643640ca27b05c9c2922cddcc20d64422d7f4605af5",
+    "direct-test-train": "0510dcd099db016558a8320e13b3fcc64948dd6342fe7c409cfce18025702aa0",
+    "direct-test-receipt": "57f93925b3a005bd8a5fa3967e77eb660142567d47d6250cd8291fe5903cef4b",
+    "direct-test-atomic": "c93ec2d0d0e4b6ce76149457b3fb12029a5179503ace73bdeecf437cc1d56da9",
+    "session": "e519772224ef71c6be2c1c80d9446e7d10581c8c651cda8455dd74adb4f6ac0a",
+    "service": "212e31859f577da4cb575213944fa0d548813fbeff2dd68917874a368e30e655",
+    "receipt": "aa0b023324a99d821f46ef1f0b0de0971fe4b21ada9365c88accd65ccca8b92d",
+    "receipt-basic": "d64d9cb55f4e87ae99f46d44202cf20516f2af849aff00db85343204087e13f0",
+    "trainer": "e866631459e8d258003813933f9564934ab4f689caed9d98cac526df90c4433a",
+    "normalize": "0fa5d90f055b1ef418ef07b171a5c418a2a8b5d6e2330e5555d2d2ce9ffb7f83",
+    "raw-train": "c3e0a2b554e234e1d4bedd1cf383661a645d051a6ef356d0d6d847701ab3db37",
+    "accumulated": "3991639bcd231cee4b45d10b3d27d3491c4805ac16970f5be3bdddd54a86e6c6",
+    "data": "2f3720a0ecabc8fba65e012dad1129ffb93554bb62c78d3eeb04c6bc5573ac43"
+  },
+  "optimizer_profiles": {
+    "first": {
+      "all_files_exact": true,
+      "seal": "fd8f20957a2bd4d2fbcd96583bea1f48c4a3170b63134f1c644834c45042af58",
+      "executable_sha256": "183f725bba559a6a5df8cf8a8c6dc2e2b8ed6e705669c911a6f562f659c55fe5"
+    },
+    "second": {
+      "all_files_exact": true,
+      "seal": "1dd2e79f9804fb4bfb365e32718df9663676309af4b5da4398314b742165e851",
+      "executable_sha256": "5d40ee3c964481be3f5b8c1d77de292b07b1b2046b1fc05436086ec63a162dd7"
+    },
+    "extended": {
+      "all_files_exact": true,
+      "seal": "b9d98aa82308e2b94d8d4c5872fddcc26acd35f41931fe3dfbc0aa34026e6814",
+      "executable_sha256": "ca47140a82eb0069bfaa83ca419d3a158bcb8f8b6a2775c79efc8cb147a548ab"
+    },
+    "parallel": {
+      "all_files_exact": true,
+      "seal": "8d3197c68707ba33c40266b0070dff50047eb0c1e3a2aad4ad2906de68af4bec",
+      "executable_sha256": "36ae4390c2d1fd179b139e96b5ffd7473b970ac8d1f0ec41c4ecb2cfc7e05d35"
+    }
+  },
+  "source_blob": "a1254b60a84691a930b4c84d1f09151e6eaff969",
+  "dataset1024_interface_blob": "3fe45b32881659557eb40c93b282cdd0654a80dc",
+  "canonical_decoder_blob": "855b2009f04640380c6a49b81e96d1ec15ad49e5",
+  "full_replay_evidence_blob": "33b960348c2a19d458a1eacfa4000c42d9d1ab91",
+  "peer_gate": {
+    "max_allowed": 7e-18,
+    "torch_actual": 4.440892098500626e-15,
+    "jax_actual": 3.774758283725532e-15,
+    "pass": false
+  },
+  "physical_accelerators_qualified": false,
+  "multi_host_qualified": false
+}
