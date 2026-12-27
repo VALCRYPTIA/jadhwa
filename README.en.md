@@ -1,36 +1,40 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.7 operational candidate (local parallel CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.18 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [Operational candidate guide](أدلة/release-2.0.0-rc.7.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC18 guide](أدلة/release-2.0.0-rc.18.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. The 1.2.0 stable release on main qualifies CPU paths only and adds an optional local packed parameter bank. Unqualified accelerator export and network transport remain experimental.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Stable main remains 1.2.0**, separate from operational candidates.
 
-## 2.0.0-rc.7 operational candidate
+## 2.0.0-rc.18 operational candidate
 
-Local x86-64 CPU FP64 operational candidate, not a full stable release. Byte-identical seed rebuild, sixteen regression tests and four direct tests matching RC6. A connected model with 1,622,016 parameters ×64 distinct real rows executes 103,809,024 parameter-row products in one real AdamW update, using four local workers, ordered block reduction and packed row maps. Outputs are bit-identical to RC6. [Qualification and rebuild](أدلة/release-2.0.0-rc.7.md) · [Peer comparison](أدلة/raw-accumulation-interface.md). Natural weight agreement at 7e-18 and physical accelerators remain unqualified; stable main remains 1.2.0.
+Linux x86-64 CPU FP64, not a general stable release. Independently rebuilt seed and interfaces; 20 exact regression/direct tests, 13 successful builds and four physical optimizer profiles. Four connected generations of 1,622,016 parameters and 64 actual rows per step, with all maps, catalog, state, G/W/M/V and seals byte-identical to the references. Natural peer FP64 agreement at ≤7e-18, physical accelerators and multi-host training remain unqualified. [Qualification and rebuild](أدلة/release-2.0.0-rc.18.md) · [Peer comparison](أدلة/resident-state-audit-training.md).
 
 ## Which entry point should I choose?
 
-- **Local parallel training, one packed map per row:** [fast packed map interface](واجهة_خرائط_محزومة_سريعة.برهان), within the RC7 contract.
+| Task | Qualified entry point |
+| :--- | :--- |
+| One audited training step from actual rows | [واجهة_تدريب_تدقيق_حالة.برهان](واجهة_تدريب_تدقيق_حالة.برهان), `train-rows-resident-state-audit` |
+| Four consecutive sealed steps | [واجهة_سلسلة_تدقيق_حالة.برهان](واجهة_سلسلة_تدقيق_حالة.برهان), `train-chain-resident-state-audit` |
+| First small network or learning experiment | [Portable runtime](جذوة_تشغيل.برهان) |
 
-- **Ordered sealed accumulated training:** [accumulation interface](واجهة_تدريب_خام_تراكمي.برهان), within the RC6 contract.
+### Getting started with sealed training
 
-- **Atomic session receipt and recovery:** [receipt interface](واجهة_إيصال_جلسة_ذري.برهان).
-- **Training up to 1,024 rows:** [V2 normalization](واجهة_تهيئة_بيانات_متسعة.برهان) and [AdamW interface](واجهة_تصنيف_آدم.برهان) using dataset-1024.
-- **Staged connected raw training:** [sealed interface](واجهة_تدريب_خام_مرحلي.برهان) under its stated contract.
+Use the pinned seed in the [RC18 guide](أدلة/release-2.0.0-rc.18.md), invoke the interface in `coordinate` mode, inside a private non-shared directory. A sealed raw `model/` matching the contract is required. The request is one JSON header followed by a little-endian FP64 hexadecimal feature line and one-hot target line per actual row, in order.
 
-- **Sealed file-backed inference and multi-request sessions:** [streaming session service](واجهة_خدمة_جلسة_متدفقة.برهان) and [strict client](واجهة_عميل_جلسة_متدفقة.برهان); follow the [fixture and operating guide](أدلة/release-2.0.0-rc.7.md).
-- **Small resident classifier (up to 16,384 parameters):** [duplex service](واجهة_خدمة_تصنيف_ثنائي.برهان) and [session client](واجهة_جلسة_عميل.برهان).
-- **First neural network or learning experiment:** [portable runtime](جذوة_تشغيل.برهان).
-- **Native FP64 training and checkpoint/restart on Linux x86-64:** [native runtime](جذوة_أصلية.برهان).
-- **Operation graphs or plan transport:** pick either portable or native graph runtime, not both.
-- **Larger file-backed data:** pick the flow and file interfaces.
-- **Physically stored independent experts:** use the packed bank within its separate qualification envelope.
+- **Single step:** header fields `op=train-rows-resident-state-audit`, `model_seal` (the actual seal), `workers=4`, `profile=first-math` for a step-zero model, `schedule=dynamic`, and `rows=64` for the qualified example. Prepare `plan`, `catalog`, `next`, `gradient`, `updated`, `map0..map63`, and catalog subdirectories `0..24` per the [interface evidence](أدلة/resident-state-audit-training.md). Do not overwrite existing files.
+- **Four-step replay:** `op=train-chain-resident-state-audit`, `model_seal`, `workers=4`, `profile_policy=compensated`, `schedule=dynamic`, `rows=64`, `steps=4`. Supply the same rows once, prepare `chain` and `chain0..chain3`, each step's private directories as above plus its sealed model link directory. [Chain contract and actual evidence](أدلة/resident-state-audit-chain.md). Final success requires the chain seal; a rejected later generation preserves the preceding sealed generation.
 
-## Getting started
+Qualified example: 1,622,016 connected parameters, 64 actual rows, four local workers. Do not assume arbitrary seed compatibility or enlarged limits. Power-loss durability and concurrent external writers are not qualified.
 
-The unified bank entry point requires the pinned native Burhan build described in the [2.0.0 qualification report](أدلة/release-2.0.0-rc.1.md); other Burhan binaries must not be assumed to include those optimizations.
+### Advanced and historical paths
+
+- [Ordered accumulation](واجهة_تدريب_خام_تراكمي.برهان), [historical RC7 fast packed map](واجهة_خرائط_محزومة_سريعة.برهان), [atomic receipt](واجهة_إيصال_جلسة_ذري.برهان) within their own envelopes.
+- [V2 normalization](واجهة_تهيئة_بيانات_متسعة.برهان), [AdamW interface](واجهة_تصنيف_آدم.برهان), [sealed staged raw training](واجهة_تدريب_خام_مرحلي.برهان).
+- [Streaming inference service](واجهة_خدمة_جلسة_متدفقة.برهان), [strict client](واجهة_عميل_جلسة_متدفقة.برهان), [small duplex service](واجهة_خدمة_تصنيف_ثنائي.برهان).
+- Stable and portable entry points below; the independent packed expert bank has a separate qualification envelope.
+
+## Previous entry points and dependencies
 
 The pinned MIT Masfufa source is vendored here; no private repository or separate account is needed to resolve it. Use the separately pinned Burhan compilers in the [1.2.0 setup guide](أدلة/release-1.2.0.md). Existing 1.1.0 paths retain their compiler pins; the bank uses a specific native extension. [Running tests](اختبارات/README.md) · [Ecosystem review](أدلة/ecosystem-2026-12-26.md).
 
