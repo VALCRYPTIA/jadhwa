@@ -1,0 +1,96 @@
+{
+  "version": "2.0.0-rc.11",
+  "qualified_base": "206d7497a04fb88fd1abd5ee32e1948274315c10",
+  "main_unchanged": "1.2.0",
+  "platform": "Linux x86-64 CPU AVX2",
+  "seed_sha256": "0bb4b73f53147d9fc4d34258ed0e0f64703c071c8b7ea18196f0ffda084a05be",
+  "scheduled_executable_sha256": "f5067e0c6fd1d905c33dcd31d06b3766f22ca9ebbad09398af69484cd0e097f0",
+  "generated_source_sha256": "e104c2d6391bda761f9473315121de11a1fe45a41fc7b3092da8be633f1b623c",
+  "independent_rebuild_all_exact": true,
+  "regressions_exact": [
+    "اختبار_احتمالات_حد",
+    "اختبار_احتمالات_صفوف",
+    "اختبار_استدلال_منصهر",
+    "اختبار_استعادة_محزومة",
+    "اختبار_انكماش_استدلال",
+    "اختبار_بوابة_وحدة",
+    "اختبار_تصنيف",
+    "اختبار_جلسة_عميل",
+    "اختبار_حزمة_استدلال_تصنيف",
+    "اختبار_خام",
+    "اختبار_دفعة_استدلال",
+    "اختبار_دفعة_بوابة",
+    "اختبار_عميل_ثنائي",
+    "اختبار_فك_استدلال_أصلي",
+    "اختبار_مقيم_صفر",
+    "اختبار_مقيم_موسع_حدود",
+    "direct-test-atomic",
+    "direct-test-normal",
+    "direct-test-receipt",
+    "direct-test-train"
+  ],
+  "entrypoints_built": [
+    "direct-test-normal",
+    "direct-test-train",
+    "direct-test-receipt",
+    "direct-test-atomic",
+    "session",
+    "service",
+    "receipt",
+    "receipt-basic",
+    "trainer",
+    "normalize",
+    "raw-train",
+    "accumulated",
+    "data"
+  ],
+  "profile_results": {
+    "first": {
+      "all_files_exact": true,
+      "seal": "fd8f20957a2bd4d2fbcd96583bea1f48c4a3170b63134f1c644834c45042af58",
+      "executable_sha256": "3e4a4f59bf9c57184c2732eb06428a46e4bf5270a1efcf90a9d452550f0a16df"
+    },
+    "second": {
+      "all_files_exact": true,
+      "seal": "1dd2e79f9804fb4bfb365e32718df9663676309af4b5da4398314b742165e851",
+      "executable_sha256": "0078e0eb2f0fa6469ec986233ee2933d8e8e08e288c0b7137236f17dc0315dc1"
+    },
+    "extended": {
+      "all_files_exact": true,
+      "seal": "b9d98aa82308e2b94d8d4c5872fddcc26acd35f41931fe3dfbc0aa34026e6814",
+      "executable_sha256": "ebbb37fc8298e158b7e6b7a9ee987d5e56feca460f8ead9a4a0abc021b4097e9"
+    },
+    "parallel": {
+      "all_files_exact": true,
+      "seal": "8d3197c68707ba33c40266b0070dff50047eb0c1e3a2aad4ad2906de68af4bec",
+      "executable_sha256": "c16c56de38f38c37b5a40bbb3d0eec54978cd764d7fc70783ab06eab813a8c48"
+    }
+  },
+  "scheduler_results": {
+    "W0": {
+      "wave": {
+        "seconds": 13.39773153600072,
+        "rss_kib": 253542.0
+      },
+      "dynamic": {
+        "seconds": 13.304191575500226,
+        "rss_kib": 253538.0
+      }
+    },
+    "W2": {
+      "wave": {
+        "seconds": 16.858982008001476,
+        "rss_kib": 253630.0
+      },
+      "dynamic": {
+        "seconds": 15.451810351500171,
+        "rss_kib": 253628.0
+      }
+    }
+  },
+  "natural_peer_gate": "not passed; see compensated-extended.md",
+  "fp64_threshold": 7e-18,
+  "connected_parameters": 1622016,
+  "physical_rows": 64,
+  "physical_gpu_tpu_npu_qualified": false
+}
