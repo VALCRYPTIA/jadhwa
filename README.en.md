@@ -4,11 +4,15 @@
 
 [العربية](README.md) · [RC19 guide](أدلة/release-2.0.0-rc.19.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Stable main remains 1.2.0**, separate from operational candidates.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC19 operational candidate and subsequent qualified work.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
 
 ## 2.0.0-rc.19 operational candidate
 
 Linux x86-64 CPU FP64, not a general stable release. Independently rebuilt seed and interface; 20 exact regression/direct tests, 13 successful builds and four physical optimizer profiles. Optional zero-initialized single-row accumulation speeds isolated maps by up to 17.8%; measured full-step median gains were 3.26% W0 and 1.36% W2, while the four-step chain was effectively tied. Four connected generations of 1,622,016 parameters and 64 actual rows per step, with all maps, catalog, state, G/W/M/V and seals byte-identical to the references. Natural peer FP64 agreement at ≤7e-18, physical accelerators and multi-host training remain unqualified. [Qualification and rebuild](أدلة/release-2.0.0-rc.19.md) · [Peer comparison](أدلة/single-zero-training.md).
+
+### Optional developments after RC19
+
+[Stages 136–137](أدلة/single-fused-training.md) add the [fused training interface](واجهة_تدريب_صف_منصهر.برهان), with `train-rows-resident-single-fused` and `train-chain-resident-single-fused`. The same FP64 and sealed contract applies; 16 matched steps and four generations are byte-exact, with one measured chain pair 7.39% faster. Frozen releases remain unchanged; the next version requires independent qualification.
 
 ## Which entry point should I choose?
 
