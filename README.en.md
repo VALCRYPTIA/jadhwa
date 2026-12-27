@@ -1,10 +1,18 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.27 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.28 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC27 guide](أدلة/release-2.0.0-rc.27.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC28 guide](أدلة/release-2.0.0-rc.28.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC27 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC28 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.28 operational candidate
+
+Optional resident compensated AdamW, FP64 with the existing fuel bound. 112 real Digits updates (985 parameters, 1,024 training rows); all 110,320 weight updates bit-exact to the independent Decimal80/160 mathematical oracle **given the same gradient**. Maximum W error zero. Held-out 739/773 (95.60%); this is not exact mathematical moment or natural peer-gradient agreement. [Proof](أدلة/compensated-digits-112.md).
+
+28 resident four-step requests in 52.62 s versus 212.92 s for individual diagnostic requests, a 4.05× internal improvement. All grouped checkpoints, loss endpoints and final model are identical; seven rejection cases, and two actual connected updates on 16,384 parameters × 64 rows match diagnostics. [Evidence](أدلة/compensated-resident-training.md).
+
+`واجهة_آدم_تعويض_مقيم.برهان` requires the optional new seed, `math_profile: compensated-w-v1` and `packed-fp64-v2`; separate checkpoint domain, step limit 128. Independent qualification: 27 exact tests, 13 builds, four physical optimizer profiles, exact full Digits replay. RC26 default and RC27 optional seed retained. Natural peer W gate ≤7×10⁻¹⁸, physical accelerators and multi-host remain unqualified. [RC28 guide](أدلة/release-2.0.0-rc.28.md).
 
 ## 2.0.0-rc.27 operational candidate
 
