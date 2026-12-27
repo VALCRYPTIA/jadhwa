@@ -1,16 +1,18 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.6 operational candidate (unified CPU FP64 accumulation)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.7 operational candidate (local parallel CPU FP64)**
 
-[العربية](README.md) · [Operational candidate guide](أدلة/release-2.0.0-rc.6.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [Operational candidate guide](أدلة/release-2.0.0-rc.7.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
 Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. The 1.2.0 stable release on main qualifies CPU paths only and adds an optional local packed parameter bank. Unqualified accelerator export and network transport remain experimental.
 
-## 2.0.0-rc.6 operational candidate
+## 2.0.0-rc.7 operational candidate
 
-Unified local x86-64 CPU FP64 operational candidate, not a full stable release. Byte-identical seed rebuild, sixteen regression tests and four direct tests matching RC5; serving at 4,194,304 coefficients ×8 rows remains bit-identical. Sealed accumulated connected training: 1,622,016 parameters ×64 distinct real rows, 103,809,024 parameter-row products in one real AdamW update, with bit-identical results across two process schedules. [Qualification and rebuild](أدلة/release-2.0.0-rc.6.md) · [Peer comparison](أدلة/raw-accumulation-interface.md). Natural weight agreement at 7e-18 and physical accelerators remain unqualified; stable main remains 1.2.0.
+Local x86-64 CPU FP64 operational candidate, not a full stable release. Byte-identical seed rebuild, sixteen regression tests and four direct tests matching RC6. A connected model with 1,622,016 parameters ×64 distinct real rows executes 103,809,024 parameter-row products in one real AdamW update, using four local workers, ordered block reduction and packed row maps. Outputs are bit-identical to RC6. [Qualification and rebuild](أدلة/release-2.0.0-rc.7.md) · [Peer comparison](أدلة/raw-accumulation-interface.md). Natural weight agreement at 7e-18 and physical accelerators remain unqualified; stable main remains 1.2.0.
 
 ## Which entry point should I choose?
+
+- **Local parallel training, one packed map per row:** [fast packed map interface](واجهة_خرائط_محزومة_سريعة.برهان), within the RC7 contract.
 
 - **Ordered sealed accumulated training:** [accumulation interface](واجهة_تدريب_خام_تراكمي.برهان), within the RC6 contract.
 
@@ -18,7 +20,7 @@ Unified local x86-64 CPU FP64 operational candidate, not a full stable release. 
 - **Training up to 1,024 rows:** [V2 normalization](واجهة_تهيئة_بيانات_متسعة.برهان) and [AdamW interface](واجهة_تصنيف_آدم.برهان) using dataset-1024.
 - **Staged connected raw training:** [sealed interface](واجهة_تدريب_خام_مرحلي.برهان) under its stated contract.
 
-- **Sealed file-backed inference and multi-request sessions:** [streaming session service](واجهة_خدمة_جلسة_متدفقة.برهان) and [strict client](واجهة_عميل_جلسة_متدفقة.برهان); follow the [fixture and operating guide](أدلة/release-2.0.0-rc.6.md).
+- **Sealed file-backed inference and multi-request sessions:** [streaming session service](واجهة_خدمة_جلسة_متدفقة.برهان) and [strict client](واجهة_عميل_جلسة_متدفقة.برهان); follow the [fixture and operating guide](أدلة/release-2.0.0-rc.7.md).
 - **Small resident classifier (up to 16,384 parameters):** [duplex service](واجهة_خدمة_تصنيف_ثنائي.برهان) and [session client](واجهة_جلسة_عميل.برهان).
 - **First neural network or learning experiment:** [portable runtime](جذوة_تشغيل.برهان).
 - **Native FP64 training and checkpoint/restart on Linux x86-64:** [native runtime](جذوة_أصلية.برهان).
