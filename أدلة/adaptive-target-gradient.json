@@ -1,0 +1,186 @@
+{
+  "stage177_always_stable_target_diagnostic": {
+    "digits": {
+      "n": 985,
+      "rows": 1024,
+      "default_unchanged": true,
+      "old_diagnostic_unchanged": true,
+      "gradient_and_state_seals_verified": true,
+      "old_gradient_vs_math": {
+        "max_abs": 3.5561831257524545e-17,
+        "mean_abs": 2.240749926976048e-18,
+        "outside_7e_18": 105,
+        "bit_exact": 343
+      },
+      "new_gradient_vs_math": {
+        "max_abs": 2.992397996059992e-17,
+        "mean_abs": 1.3629958657873304e-18,
+        "outside_7e_18": 43,
+        "bit_exact": 343
+      },
+      "old_compensated_W_vs_natural_math": {
+        "max_abs": 2.220446049250313e-16,
+        "mean_abs": 1.7664240065022715e-18,
+        "outside_7e_18": 31,
+        "bit_exact": 943
+      },
+      "new_compensated_W_vs_natural_math": {
+        "max_abs": 1.1102230246251565e-16,
+        "mean_abs": 1.0760568972810449e-18,
+        "outside_7e_18": 19,
+        "bit_exact": 959
+      },
+      "new_compensated_W_vs_same_gradient_math": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "outside_7e_18": 0,
+        "bit_exact": 985
+      },
+      "default_seconds": 2.1964538600004744,
+      "old_diagnostic_seconds": 2.0667450230030227,
+      "stable_diagnostic_seconds": 2.0981308150003315,
+      "gradient_seal": "4d7412a265ed910a7cb508e415ccc0f54b28af46c4bfefad5064f97738fbfced",
+      "state_seal": "24141e8158414795a2659cd307671361c5ad190c11edceed91d5f12dab252b08"
+    },
+    "16k": {
+      "n": 16384,
+      "rows": 64,
+      "default_unchanged": true,
+      "old_diagnostic_unchanged": true,
+      "gradient_and_state_seals_verified": true,
+      "old_gradient_vs_math": {
+        "max_abs": 2.134523027080837e-18,
+        "mean_abs": 1.680933533906237e-20,
+        "outside_7e_18": 0,
+        "bit_exact": 10771
+      },
+      "new_gradient_vs_math": {
+        "max_abs": 7.806255641895632e-18,
+        "mean_abs": 3.1047741635521643e-20,
+        "outside_7e_18": 2,
+        "bit_exact": 10780
+      },
+      "old_compensated_W_vs_natural_math": {
+        "max_abs": 2.403546112139665e-14,
+        "mean_abs": 7.50361010809718e-18,
+        "outside_7e_18": 605,
+        "bit_exact": 14499
+      },
+      "new_compensated_W_vs_natural_math": {
+        "max_abs": 4.30523672267924e-14,
+        "mean_abs": 1.0429826045091295e-17,
+        "outside_7e_18": 645,
+        "bit_exact": 14411
+      },
+      "new_compensated_W_vs_same_gradient_math": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "outside_7e_18": 0,
+        "bit_exact": 16384
+      },
+      "default_seconds": 1.4874212610011455,
+      "old_diagnostic_seconds": 1.6912736349986517,
+      "stable_diagnostic_seconds": 1.731383949998417,
+      "gradient_seal": "2d08feaf7d56a8e0ca7f30864dbdb579158b8f6cecbac751e41382a02c5d330e",
+      "state_seal": "377cefff5c0fbeb145d7e4163edc7e475ef9e4dbedb10980f6120f7669577d87"
+    }
+  },
+  "stage178_adaptive_target_diagnostic": {
+    "digits": {
+      "n": 985,
+      "rows": 1024,
+      "default_unchanged": true,
+      "old_diagnostic_unchanged": true,
+      "gradient_and_state_seals_verified": true,
+      "old_gradient_vs_math": {
+        "max_abs": 3.5561831257524545e-17,
+        "mean_abs": 2.240749926976048e-18,
+        "outside_7e_18": 105,
+        "bit_exact": 343
+      },
+      "new_gradient_vs_math": {
+        "max_abs": 3.0791341698588326e-17,
+        "mean_abs": 1.3768820465307441e-18,
+        "outside_7e_18": 43,
+        "bit_exact": 345
+      },
+      "old_compensated_W_vs_natural_math": {
+        "max_abs": 2.220446049250313e-16,
+        "mean_abs": 1.7664240065022715e-18,
+        "outside_7e_18": 31,
+        "bit_exact": 943
+      },
+      "new_compensated_W_vs_natural_math": {
+        "max_abs": 1.1102230246251565e-16,
+        "mean_abs": 1.0760568972810449e-18,
+        "outside_7e_18": 19,
+        "bit_exact": 959
+      },
+      "new_compensated_W_vs_same_gradient_math": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "outside_7e_18": 0,
+        "bit_exact": 985
+      },
+      "default_seconds": 2.1617860910046147,
+      "old_diagnostic_seconds": 2.086030150996521,
+      "stable_diagnostic_seconds": 2.06828472000052,
+      "gradient_seal": "5aa53db098a870ba2122607d8ba8107fa15f589fa7bdce140a90e4c27e091191",
+      "state_seal": "6d84b6ae023b734c1241ef1f0bef25904087e9ca4604182ce57eb12671c8f266"
+    },
+    "16k": {
+      "n": 16384,
+      "rows": 64,
+      "default_unchanged": true,
+      "old_diagnostic_unchanged": true,
+      "gradient_and_state_seals_verified": true,
+      "old_gradient_vs_math": {
+        "max_abs": 2.134523027080837e-18,
+        "mean_abs": 1.680933533906237e-20,
+        "outside_7e_18": 0,
+        "bit_exact": 10771
+      },
+      "new_gradient_vs_math": {
+        "max_abs": 2.134523027080837e-18,
+        "mean_abs": 1.680933533906237e-20,
+        "outside_7e_18": 0,
+        "bit_exact": 10771
+      },
+      "old_compensated_W_vs_natural_math": {
+        "max_abs": 2.403546112139665e-14,
+        "mean_abs": 7.50361010809718e-18,
+        "outside_7e_18": 605,
+        "bit_exact": 14499
+      },
+      "new_compensated_W_vs_natural_math": {
+        "max_abs": 2.403546112139665e-14,
+        "mean_abs": 7.50361010809718e-18,
+        "outside_7e_18": 605,
+        "bit_exact": 14499
+      },
+      "new_compensated_W_vs_same_gradient_math": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "outside_7e_18": 0,
+        "bit_exact": 16384
+      },
+      "default_seconds": 1.4590122860026895,
+      "old_diagnostic_seconds": 1.6264789960041526,
+      "stable_diagnostic_seconds": 1.596880566998152,
+      "gradient_seal": "5bfb71dc0d8bdb28820f6af74f6acdf8177218517ce0cc0e50d3a25c80be4ecd",
+      "state_seal": "4fc60dc95cc33d583230cd1ab03846abee60c764d70f3c9dfa2ef7bd40b14b8f"
+    }
+  },
+  "adaptive_16k_complete_response_exact": true,
+  "always_stable_not_qualified_for_16k": true,
+  "seed_177_sha256": "5852224c6e8bcbd786bd8cae5bdc81f99871af182874b6334060816b02275e61",
+  "seed_178_sha256": "c758dfd3df749c44b3af7e6d9edcb48a57f24f4d0127a6d69168d57c95a557b3",
+  "entry_178_sha256": "53a13d589916654a19095f24b02d6777888bd7d5c34b56d5d0a5a62c600c224c",
+  "compiler_chars": 517410,
+  "fuel_per_probability_cell": 374,
+  "unchanged_global_fuel": true,
+  "threshold": "0.5: below threshold use p-1; otherwise use -Neumaier sum(other class probabilities)",
+  "natural_peer_gate_passed": false,
+  "not_default": true,
+  "not_timed_peer_comparison": true
+}
