@@ -1,0 +1,20 @@
+دالة بدل_وحيد(متن،أصل،بديل)
+    اجعل أ = قسم(متن،أصل)
+    إن طول(أ)!=2
+        ارفض("raw zero training anchor")
+    نهاية
+    أرجع أ[0]+بديل+أ[1]
+نهاية
+اجعل متن = لينكس_اقرأ_ملف(لينكس_وسيط(1))
+إن متن==لاشيء
+    ارفض("source")
+نهاية
+اجعل س = "        وإلا إن طلب[\"op\"]==\"train-chain-resident-single-reuse\"\n            اجعل أمر = \"train-rows-resident-single-reuse\""
+اجعل متن = بدل_وحيد(متن،س،س+"\n        وإلا إن طلب[\"op\"]==\"train-chain-resident-single-zero-audit\"\n            اجعل أمر = \"train-rows-resident-single-zero-audit\"")
+اجعل س = " أو وضع==\"train-chain-resident-single-reuse\"\n    تدريب_سلسلة(طلب،نموذج)"
+اجعل متن = بدل_وحيد(متن،س،" أو وضع==\"train-chain-resident-single-reuse\" أو وضع==\"train-chain-resident-single-zero-audit\"\n    تدريب_سلسلة(طلب،نموذج)")
+اجعل س = "اجعل صف_مقيم = وضع==\"train-resident-single-reuse\" أو وضع==\"train-rows-resident-single-reuse\""
+اجعل متن = بدل_وحيد(متن،س،"اجعل صف_صفر_خام = وضع==\"train-resident-single-zero-audit\" أو وضع==\"train-rows-resident-single-zero-audit\"\nإن وضع==\"train-resident-single-zero-audit\"\n    اجعل وضع = \"train-resident-single-reuse\"\nوإلا إن وضع==\"train-rows-resident-single-zero-audit\"\n    اجعل وضع = \"train-rows-resident-single-reuse\"\nنهاية\n"+س)
+اجعل س = "إن صف_مقيم\n    اجعل صفر_سريع = 6\nوإلا إن صف_خارجي"
+اجعل متن = بدل_وحيد(متن،س،"إن صف_صفر_خام\n    اجعل صفر_سريع = 7\nوإلا إن صف_مقيم\n    اجعل صفر_سريع = 6\nوإلا إن صف_خارجي")
+اطبع متن
