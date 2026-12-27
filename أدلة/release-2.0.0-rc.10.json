@@ -1,0 +1,74 @@
+{
+  "candidate": "2.0.0-rc.10",
+  "integration_base": "3b57181d27d6be85aea3c0214716e560bf52a9cb",
+  "rebuild_exact_sha256": {
+    "seed": "82625b838b25f45d13f8fa4695cc8320abd6cf17fd8723803c24211481e991c1",
+    "coordinator": "d7d4c4e2158ee40f3f45e59b63b09ed9276acf3dd8d2edd91751aea9ee2ad50f",
+    "interface_source": "b2b5a2c9562bdbc137f784f628f2eaaf7f020ff82e4f75eea45c9874dc97ecf2"
+  },
+  "regressions_exact": 16,
+  "direct_exact": 4,
+  "entrypoints_built": 13,
+  "regression_output": [
+    "اختبار_احتمالات_حد exact",
+    "اختبار_احتمالات_صفوف exact",
+    "اختبار_استدلال_منصهر exact",
+    "اختبار_استعادة_محزومة exact",
+    "اختبار_انكماش_استدلال exact",
+    "اختبار_بوابة_وحدة exact",
+    "اختبار_تصنيف exact",
+    "اختبار_جلسة_عميل exact",
+    "اختبار_حزمة_استدلال_تصنيف exact",
+    "اختبار_خام exact",
+    "اختبار_دفعة_استدلال exact",
+    "اختبار_دفعة_بوابة exact",
+    "اختبار_عميل_ثنائي exact",
+    "اختبار_فك_استدلال_أصلي exact",
+    "اختبار_مقيم_صفر exact",
+    "اختبار_مقيم_موسع_حدود exact",
+    "direct-test-normal built",
+    "direct-test-train built",
+    "direct-test-receipt built",
+    "direct-test-atomic built",
+    "session built",
+    "service built",
+    "receipt built",
+    "receipt-basic built",
+    "trainer built",
+    "normalize built",
+    "raw-train built",
+    "accumulated built",
+    "data built",
+    "direct-test-atomic exact",
+    "direct-test-normal exact",
+    "direct-test-receipt exact",
+    "direct-test-train exact"
+  ],
+  "compensated_profiles_final_seed": {
+    "first": {
+      "all_files_exact": true,
+      "seal": "fd8f20957a2bd4d2fbcd96583bea1f48c4a3170b63134f1c644834c45042af58",
+      "executable_sha256": "8a22eaa5bedf8576d70e5ae7e14026590d4edc7764a4d740301e7c2ac0e8646c"
+    },
+    "second": {
+      "all_files_exact": true,
+      "seal": "1dd2e79f9804fb4bfb365e32718df9663676309af4b5da4398314b742165e851",
+      "executable_sha256": "a2096a7ed1e9299b1229dc36f459e383e9102f2f8bd2fe310445a0b98e66878b"
+    },
+    "extended": {
+      "all_files_exact": true,
+      "seal": "b9d98aa82308e2b94d8d4c5872fddcc26acd35f41931fe3dfbc0aa34026e6814",
+      "executable_sha256": "3675c6b4897b5e93acea939a2d5477a5747f1be2b5f64e273858a3bd1c39aab1"
+    },
+    "parallel": {
+      "all_files_exact": true,
+      "seal": "8d3197c68707ba33c40266b0070dff50047eb0c1e3a2aad4ad2906de68af4bec",
+      "executable_sha256": "ee6cc771ece57b0c5398729f4daa3196e2c77d2e1abb5bb94f7b5172f7da2239"
+    }
+  },
+  "native_compression_evidence_sha256": "8ce375e5d7478c40c5b698783f199a631cfb1d129da20365fdc6c4eb8edec913",
+  "native_reduce_evidence_sha256": "9243d813aee7d9a7d5076298448acb76a7e74616aa6978ef8a114ffe7371cbb2",
+  "native_map_evidence_sha256": "868d1892ff2717de82873773e2118661df3803b2d1e60866094c2e0230f3cd3d",
+  "natural_peer_gate_passed": false,
+  "main_stable_unchanged": true
+}
