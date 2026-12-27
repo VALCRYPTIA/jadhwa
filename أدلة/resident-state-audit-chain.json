@@ -1,0 +1,139 @@
+{
+  "guards": {
+    "late-row": {
+      "exit": 1,
+      "err": "chain FP64 input",
+      "seconds": 0.4571878300012031
+    },
+    "late-audit": {
+      "exit": 1,
+      "err": "Linux: \u062a\u0639\u0630\u0651\u0631 \u0641\u062a\u062d \u0627\u0644\u0645\u0644\u0641.\nchain child failed",
+      "seconds": 8.881122705999587
+    }
+  },
+  "results": {
+    "legacy": {
+      "receipt": {
+        "chain_seal": "824b762d4da5dd2f25084d774ed6b81f442c2dc9878f795790fbec27c0500f95",
+        "event": "train-chain",
+        "generations": [
+          [
+            1,
+            "2d54cd106fa59716352d0115fbb31cf0f955e8d43e4ba0b257e9b11c33222d0a",
+            "52bedd3721aa0431673ba55b4c99c90472ab52bd40010fcd893ad8c40512b5ac",
+            "39fa8790c541e5914acc36fdd1ad2ae85c81d07eccc799d69768f8b232bb203f",
+            "c385c25439bbdfd1a731a1f34bc801a14936413287d0288191edbabb7d27d457",
+            "5c7cc8cb349632c7054f83aef6d5cac6098457ca605fd499f7a519562053f2b1",
+            "fd8f20957a2bd4d2fbcd96583bea1f48c4a3170b63134f1c644834c45042af58",
+            "first-math"
+          ],
+          [
+            2,
+            "fd8f20957a2bd4d2fbcd96583bea1f48c4a3170b63134f1c644834c45042af58",
+            "080b1a99a5c66c99b8059611ab705c66d4c3ea028b400491dcebffc2c04e8b74",
+            "f99ff68a81a5ff363294edcd174891f8156aac5c73113f3ff53d7d6899599240",
+            "b0c2fce64a771a7e5badfb5eea92f2374bbc1d5037e0ac4c44a4850278ae36f8",
+            "7e693e06e4cfc11fb046c3e60b000c625cd2d455d4d3a125730e0b822c7134a5",
+            "1dd2e79f9804fb4bfb365e32718df9663676309af4b5da4398314b742165e851",
+            "second-compensated"
+          ],
+          [
+            3,
+            "1dd2e79f9804fb4bfb365e32718df9663676309af4b5da4398314b742165e851",
+            "d79861de29427d14b3f8467c808d79e367febe736f3ec4d440279215acebe704",
+            "1e3eb756efa97a3e227bda965e27da5aa365eea7ae6efc50858c1aaea2357132",
+            "cd0243dcd3222ba60058858216ac388ac07eac118b18f468c98dfd0460e5ac95",
+            "b599edbd0cc4dfe6982a3723c4ecb65e5ff99798c5f4b824ae2678d9775b8b92",
+            "7b4371415d3fb512c63cbd40299f6e196fc3b3e4111baf4c624fbeb10e034494",
+            "extended-compensated"
+          ],
+          [
+            4,
+            "7b4371415d3fb512c63cbd40299f6e196fc3b3e4111baf4c624fbeb10e034494",
+            "b08e2ae08747cde59be78f5384bef27cfd91d1d28d3dc330a83dc6a77723781d",
+            "310811a829d534283f13d0de5784f47968cf5a89797d52b856533262b554e039",
+            "deec6fd161f4c56054adceddb236cbc9c191038063a7b260c23ae68516950ded",
+            "a556a18118210131a55adb30ccbe1ec868557cad3f66b8be15dd2faa099c707b",
+            "b9d98aa82308e2b94d8d4c5872fddcc26acd35f41931fe3dfbc0aa34026e6814",
+            "extended-compensated"
+          ]
+        ],
+        "model_seal": "2d54cd106fa59716352d0115fbb31cf0f955e8d43e4ba0b257e9b11c33222d0a",
+        "ok": true,
+        "rows": 64,
+        "step": 4,
+        "steps": 4,
+        "updated_seal": "b9d98aa82308e2b94d8d4c5872fddcc26acd35f41931fe3dfbc0aa34026e6814"
+      },
+      "seconds": 23.50062205699942,
+      "rss_kib": 377912,
+      "pss_kib": 241270,
+      "max_descendants": 6,
+      "all_four_generations_plan_maps_catalog_state_G_W_M_V_exact": true
+    },
+    "optimizer": {
+      "receipt": {
+        "chain_seal": "824b762d4da5dd2f25084d774ed6b81f442c2dc9878f795790fbec27c0500f95",
+        "event": "train-chain",
+        "generations": [
+          [
+            1,
+            "2d54cd106fa59716352d0115fbb31cf0f955e8d43e4ba0b257e9b11c33222d0a",
+            "52bedd3721aa0431673ba55b4c99c90472ab52bd40010fcd893ad8c40512b5ac",
+            "39fa8790c541e5914acc36fdd1ad2ae85c81d07eccc799d69768f8b232bb203f",
+            "c385c25439bbdfd1a731a1f34bc801a14936413287d0288191edbabb7d27d457",
+            "5c7cc8cb349632c7054f83aef6d5cac6098457ca605fd499f7a519562053f2b1",
+            "fd8f20957a2bd4d2fbcd96583bea1f48c4a3170b63134f1c644834c45042af58",
+            "first-math"
+          ],
+          [
+            2,
+            "fd8f20957a2bd4d2fbcd96583bea1f48c4a3170b63134f1c644834c45042af58",
+            "080b1a99a5c66c99b8059611ab705c66d4c3ea028b400491dcebffc2c04e8b74",
+            "f99ff68a81a5ff363294edcd174891f8156aac5c73113f3ff53d7d6899599240",
+            "b0c2fce64a771a7e5badfb5eea92f2374bbc1d5037e0ac4c44a4850278ae36f8",
+            "7e693e06e4cfc11fb046c3e60b000c625cd2d455d4d3a125730e0b822c7134a5",
+            "1dd2e79f9804fb4bfb365e32718df9663676309af4b5da4398314b742165e851",
+            "second-compensated"
+          ],
+          [
+            3,
+            "1dd2e79f9804fb4bfb365e32718df9663676309af4b5da4398314b742165e851",
+            "d79861de29427d14b3f8467c808d79e367febe736f3ec4d440279215acebe704",
+            "1e3eb756efa97a3e227bda965e27da5aa365eea7ae6efc50858c1aaea2357132",
+            "cd0243dcd3222ba60058858216ac388ac07eac118b18f468c98dfd0460e5ac95",
+            "b599edbd0cc4dfe6982a3723c4ecb65e5ff99798c5f4b824ae2678d9775b8b92",
+            "7b4371415d3fb512c63cbd40299f6e196fc3b3e4111baf4c624fbeb10e034494",
+            "extended-compensated"
+          ],
+          [
+            4,
+            "7b4371415d3fb512c63cbd40299f6e196fc3b3e4111baf4c624fbeb10e034494",
+            "b08e2ae08747cde59be78f5384bef27cfd91d1d28d3dc330a83dc6a77723781d",
+            "310811a829d534283f13d0de5784f47968cf5a89797d52b856533262b554e039",
+            "deec6fd161f4c56054adceddb236cbc9c191038063a7b260c23ae68516950ded",
+            "a556a18118210131a55adb30ccbe1ec868557cad3f66b8be15dd2faa099c707b",
+            "b9d98aa82308e2b94d8d4c5872fddcc26acd35f41931fe3dfbc0aa34026e6814",
+            "extended-compensated"
+          ]
+        ],
+        "model_seal": "2d54cd106fa59716352d0115fbb31cf0f955e8d43e4ba0b257e9b11c33222d0a",
+        "ok": true,
+        "rows": 64,
+        "step": 4,
+        "steps": 4,
+        "updated_seal": "b9d98aa82308e2b94d8d4c5872fddcc26acd35f41931fe3dfbc0aa34026e6814"
+      },
+      "seconds": 22.547824475997913,
+      "rss_kib": 376916,
+      "pss_kib": 243883,
+      "max_descendants": 6,
+      "all_four_generations_plan_maps_catalog_state_G_W_M_V_exact": true
+    }
+  },
+  "same_executable": true,
+  "single_run_each": true,
+  "state_audit_percent": 4.054350470768597,
+  "seed_sha256": "ef790833c84ffd805d1fe99ab1cedb2c6f68ee43008bfa4baf97878cb0b5ef97",
+  "exe_sha256": "aa89d44987685ffb4b16fa2e4d343bfea7157b5b3834add59c68c23df8ec0817"
+}
