@@ -1,0 +1,128 @@
+{
+  "large": {
+    "session_seconds": 0.680281962,
+    "save_seconds": 0.110604553,
+    "restore_median_seconds": 0.284686588,
+    "receipt_bytes": 7104,
+    "receipt_sha256": "a934b647c05f9fb0ebd34385f80619a54cc660380c1f8e17c1c4300b8cc88e70",
+    "probabilities": 392,
+    "requests": 2,
+    "exact": true
+  },
+  "wine": {
+    "session_seconds": 0.023642234,
+    "save_seconds": 0.040892089,
+    "restore_median_seconds": 0.076608533,
+    "receipt_bytes": 1205,
+    "receipt_sha256": "3bb2e0120cf025cc6cb8601821ff6a3bf3c8c7a0093cba9d917c0ea9210e47a4",
+    "probabilities": 24,
+    "requests": 2,
+    "exact": true
+  },
+  "rejections": {
+    "wrong_receipt_sha256": {
+      "exit": 1,
+      "stderr": "receipt restore"
+    },
+    "wrong_request_sha256": {
+      "exit": 1,
+      "stderr": "receipt restore"
+    },
+    "wrong_seal": {
+      "exit": 1,
+      "stderr": "receipt restore"
+    },
+    "wrong_outputs": {
+      "exit": 1,
+      "stderr": "receipt restore"
+    },
+    "wrong_row_budget": {
+      "exit": 1,
+      "stderr": "receipt restore"
+    },
+    "wrong_request_rows": {
+      "exit": 1,
+      "stderr": "receipt restore"
+    },
+    "restore_extra_input": {
+      "exit": 1,
+      "stderr": "receipt trailing input"
+    },
+    "duplicate_save": {
+      "exit": 1,
+      "stderr": "Linux: تعذّر فتح الملف."
+    },
+    "truncated": {
+      "exit": 1,
+      "stderr": "receipt save"
+    },
+    "trailing": {
+      "exit": 1,
+      "stderr": "receipt trailing input"
+    },
+    "wrong_id": {
+      "exit": 1,
+      "stderr": "receipt save"
+    },
+    "bad_complete": {
+      "exit": 1,
+      "stderr": "receipt save"
+    },
+    "killed_before_complete": {
+      "exit": -9,
+      "no_file": true
+    },
+    "partial_file": {
+      "exit": 1,
+      "stderr": "receipt restore"
+    },
+    "altered_file": {
+      "exit": 1,
+      "stderr": "receipt restore"
+    },
+    "extra_byte": {
+      "exit": 1,
+      "stderr": "receipt restore"
+    },
+    "empty": {
+      "exit": 1,
+      "stderr": "receipt restore"
+    },
+    "oversize": {
+      "exit": 1,
+      "stderr": "receipt restore"
+    },
+    "wrong_canonical": {
+      "exit": 1,
+      "stderr": "receipt restore"
+    },
+    "symlink": {
+      "exit": 1,
+      "stderr": "Linux: تعذّر فتح الملف."
+    },
+    "fifo": {
+      "exit": 1,
+      "stderr": "receipt restore"
+    },
+    "directory": {
+      "exit": 1,
+      "stderr": "receipt restore"
+    },
+    "missing": {
+      "exit": 1,
+      "stderr": "Linux: تعذّر فتح الملف."
+    }
+  },
+  "original_unchanged": true,
+  "scope": "process restart and fail-closed; no power-loss durability or authenticated proof of inference; request digest from trusted application",
+  "seed_sha256": "cd6460ab47ba00120a050824c1ea3f8b100895083d3752167debcf6811f1e002",
+  "program_sha256": "ec1f91dd3ecb4d25fed59eafb713581a886a6ab92c79c07c83fc9535f8c0173a",
+  "direct_test": "receipt complete and exact; partial, rejected and wrong context refused",
+  "sha256": {
+    "seed": "cd6460ab47ba00120a050824c1ea3f8b100895083d3752167debcf6811f1e002",
+    "receipt": "ec1f91dd3ecb4d25fed59eafb713581a886a6ab92c79c07c83fc9535f8c0173a",
+    "test": "1ea247b1f53f93ad6c6ede63c6b973d87fddebe71ad01e509c5f807a5118cdfe",
+    "runtime.برهان": "10548ddbe54096caba0b1f715ba0d40e194d9defc42e55e3a512256d64a036a4",
+    "compiler.برهان": "ec3fe9658e4ab0fc2c61e8cf34520acfdfdd1541dac447f7fcbaa233891b08ab"
+  }
+}
