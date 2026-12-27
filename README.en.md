@@ -1,20 +1,44 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 1.2.0 stable release (CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.19 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [Release and setup guide](أدلة/release-1.2.0.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC19 guide](أدلة/release-2.0.0-rc.19.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. This stable release qualifies CPU paths only and adds an optional local packed parameter bank. Unqualified accelerator export and network transport remain experimental.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC19 operational candidate and subsequent qualified work.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.19 operational candidate
+
+Linux x86-64 CPU FP64, not a general stable release. Independently rebuilt seed and interface; 20 exact regression/direct tests, 13 successful builds and four physical optimizer profiles. Optional zero-initialized single-row accumulation speeds isolated maps by up to 17.8%; measured full-step median gains were 3.26% W0 and 1.36% W2, while the four-step chain was effectively tied. Four connected generations of 1,622,016 parameters and 64 actual rows per step, with all maps, catalog, state, G/W/M/V and seals byte-identical to the references. Natural peer FP64 agreement at ≤7e-18, physical accelerators and multi-host training remain unqualified. [Qualification and rebuild](أدلة/release-2.0.0-rc.19.md) · [Peer comparison](أدلة/single-zero-training.md).
+
+### Optional developments after RC19
+
+[Stages 136–137](أدلة/single-fused-training.md) add the [fused training interface](واجهة_تدريب_صف_منصهر.برهان), with `train-rows-resident-single-fused` and `train-chain-resident-single-fused`. The same FP64 and sealed contract applies; 16 matched steps and four generations are byte-exact, with one measured chain pair 7.39% faster. Frozen releases remain unchanged; the next version requires independent qualification.
 
 ## Which entry point should I choose?
 
-- **First neural network or learning experiment:** [portable runtime](جذوة_تشغيل.برهان).
-- **Native FP64 training and checkpoint/restart on Linux x86-64:** [native runtime](جذوة_أصلية.برهان).
-- **Operation graphs or plan transport:** pick either portable or native graph runtime, not both.
-- **Larger file-backed data:** pick the flow and file interfaces.
-- **Physically stored independent experts:** use the packed bank within its separate qualification envelope.
+| Task | Qualified entry point |
+| :--- | :--- |
+| One audited training step from actual rows | [واجهة_تدريب_صف_صفري.برهان](واجهة_تدريب_صف_صفري.برهان), `train-rows-resident-single-zero` (opt-in; `train-rows-resident-state-audit` remains available) |
+| Four consecutive sealed steps | [واجهة_تدريب_صف_صفري.برهان](واجهة_تدريب_صف_صفري.برهان), `train-chain-resident-single-zero` (opt-in; `train-chain-resident-state-audit` remains available) |
+| First small network or learning experiment | [Portable runtime](جذوة_تشغيل.برهان) |
 
-## Getting started
+### Getting started with sealed training
+
+Use the pinned seed in the [RC19 guide](أدلة/release-2.0.0-rc.19.md), invoke the interface in `coordinate` mode, inside a private non-shared directory. A sealed raw `model/` matching the contract is required. The request is one JSON header followed by a little-endian FP64 hexadecimal feature line and one-hot target line per actual row, in order.
+
+- **Single step:** header fields `op=train-rows-resident-single-zero`, `model_seal` (the actual seal), `workers=4`, `profile=first-math` for a step-zero model, `schedule=dynamic`, and `rows=64` for the qualified example. Prepare `plan`, `catalog`, `next`, `gradient`, `updated`, `map0..map63`, and catalog subdirectories `0..24` per the [interface evidence](أدلة/single-zero-training.md). Do not overwrite existing files.
+- **Four-step replay:** `op=train-chain-resident-single-zero`, `model_seal`, `workers=4`, `profile_policy=compensated`, `schedule=dynamic`, `rows=64`, `steps=4`. Supply the same rows once, prepare `chain` and `chain0..chain3`, each step's private directories as above plus its sealed model link directory. [Chain contract and actual evidence](أدلة/single-zero-training.md). Final success requires the chain seal; a rejected later generation preserves the preceding sealed generation.
+
+The new route is opt-in, not faster in every run; the earlier operations remain available in the same interface. Qualified example: 1,622,016 connected parameters, 64 actual rows, four local workers. Do not assume arbitrary seed compatibility or enlarged limits. Power-loss durability and concurrent external writers are not qualified.
+
+### Advanced and historical paths
+
+- [Ordered accumulation](واجهة_تدريب_خام_تراكمي.برهان), [historical RC7 fast packed map](واجهة_خرائط_محزومة_سريعة.برهان), [atomic receipt](واجهة_إيصال_جلسة_ذري.برهان) within their own envelopes.
+- [V2 normalization](واجهة_تهيئة_بيانات_متسعة.برهان), [AdamW interface](واجهة_تصنيف_آدم.برهان), [sealed staged raw training](واجهة_تدريب_خام_مرحلي.برهان).
+- [Streaming inference service](واجهة_خدمة_جلسة_متدفقة.برهان), [strict client](واجهة_عميل_جلسة_متدفقة.برهان), [small duplex service](واجهة_خدمة_تصنيف_ثنائي.برهان).
+- Stable and portable entry points below; the independent packed expert bank has a separate qualification envelope.
+
+## Previous entry points and dependencies
 
 The pinned MIT Masfufa source is vendored here; no private repository or separate account is needed to resolve it. Use the separately pinned Burhan compilers in the [1.2.0 setup guide](أدلة/release-1.2.0.md). Existing 1.1.0 paths retain their compiler pins; the bank uses a specific native extension. [Running tests](اختبارات/README.md) · [Ecosystem review](أدلة/ecosystem-2026-12-26.md).
 
@@ -29,6 +53,7 @@ The pinned MIT Masfufa source is vendored here; no private repository or separat
 | [`واجهة_طبقة_ملفية.برهان`](واجهة_طبقة_ملفية.برهان) | Real FP64 ingest, initialize, train and checkpoint |
 | [`واجهة_تدفق_ملفي.برهان`](واجهة_تدفق_ملفي.برهان) | Flow, resume, audit and strict publication |
 | [`واجهة_بنك_ثنائي.برهان`](واجهة_بنك_ثنائي.برهان) | Independent expert bank, one-row SGD, strict sealing |
+| [`واجهة_بنك_موحدة.برهان`](واجهة_بنك_موحدة.برهان) | Resident worker, shared strict publisher and bounded node-range candidate |
 
 ### Portable graph example
 

@@ -1,0 +1,16 @@
+# وضع سلسلة صريح يجمع البنك المقيم والكتالوج القانوني والاختزال المقيم.
+دالة بدل_وحيد(متن،أصل،بديل)
+    اجعل أ = قسم(متن،أصل)
+    إن طول(أ)!=2
+        ارفض("resident full chain anchor")
+    نهاية
+    أرجع أ[0]+بديل+أ[1]
+نهاية
+اجعل متن = لينكس_اقرأ_ملف(لينكس_وسيط(1))
+إن متن==لاشيء
+    ارفض("source")
+نهاية
+اجعل متن = بدل_وحيد(متن،"إن وضع==\"train-chain\" أو وضع==\"train-chain-resident\"\n    تدريب_سلسلة(طلب،نموذج)","إن وضع==\"train-chain\" أو وضع==\"train-chain-resident\" أو وضع==\"train-chain-resident-reduce\"\n    تدريب_سلسلة(طلب،نموذج)")
+اجعل س = "        إن طلب[\"op\"]==\"train-chain-resident\"\n            اجعل أمر = \"train-rows-resident\"\n        نهاية"
+اجعل متن = بدل_وحيد(متن،س،"        إن طلب[\"op\"]==\"train-chain-resident\"\n            اجعل أمر = \"train-rows-resident\"\n        وإلا إن طلب[\"op\"]==\"train-chain-resident-reduce\"\n            اجعل أمر = \"train-rows-resident-reduce\"\n        نهاية")
+اطبع متن

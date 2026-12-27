@@ -1,0 +1,136 @@
+{
+  "dataset": "UCI Raisin 900, CC BY 4.0, pinned stratified five folds from raisin-alpha.md; 720 train /180 outer holdout each; no holdout fit or selection",
+  "contract": "FP64 7→8→8→2, 154 independent connected parameters, fixed seed17, 112 full-batch AdamW updates per fold, lr=.02 beta .9/.999 eps1e-8 decay .01; 14 processes x 8 update checkpoints, train-only V2 normalization; external peers same W0/data/optimizer but natural reduction orders",
+  "folds": [
+    {
+      "fold": 0,
+      "correct": 160,
+      "holdout_ce": 0.3290596270003835,
+      "seal": "2a0d0a2ac50fecb4685f2357ab22192b328985374ed6100eebbd58fc4ce2c361",
+      "normalization_max_abs_external": 5.551115123125783e-17,
+      "outside_unit_holdout": 8,
+      "torch_max_abs": 1.2212453270876722e-15,
+      "jax_max_abs": 1.5126788710517758e-15,
+      "evidence": "raisin-dataset1024-fold-0.json",
+      "sha256": "0b48caacc3375f21cd2996044d2ab8652df93e7d83edbcfe26c0a8e841bf8b73"
+    },
+    {
+      "fold": 1,
+      "correct": 158,
+      "holdout_ce": 0.33394623278939,
+      "seal": "1f0dfd3e954994229eaebf664c884eff67404a74d56f48c6bcce57d2e8651f75",
+      "normalization_max_abs_external": 1.1102230246251565e-16,
+      "outside_unit_holdout": 4,
+      "torch_max_abs": 1.3322676295501878e-15,
+      "jax_max_abs": 1.4862416852778892e-11,
+      "evidence": "raisin-dataset1024-fold-1.json",
+      "sha256": "686514dd19e13570b7d7f67ddf2645ee70719c187ec4cc4b649e4a1bbf7b3c92"
+    },
+    {
+      "fold": 2,
+      "correct": 157,
+      "holdout_ce": 0.312282352310419,
+      "seal": "cc89d8331b45f70582b6cdd021d962d94346d1be5deca7b9dc2d503297cb07c0",
+      "normalization_max_abs_external": 1.1102230246251565e-16,
+      "outside_unit_holdout": 1,
+      "torch_max_abs": 1.0977330155981235e-14,
+      "jax_max_abs": 1.4988010832439613e-15,
+      "evidence": "raisin-dataset1024-fold-2.json",
+      "sha256": "cddf07e07926d7632fe8cf8ced028a214533383044288d35b8162d899ba9b9b5"
+    },
+    {
+      "fold": 3,
+      "correct": 149,
+      "holdout_ce": 0.48072029878554284,
+      "seal": "39e9d10c4a4c144c4fabb20c7b4baa1c70637ecd8c65e2272e25bbd5b87202ec",
+      "normalization_max_abs_external": 1.1102230246251565e-16,
+      "outside_unit_holdout": 2,
+      "torch_max_abs": 1.3322676295501878e-15,
+      "jax_max_abs": 2.1094237467877974e-15,
+      "evidence": "raisin-dataset1024-fold-3.json",
+      "sha256": "c1a73a35e001f7b0a983a68b8da8a440d7fb562fd172f46cd57b0e0f7e4a3e59"
+    },
+    {
+      "fold": 4,
+      "correct": 153,
+      "holdout_ce": 0.36719488251965177,
+      "seal": "cdd8e90d2aad3cdc5d65d692e5dc0de87bbc3c5f793c931f5861086f917f7bc2",
+      "normalization_max_abs_external": 1.1102230246251565e-16,
+      "outside_unit_holdout": 0,
+      "torch_max_abs": 1.7763568394002505e-15,
+      "jax_max_abs": 1.5543122344752192e-15,
+      "evidence": "raisin-dataset1024-fold-4.json",
+      "sha256": "5734f1133cfedd35e08b339e168f7350f221562b03696ae8ed97789a84894517"
+    }
+  ],
+  "bounds": {
+    "1024_training_init": {
+      "count": 5,
+      "losses": "ef39fafe422ee63fef39fafe422ee63f",
+      "ok": true,
+      "parameters": 10,
+      "rows": 1024,
+      "seal": "43e85bedce1d92b626b249942e686a10376fb2dc0abb9f723546c511bbe5f531",
+      "shape": [
+        1,
+        2,
+        2
+      ],
+      "step": 0
+    },
+    "1024_training_one_step": {
+      "count": 5,
+      "losses": "ef39fafe422ee63fef39fafe422ee63f",
+      "ok": true,
+      "parameters": 10,
+      "rows": 1024,
+      "seal": "1be3df286713de62e3be3dd4225ff64a664bc150f078e375ee5eea2eade79361",
+      "shape": [
+        1,
+        2,
+        2
+      ],
+      "step": 1
+    },
+    "v2_fit_rows": 1024,
+    "rejects": {
+      "old_limit_dataset-256": "part count",
+      "old_limit_resident-64": "part count",
+      "old_limit_unknown": "profile",
+      "parts_65": "part count",
+      "17_row_part": "row limit",
+      "wrong_seal": "checkpoint digest",
+      "fit_parts_65": "part count",
+      "wrong_scaler_seal": "state or digest"
+    },
+    "wine_v1_dataset256_checkpoint_byte_identical": true,
+    "wine_checkpoint_sha256": "16242a5afd621a35b3a7594413ad17491e111015dc538ade05fab91c9adc9c66"
+  },
+  "direct_tests": [
+    "V2 1024 exact; V1 isolation; unclipped heldout; invalid limits rejected",
+    "1024 rows updated; checkpoint exact; 1025 rejected"
+  ],
+  "versions": {
+    "torch": "2.9.1+cpu",
+    "jax": "0.12.2 / optax 0.2.9",
+    "baseline": "2.3.5"
+  },
+  "sha256": {
+    "data": "259d2da9293bbc687878797e5d14f05a162df36fb0ccdf3aec7f450acd18601b",
+    "normalize": "c62dcd63d1f71dfac498ff01e397412e730767a56ef119271385bd450080eedd",
+    "trainer": "07ca650a6ecae6f6f3c9954d3f495277f1ebf55d9c06293ace7255108d2aab18",
+    "test-normal": "bfd8e09ca1fb3b3de03e8231a7457fe27d6ca7110efbec1556fe3eed46eee236",
+    "test-train": "bbc7ff3994c9ac08dbaa37dbe15f8cc33807204f502bde4c86c3b9e8e6068017"
+  },
+  "summary": {
+    "native_correct": 777,
+    "native_ce": 0.3646406786810774,
+    "torch_correct": 777,
+    "jax_correct": 777,
+    "centroid_correct": 759,
+    "ridge_correct": 780,
+    "torch_weight_max_abs": 1.0977330155981235e-14,
+    "jax_weight_max_abs": 1.4862416852778892e-11,
+    "natural_weight_gate_passed": false
+  }
+}

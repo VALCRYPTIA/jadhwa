@@ -1,0 +1,215 @@
+{
+  "version": "2.0.0-rc.17",
+  "integration_base": "a5341ad255bd022c841db7e5dab1ff0471165f4c",
+  "main": "1.2.0",
+  "target": "Linux x86-64 FP64 CPU only",
+  "native_seed_sha256": "1e1340da0136e49f977479987a69e2e4c23732dbd0daa54e83ce6aa78d42b863",
+  "chain_exe_sha256": "192195f2283eb5c9acb12b47ff6ea25c66dd35bcf9297e563cd4d59b5b3c217d",
+  "zero_test_sha256": "c451f1177a5a8db00a431348cdfd25620509aeea8e1bfdd15e0457cccc9a6c07",
+  "zero_test_cases": 182,
+  "independent_rebuild_exact": [
+    "118 exact",
+    "119 exact",
+    "120 exact"
+  ],
+  "regression_exact": [
+    "اختبار_احتمالات_حد exact",
+    "اختبار_احتمالات_صفوف exact",
+    "اختبار_استدلال_منصهر exact",
+    "اختبار_استعادة_محزومة exact",
+    "اختبار_انكماش_استدلال exact",
+    "اختبار_بوابة_وحدة exact",
+    "اختبار_تصنيف exact",
+    "اختبار_جلسة_عميل exact",
+    "اختبار_حزمة_استدلال_تصنيف exact",
+    "اختبار_خام exact",
+    "اختبار_دفعة_استدلال exact",
+    "اختبار_دفعة_بوابة exact",
+    "اختبار_عميل_ثنائي exact",
+    "اختبار_فك_استدلال_أصلي exact",
+    "اختبار_مقيم_صفر exact",
+    "اختبار_مقيم_موسع_حدود exact",
+    "direct-test-atomic exact",
+    "direct-test-normal exact",
+    "direct-test-receipt exact",
+    "direct-test-train exact"
+  ],
+  "builds": [
+    "direct-test-normal built",
+    "direct-test-train built",
+    "direct-test-receipt built",
+    "direct-test-atomic built",
+    "session built",
+    "service built",
+    "receipt built",
+    "receipt-basic built",
+    "trainer built",
+    "normalize built",
+    "raw-train built",
+    "accumulated built",
+    "data built"
+  ],
+  "physical_profiles": {
+    "first": {
+      "all_files_exact": true,
+      "seal": "fd8f20957a2bd4d2fbcd96583bea1f48c4a3170b63134f1c644834c45042af58",
+      "executable_sha256": "8ff85dfbde5c9ac72b3e472968e04932b70cb97bb7ec105c810209b32f785e25"
+    },
+    "second": {
+      "all_files_exact": true,
+      "seal": "1dd2e79f9804fb4bfb365e32718df9663676309af4b5da4398314b742165e851",
+      "executable_sha256": "14fc1aaca5d49bed2c3b16eb3274cc40a16574932521b4c080234698458e0b78"
+    },
+    "extended": {
+      "all_files_exact": true,
+      "seal": "b9d98aa82308e2b94d8d4c5872fddcc26acd35f41931fe3dfbc0aa34026e6814",
+      "executable_sha256": "75b693942a7e30d72e7429bcb8ab5f0af604c48e067376cac5709a887f516684"
+    },
+    "parallel": {
+      "all_files_exact": true,
+      "seal": "8d3197c68707ba33c40266b0070dff50047eb0c1e3a2aad4ad2906de68af4bec",
+      "executable_sha256": "eaf43eeda5417560627a65c22202c3e8644916f8632b4a950bdb65e60cee7244"
+    }
+  },
+  "chain": {
+    "guards": {
+      "late-row": {
+        "exit": 1,
+        "err": "chain FP64 input",
+        "seconds": 0.41645364299984067
+      },
+      "late-finish": {
+        "exit": 1,
+        "err": "Linux: تعذّر فتح الملف.\ndirect finish bank failed\nchain child failed",
+        "seconds": 9.112627345999499
+      }
+    },
+    "results": {
+      "legacy": {
+        "receipt": {
+          "chain_seal": "824b762d4da5dd2f25084d774ed6b81f442c2dc9878f795790fbec27c0500f95",
+          "event": "train-chain",
+          "generations": [
+            [
+              1,
+              "2d54cd106fa59716352d0115fbb31cf0f955e8d43e4ba0b257e9b11c33222d0a",
+              "52bedd3721aa0431673ba55b4c99c90472ab52bd40010fcd893ad8c40512b5ac",
+              "39fa8790c541e5914acc36fdd1ad2ae85c81d07eccc799d69768f8b232bb203f",
+              "c385c25439bbdfd1a731a1f34bc801a14936413287d0288191edbabb7d27d457",
+              "5c7cc8cb349632c7054f83aef6d5cac6098457ca605fd499f7a519562053f2b1",
+              "fd8f20957a2bd4d2fbcd96583bea1f48c4a3170b63134f1c644834c45042af58",
+              "first-math"
+            ],
+            [
+              2,
+              "fd8f20957a2bd4d2fbcd96583bea1f48c4a3170b63134f1c644834c45042af58",
+              "080b1a99a5c66c99b8059611ab705c66d4c3ea028b400491dcebffc2c04e8b74",
+              "f99ff68a81a5ff363294edcd174891f8156aac5c73113f3ff53d7d6899599240",
+              "b0c2fce64a771a7e5badfb5eea92f2374bbc1d5037e0ac4c44a4850278ae36f8",
+              "7e693e06e4cfc11fb046c3e60b000c625cd2d455d4d3a125730e0b822c7134a5",
+              "1dd2e79f9804fb4bfb365e32718df9663676309af4b5da4398314b742165e851",
+              "second-compensated"
+            ],
+            [
+              3,
+              "1dd2e79f9804fb4bfb365e32718df9663676309af4b5da4398314b742165e851",
+              "d79861de29427d14b3f8467c808d79e367febe736f3ec4d440279215acebe704",
+              "1e3eb756efa97a3e227bda965e27da5aa365eea7ae6efc50858c1aaea2357132",
+              "cd0243dcd3222ba60058858216ac388ac07eac118b18f468c98dfd0460e5ac95",
+              "b599edbd0cc4dfe6982a3723c4ecb65e5ff99798c5f4b824ae2678d9775b8b92",
+              "7b4371415d3fb512c63cbd40299f6e196fc3b3e4111baf4c624fbeb10e034494",
+              "extended-compensated"
+            ],
+            [
+              4,
+              "7b4371415d3fb512c63cbd40299f6e196fc3b3e4111baf4c624fbeb10e034494",
+              "b08e2ae08747cde59be78f5384bef27cfd91d1d28d3dc330a83dc6a77723781d",
+              "310811a829d534283f13d0de5784f47968cf5a89797d52b856533262b554e039",
+              "deec6fd161f4c56054adceddb236cbc9c191038063a7b260c23ae68516950ded",
+              "a556a18118210131a55adb30ccbe1ec868557cad3f66b8be15dd2faa099c707b",
+              "b9d98aa82308e2b94d8d4c5872fddcc26acd35f41931fe3dfbc0aa34026e6814",
+              "extended-compensated"
+            ]
+          ],
+          "model_seal": "2d54cd106fa59716352d0115fbb31cf0f955e8d43e4ba0b257e9b11c33222d0a",
+          "ok": true,
+          "rows": 64,
+          "step": 4,
+          "steps": 4,
+          "updated_seal": "b9d98aa82308e2b94d8d4c5872fddcc26acd35f41931fe3dfbc0aa34026e6814"
+        },
+        "seconds": 24.68888762700226,
+        "rss_kib": 377868,
+        "pss_kib": 241195,
+        "max_descendants": 6,
+        "all_four_generations_plan_maps_catalog_state_G_W_M_V_exact": true
+      },
+      "optimizer": {
+        "receipt": {
+          "chain_seal": "824b762d4da5dd2f25084d774ed6b81f442c2dc9878f795790fbec27c0500f95",
+          "event": "train-chain",
+          "generations": [
+            [
+              1,
+              "2d54cd106fa59716352d0115fbb31cf0f955e8d43e4ba0b257e9b11c33222d0a",
+              "52bedd3721aa0431673ba55b4c99c90472ab52bd40010fcd893ad8c40512b5ac",
+              "39fa8790c541e5914acc36fdd1ad2ae85c81d07eccc799d69768f8b232bb203f",
+              "c385c25439bbdfd1a731a1f34bc801a14936413287d0288191edbabb7d27d457",
+              "5c7cc8cb349632c7054f83aef6d5cac6098457ca605fd499f7a519562053f2b1",
+              "fd8f20957a2bd4d2fbcd96583bea1f48c4a3170b63134f1c644834c45042af58",
+              "first-math"
+            ],
+            [
+              2,
+              "fd8f20957a2bd4d2fbcd96583bea1f48c4a3170b63134f1c644834c45042af58",
+              "080b1a99a5c66c99b8059611ab705c66d4c3ea028b400491dcebffc2c04e8b74",
+              "f99ff68a81a5ff363294edcd174891f8156aac5c73113f3ff53d7d6899599240",
+              "b0c2fce64a771a7e5badfb5eea92f2374bbc1d5037e0ac4c44a4850278ae36f8",
+              "7e693e06e4cfc11fb046c3e60b000c625cd2d455d4d3a125730e0b822c7134a5",
+              "1dd2e79f9804fb4bfb365e32718df9663676309af4b5da4398314b742165e851",
+              "second-compensated"
+            ],
+            [
+              3,
+              "1dd2e79f9804fb4bfb365e32718df9663676309af4b5da4398314b742165e851",
+              "d79861de29427d14b3f8467c808d79e367febe736f3ec4d440279215acebe704",
+              "1e3eb756efa97a3e227bda965e27da5aa365eea7ae6efc50858c1aaea2357132",
+              "cd0243dcd3222ba60058858216ac388ac07eac118b18f468c98dfd0460e5ac95",
+              "b599edbd0cc4dfe6982a3723c4ecb65e5ff99798c5f4b824ae2678d9775b8b92",
+              "7b4371415d3fb512c63cbd40299f6e196fc3b3e4111baf4c624fbeb10e034494",
+              "extended-compensated"
+            ],
+            [
+              4,
+              "7b4371415d3fb512c63cbd40299f6e196fc3b3e4111baf4c624fbeb10e034494",
+              "b08e2ae08747cde59be78f5384bef27cfd91d1d28d3dc330a83dc6a77723781d",
+              "310811a829d534283f13d0de5784f47968cf5a89797d52b856533262b554e039",
+              "deec6fd161f4c56054adceddb236cbc9c191038063a7b260c23ae68516950ded",
+              "a556a18118210131a55adb30ccbe1ec868557cad3f66b8be15dd2faa099c707b",
+              "b9d98aa82308e2b94d8d4c5872fddcc26acd35f41931fe3dfbc0aa34026e6814",
+              "extended-compensated"
+            ]
+          ],
+          "model_seal": "2d54cd106fa59716352d0115fbb31cf0f955e8d43e4ba0b257e9b11c33222d0a",
+          "ok": true,
+          "rows": 64,
+          "step": 4,
+          "steps": 4,
+          "updated_seal": "b9d98aa82308e2b94d8d4c5872fddcc26acd35f41931fe3dfbc0aa34026e6814"
+        },
+        "seconds": 23.615902384000947,
+        "rss_kib": 377408,
+        "pss_kib": 240735,
+        "max_descendants": 6,
+        "all_four_generations_plan_maps_catalog_state_G_W_M_V_exact": true
+      }
+    },
+    "same_executable": true,
+    "single_run_each": true,
+    "map_zero_percent": 4.34602505877092,
+    "seed_sha256": "1e1340da0136e49f977479987a69e2e4c23732dbd0daa54e83ce6aa78d42b863",
+    "exe_sha256": "192195f2283eb5c9acb12b47ff6ea25c66dd35bcf9297e563cd4d59b5b3c217d"
+  },
+  "natural_peer_gate_passed": false,
+  "strict_gate": 7e-18
+}

@@ -1,0 +1,562 @@
+{
+  "status": "bounded exact inference, not training; 64 distinct synthetic fixture rows",
+  "direct_checks": 13,
+  "checks": {
+    "8": {
+      "requests": 8,
+      "rows": 64,
+      "distinct_rows": 64,
+      "probability_values": 4096,
+      "exact": true,
+      "response_sha256": "b01bab43e7bf473101a253401f4defb2e39368c4eebe00f383793ac17072212e"
+    },
+    "16": {
+      "requests": 4,
+      "rows": 64,
+      "distinct_rows": 64,
+      "probability_values": 4096,
+      "exact": true,
+      "response_sha256": "b01bab43e7bf473101a253401f4defb2e39368c4eebe00f383793ac17072212e"
+    },
+    "budget": {
+      "accepted": 5,
+      "rejected": 3,
+      "rows": 40,
+      "exact": true
+    },
+    "tamper_rejections": {
+      "duplicate_id": {
+        "exit": 1,
+        "stderr": "transcript response\n"
+      },
+      "wrong_ready_seal": {
+        "exit": 1,
+        "stderr": "transcript response\n"
+      },
+      "wrong_complete_count": {
+        "exit": 1,
+        "stderr": "transcript response\n"
+      },
+      "wrong_complete_rows": {
+        "exit": 1,
+        "stderr": "transcript response\n"
+      },
+      "invalid_raw": {
+        "exit": 1,
+        "stderr": "transcript response\n"
+      },
+      "missing_raw": {
+        "exit": 1,
+        "stderr": "transcript response\n"
+      },
+      "trailing_line": {
+        "exit": 1,
+        "stderr": "transcript capacity\n"
+      },
+      "wrong_class": {
+        "exit": 1,
+        "stderr": "transcript response\n"
+      }
+    }
+  },
+  "runs": [
+    {
+      "rows_per_request": 16,
+      "requests": 4,
+      "distinct_rows": 64,
+      "round": 1,
+      "mode": "framed",
+      "cold_seconds": 0.038236175,
+      "latency_seconds": [
+        0.187895346,
+        0.194768203,
+        0.190890945,
+        0.207614218
+      ],
+      "total_seconds": 0.823712001,
+      "peak_rss_kib": 17992,
+      "exact": true
+    },
+    {
+      "rows_per_request": 16,
+      "requests": 4,
+      "distinct_rows": 64,
+      "round": 1,
+      "mode": "duplex",
+      "cold_seconds": 0.030491841,
+      "latency_seconds": [
+        0.020024761,
+        0.024161334,
+        0.018516976,
+        0.020983136
+      ],
+      "total_seconds": 0.117942268,
+      "peak_rss_kib": 17992,
+      "exact": true
+    },
+    {
+      "rows_per_request": 16,
+      "requests": 4,
+      "distinct_rows": 64,
+      "round": 2,
+      "mode": "duplex",
+      "cold_seconds": 0.031954294,
+      "latency_seconds": [
+        0.027858848,
+        0.026959226,
+        0.022070823,
+        0.019925334
+      ],
+      "total_seconds": 0.130747598,
+      "peak_rss_kib": 17992,
+      "exact": true
+    },
+    {
+      "rows_per_request": 16,
+      "requests": 4,
+      "distinct_rows": 64,
+      "round": 2,
+      "mode": "framed",
+      "cold_seconds": 0.031075401,
+      "latency_seconds": [
+        0.215109067,
+        0.247194361,
+        0.219624366,
+        0.278857042
+      ],
+      "total_seconds": 1.000283212,
+      "peak_rss_kib": 17992,
+      "exact": true
+    },
+    {
+      "rows_per_request": 16,
+      "requests": 4,
+      "distinct_rows": 64,
+      "round": 3,
+      "mode": "framed",
+      "cold_seconds": 0.044560227,
+      "latency_seconds": [
+        0.228947694,
+        0.195677871,
+        0.186722983,
+        0.23518468
+      ],
+      "total_seconds": 0.895389329,
+      "peak_rss_kib": 17992,
+      "exact": true
+    },
+    {
+      "rows_per_request": 16,
+      "requests": 4,
+      "distinct_rows": 64,
+      "round": 3,
+      "mode": "duplex",
+      "cold_seconds": 0.031992549,
+      "latency_seconds": [
+        0.022358823,
+        0.019718451,
+        0.019998261,
+        0.020946644
+      ],
+      "total_seconds": 0.116959952,
+      "peak_rss_kib": 17992,
+      "exact": true
+    },
+    {
+      "rows_per_request": 16,
+      "requests": 4,
+      "distinct_rows": 64,
+      "round": 4,
+      "mode": "duplex",
+      "cold_seconds": 0.02459146,
+      "latency_seconds": [
+        0.019894202,
+        0.021987477,
+        0.019520048,
+        0.02179829
+      ],
+      "total_seconds": 0.107923853,
+      "peak_rss_kib": 17992,
+      "exact": true
+    },
+    {
+      "rows_per_request": 16,
+      "requests": 4,
+      "distinct_rows": 64,
+      "round": 4,
+      "mode": "framed",
+      "cold_seconds": 0.022982271,
+      "latency_seconds": [
+        0.208433037,
+        0.233344181,
+        0.240624508,
+        0.243474341
+      ],
+      "total_seconds": 0.951083327,
+      "peak_rss_kib": 17992,
+      "exact": true
+    },
+    {
+      "rows_per_request": 16,
+      "requests": 4,
+      "distinct_rows": 64,
+      "round": 5,
+      "mode": "framed",
+      "cold_seconds": 0.03272636,
+      "latency_seconds": [
+        0.19712115,
+        0.203865426,
+        0.235218791,
+        0.238201431
+      ],
+      "total_seconds": 0.90954015,
+      "peak_rss_kib": 17992,
+      "exact": true
+    },
+    {
+      "rows_per_request": 16,
+      "requests": 4,
+      "distinct_rows": 64,
+      "round": 5,
+      "mode": "duplex",
+      "cold_seconds": 0.028014969,
+      "latency_seconds": [
+        0.020210127,
+        0.018711825,
+        0.018925582,
+        0.018811134
+      ],
+      "total_seconds": 0.106986304,
+      "peak_rss_kib": 17992,
+      "exact": true
+    },
+    {
+      "rows_per_request": 16,
+      "requests": 4,
+      "distinct_rows": 64,
+      "round": 6,
+      "mode": "duplex",
+      "cold_seconds": 0.02566406,
+      "latency_seconds": [
+        0.023791825,
+        0.018669472,
+        0.019884304,
+        0.018904461
+      ],
+      "total_seconds": 0.11092082,
+      "peak_rss_kib": 17992,
+      "exact": true
+    },
+    {
+      "rows_per_request": 16,
+      "requests": 4,
+      "distinct_rows": 64,
+      "round": 6,
+      "mode": "framed",
+      "cold_seconds": 0.025017101,
+      "latency_seconds": [
+        0.221083119,
+        0.224369818,
+        0.192395986,
+        0.31699762
+      ],
+      "total_seconds": 0.989776369,
+      "peak_rss_kib": 17992,
+      "exact": true
+    },
+    {
+      "rows_per_request": 8,
+      "requests": 8,
+      "distinct_rows": 64,
+      "round": 1,
+      "mode": "framed",
+      "cold_seconds": 0.039219206,
+      "latency_seconds": [
+        0.11548086,
+        0.110766022,
+        0.120851135,
+        0.11569695,
+        0.107109912,
+        0.108084568,
+        0.110035294,
+        0.107813184
+      ],
+      "total_seconds": 0.938266557,
+      "peak_rss_kib": 17992,
+      "exact": true
+    },
+    {
+      "rows_per_request": 8,
+      "requests": 8,
+      "distinct_rows": 64,
+      "round": 1,
+      "mode": "duplex",
+      "cold_seconds": 0.028728554,
+      "latency_seconds": [
+        0.01244752,
+        0.011014867,
+        0.012483373,
+        0.011762746,
+        0.01008592,
+        0.010897242,
+        0.01179327,
+        0.011559805
+      ],
+      "total_seconds": 0.12332025,
+      "peak_rss_kib": 17992,
+      "exact": true
+    },
+    {
+      "rows_per_request": 8,
+      "requests": 8,
+      "distinct_rows": 64,
+      "round": 2,
+      "mode": "duplex",
+      "cold_seconds": 0.031342538,
+      "latency_seconds": [
+        0.011897775,
+        0.010796863,
+        0.014088282,
+        0.010884615,
+        0.011332337,
+        0.01325742,
+        0.011632663,
+        0.010050877
+      ],
+      "total_seconds": 0.127296303,
+      "peak_rss_kib": 17992,
+      "exact": true
+    },
+    {
+      "rows_per_request": 8,
+      "requests": 8,
+      "distinct_rows": 64,
+      "round": 2,
+      "mode": "framed",
+      "cold_seconds": 0.03003176,
+      "latency_seconds": [
+        0.141630525,
+        0.100026643,
+        0.099971041,
+        0.110034812,
+        0.095395639,
+        0.153189273,
+        0.172690369,
+        0.161289624
+      ],
+      "total_seconds": 1.073980804,
+      "peak_rss_kib": 17992,
+      "exact": true
+    },
+    {
+      "rows_per_request": 8,
+      "requests": 8,
+      "distinct_rows": 64,
+      "round": 3,
+      "mode": "framed",
+      "cold_seconds": 0.044613668,
+      "latency_seconds": [
+        0.114154854,
+        0.168244077,
+        0.121074491,
+        0.113425844,
+        0.098060455,
+        0.133809346,
+        0.096679863,
+        0.087651484
+      ],
+      "total_seconds": 0.980536567,
+      "peak_rss_kib": 17992,
+      "exact": true
+    },
+    {
+      "rows_per_request": 8,
+      "requests": 8,
+      "distinct_rows": 64,
+      "round": 3,
+      "mode": "duplex",
+      "cold_seconds": 0.037106902,
+      "latency_seconds": [
+        0.013117884,
+        0.014719237,
+        0.017153907,
+        0.015218688,
+        0.013725564,
+        0.014868538,
+        0.025641747,
+        0.023705597
+      ],
+      "total_seconds": 0.17541053,
+      "peak_rss_kib": 17992,
+      "exact": true
+    },
+    {
+      "rows_per_request": 8,
+      "requests": 8,
+      "distinct_rows": 64,
+      "round": 4,
+      "mode": "duplex",
+      "cold_seconds": 0.049928416,
+      "latency_seconds": [
+        0.01094972,
+        0.012722487,
+        0.012024593,
+        0.012787745,
+        0.012517183,
+        0.015844215,
+        0.014276937,
+        0.014718722
+      ],
+      "total_seconds": 0.159334893,
+      "peak_rss_kib": 17992,
+      "exact": true
+    },
+    {
+      "rows_per_request": 8,
+      "requests": 8,
+      "distinct_rows": 64,
+      "round": 4,
+      "mode": "framed",
+      "cold_seconds": 0.03838167,
+      "latency_seconds": [
+        0.139474594,
+        0.125610841,
+        0.096818288,
+        0.181237962,
+        0.211756734,
+        0.107524973,
+        0.084317799,
+        0.114265353
+      ],
+      "total_seconds": 1.105721722,
+      "peak_rss_kib": 17992,
+      "exact": true
+    },
+    {
+      "rows_per_request": 8,
+      "requests": 8,
+      "distinct_rows": 64,
+      "round": 5,
+      "mode": "framed",
+      "cold_seconds": 0.051498923,
+      "latency_seconds": [
+        0.106018039,
+        0.109455665,
+        0.120162419,
+        0.110722617,
+        0.104409771,
+        0.104008811,
+        0.120367623,
+        0.109262333
+      ],
+      "total_seconds": 0.940563343,
+      "peak_rss_kib": 17992,
+      "exact": true
+    },
+    {
+      "rows_per_request": 8,
+      "requests": 8,
+      "distinct_rows": 64,
+      "round": 5,
+      "mode": "duplex",
+      "cold_seconds": 0.027749851,
+      "latency_seconds": [
+        0.011100604,
+        0.011545057,
+        0.010597088,
+        0.012739332,
+        0.013318131,
+        0.01382345,
+        0.008985599,
+        0.009069464
+      ],
+      "total_seconds": 0.120674733,
+      "peak_rss_kib": 17992,
+      "exact": true
+    },
+    {
+      "rows_per_request": 8,
+      "requests": 8,
+      "distinct_rows": 64,
+      "round": 6,
+      "mode": "duplex",
+      "cold_seconds": 0.021406209,
+      "latency_seconds": [
+        0.010067772,
+        0.009293975,
+        0.010188031,
+        0.008926772,
+        0.009328577,
+        0.012208676,
+        0.011879087,
+        0.012209297
+      ],
+      "total_seconds": 0.108072388,
+      "peak_rss_kib": 17992,
+      "exact": true
+    },
+    {
+      "rows_per_request": 8,
+      "requests": 8,
+      "distinct_rows": 64,
+      "round": 6,
+      "mode": "framed",
+      "cold_seconds": 0.036311243,
+      "latency_seconds": [
+        0.119653474,
+        0.095986154,
+        0.129058055,
+        0.111479619,
+        0.084947453,
+        0.088881032,
+        0.100207727,
+        0.101795094
+      ],
+      "total_seconds": 0.873820114,
+      "peak_rss_kib": 17992,
+      "exact": true
+    }
+  ],
+  "summary": {
+    "block16": {
+      "framed": [
+        0.0319008805,
+        0.2203537425,
+        0.9303117385,
+        17992
+      ],
+      "duplex": [
+        0.029253405,
+        0.020011511,
+        0.113940386,
+        17992
+      ],
+      "total_speedup": 8.164898954265434,
+      "wins": 6
+    },
+    "block8": {
+      "framed": [
+        0.038800438,
+        0.1103789555,
+        0.960549955,
+        17992
+      ],
+      "duplex": [
+        0.030035546,
+        0.011961184,
+        0.1253082765,
+        17992
+      ],
+      "total_speedup": 7.665494904480631,
+      "wins": 6
+    }
+  },
+  "columns": [
+    "median_cold_seconds",
+    "median_request_seconds",
+    "median_total_seconds",
+    "median_rss_kib"
+  ],
+  "client_sha256": "9c9e75c689fbd810a18fce92e154d82231bc83480eeb9175a579f83df9b62e89",
+  "test_sha256": "a0dc9fc26f06587011eab342d2cb59d943ab7aa5a9ac3262a4e1735b59fd35fb"
+}

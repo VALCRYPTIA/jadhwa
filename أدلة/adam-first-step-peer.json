@@ -1,0 +1,66 @@
+{
+  "status": "first-step isolated diagnostic; natural training gate remains open",
+  "same_gradient": {
+    "W": {
+      "max_abs": 6.938893903907228e-18,
+      "argmax": 712,
+      "bit_equal": 16275,
+      "count": 16384,
+      "a_at_max": -0.032201823961479956,
+      "b_at_max": -0.03220182396147996
+    },
+    "M": {
+      "max_abs": 0.0,
+      "argmax": 0,
+      "bit_equal": 16384,
+      "count": 16384,
+      "a_at_max": 4.4309831645266325e-10,
+      "b_at_max": 4.4309831645266325e-10
+    },
+    "V": {
+      "max_abs": 0.0,
+      "argmax": 0,
+      "bit_equal": 16384,
+      "count": 16384,
+      "a_at_max": 1.9633611804318478e-20,
+      "b_at_max": 1.9633611804318478e-20
+    }
+  },
+  "natural_weight": {
+    "max_abs": 3.53272446018682e-12,
+    "argmax": 16361,
+    "bit_equal": 9931,
+    "count": 16384,
+    "a_at_max": -0.002590128922569096,
+    "b_at_max": -0.0025901289190363714
+  },
+  "primitive_inputs_and_gradients_exact": true,
+  "unchanged_phases": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    15,
+    16,
+    20
+  ],
+  "raw_trace_sha256": "80dd64679569887f316d0fa9d585df6ed2b529c57d0f44df8419f694d7d7be07",
+  "seed_sha256": "d4f87fdc024eab8f98ab88a72d5cb4082a95c883920b1f308aa8ba4c64fc6ff6",
+  "bounds": "multi-step and resumed nonzero moments rejected; checkpoint unchanged",
+  "base_integration": "54199254cf7c5ba3bc6b31693150bc750b81e59f",
+  "reference": "PyTorch 2.9.1 CPU single tensor; staged trace 38; 64 rows, 16384 independent connected parameters; first step only",
+  "guard_scope": "one step, positive zero moments, nine exact FP64 setup values; checkpoint unchanged after rejection including resumed zero moments",
+  "sha256": {
+    "core.برهان": "36924d63db00536c9fc4993e1c66b1d2419f6dc7d23895e4a72a860ff7cb4c18",
+    "core": "3a0cd138ed117fe0b19eea55762a2daaa12ed34e1b6734d22d514f7ac65d7467",
+    "runtime.برهان": "85835b67e49c29e0c55510501e287b17c1ee842b522c8db3471428e7be3e3da4",
+    "runtime.hex": "e561dfa93b36e254396e8ea603f8ecc87e7ebb056bf4fb0ce3308e43e1223853",
+    "compiler.برهان": "55d58c03587ec46caae275c484fc7850a5e48d3025435bc0210c4a58eadbb7d4",
+    "seed": "d4f87fdc024eab8f98ab88a72d5cb4082a95c883920b1f308aa8ba4c64fc6ff6",
+    "diagnostic-guard": "562865fbd7d3aa90e129e4f280c40fec2b857588af2fb99a5cd58e674c6350ff",
+    "bounds-guard": "bba89c9564aa7347bebeef1c7a59561ffe50a23dfaeb70f439280bf8c203a0b6"
+  }
+}

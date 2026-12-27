@@ -1,0 +1,66 @@
+{
+  "status": "Burhan protocol client; stateless codec, not network or cryptographic response authentication",
+  "direct_checks": 24,
+  "integration": {
+    "small": {
+      "accepted": 2,
+      "rejected": 6,
+      "exact": true,
+      "sha256": "c2ea6432ab07724a1a46d3f1fe71a9197099aaa6a070a351293ec67f1f64ddbe"
+    },
+    "tamper_rejections": {
+      "short": {
+        "status": 1,
+        "stderr": "client response\n"
+      },
+      "uppercase": {
+        "status": 1,
+        "stderr": "client response\n"
+      },
+      "infinite": {
+        "status": 1,
+        "stderr": "client response\n"
+      },
+      "negative": {
+        "status": 1,
+        "stderr": "client response\n"
+      },
+      "above_one": {
+        "status": 1,
+        "stderr": "client response\n"
+      },
+      "zero": {
+        "status": 1,
+        "stderr": "client response\n"
+      },
+      "class": {
+        "status": 1,
+        "stderr": "client response\n"
+      },
+      "seal": {
+        "status": 1,
+        "stderr": "client response\n"
+      },
+      "length": {
+        "status": 1,
+        "stderr": "client response\n"
+      },
+      "id": {
+        "status": 1,
+        "stderr": "client response\n"
+      },
+      "missing": {
+        "status": 1,
+        "stderr": "client response\n"
+      }
+    },
+    "large": {
+      "accepted": 2,
+      "rejected": 6,
+      "exact": true,
+      "sha256": "8295b0915aa2500e616f4c3bbc318f35fe40f72dcb1efb04a2bd52a22d66f122"
+    }
+  },
+  "client_sha256": "65e1004b4dde2966b3d2ae7f525147d31d532071312bfbf267f025a023f5741f",
+  "test_sha256": "bee9827ad40c110ed680b4f8d6c0468a8eaa88afa9d7260d64aeea647732167a"
+}

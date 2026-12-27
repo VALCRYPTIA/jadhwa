@@ -1,0 +1,17 @@
+دالة بدل_وحيد(متن،أصل،بديل)
+    اجعل أ = قسم(متن،أصل)
+    إن طول(أ)!=2
+        ارفض("resident finish training anchor")
+    نهاية
+    أرجع أ[0]+بديل+أ[1]
+نهاية
+اجعل متن = لينكس_اقرأ_ملف(لينكس_وسيط(1))
+إن متن==لاشيء
+    ارفض("source")
+نهاية
+اجعل س = "اجعل محسن_مقيم = وضع==\"train-resident-optimizer\" أو وضع==\"train-rows-resident-optimizer\""
+اجعل متن = بدل_وحيد(متن،س،"اجعل إنهاء_مقيم = وضع==\"train-resident-finish\" أو وضع==\"train-rows-resident-finish\"\nإن وضع==\"train-resident-finish\"\n    اجعل وضع = \"train-resident-optimizer\"\nوإلا إن وضع==\"train-rows-resident-finish\"\n    اجعل وضع = \"train-rows-resident-optimizer\"\nنهاية\n"+س)
+اجعل س = "        اجعل سطر = نهضة_سطر({\"op\":\"finish-gradient\"،\"model_seal\":نموذج[1]،\"plan_seal\":خطة[1]،\"state_seal\":ختم_حالة})\n        إن سطر==لاشيء أو ليس شغل_عمال_اختزال([سطر+\"\\n\"])\n            ارفض(\"finish worker failed\")\n        نهاية"
+اجعل بديل = "        إن إنهاء_مقيم\n            اجعل سطر = نهضة_سطر({\"op\":\"finish-resident\"،\"model_seal\":نموذج[1]،\"plan_seal\":خطة[1]،\"state_seal\":ختم_حالة،\"workers\":عرض،\"schedule\":طلب[\"schedule\"]})\n            إن سطر==لاشيء أو ليس شغل_منسق_مقيد([سطر+\"\\n\"])\n                ارفض(\"isolated finish bank failed\")\n            نهاية\n        وإلا\n"+س+"\n        نهاية"
+اجعل متن = بدل_وحيد(متن،س،بديل)
+اطبع متن

@@ -1,0 +1,88 @@
+{
+  "small": {
+    "shape": [
+      4,
+      8,
+      8,
+      3
+    ],
+    "parameters": 139,
+    "chunks": 1,
+    "rows": 8,
+    "direct_weight_bytes_exact": true,
+    "predict_bits_exact": true,
+    "class_decisions_exact": true,
+    "seal_independently_exact": true,
+    "seal": "61ae243a882d261db4dac824d47baacbd0cd53aee6a71bfd865f827b98eeabb9",
+    "data_independent_inference": true
+  },
+  "rejections": {
+    "bad_seal": {
+      "exit": 1,
+      "diagnostic": "model or digest\n"
+    },
+    "modified_weight": {
+      "exit": 1,
+      "diagnostic": "model or digest\n"
+    },
+    "wrong_shape": {
+      "exit": 1,
+      "diagnostic": "model header\n"
+    },
+    "wrong_parameters": {
+      "exit": 1,
+      "diagnostic": "model header\n"
+    },
+    "wrong_chunks": {
+      "exit": 1,
+      "diagnostic": "model header\n"
+    },
+    "wrong_format": {
+      "exit": 1,
+      "diagnostic": "model header\n"
+    },
+    "rows0": {
+      "exit": 1,
+      "diagnostic": "model header\n"
+    },
+    "wrong_input": {
+      "exit": 1,
+      "diagnostic": "prediction data\n"
+    },
+    "missing_chunk": {
+      "exit": 1,
+      "diagnostic": "model chunk\n"
+    },
+    "missing_x": {
+      "exit": 1,
+      "diagnostic": "prediction data\n"
+    },
+    "export_bad_checkpoint_seal": {
+      "exit": 1,
+      "diagnostic": "checkpoint digest\n"
+    }
+  },
+  "large": {
+    "shape": [
+      60,
+      64,
+      64,
+      64,
+      64
+    ],
+    "parameters": 16384,
+    "chunks": 32,
+    "rows": 16,
+    "direct_weight_bytes_exact": true,
+    "predict_bits_exact": true,
+    "class_decisions_exact": true,
+    "seal_independently_exact": true,
+    "seal": "a3829be33780f84bedf369607c55846a90e6c2b8a56bdc7b142d954fcecfc4a9",
+    "data_independent_inference": true
+  },
+  "test_burhan_assertions": 26,
+  "classifier_previous_integration_result_byte_equal": true,
+  "classifier_sha256": "dfb0eb408b019ea4987689dfca1dfdc2bee9ed811aa0e553e57b2a1f71557276",
+  "inference_sha256": "67c9a97c0e9240f77eca75ae6cecdcba1172e13a0cd931a0ac14f2a8f5fb33a6",
+  "test_sha256": "82ec8818ea7b28323d2388de9f77763e1619058a4d4699902846f2e31be47b27"
+}

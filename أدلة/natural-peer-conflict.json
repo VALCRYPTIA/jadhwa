@@ -1,0 +1,192 @@
+{
+  "contract": "FP64 peer values from identical W0, data and 112 actual natural updates; triangle inequality lower bound; the conservative Burhan witness uses >4t, exact rational external verification",
+  "folds": [
+    {
+      "conflict": true,
+      "count": 154,
+      "index": 57,
+      "max_gap_hex": "000000000000e13c",
+      "reference_values_hex": "1429fc62a01ee2bf0329fc62a01ee2bf",
+      "threshold_hex": "36fb97171224603c",
+      "fold": 0,
+      "torch_weights_sha256": "2f8e5e1101b7f3e2435a4c744b63599e0e453deacaeb132b405cf0b46b220910",
+      "jax_weights_sha256": "c39a105a1cd8b1c0a3361a9017ff432fa35c4929c4d09011bca562e2a5d5cdec",
+      "native_weights_sha256": "e87a89872d63ffe034eb961060b5ca065011016a11113050bc16934ba2100f1f",
+      "exact_gap_numerator": 17,
+      "exact_gap_denominator": 9007199254740992,
+      "exact_gap_float": 1.887379141862766e-15,
+      "minimum_possible_max_error": 9.43689570931383e-16,
+      "threshold": 7e-18,
+      "ratio_lower_bound": 134.81279584734045,
+      "peer_decisions_exact": true,
+      "torch_native": {
+        "conflict": true,
+        "count": 154,
+        "index": 57,
+        "max_gap_hex": "000000000000d63c",
+        "reference_values_hex": "1429fc62a01ee2bf0929fc62a01ee2bf",
+        "threshold_hex": "36fb97171224603c"
+      },
+      "jax_native": {
+        "conflict": true,
+        "count": 154,
+        "index": 108,
+        "max_gap_hex": "000000000040db3c",
+        "reference_values_hex": "d494d5c4be73b9bf4195d5c4be73b9bf",
+        "threshold_hex": "36fb97171224603c"
+      }
+    },
+    {
+      "conflict": true,
+      "count": 154,
+      "index": 138,
+      "max_gap_hex": "00000000b257b03d",
+      "reference_values_hex": "8ec3dd281235c7bf67efe5281235c7bf",
+      "threshold_hex": "36fb97171224603c",
+      "fold": 1,
+      "torch_weights_sha256": "b701271e0f583c2b221c853d6526d3724c00c186541065f57619578bd2065b49",
+      "jax_weights_sha256": "fec6f592a1c6e1a0f49ce688256bb966f672eeefc111b16dbf12c0f70eb59fa6",
+      "native_weights_sha256": "ef1e91a1a2db278e68343845e6837ccc74f92dd2a0e28904af19d55d68ad8d9e",
+      "exact_gap_numerator": 535513,
+      "exact_gap_denominator": 36028797018963968,
+      "exact_gap_float": 1.4863471564652286e-11,
+      "minimum_possible_max_error": 7.431735782326143e-12,
+      "threshold": 7e-18,
+      "ratio_lower_bound": 1061676.5403323062,
+      "peer_decisions_exact": true,
+      "torch_native": {
+        "conflict": true,
+        "count": 154,
+        "index": 153,
+        "max_gap_hex": "000000000000d83c",
+        "reference_values_hex": "1dc8cf637f1ef4bf17c8cf637f1ef4bf",
+        "threshold_hex": "36fb97171224603c"
+      },
+      "jax_native": {
+        "conflict": true,
+        "count": 154,
+        "index": 138,
+        "max_gap_hex": "000000006657b03d",
+        "reference_values_hex": "67efe5281235c7bfb4c3dd281235c7bf",
+        "threshold_hex": "36fb97171224603c"
+      }
+    },
+    {
+      "conflict": true,
+      "count": 154,
+      "index": 118,
+      "max_gap_hex": "000000000058053d",
+      "reference_values_hex": "5eaf3a0cb656bdbf09b23a0cb656bdbf",
+      "threshold_hex": "36fb97171224603c",
+      "fold": 2,
+      "torch_weights_sha256": "f5050a70cdc1aa670c791252b1d8bef2ae2a163abe528c4c018fd9cd98a2dbad",
+      "jax_weights_sha256": "7695a36051fcf913def082e08c8ee90fa089f10e41cc326d7a4ae568cd96ad22",
+      "native_weights_sha256": "7b4d32f5a4b104ea9e554b1f94420a0e8c3b06a4cbbe9189d7f3dbc73c8cf9fe",
+      "exact_gap_numerator": 683,
+      "exact_gap_denominator": 72057594037927936,
+      "exact_gap_float": 9.478529072737274e-15,
+      "minimum_possible_max_error": 4.739264536368637e-15,
+      "threshold": 7e-18,
+      "ratio_lower_bound": 677.0377909098053,
+      "peer_decisions_exact": true,
+      "torch_native": {
+        "conflict": true,
+        "count": 154,
+        "index": 118,
+        "max_gap_hex": "0000000000b8083d",
+        "reference_values_hex": "5eaf3a0cb656bdbf75b23a0cb656bdbf",
+        "threshold_hex": "36fb97171224603c"
+      },
+      "jax_native": {
+        "conflict": true,
+        "count": 154,
+        "index": 118,
+        "max_gap_hex": "000000000000db3c",
+        "reference_values_hex": "09b23a0cb656bdbf75b23a0cb656bdbf",
+        "threshold_hex": "36fb97171224603c"
+      }
+    },
+    {
+      "conflict": true,
+      "count": 154,
+      "index": 53,
+      "max_gap_hex": "000000000000e43c",
+      "reference_values_hex": "36f380be9e68f23f2cf380be9e68f23f",
+      "threshold_hex": "36fb97171224603c",
+      "fold": 3,
+      "torch_weights_sha256": "89b8f56d8b577f17e98ebf3b82d38bf708023f53c9cd84a8d0fcd15b62ccf5dc",
+      "jax_weights_sha256": "a2ead28a94b4af97b153397bcfbdd40da2cfcb0545039fad2208c84753f36eb7",
+      "native_weights_sha256": "c4b5aa2c98dba59639881205676dee81e1a4d520bd2dabe8c9c174a04ff7a70d",
+      "exact_gap_numerator": 5,
+      "exact_gap_denominator": 2251799813685248,
+      "exact_gap_float": 2.220446049250313e-15,
+      "minimum_possible_max_error": 1.1102230246251565e-15,
+      "threshold": 7e-18,
+      "ratio_lower_bound": 158.60328923216522,
+      "peer_decisions_exact": true,
+      "torch_native": {
+        "conflict": true,
+        "count": 154,
+        "index": 138,
+        "max_gap_hex": "000000000000d83c",
+        "reference_values_hex": "239896798c0becbf2f9896798c0becbf",
+        "threshold_hex": "36fb97171224603c"
+      },
+      "jax_native": {
+        "conflict": true,
+        "count": 154,
+        "index": 128,
+        "max_gap_hex": "000000000000e33c",
+        "reference_values_hex": "601092336f5fd0bf861092336f5fd0bf",
+        "threshold_hex": "36fb97171224603c"
+      }
+    },
+    {
+      "conflict": true,
+      "count": 154,
+      "index": 29,
+      "max_gap_hex": "000000000000e63c",
+      "reference_values_hex": "ff31c32183e9f13ff431c32183e9f13f",
+      "threshold_hex": "36fb97171224603c",
+      "fold": 4,
+      "torch_weights_sha256": "78ec543ef841e17106c7c61fde4c9629cb2a0d8fe3e95becb991b8317f8144a9",
+      "jax_weights_sha256": "0a2c39dad284a22248117fd9418d9361b1a300bb4a0d5ed8c31ef60548b9d229",
+      "native_weights_sha256": "cff7ac91809191e443bea1138b287a531864f30a2e051d8ef191b7a0630ba301",
+      "exact_gap_numerator": 11,
+      "exact_gap_denominator": 4503599627370496,
+      "exact_gap_float": 2.4424906541753444e-15,
+      "minimum_possible_max_error": 1.2212453270876722e-15,
+      "threshold": 7e-18,
+      "ratio_lower_bound": 174.46361815538174,
+      "peer_decisions_exact": true,
+      "torch_native": {
+        "conflict": true,
+        "count": 154,
+        "index": 152,
+        "max_gap_hex": "000000000000e03c",
+        "reference_values_hex": "64bfbfcec66cf53f5cbfbfcec66cf53f",
+        "threshold_hex": "36fb97171224603c"
+      },
+      "jax_native": {
+        "conflict": true,
+        "count": 154,
+        "index": 29,
+        "max_gap_hex": "000000000000dc3c",
+        "reference_values_hex": "f431c32183e9f13ffb31c32183e9f13f",
+        "threshold_hex": "36fb97171224603c"
+      }
+    }
+  ],
+  "rejects": {
+    "short": "certificate input",
+    "nonfinite": "certificate input"
+  },
+  "program_sha256": "2b363af7155c86c79ae56af7a5b9614b646053daa2e7692ddcc735a6d34291d1",
+  "direct_test": "conservative incompatibility witness; exact agreement and invalid inputs",
+  "seed_sha256": "6f7c870755df6e35d8ea56a32e33523852c4882fc1e38899f83130d927090882",
+  "test_sha256": "52921e3e4517192d529c253160eb5940771fdb60d72b82d2846718e0aa910255",
+  "versions": {
+    "torch": "2.9.1+cpu",
+    "jax": "0.12.2 / optax 0.2.9"
+  }
+}
