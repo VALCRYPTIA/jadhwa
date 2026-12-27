@@ -1,0 +1,549 @@
+{
+  "dataset": "same actual Digits data as stage149, CPU0, identical initial weights and 112 complete FP64 updates",
+  "reference_training_seconds": 991.4033909389982,
+  "rc24": {
+    "data": "same Digits split, 985 FP64 params, same W0, 112 updates in 28 requests",
+    "checkpoint_lines_exact": true,
+    "all_28_seals_and_loss_endpoints_exact": true,
+    "model_seal": "fb5bc65e0501d7ca083508c557096e64d449c38621aa62c69d0f847d6e3e331f",
+    "weights_sha256": "bae364be1c1e3d21dbff5d1b9a1a88b3ef726898c38ff85984b2c9910b2377fb",
+    "checkpoint_final_seal": "894b99534fae4361f3b3e6af983094dc8857269a1c94879afcdaf3d12af5a705",
+    "init_seconds": 3.314997402005247,
+    "initial_export_seconds": 2.245563979995495,
+    "final_export_seconds": 2.153429783997126,
+    "training_seconds": 106.40281562700693,
+    "historical_reference_training_seconds": 991.4033909389982,
+    "updates": [
+      {
+        "step": 4,
+        "seal": "8d63931b24a54d452f799d55a9e8ab5a65d478281d65753d3fc56884a28b71a6",
+        "losses": [
+          2.302617456994691,
+          2.2130879195533177
+        ],
+        "seconds": 3.2764076899984502
+      },
+      {
+        "step": 8,
+        "seal": "55565651d145a1e78a95bfb4ff1a5ba0bb8828c8d902f9573c718b9e289996d9",
+        "losses": [
+          2.2130879195533177,
+          1.9396866674385016
+        ],
+        "seconds": 3.272622925003816
+      },
+      {
+        "step": 12,
+        "seal": "803a858e58765ab7a117804d2159875eb8956882a2c4fab34427c268b205d850",
+        "losses": [
+          1.9396866674385016,
+          1.537043302716549
+        ],
+        "seconds": 3.418520148996322
+      },
+      {
+        "step": 16,
+        "seal": "c07477525095c62c6c87ef6b431ce7854db5300bd21b725c75569a9831ef0a34",
+        "losses": [
+          1.537043302716549,
+          1.1527949730573914
+        ],
+        "seconds": 3.4104857589991298
+      },
+      {
+        "step": 20,
+        "seal": "47335586aca5241b50d906d06d82610e8a76443fa1807cf893889b494eaeb6f0",
+        "losses": [
+          1.1527949730573914,
+          0.8696395860380683
+        ],
+        "seconds": 3.4930858859952423
+      },
+      {
+        "step": 24,
+        "seal": "35fe433065118138f2d759e5dfec32fe7b9552af60e843861a6714b138398b29",
+        "losses": [
+          0.8696395860380683,
+          0.6608970565618595
+        ],
+        "seconds": 3.530269459995907
+      },
+      {
+        "step": 28,
+        "seal": "7ceac78eee7f5a0789dac1855133a794cae305a3a5900f4969e8f5f88836a826",
+        "losses": [
+          0.6608970565618595,
+          0.49633753533196917
+        ],
+        "seconds": 3.643151083000703
+      },
+      {
+        "step": 32,
+        "seal": "fffc5e5e9cfd625211be30d7db36e3920978019e53c89bdc5c4cf54fead7744a",
+        "losses": [
+          0.49633753533196917,
+          0.3731527403630636
+        ],
+        "seconds": 3.9123124680045294
+      },
+      {
+        "step": 36,
+        "seal": "00e0d484517c8bf12fe6e10c7585f552b9ed13d57fe2fa5e159cf78f4fc7d6b1",
+        "losses": [
+          0.3731527403630636,
+          0.28736131180484564
+        ],
+        "seconds": 3.6895110760015086
+      },
+      {
+        "step": 40,
+        "seal": "90642a291cea941cc577d7f5deea382c1ccd9b561040c0315747dd1d1e28ced4",
+        "losses": [
+          0.28736131180484564,
+          0.23056182432411326
+        ],
+        "seconds": 3.7023803499978385
+      },
+      {
+        "step": 44,
+        "seal": "bbfb28a5aa3479ca395177c6c93cbf822770e1696d49bf059ea00e5e1ab9865b",
+        "losses": [
+          0.23056182432411326,
+          0.19217486764942304
+        ],
+        "seconds": 3.75781224900129
+      },
+      {
+        "step": 48,
+        "seal": "19b1304cb599c0f1dbd82b1d805f21f32a6ec076240e6b92650daf67caa7426b",
+        "losses": [
+          0.19217486764942304,
+          0.16392341722267065
+        ],
+        "seconds": 3.884697462999611
+      },
+      {
+        "step": 52,
+        "seal": "8bfc829701abff761c87a775eac22cb035fc77577f5669608e3eea379660a5dc",
+        "losses": [
+          0.16392341722267065,
+          0.14211838912527563
+        ],
+        "seconds": 3.7813902479974786
+      },
+      {
+        "step": 56,
+        "seal": "4c242c72aa11aad86968523bd92db88f5a752c133cb0b3cf67cca6796881fc39",
+        "losses": [
+          0.14211838912527563,
+          0.12467006772604265
+        ],
+        "seconds": 3.961719096994784
+      },
+      {
+        "step": 60,
+        "seal": "62d5113136f235ea5133f7efe55278cdfe0046633276081c23dbb38f15db8af1",
+        "losses": [
+          0.12467006772604265,
+          0.11053634133455664
+        ],
+        "seconds": 3.9355097330044373
+      },
+      {
+        "step": 64,
+        "seal": "b522d3da96b7ff97c4a5a9034e8c60132c8e47865f36e4ce06953443b7c068e7",
+        "losses": [
+          0.11053634133455664,
+          0.09890231443443223
+        ],
+        "seconds": 3.9319915899977786
+      },
+      {
+        "step": 68,
+        "seal": "75c49a6d2da4a2c908fd948b58911054821738e16bc855ab90185869e8709ac5",
+        "losses": [
+          0.09890231443443223,
+          0.08957498348201545
+        ],
+        "seconds": 3.9694824220059672
+      },
+      {
+        "step": 72,
+        "seal": "8c0efc4e6c7695fc0ced6912c96959541be7841eb69e95a450520ba512583690",
+        "losses": [
+          0.08957498348201545,
+          0.08206194911857395
+        ],
+        "seconds": 3.991580163994513
+      },
+      {
+        "step": 76,
+        "seal": "17ad5d0ab976295955509c26a4b4c79c97dcc91d239146a3cea7313248556e31",
+        "losses": [
+          0.08206194911857395,
+          0.07580094542202671
+        ],
+        "seconds": 3.9154740610028966
+      },
+      {
+        "step": 80,
+        "seal": "2bcdf18080e35bed4059aa33053cd51c855d517adeabb2f1f4e097371b8258eb",
+        "losses": [
+          0.07580094542202671,
+          0.07041399923372094
+        ],
+        "seconds": 3.87036290600372
+      },
+      {
+        "step": 84,
+        "seal": "2827608e74fd9d8d63de4cfe5909eae402d052eb83e06aa95df720232786ccb0",
+        "losses": [
+          0.07041399923372094,
+          0.06577096570032946
+        ],
+        "seconds": 4.038673904004099
+      },
+      {
+        "step": 88,
+        "seal": "f4e880d4c6c50960bd79cd73b11f386b92210771330ad1c0a63b997780955223",
+        "losses": [
+          0.06577096570032946,
+          0.06157660856205701
+        ],
+        "seconds": 4.042273582999769
+      },
+      {
+        "step": 92,
+        "seal": "3347a75a4b9318bb1ce2aa06da23c53a9668550d478a827716ecdb498ca5950a",
+        "losses": [
+          0.06157660856205701,
+          0.05778405755066288
+        ],
+        "seconds": 4.068088097999862
+      },
+      {
+        "step": 96,
+        "seal": "25dbbe92a5a905c1ad5191a565a286b830d8754a3d38626b5812c7d5b1b1b403",
+        "losses": [
+          0.05778405755066288,
+          0.054376994353001445
+        ],
+        "seconds": 3.962266570000793
+      },
+      {
+        "step": 100,
+        "seal": "a5db16ae775e0fb33d4c1deb4cdd151e4355c16ea0a38b2854b5e68a9e758798",
+        "losses": [
+          0.054376994353001445,
+          0.05114787295682328
+        ],
+        "seconds": 3.9983289420051733
+      },
+      {
+        "step": 104,
+        "seal": "3f5009af03040e0c9f9059bced4930bb3d4f3dad915dbac4c3fce86d9e05a73c",
+        "losses": [
+          0.05114787295682328,
+          0.04819527189738943
+        ],
+        "seconds": 3.982399432999955
+      },
+      {
+        "step": 108,
+        "seal": "3327a5d479d2a373229ce3626f1f0be9e136b0258ace3838f7f0542f95d41ed5",
+        "losses": [
+          0.04819527189738943,
+          0.045472175229888806
+        ],
+        "seconds": 3.973333196998283
+      },
+      {
+        "step": 112,
+        "seal": "894b99534fae4361f3b3e6af983094dc8857269a1c94879afcdaf3d12af5a705",
+        "losses": [
+          0.045472175229888806,
+          0.04291053384748113
+        ],
+        "seconds": 3.9886851210030727
+      }
+    ],
+    "executable_sha256": "c54e422d01aa6bc14401fca3226a0a4b7f678b2daaf0ddfbc9d8b9b86f9ad93f",
+    "prior_raw_evidence_sha256": "d1a5b76cd581cba2c17bc037d3e149cfe6511187c444c9376e9154f26d1dca06"
+  },
+  "stage155": {
+    "data": "same Digits split, 985 FP64 params, same W0, 112 updates in 28 requests",
+    "checkpoint_lines_exact": true,
+    "all_28_seals_and_loss_endpoints_exact": true,
+    "model_seal": "fb5bc65e0501d7ca083508c557096e64d449c38621aa62c69d0f847d6e3e331f",
+    "weights_sha256": "bae364be1c1e3d21dbff5d1b9a1a88b3ef726898c38ff85984b2c9910b2377fb",
+    "checkpoint_final_seal": "894b99534fae4361f3b3e6af983094dc8857269a1c94879afcdaf3d12af5a705",
+    "init_seconds": 2.3830084840010386,
+    "initial_export_seconds": 1.4972348430019338,
+    "final_export_seconds": 1.471121996997681,
+    "training_seconds": 88.25652708602865,
+    "historical_reference_training_seconds": 991.4033909389982,
+    "updates": [
+      {
+        "step": 4,
+        "seal": "8d63931b24a54d452f799d55a9e8ab5a65d478281d65753d3fc56884a28b71a6",
+        "losses": [
+          2.302617456994691,
+          2.2130879195533177
+        ],
+        "seconds": 2.59714132299996
+      },
+      {
+        "step": 8,
+        "seal": "55565651d145a1e78a95bfb4ff1a5ba0bb8828c8d902f9573c718b9e289996d9",
+        "losses": [
+          2.2130879195533177,
+          1.9396866674385016
+        ],
+        "seconds": 2.5387601110051037
+      },
+      {
+        "step": 12,
+        "seal": "803a858e58765ab7a117804d2159875eb8956882a2c4fab34427c268b205d850",
+        "losses": [
+          1.9396866674385016,
+          1.537043302716549
+        ],
+        "seconds": 2.657049295004981
+      },
+      {
+        "step": 16,
+        "seal": "c07477525095c62c6c87ef6b431ce7854db5300bd21b725c75569a9831ef0a34",
+        "losses": [
+          1.537043302716549,
+          1.1527949730573914
+        ],
+        "seconds": 2.6396734539957833
+      },
+      {
+        "step": 20,
+        "seal": "47335586aca5241b50d906d06d82610e8a76443fa1807cf893889b494eaeb6f0",
+        "losses": [
+          1.1527949730573914,
+          0.8696395860380683
+        ],
+        "seconds": 2.7268295609974302
+      },
+      {
+        "step": 24,
+        "seal": "35fe433065118138f2d759e5dfec32fe7b9552af60e843861a6714b138398b29",
+        "losses": [
+          0.8696395860380683,
+          0.6608970565618595
+        ],
+        "seconds": 2.91242020700156
+      },
+      {
+        "step": 28,
+        "seal": "7ceac78eee7f5a0789dac1855133a794cae305a3a5900f4969e8f5f88836a826",
+        "losses": [
+          0.6608970565618595,
+          0.49633753533196917
+        ],
+        "seconds": 2.941576310004166
+      },
+      {
+        "step": 32,
+        "seal": "fffc5e5e9cfd625211be30d7db36e3920978019e53c89bdc5c4cf54fead7744a",
+        "losses": [
+          0.49633753533196917,
+          0.3731527403630636
+        ],
+        "seconds": 3.000957918993663
+      },
+      {
+        "step": 36,
+        "seal": "00e0d484517c8bf12fe6e10c7585f552b9ed13d57fe2fa5e159cf78f4fc7d6b1",
+        "losses": [
+          0.3731527403630636,
+          0.28736131180484564
+        ],
+        "seconds": 3.026768566996907
+      },
+      {
+        "step": 40,
+        "seal": "90642a291cea941cc577d7f5deea382c1ccd9b561040c0315747dd1d1e28ced4",
+        "losses": [
+          0.28736131180484564,
+          0.23056182432411326
+        ],
+        "seconds": 3.167641428000934
+      },
+      {
+        "step": 44,
+        "seal": "bbfb28a5aa3479ca395177c6c93cbf822770e1696d49bf059ea00e5e1ab9865b",
+        "losses": [
+          0.23056182432411326,
+          0.19217486764942304
+        ],
+        "seconds": 3.1934603240006254
+      },
+      {
+        "step": 48,
+        "seal": "19b1304cb599c0f1dbd82b1d805f21f32a6ec076240e6b92650daf67caa7426b",
+        "losses": [
+          0.19217486764942304,
+          0.16392341722267065
+        ],
+        "seconds": 3.265899113001069
+      },
+      {
+        "step": 52,
+        "seal": "8bfc829701abff761c87a775eac22cb035fc77577f5669608e3eea379660a5dc",
+        "losses": [
+          0.16392341722267065,
+          0.14211838912527563
+        ],
+        "seconds": 3.2535306390054757
+      },
+      {
+        "step": 56,
+        "seal": "4c242c72aa11aad86968523bd92db88f5a752c133cb0b3cf67cca6796881fc39",
+        "losses": [
+          0.14211838912527563,
+          0.12467006772604265
+        ],
+        "seconds": 3.190998138001305
+      },
+      {
+        "step": 60,
+        "seal": "62d5113136f235ea5133f7efe55278cdfe0046633276081c23dbb38f15db8af1",
+        "losses": [
+          0.12467006772604265,
+          0.11053634133455664
+        ],
+        "seconds": 3.322743127006106
+      },
+      {
+        "step": 64,
+        "seal": "b522d3da96b7ff97c4a5a9034e8c60132c8e47865f36e4ce06953443b7c068e7",
+        "losses": [
+          0.11053634133455664,
+          0.09890231443443223
+        ],
+        "seconds": 3.3119321480044164
+      },
+      {
+        "step": 68,
+        "seal": "75c49a6d2da4a2c908fd948b58911054821738e16bc855ab90185869e8709ac5",
+        "losses": [
+          0.09890231443443223,
+          0.08957498348201545
+        ],
+        "seconds": 3.361722419002035
+      },
+      {
+        "step": 72,
+        "seal": "8c0efc4e6c7695fc0ced6912c96959541be7841eb69e95a450520ba512583690",
+        "losses": [
+          0.08957498348201545,
+          0.08206194911857395
+        ],
+        "seconds": 3.370137992002128
+      },
+      {
+        "step": 76,
+        "seal": "17ad5d0ab976295955509c26a4b4c79c97dcc91d239146a3cea7313248556e31",
+        "losses": [
+          0.08206194911857395,
+          0.07580094542202671
+        ],
+        "seconds": 3.2674752920065657
+      },
+      {
+        "step": 80,
+        "seal": "2bcdf18080e35bed4059aa33053cd51c855d517adeabb2f1f4e097371b8258eb",
+        "losses": [
+          0.07580094542202671,
+          0.07041399923372094
+        ],
+        "seconds": 3.3470749690022785
+      },
+      {
+        "step": 84,
+        "seal": "2827608e74fd9d8d63de4cfe5909eae402d052eb83e06aa95df720232786ccb0",
+        "losses": [
+          0.07041399923372094,
+          0.06577096570032946
+        ],
+        "seconds": 3.3220179749987437
+      },
+      {
+        "step": 88,
+        "seal": "f4e880d4c6c50960bd79cd73b11f386b92210771330ad1c0a63b997780955223",
+        "losses": [
+          0.06577096570032946,
+          0.06157660856205701
+        ],
+        "seconds": 3.4324666329994216
+      },
+      {
+        "step": 92,
+        "seal": "3347a75a4b9318bb1ce2aa06da23c53a9668550d478a827716ecdb498ca5950a",
+        "losses": [
+          0.06157660856205701,
+          0.05778405755066288
+        ],
+        "seconds": 3.412884756005951
+      },
+      {
+        "step": 96,
+        "seal": "25dbbe92a5a905c1ad5191a565a286b830d8754a3d38626b5812c7d5b1b1b403",
+        "losses": [
+          0.05778405755066288,
+          0.054376994353001445
+        ],
+        "seconds": 3.434663919993909
+      },
+      {
+        "step": 100,
+        "seal": "a5db16ae775e0fb33d4c1deb4cdd151e4355c16ea0a38b2854b5e68a9e758798",
+        "losses": [
+          0.054376994353001445,
+          0.05114787295682328
+        ],
+        "seconds": 3.432230819002143
+      },
+      {
+        "step": 104,
+        "seal": "3f5009af03040e0c9f9059bced4930bb3d4f3dad915dbac4c3fce86d9e05a73c",
+        "losses": [
+          0.05114787295682328,
+          0.04819527189738943
+        ],
+        "seconds": 3.5244580969956587
+      },
+      {
+        "step": 108,
+        "seal": "3327a5d479d2a373229ce3626f1f0be9e136b0258ace3838f7f0542f95d41ed5",
+        "losses": [
+          0.04819527189738943,
+          0.045472175229888806
+        ],
+        "seconds": 3.288531484999112
+      },
+      {
+        "step": 112,
+        "seal": "894b99534fae4361f3b3e6af983094dc8857269a1c94879afcdaf3d12af5a705",
+        "losses": [
+          0.045472175229888806,
+          0.04291053384748113
+        ],
+        "seconds": 3.3154810650012223
+      }
+    ],
+    "executable_sha256": "e866631459e8d258003813933f9564934ab4f689caed9d98cac526df90c4433a",
+    "prior_raw_evidence_sha256": "d1a5b76cd581cba2c17bc037d3e149cfe6511187c444c9376e9154f26d1dca06"
+  },
+  "full_checkpoint_byte_equal_between_replays": true,
+  "final_checkpoint_sha256": "4ba0fed099fb38d98e358d4bab71f10c77728c9ac7e1455499c1f30abd26bc8e",
+  "historical_reference_vs_rc24_speedup": 9.317454478031335,
+  "historical_reference_vs_stage155_speedup": 11.23320193613126,
+  "rc24_vs_stage155_speedup": 1.2056084591147582,
+  "actual_holdout_accuracy_from_identical_model": 0.9560155239327296,
+  "timing_note": "Sum of actual completed requests, same data/CPU/updates. Historical stage149 is separate run with 112 single-step requests. Two replays were sequential, 28 four-step requests, no randomization; not a paired timing claim or peer-kernel comparison."
+}
