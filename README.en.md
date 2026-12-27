@@ -1,10 +1,18 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.24 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.25 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC24 guide](أدلة/release-2.0.0-rc.24.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC25 guide](أدلة/release-2.0.0-rc.25.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC24 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC25 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.25 operational candidate
+
+Native classifier data copy: 8,237 checks, −19.27% sealed-update time versus RC24 with identical outputs and seals. Optional canonical FP64 decoding on the qualified seed: 4,119 checks and a further −10.13% sealed-update time. The original default remains available. [Data copy](أدلة/native-classifier-data-copy.md) · [Canonical decoder](أدلة/canonical-classifier-decode.md).
+
+Complete real Digits retraining (112 updates; 985 independent parameters × 1,024 rows): historical reference 991.40 s, RC24 106.40 s, native copy 88.26 s, optional canonical profile 79.92 s (12.40× across sequential runs). Checkpoint lines, each four-step seal and loss endpoints, weights and exported model match exactly. Not a universal kernel benchmark. [Full replay](أدلة/digits-canonical-full-replay.md).
+
+The interface `واجهة_تصنيف_آدم.برهان` accepts `dataset-1024-canonical` as opt-in on this pinned seed; `dataset-1024` retains the reference behavior. Independently rebuilt, 26 exact regression/direct tests, 13 other builds and four physical optimizer profiles. Natural peer W agreement at ≤7×10⁻¹⁸ has not passed; no general stable or accelerator/multi-host qualification. [Qualification](أدلة/release-2.0.0-rc.25.md).
 
 ## 2.0.0-rc.24 operational candidate
 
