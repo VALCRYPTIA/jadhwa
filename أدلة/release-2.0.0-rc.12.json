@@ -1,0 +1,92 @@
+{
+  "version": "2.0.0-rc.12",
+  "qualified_base": "a5c0629c358fe5c42ad82e790535059563b4bef8",
+  "main_unchanged": "1.2.0",
+  "platform": "Linux x86-64 CPU AVX2",
+  "seed_sha256": "0957629b2bb951924229def0bc09034535676e50b2861b882a03e9257129ef33",
+  "chain_executable_sha256": "cc0ade5f74a4a78805923d781d4f028e09da24fadce46f0617545176f976e990",
+  "generated_source_sha256": "98c765b54fc3296e96e6474a296ddf66794f1a870e0ecfaf533449dd58ec81f9",
+  "independent_rebuild_all_exact": true,
+  "regressions_exact": [
+    "اختبار_احتمالات_حد",
+    "اختبار_احتمالات_صفوف",
+    "اختبار_استدلال_منصهر",
+    "اختبار_استعادة_محزومة",
+    "اختبار_انكماش_استدلال",
+    "اختبار_بوابة_وحدة",
+    "اختبار_تصنيف",
+    "اختبار_جلسة_عميل",
+    "اختبار_حزمة_استدلال_تصنيف",
+    "اختبار_خام",
+    "اختبار_دفعة_استدلال",
+    "اختبار_دفعة_بوابة",
+    "اختبار_عميل_ثنائي",
+    "اختبار_فك_استدلال_أصلي",
+    "اختبار_مقيم_صفر",
+    "اختبار_مقيم_موسع_حدود",
+    "direct-test-atomic",
+    "direct-test-normal",
+    "direct-test-receipt",
+    "direct-test-train"
+  ],
+  "entrypoints_built": [
+    "direct-test-normal",
+    "direct-test-train",
+    "direct-test-receipt",
+    "direct-test-atomic",
+    "session",
+    "service",
+    "receipt",
+    "receipt-basic",
+    "trainer",
+    "normalize",
+    "raw-train",
+    "accumulated",
+    "data"
+  ],
+  "profile_results": {
+    "first": {
+      "all_files_exact": true,
+      "seal": "fd8f20957a2bd4d2fbcd96583bea1f48c4a3170b63134f1c644834c45042af58",
+      "executable_sha256": "0a6325100611568f530cb4b88c3b391a6009bf31d7d11d41481d9a936343fee1"
+    },
+    "second": {
+      "all_files_exact": true,
+      "seal": "1dd2e79f9804fb4bfb365e32718df9663676309af4b5da4398314b742165e851",
+      "executable_sha256": "b81aac6d36c2f29e816e249a0c5de4ee84311679e2968b66a48536687f239a87"
+    },
+    "extended": {
+      "all_files_exact": true,
+      "seal": "b9d98aa82308e2b94d8d4c5872fddcc26acd35f41931fe3dfbc0aa34026e6814",
+      "executable_sha256": "9da47b00142974316b6bd7e36763693837bce29313b19afc2fbbbd8a708d20ad"
+    },
+    "parallel": {
+      "all_files_exact": true,
+      "seal": "8d3197c68707ba33c40266b0070dff50047eb0c1e3a2aad4ad2906de68af4bec",
+      "executable_sha256": "e892b16c8f2cb2702c7c3bc843d0b07ff60c98400f123be9beaf2db509db0b6b"
+    }
+  },
+  "four_step_comparison": {
+    "jadhwa": {
+      "rounds": 1,
+      "seconds": 79.35741580600006,
+      "rss_kib": 291940
+    },
+    "torch": {
+      "rounds": 2,
+      "seconds": 7.526875274499616,
+      "rss_kib": 461804.0
+    },
+    "jax": {
+      "rounds": 2,
+      "seconds": 8.607467826501306,
+      "rss_kib": 606620.0
+    }
+  },
+  "natural_peer_gate": "not passed; see compensated-extended.md and training-chain-comparison.json",
+  "fp64_threshold": 7e-18,
+  "connected_parameters": 1622016,
+  "physical_rows": 64,
+  "physical_gpu_tpu_npu_qualified": false,
+  "optional_zero_audit_separate_seed": true
+}
