@@ -1,0 +1,125 @@
+{
+  "wine": {
+    "rows": 37,
+    "probabilities": 111,
+    "exact": true,
+    "payload_sha256": "1302ca98601d5fc7ba69c37652692d19af71a781cb28169a78ce4bfdd1e2bdb3",
+    "probability_sha256": "374d81bca001b1bfe45041e4626965bf2c7cf9e98083f181c12e7ab2fa517b71"
+  },
+  "large": {
+    "rows": 16,
+    "probabilities": 1024,
+    "exact": true,
+    "payload_sha256": "444b630516ba166eecbb6e91e771b85810d947486b30b806490cac0297ad92ac",
+    "probability_sha256": "896af9bb70ddbd4d4e792edda8da5eb157194e87e72a68b6519270ece0deac02"
+  },
+  "symlink_rejection": {
+    "exit": 1,
+    "configured_only": true,
+    "stderr": "Linux: تعذّر فتح الملف."
+  },
+  "tampered_finite_offsets": [
+    0,
+    16777216,
+    33554424
+  ],
+  "additional_rejections": [
+    "trailing",
+    "truncated",
+    "symlink"
+  ],
+  "original_file_unchanged": true,
+  "regression_tests": {
+    "اختبار_مقيم_صفر": {
+      "status": "PASS EXACT",
+      "stdout_sha256": "9ebaf7deaa37f8519c092e15a8b82221d635cef941e4a9a5cb1adc52ee7569e1",
+      "binary_sha256": "4c26869b5f9be8feb1aa5a8a89f7b306ba6975557954add76d9cb5dd44af24d0"
+    },
+    "اختبار_حزمة_استدلال_تصنيف": {
+      "status": "PASS EXACT",
+      "stdout_sha256": "21da2f3ab519a47207e2b9de6f77ce7bdf56f25cc8bbf09efa3b0bddf3f2b1d8",
+      "binary_sha256": "7486d2e30ab9e6c47b9757f8921336454f2c4fe1bd8c578862b7008253f44fc6"
+    },
+    "اختبار_مقيم_موسع_حدود": {
+      "status": "PASS EXACT",
+      "stdout_sha256": "3fb4334d7638e5fe4420a13485d8067b75226883e7ebf6257cb898359d84384e",
+      "binary_sha256": "335cac65f160c0205bf17c3bdea34cb643f629c6e59ee334bd1b2f4599979e0c"
+    },
+    "اختبار_تصنيف": {
+      "status": "PASS EXACT",
+      "stdout_sha256": "d9a94b7458e66df5c2f054691cbf6c0c138f55f568876aa6ca02f9b05ec1ec5a",
+      "binary_sha256": "20cf639ca0b8ce573b5498e7577638e383fc08da25655170542070a22389ad0d"
+    },
+    "اختبار_خام": {
+      "status": "PASS EXACT",
+      "stdout_sha256": "6ac5aa38e127ceb4b516dbabb64c5b2e25edd9b69d5bfddac011ddf5aa2dbd8e",
+      "binary_sha256": "d2c7da8cfd54be717d5bdb719c2f4b4da7f8323a3644fb7a77440bead19b1f55"
+    },
+    "اختبار_احتمالات_صفوف": {
+      "status": "PASS EXACT",
+      "stdout_sha256": "4c35a55372c631182feab25c04d98c480eba182627e4a7b489f557299d719ed2",
+      "binary_sha256": "8255b4289447a5c08500ea698babee916316a619dbcf9cadff1688efb89e9bad"
+    },
+    "اختبار_احتمالات_حد": {
+      "status": "PASS EXACT",
+      "stdout_sha256": "42d5e53a615bb7ed50563960076b792f9111325ff500f4e044c9daa473fdecca",
+      "binary_sha256": "a39300fd76cc1be38b0d2b6d80b4b84200afeae0c5a9fc56855741cc64cfd452"
+    },
+    "اختبار_دفعة_استدلال": {
+      "status": "PASS EXACT",
+      "stdout_sha256": "aec7f279c0d588a027ccd85db850bff4169d3b4f1e47b8c6cf7d2d79ebe6c0e8",
+      "binary_sha256": "852ba1293ac669e48f623e9ef6f0131ff809112b65a1f11bbd67466b5894264b"
+    },
+    "اختبار_دفعة_بوابة": {
+      "status": "PASS EXACT",
+      "stdout_sha256": "aec7f279c0d588a027ccd85db850bff4169d3b4f1e47b8c6cf7d2d79ebe6c0e8",
+      "binary_sha256": "eda723447b7135755519392d5dc61646d1fd046dacfeaebc3115d1df5552e14c"
+    },
+    "اختبار_بوابة_وحدة": {
+      "status": "PASS EXACT",
+      "stdout_sha256": "4d0ec5407945a9d8aa930cf4ce74feb283bc76df9ad5374701cf2d13d06e9157",
+      "binary_sha256": "6ff6b7f57215ecc8926f293549b844a0c22d916e9d78a59e43326fc5cd68ef18"
+    },
+    "اختبار_فك_استدلال_أصلي": {
+      "status": "PASS EXACT",
+      "stdout_sha256": "8733de4bdc7381f95debd8ad77c9c198b88edfe518f38aef12a2b18b6c388ac2",
+      "binary_sha256": "2735df2d8a602ae1492b7e236f8cd38417ea88ef43c6a8b7b4673a45cdb90b44"
+    },
+    "اختبار_استعادة_محزومة": {
+      "status": "PASS EXACT",
+      "stdout_sha256": "8f7970a38bb62420eb2861391fbe0e451ce08c01112437bbedadea58f23dea17",
+      "binary_sha256": "e66dcd5b3fa01eef8fed17a2a413260817083cdb872965d77e087331ba72d459"
+    },
+    "اختبار_انكماش_استدلال": {
+      "status": "PASS EXACT",
+      "stdout_sha256": "e7eae71c4ef958e0781eaeccdfed1dfdedcc4730f546f9ddc5e25b5e6a21acec",
+      "binary_sha256": "15bb362b98df2a1b4f0c13f4f7b217c66bed830a58268c4e866caf3e2afc6661"
+    },
+    "اختبار_استدلال_منصهر": {
+      "status": "PASS EXACT",
+      "stdout_sha256": "8fdfdc8caaf5b8859ff36aa8ef38838c924cb1b650371a4d24f8800ea6b0b370",
+      "binary_sha256": "24de17fb6cb005e54c59cfef1e832e9afa82beb1eaabf9b6ca6ca14d2f9450f0"
+    },
+    "اختبار_عميل_ثنائي": {
+      "status": "PASS EXACT",
+      "stdout_sha256": "0570d70073c2cac6d9c6362a3b2f71e847dd0f511a15a2293f1550ea131c5096",
+      "binary_sha256": "8f4d64fdc6b77b586d5c32d8a130f982e3135563531401290305b423895e5bf3"
+    },
+    "اختبار_جلسة_عميل": {
+      "status": "PASS EXACT",
+      "stdout_sha256": "c16865225fa7429169622480758e230851d6d64fbdf2c2111c7eb887055d70ab",
+      "binary_sha256": "0cb1680242687729edd9381d53212889f29d18240dfdce2dd3e911c0edf076a8"
+    }
+  },
+  "candidate_sha256": {
+    "seed": "0bb08800859ce1d4e69a016e4fee5e8e4cc9a9df81615e80e8dc78ebc428a4a4",
+    "service": "c0a81372cc24e292ffaf14f3d7f7a3fb7c24523dfb670f818bf1d50b870dc997",
+    "session": "385abaf22e2594d3df729cf9ae4b6a644a1efc3956ca6ccec009a512fd7cf199",
+    "compiler.برهان": "870b67106ca3ff674b2d7edbc6c1272b047c0ea92736c7ad49cd98820135794c",
+    "runtime.برهان": "fe4596bdd108344e63b82fc3b17adcc36d7d0454052ddb94dd588163901d7633",
+    "runtime.hex": "e0aea2b1a37777fa44f0328460cb4c8c1b4ce94c43eb3066461d786df4262e81"
+  },
+  "base_integration": "f3eeaeb2f1e039b03e4ceda348dee10813d47c0f",
+  "training_gate": "natural FP64 weight parity not passed",
+  "qualification": "CPU x86-64 serving only; physical accelerator and no-SHA hardware not qualified"
+}
