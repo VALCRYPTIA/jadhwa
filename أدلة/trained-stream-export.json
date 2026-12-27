@@ -1,0 +1,236 @@
+{
+  "wine": {
+    "parameters": 211,
+    "chunks": 1,
+    "file_bytes": 1688,
+    "payload_sha256": "1302ca98601d5fc7ba69c37652692d19af71a781cb28169a78ce4bfdd1e2bdb3",
+    "seal": "aa443feebb20af03f3b9961ae820bdcfa7825ec218945cd055ef98790683cc8a",
+    "rows": 37,
+    "probabilities": 111,
+    "bit_exact": true,
+    "classes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "probability_sha256": "374d81bca001b1bfe45041e4626965bf2c7cf9e98083f181c12e7ab2fa517b71",
+    "accuracy_count": 37
+  },
+  "wine_training_steps": [
+    {
+      "step": 8,
+      "seal": "18fab534d7c54a3c2e0ac65319724130f9b6e819214ca90e470e09fbaac9869a",
+      "loss_before": 1.0985377159997838,
+      "loss_after": 0.9848969457201913
+    },
+    {
+      "step": 16,
+      "seal": "884ca2bbc18b5b0ed2d8b4ca381e09686d6dfa5af797e7841e8f2e8de9878b24",
+      "loss_before": 0.9848969457201913,
+      "loss_after": 0.6427542122710005
+    },
+    {
+      "step": 24,
+      "seal": "09b4c0f2fb03955c64ed1564cfaa5293f9212f9ad980b3692cc40b1daeea5c69",
+      "loss_before": 0.6427542122710005,
+      "loss_after": 0.29798285136654007
+    },
+    {
+      "step": 32,
+      "seal": "38bff3bac1fbbaa65a5a08db5a2ae7f458867b57f92ee55d0fe666cfe36f255f",
+      "loss_before": 0.29798285136654007,
+      "loss_after": 0.11481790977153816
+    },
+    {
+      "step": 40,
+      "seal": "fc0d32ab37b49a5278d22952844765bf0358754432d5e4c77712afd909a4746f",
+      "loss_before": 0.11481790977153816,
+      "loss_after": 0.04043483477723958
+    },
+    {
+      "step": 48,
+      "seal": "5141c1f700c289b822aba713b69a2990d9ec1cbb2ce9c8022a222a986762d75b",
+      "loss_before": 0.04043483477723958,
+      "loss_after": 0.01815139499712955
+    },
+    {
+      "step": 56,
+      "seal": "6953cfbcd9a74923ca93bbd3327e7a6c6934f41d2b5e5a5b2e76f96158576ce8",
+      "loss_before": 0.01815139499712955,
+      "loss_after": 0.009930969675442958
+    },
+    {
+      "step": 64,
+      "seal": "d91c150d6e14fedebca5c0b3a98ed3bfb127f8c6a3f0bd381a4fce417e0a6e28",
+      "loss_before": 0.009930969675442958,
+      "loss_after": 0.0062437538634973555
+    },
+    {
+      "step": 72,
+      "seal": "9b676ec08f2c497cd7a114e4dbd8c842d0b2a4e46af3afc470c322f2f2386b1f",
+      "loss_before": 0.0062437538634973555,
+      "loss_after": 0.004424598203028755
+    },
+    {
+      "step": 80,
+      "seal": "57dcbf689a5ba9fca14fcebeb0c338bda032a9895c6a3f040929f0649f07736d",
+      "loss_before": 0.004424598203028755,
+      "loss_after": 0.003383779490207654
+    },
+    {
+      "step": 88,
+      "seal": "48b321200a92e348a12fcdb7274c26c098885a3dcbcd45ce37ba7142b90813ad",
+      "loss_before": 0.003383779490207654,
+      "loss_after": 0.002730588129490749
+    },
+    {
+      "step": 96,
+      "seal": "2610b5b1f4395a5dac8e702309bfbed492df13260d18b58e39d261b8e6a9875a",
+      "loss_before": 0.002730588129490749,
+      "loss_after": 0.002302039546718196
+    },
+    {
+      "step": 104,
+      "seal": "16b0903f6189be48ef5ec464332e1f4304e58aa3ff846995ac063cb01a7444b7",
+      "loss_before": 0.002302039546718196,
+      "loss_after": 0.002000502975773148
+    },
+    {
+      "step": 112,
+      "seal": "911f4cb9db08d74572836503ae1b3f30bbc386b092ff92acb9c1e21cb080886b",
+      "loss_before": 0.002000502975773148,
+      "loss_after": 0.0017732872507318542
+    }
+  ],
+  "normalization_fit_train_rows": 141,
+  "holdout_rows": 37,
+  "large": {
+    "parameters": 16384,
+    "chunks": 32,
+    "file_bytes": 131072,
+    "payload_sha256": "444b630516ba166eecbb6e91e771b85810d947486b30b806490cac0297ad92ac",
+    "seal": "a3829be33780f84bedf369607c55846a90e6c2b8a56bdc7b142d954fcecfc4a9",
+    "rows": 16,
+    "probabilities": 1024,
+    "bit_exact": true,
+    "classes": [
+      15,
+      15,
+      15,
+      57,
+      57,
+      15,
+      15,
+      15,
+      15,
+      15,
+      57,
+      57,
+      15,
+      15,
+      15,
+      15
+    ],
+    "probability_sha256": "896af9bb70ddbd4d4e792edda8da5eb157194e87e72a68b6519270ece0deac02",
+    "training_steps": 2,
+    "test_rows_are_training_fixture": true
+  },
+  "rejects": {
+    "wrong_seal": {
+      "exit": 1,
+      "stderr": "export validation or write"
+    },
+    "wrong_format": {
+      "exit": 1,
+      "stderr": "export model header"
+    },
+    "wrong_count": {
+      "exit": 1,
+      "stderr": "export model header"
+    },
+    "missing_chunk": {
+      "exit": 1,
+      "stderr": "export chunk"
+    },
+    "trailing": {
+      "exit": 1,
+      "stderr": "export trailing data"
+    },
+    "tampered": {
+      "exit": 1,
+      "stderr": "export validation or write"
+    },
+    "ok_false": {
+      "exit": 1,
+      "stderr": "export model header"
+    },
+    "negzero": {
+      "exit": 1,
+      "stderr": "export validation or write"
+    },
+    "nan": {
+      "exit": 1,
+      "stderr": "export validation or write"
+    },
+    "inf": {
+      "exit": 1,
+      "stderr": "export validation or write"
+    },
+    "uppercase": {
+      "exit": 1,
+      "stderr": "export validation or write"
+    },
+    "existing_destination": {
+      "exit": 1,
+      "stderr": "Linux: \u062a\u0639\u0630\u0651\u0631 \u0641\u062a\u062d \u0627\u0644\u0645\u0644\u0641."
+    },
+    "symlink_destination": {
+      "exit": 1,
+      "stderr": "Linux: \u062a\u0639\u0630\u0651\u0631 \u0641\u062a\u062d \u0627\u0644\u0645\u0644\u0641."
+    }
+  },
+  "direct_test": "verified raw file and exact seal; size/seal/negative-zero rejected",
+  "binaries": {
+    "wine-data": "dc658249a4904feffdc2696bff74b2cf104da904efe19a55310672b9b016bfad",
+    "normalize": "3fe5343d7acca66fad8229d4ff0f80697b27c04e0d384d5637bb8d85f47ed2fa",
+    "trainer": "b43692871c218111e9ee08aaae85ed59c19f6f0eb0af4ea5311288399448abde",
+    "infer": "67c9a97c0e9240f77eca75ae6cecdcba1172e13a0cd931a0ac14f2a8f5fb33a6",
+    "large-fixture": "67f1afe94a13809993596f89767b6249c4343d2d33f02a54a7e57daa44d6dc63",
+    "export-file": "8bf3691a65abc8a2afc56cac0988a56001d10a1babc19c1945d39c6d630c33e1",
+    "test": "ead326fcb635f6babf15c65adb2ccd3185e9def11366fd6df95ae1ad529c13f3"
+  }
+}
