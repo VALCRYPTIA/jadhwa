@@ -1,0 +1,150 @@
+{
+  "guards": {
+    "workers0": {
+      "exit": 1,
+      "err": "workers"
+    },
+    "wrong-plan": {
+      "exit": 1,
+      "err": "plan seal"
+    },
+    "truncated": {
+      "exit": 1,
+      "err": "row input"
+    },
+    "wrong-mode": {
+      "exit": 1,
+      "err": "coordinate mode"
+    },
+    "bad-row": {
+      "exit": 1,
+      "err": "map data seal\nmap worker failed"
+    },
+    "finish-mode": {
+      "exit": 1,
+      "err": "worker mode"
+    },
+    "finish-state": {
+      "exit": 1,
+      "err": "Linux: \u062a\u0639\u0630\u0651\u0631 \u0641\u062a\u062d \u0627\u0644\u0645\u0644\u0641."
+    },
+    "missing-gradient": {
+      "exit": 1,
+      "err": "Linux: \u062a\u0639\u0630\u0651\u0631 \u0641\u062a\u062d \u0627\u0644\u0645\u0644\u0641.\nfinish worker failed"
+    }
+  },
+  "records": [
+    {
+      "model": "W0",
+      "round": 1,
+      "mode": "multi",
+      "seconds": 11.024813790001645,
+      "observed_peak_tree_rss_kib": 253356,
+      "max_descendants": 4,
+      "requests": 4,
+      "all_map_catalog_state_gradient_exact": true,
+      "gradient_seal": "5c7cc8cb349632c7054f83aef6d5cac6098457ca605fd499f7a519562053f2b1"
+    },
+    {
+      "model": "W0",
+      "round": 1,
+      "mode": "single",
+      "seconds": 12.289982103000511,
+      "observed_peak_tree_rss_kib": 253388,
+      "max_descendants": 4,
+      "requests": 1,
+      "all_map_catalog_state_gradient_exact": true,
+      "gradient_seal": "5c7cc8cb349632c7054f83aef6d5cac6098457ca605fd499f7a519562053f2b1"
+    },
+    {
+      "model": "W0",
+      "round": 2,
+      "mode": "single",
+      "seconds": 11.223685937999107,
+      "observed_peak_tree_rss_kib": 253380,
+      "max_descendants": 4,
+      "requests": 1,
+      "all_map_catalog_state_gradient_exact": true,
+      "gradient_seal": "5c7cc8cb349632c7054f83aef6d5cac6098457ca605fd499f7a519562053f2b1"
+    },
+    {
+      "model": "W0",
+      "round": 2,
+      "mode": "multi",
+      "seconds": 10.690294805001031,
+      "observed_peak_tree_rss_kib": 253388,
+      "max_descendants": 4,
+      "requests": 4,
+      "all_map_catalog_state_gradient_exact": true,
+      "gradient_seal": "5c7cc8cb349632c7054f83aef6d5cac6098457ca605fd499f7a519562053f2b1"
+    },
+    {
+      "model": "W2",
+      "round": 1,
+      "mode": "multi",
+      "seconds": 10.943321332000778,
+      "observed_peak_tree_rss_kib": 253472,
+      "max_descendants": 4,
+      "requests": 4,
+      "all_map_catalog_state_gradient_exact": true,
+      "gradient_seal": "b599edbd0cc4dfe6982a3723c4ecb65e5ff99798c5f4b824ae2678d9775b8b92"
+    },
+    {
+      "model": "W2",
+      "round": 1,
+      "mode": "single",
+      "seconds": 12.969638250000571,
+      "observed_peak_tree_rss_kib": 252960,
+      "max_descendants": 4,
+      "requests": 1,
+      "all_map_catalog_state_gradient_exact": true,
+      "gradient_seal": "b599edbd0cc4dfe6982a3723c4ecb65e5ff99798c5f4b824ae2678d9775b8b92"
+    },
+    {
+      "model": "W2",
+      "round": 2,
+      "mode": "single",
+      "seconds": 12.330905322996841,
+      "observed_peak_tree_rss_kib": 253472,
+      "max_descendants": 4,
+      "requests": 1,
+      "all_map_catalog_state_gradient_exact": true,
+      "gradient_seal": "b599edbd0cc4dfe6982a3723c4ecb65e5ff99798c5f4b824ae2678d9775b8b92"
+    },
+    {
+      "model": "W2",
+      "round": 2,
+      "mode": "multi",
+      "seconds": 12.415515862001484,
+      "observed_peak_tree_rss_kib": 253472,
+      "max_descendants": 4,
+      "requests": 4,
+      "all_map_catalog_state_gradient_exact": true,
+      "gradient_seal": "b599edbd0cc4dfe6982a3723c4ecb65e5ff99798c5f4b824ae2678d9775b8b92"
+    }
+  ],
+  "medians": {
+    "W0": {
+      "multi": {
+        "seconds": 10.857554297501338,
+        "observed_peak_tree_rss_kib": 253372.0
+      },
+      "single": {
+        "seconds": 11.75683402049981,
+        "observed_peak_tree_rss_kib": 253384.0
+      }
+    },
+    "W2": {
+      "multi": {
+        "seconds": 11.679418597001131,
+        "observed_peak_tree_rss_kib": 253472.0
+      },
+      "single": {
+        "seconds": 12.650271786498706,
+        "observed_peak_tree_rss_kib": 253216.0
+      }
+    }
+  },
+  "seed_sha256": "82625b838b25f45d13f8fa4695cc8320abd6cf17fd8723803c24211481e991c1",
+  "executable_sha256": "9723cc6a6ad160cf056eca7315d21b6925372f4542b682282754ce49c5dfeca2"
+}
