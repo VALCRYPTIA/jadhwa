@@ -1,0 +1,417 @@
+{
+  "contract": "Fresh CPU0 process, same packed starting state and new profile-specific SHA domain, same inner fingerprint validation and packed publication. Jadhwa compensated W, peers natural AdamW; external adapter only uses same seal protocol, does not implement compensated W. Peer import/JIT included; not isolated kernel timing.",
+  "cases": [
+    {
+      "case": "digits",
+      "parameters": 985,
+      "rows": 1024,
+      "steps": 4,
+      "pairs": [
+        {
+          "jadhwa": {
+            "status": 0,
+            "seconds": 2.2259790639946004,
+            "rss_kib": 47124,
+            "stdout_bytes": 47713,
+            "stdout_sha256": "74e7fa290639e0175e2a39f442f516e77b4f0417cf043da2d7681f35db46c48b",
+            "stderr": ""
+          },
+          "torch": {
+            "status": 0,
+            "seconds": 2.9272933679967537,
+            "rss_kib": 280224,
+            "stdout_bytes": 47713,
+            "stdout_sha256": "26f5bb1c2b033bc9c3ac71a95ad9573da65f9e09ee34e9e134239bab3c330388",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 0.7573829809989547,
+              "import_seconds": 1.510593148006592,
+              "mode": "torch",
+              "parse_seconds": 0.06425168600253528,
+              "serialize_seconds": 0.000221456000872422,
+              "version": "2.9.1+cpu"
+            }
+          },
+          "jax": {
+            "status": 0,
+            "seconds": 2.236713610996958,
+            "rss_kib": 246656,
+            "stdout_bytes": 47713,
+            "stdout_sha256": "93427985763f04d7bc5966e1e8580b991961656243f727ed2a36b64e876a785f",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 1.1698868530002073,
+              "import_seconds": 0.7972568480035989,
+              "mode": "jax",
+              "parse_seconds": 0.06541309200110845,
+              "serialize_seconds": 0.00019961300131399184,
+              "version": "0.12.2 / optax 0.2.9"
+            }
+          }
+        },
+        {
+          "jax": {
+            "status": 0,
+            "seconds": 1.750026624999009,
+            "rss_kib": 249280,
+            "stdout_bytes": 47713,
+            "stdout_sha256": "93427985763f04d7bc5966e1e8580b991961656243f727ed2a36b64e876a785f",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 1.0920538369973656,
+              "import_seconds": 0.4221278839977458,
+              "mode": "jax",
+              "parse_seconds": 0.05652570799429668,
+              "serialize_seconds": 0.0002621849998831749,
+              "version": "0.12.2 / optax 0.2.9"
+            }
+          },
+          "jadhwa": {
+            "status": 0,
+            "seconds": 2.377218630994321,
+            "rss_kib": 47244,
+            "stdout_bytes": 47713,
+            "stdout_sha256": "74e7fa290639e0175e2a39f442f516e77b4f0417cf043da2d7681f35db46c48b",
+            "stderr": ""
+          },
+          "torch": {
+            "status": 0,
+            "seconds": 2.2952895819980768,
+            "rss_kib": 280664,
+            "stdout_bytes": 47713,
+            "stdout_sha256": "26f5bb1c2b033bc9c3ac71a95ad9573da65f9e09ee34e9e134239bab3c330388",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 0.7533300920040347,
+              "import_seconds": 0.9656314620006015,
+              "mode": "torch",
+              "parse_seconds": 0.06368772700079717,
+              "serialize_seconds": 0.0002448599989293143,
+              "version": "2.9.1+cpu"
+            }
+          }
+        },
+        {
+          "torch": {
+            "status": 0,
+            "seconds": 2.0491748149943305,
+            "rss_kib": 280688,
+            "stdout_bytes": 47713,
+            "stdout_sha256": "26f5bb1c2b033bc9c3ac71a95ad9573da65f9e09ee34e9e134239bab3c330388",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 0.5952031429987983,
+              "import_seconds": 0.9560780030005844,
+              "mode": "torch",
+              "parse_seconds": 0.051750193000771105,
+              "serialize_seconds": 0.00020667299395427108,
+              "version": "2.9.1+cpu"
+            }
+          },
+          "jax": {
+            "status": 0,
+            "seconds": 1.444261810000171,
+            "rss_kib": 251428,
+            "stdout_bytes": 47713,
+            "stdout_sha256": "93427985763f04d7bc5966e1e8580b991961656243f727ed2a36b64e876a785f",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 0.9132278819961357,
+              "import_seconds": 0.34203489699575584,
+              "mode": "jax",
+              "parse_seconds": 0.051601725004729815,
+              "serialize_seconds": 0.0002249000026495196,
+              "version": "0.12.2 / optax 0.2.9"
+            }
+          },
+          "jadhwa": {
+            "status": 0,
+            "seconds": 2.1173576949950075,
+            "rss_kib": 47132,
+            "stdout_bytes": 47713,
+            "stdout_sha256": "74e7fa290639e0175e2a39f442f516e77b4f0417cf043da2d7681f35db46c48b",
+            "stderr": ""
+          }
+        }
+      ],
+      "natural_peer": {
+        "torch": {
+          "weight_max_abs": 8.881784197001252e-16,
+          "weight_outside_gate": 588,
+          "moment1_max_abs": 7.37257477290143e-18,
+          "moment2_max_abs": 3.3881317890172014e-21,
+          "losses": [
+            0.04291053384748113,
+            0.04051213704318575
+          ],
+          "metadata_exact": true,
+          "seal": "9d84804c520412344d291a850752dc959635842b79f9e2ffe8ebc6d1b93b5590"
+        },
+        "jax": {
+          "weight_max_abs": 4.440892098500626e-16,
+          "weight_outside_gate": 119,
+          "moment1_max_abs": 4.336808689942018e-18,
+          "moment2_max_abs": 8.470329472543003e-22,
+          "losses": [
+            0.04291053384748112,
+            0.040512137043185806
+          ],
+          "metadata_exact": true,
+          "seal": "17ff382645055f4ccd496646a34c7c8ea0d3307113bec851a61760be10bde387"
+        }
+      },
+      "jadhwa_losses": [
+        0.04291053384748113,
+        0.040512137043185764
+      ],
+      "medians": {
+        "jadhwa": {
+          "seconds": 2.2259790639946004,
+          "rss_kib": 47132
+        },
+        "torch": {
+          "seconds": 2.2952895819980768,
+          "rss_kib": 280664
+        },
+        "jax": {
+          "seconds": 1.750026624999009,
+          "rss_kib": 249280
+        }
+      }
+    },
+    {
+      "case": "16k",
+      "parameters": 16384,
+      "rows": 64,
+      "steps": 2,
+      "pairs": [
+        {
+          "jadhwa": {
+            "status": 0,
+            "seconds": 1.7042872390011325,
+            "rss_kib": 34480,
+            "stdout_bytes": 787233,
+            "stdout_sha256": "c3a5d83a46b7fb97c174b89007bff412f276b9ad8ccc2e329684f1c17083d585",
+            "stderr": ""
+          },
+          "torch": {
+            "status": 0,
+            "seconds": 2.3471469060023082,
+            "rss_kib": 282452,
+            "stdout_bytes": 787233,
+            "stdout_sha256": "4ee378b38cbf3f578ff6a39f71a56617810875f5e3be97c589259f5b2f675f76",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 0.6546470239991322,
+              "import_seconds": 1.2024046029982856,
+              "mode": "torch",
+              "parse_seconds": 0.023012831996311434,
+              "serialize_seconds": 0.0016216830044868402,
+              "version": "2.9.1+cpu"
+            }
+          },
+          "jax": {
+            "status": 0,
+            "seconds": 1.3830157609991147,
+            "rss_kib": 249320,
+            "stdout_bytes": 787233,
+            "stdout_sha256": "1169d1cacf903518bf5827a96c949f74ff0d3b39d9d5477f9815235ea6ab1355",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 0.8565075369988335,
+              "import_seconds": 0.35036892000061926,
+              "mode": "jax",
+              "parse_seconds": 0.014961582004616503,
+              "serialize_seconds": 0.0014563410004484467,
+              "version": "0.12.2 / optax 0.2.9"
+            }
+          }
+        },
+        {
+          "jax": {
+            "status": 0,
+            "seconds": 1.3550187180007924,
+            "rss_kib": 249984,
+            "stdout_bytes": 787233,
+            "stdout_sha256": "1169d1cacf903518bf5827a96c949f74ff0d3b39d9d5477f9815235ea6ab1355",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 0.8059720979945268,
+              "import_seconds": 0.36405047999869566,
+              "mode": "jax",
+              "parse_seconds": 0.015355752999312244,
+              "serialize_seconds": 0.0014926540025044233,
+              "version": "0.12.2 / optax 0.2.9"
+            }
+          },
+          "jadhwa": {
+            "status": 0,
+            "seconds": 1.5550110160038457,
+            "rss_kib": 34400,
+            "stdout_bytes": 787233,
+            "stdout_sha256": "c3a5d83a46b7fb97c174b89007bff412f276b9ad8ccc2e329684f1c17083d585",
+            "stderr": ""
+          },
+          "torch": {
+            "status": 0,
+            "seconds": 2.221849931003817,
+            "rss_kib": 282544,
+            "stdout_bytes": 787233,
+            "stdout_sha256": "4ee378b38cbf3f578ff6a39f71a56617810875f5e3be97c589259f5b2f675f76",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 0.6764637710002717,
+              "import_seconds": 1.0098320559991407,
+              "mode": "torch",
+              "parse_seconds": 0.02309183400211623,
+              "serialize_seconds": 0.0016150139999808744,
+              "version": "2.9.1+cpu"
+            }
+          }
+        },
+        {
+          "torch": {
+            "status": 0,
+            "seconds": 1.964036641002167,
+            "rss_kib": 282488,
+            "stdout_bytes": 787233,
+            "stdout_sha256": "4ee378b38cbf3f578ff6a39f71a56617810875f5e3be97c589259f5b2f675f76",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 0.577052458000253,
+              "import_seconds": 0.8880320160023984,
+              "mode": "torch",
+              "parse_seconds": 0.015448759004357271,
+              "serialize_seconds": 0.0016427439986728132,
+              "version": "2.9.1+cpu"
+            }
+          },
+          "jax": {
+            "status": 0,
+            "seconds": 1.5083410919978633,
+            "rss_kib": 247704,
+            "stdout_bytes": 787233,
+            "stdout_sha256": "1169d1cacf903518bf5827a96c949f74ff0d3b39d9d5477f9815235ea6ab1355",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 0.9063229969979147,
+              "import_seconds": 0.4210859459999483,
+              "mode": "jax",
+              "parse_seconds": 0.016332514998794068,
+              "serialize_seconds": 0.001582044998940546,
+              "version": "0.12.2 / optax 0.2.9"
+            }
+          },
+          "jadhwa": {
+            "status": 0,
+            "seconds": 1.497144280001521,
+            "rss_kib": 34304,
+            "stdout_bytes": 787233,
+            "stdout_sha256": "c3a5d83a46b7fb97c174b89007bff412f276b9ad8ccc2e329684f1c17083d585",
+            "stderr": ""
+          }
+        }
+      ],
+      "natural_peer": {
+        "torch": {
+          "weight_max_abs": 4.325706459695766e-14,
+          "weight_outside_gate": 13001,
+          "moment1_max_abs": 3.144186300207963e-18,
+          "moment2_max_abs": 6.352747104407253e-22,
+          "losses": [
+            4.15895196972399,
+            4.126231257741344
+          ],
+          "metadata_exact": true,
+          "seal": "a9772d746b0a86ff7f455bd3924eb4b25951daada36875c4dacd558f47f5248d"
+        },
+        "jax": {
+          "weight_max_abs": 3.239769563734285e-14,
+          "weight_outside_gate": 12994,
+          "moment1_max_abs": 8.72782748850831e-18,
+          "moment2_max_abs": 8.735027268559972e-22,
+          "losses": [
+            4.15895196972399,
+            4.126231257741344
+          ],
+          "metadata_exact": true,
+          "seal": "cd735d50776bdcbc9a6ca4197659571d26a71cd0f77b8338b64e05d36fa9cdc3"
+        }
+      },
+      "jadhwa_losses": [
+        4.15895196972399,
+        4.126231257741344
+      ],
+      "medians": {
+        "jadhwa": {
+          "seconds": 1.5550110160038457,
+          "rss_kib": 34400
+        },
+        "torch": {
+          "seconds": 2.221849931003817,
+          "rss_kib": 282488
+        },
+        "jax": {
+          "seconds": 1.3830157609991147,
+          "rss_kib": 249320
+        }
+      }
+    }
+  ],
+  "guards": [
+    {
+      "case": "16k",
+      "mode": "jadhwa",
+      "status": 1,
+      "seconds": 0.08880097999644931,
+      "rss_kib": 3260,
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "checkpoint digest"
+    },
+    {
+      "case": "16k",
+      "mode": "torch",
+      "status": 1,
+      "seconds": 1.0851994850017945,
+      "rss_kib": 212644,
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/f976135936a2/jadhwa-recovery-20261227/stage174b-test/sealed_peer.py\", line 68, in <module>\n    t=time.monotonic();h,shape,n,steps,step,opt,X,Y,meta,ds,banks=parse();parse_seconds=time.monotonic()-t\n                                                                  ^^^^^^^\n  File \"/workspace/scratch/f976135936a2/jadhwa-recovery-20261227/stage174b-test/sealed_peer.py\", line 52, in parse\n    assert h['seal']==s\n           ^^^^^^^^^^^^\nAssertionError"
+    },
+    {
+      "case": "16k",
+      "mode": "jax",
+      "status": 1,
+      "seconds": 0.5770100840018131,
+      "rss_kib": 144940,
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/f976135936a2/jadhwa-recovery-20261227/stage174b-test/sealed_peer.py\", line 68, in <module>\n    t=time.monotonic();h,shape,n,steps,step,opt,X,Y,meta,ds,banks=parse();parse_seconds=time.monotonic()-t\n                                                                  ^^^^^^^\n  File \"/workspace/scratch/f976135936a2/jadhwa-recovery-20261227/stage174b-test/sealed_peer.py\", line 52, in parse\n    assert h['seal']==s\n           ^^^^^^^^^^^^\nAssertionError"
+    },
+    {
+      "case": "digits",
+      "mode": "jadhwa",
+      "status": 1,
+      "zero_stdout": true
+    },
+    {
+      "case": "digits",
+      "mode": "torch",
+      "status": 1,
+      "zero_stdout": true
+    },
+    {
+      "case": "digits",
+      "mode": "jax",
+      "status": 1,
+      "zero_stdout": true
+    }
+  ],
+  "16k_four_step_rejection": {
+    "status": 1,
+    "stderr": "AdamW",
+    "stdout_bytes": 0,
+    "note": "Four-step comparison on 16K rejected; do not infer failure reason without further diagnosis. Two-step comparison measured separately, no capacity/fuel changes."
+  }
+}
