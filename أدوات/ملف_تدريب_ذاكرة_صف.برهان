@@ -1,0 +1,20 @@
+دالة بدل_وحيد(متن،أصل،بديل)
+    اجعل أ = قسم(متن،أصل)
+    إن طول(أ)!=2
+        ارفض("resident scratch training anchor")
+    نهاية
+    أرجع أ[0]+بديل+أ[1]
+نهاية
+اجعل متن = لينكس_اقرأ_ملف(لينكس_وسيط(1))
+إن متن==لاشيء
+    ارفض("source")
+نهاية
+اجعل س = "        وإلا إن طلب[\"op\"]==\"train-chain-resident-single-outer\"\n            اجعل أمر = \"train-rows-resident-single-outer\""
+اجعل متن = بدل_وحيد(متن،س،س+"\n        وإلا إن طلب[\"op\"]==\"train-chain-resident-single-reuse\"\n            اجعل أمر = \"train-rows-resident-single-reuse\"")
+اجعل س = " أو وضع==\"train-chain-resident-single-outer\"\n    تدريب_سلسلة(طلب،نموذج)"
+اجعل متن = بدل_وحيد(متن،س،" أو وضع==\"train-chain-resident-single-outer\" أو وضع==\"train-chain-resident-single-reuse\"\n    تدريب_سلسلة(طلب،نموذج)")
+اجعل س = "اجعل صف_خارجي = وضع==\"train-resident-single-outer\" أو وضع==\"train-rows-resident-single-outer\""
+اجعل متن = بدل_وحيد(متن،س،"اجعل صف_مقيم = وضع==\"train-resident-single-reuse\" أو وضع==\"train-rows-resident-single-reuse\"\nإن وضع==\"train-resident-single-reuse\"\n    اجعل وضع = \"train-resident-single-outer\"\nوإلا إن وضع==\"train-rows-resident-single-reuse\"\n    اجعل وضع = \"train-rows-resident-single-outer\"\nنهاية\n"+س)
+اجعل س = "إن صف_خارجي\n    اجعل صفر_سريع = 5\nوإلا إن صف_منصهر"
+اجعل متن = بدل_وحيد(متن،س،"إن صف_مقيم\n    اجعل صفر_سريع = 6\nوإلا إن صف_خارجي\n    اجعل صفر_سريع = 5\nوإلا إن صف_منصهر")
+اطبع متن
