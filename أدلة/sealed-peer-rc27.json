@@ -1,0 +1,454 @@
+{
+  "contract": "Fresh CPU0 process, same packed checkpoint, same dataset/outer SHA and inner fingerprint validation, native-external optimizer, same packed state publication; peer Python import included. Not isolated kernel timing.",
+  "cases": [
+    {
+      "case": "digits",
+      "parameters": 985,
+      "rows": 1024,
+      "steps": 4,
+      "pairs": [
+        {
+          "jadhwa": {
+            "status": 0,
+            "seconds": 2.219733277997875,
+            "rss_kib": 47228,
+            "stdout_bytes": 47713,
+            "stdout_sha256": "30a3a5d17ed5e76bd3e63afdcd9ff14b0c95f261a5733dae387ce2c1e9614268",
+            "stderr": ""
+          },
+          "torch": {
+            "status": 0,
+            "seconds": 2.8838953759986907,
+            "rss_kib": 280216,
+            "stdout_bytes": 47713,
+            "stdout_sha256": "7f18c1db20abd6985d8112a825cd15394977815b2f8f8cb907ee359ee55fc4b8",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 0.7792102809980861,
+              "import_seconds": 1.5958673999994062,
+              "mode": "torch",
+              "parse_seconds": 0.06303456000023289,
+              "serialize_seconds": 0.00023378399782814085,
+              "version": "2.9.1+cpu"
+            }
+          },
+          "jax": {
+            "status": 0,
+            "seconds": 2.0991947229995276,
+            "rss_kib": 249772,
+            "stdout_bytes": 47713,
+            "stdout_sha256": "8f8e414e4d38dc63f0182f869d1ecee772e0cabdaaa2b6b39360b928413c2894",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 1.0828590660021291,
+              "import_seconds": 0.7847567209973931,
+              "mode": "jax",
+              "parse_seconds": 0.06509293599810917,
+              "serialize_seconds": 0.0002624460030347109,
+              "version": "0.12.2 / optax 0.2.9"
+            }
+          }
+        },
+        {
+          "jax": {
+            "status": 0,
+            "seconds": 1.5349783900019247,
+            "rss_kib": 254300,
+            "stdout_bytes": 47713,
+            "stdout_sha256": "8f8e414e4d38dc63f0182f869d1ecee772e0cabdaaa2b6b39360b928413c2894",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 0.9660190439972212,
+              "import_seconds": 0.3629779109978699,
+              "mode": "jax",
+              "parse_seconds": 0.054483004998473916,
+              "serialize_seconds": 0.00019560700457077473,
+              "version": "0.12.2 / optax 0.2.9"
+            }
+          },
+          "jadhwa": {
+            "status": 0,
+            "seconds": 2.141118864004966,
+            "rss_kib": 46844,
+            "stdout_bytes": 47713,
+            "stdout_sha256": "30a3a5d17ed5e76bd3e63afdcd9ff14b0c95f261a5733dae387ce2c1e9614268",
+            "stderr": ""
+          },
+          "torch": {
+            "status": 0,
+            "seconds": 2.391392563993577,
+            "rss_kib": 280600,
+            "stdout_bytes": 47713,
+            "stdout_sha256": "7f18c1db20abd6985d8112a825cd15394977815b2f8f8cb907ee359ee55fc4b8",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 0.6920044159996905,
+              "import_seconds": 1.1114492300039274,
+              "mode": "torch",
+              "parse_seconds": 0.06631103399558924,
+              "serialize_seconds": 0.00021515600383281708,
+              "version": "2.9.1+cpu"
+            }
+          }
+        },
+        {
+          "torch": {
+            "status": 0,
+            "seconds": 2.0452614099995117,
+            "rss_kib": 280736,
+            "stdout_bytes": 47713,
+            "stdout_sha256": "7f18c1db20abd6985d8112a825cd15394977815b2f8f8cb907ee359ee55fc4b8",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 0.5935743840018404,
+              "import_seconds": 0.9287666320014978,
+              "mode": "torch",
+              "parse_seconds": 0.05467794799915282,
+              "serialize_seconds": 0.00021190200641285628,
+              "version": "2.9.1+cpu"
+            }
+          },
+          "jax": {
+            "status": 0,
+            "seconds": 1.5804681079971488,
+            "rss_kib": 251076,
+            "stdout_bytes": 47713,
+            "stdout_sha256": "8f8e414e4d38dc63f0182f869d1ecee772e0cabdaaa2b6b39360b928413c2894",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 0.9683950120015652,
+              "import_seconds": 0.385664743000234,
+              "mode": "jax",
+              "parse_seconds": 0.05886214099882636,
+              "serialize_seconds": 0.0001910010032588616,
+              "version": "0.12.2 / optax 0.2.9"
+            }
+          },
+          "jadhwa": {
+            "status": 0,
+            "seconds": 2.1207194620001246,
+            "rss_kib": 46996,
+            "stdout_bytes": 47713,
+            "stdout_sha256": "30a3a5d17ed5e76bd3e63afdcd9ff14b0c95f261a5733dae387ce2c1e9614268",
+            "stderr": ""
+          }
+        }
+      ],
+      "natural_peer": {
+        "torch": {
+          "weight_max_abs": 4.440892098500626e-16,
+          "weight_outside_gate": 210,
+          "moment1_max_abs": 7.589415207398531e-18,
+          "moment2_max_abs": 3.3881317890172014e-21,
+          "losses": [
+            0.04291053384748113,
+            0.04051213704318575
+          ],
+          "metadata_exact": true,
+          "seal": "51da629207233cff756f012deda97b4aa41827f318932f4c5600f20dec1f9ad1",
+          "gate_pass": false,
+          "jadhwa_time_ratio_peer_over_jadhwa": 1.11688921348368,
+          "jadhwa_rss_reduction_fraction": 0.8325160370634355
+        },
+        "jax": {
+          "weight_max_abs": 6.661338147750939e-16,
+          "weight_outside_gate": 599,
+          "moment1_max_abs": 9.107298248878237e-18,
+          "moment2_max_abs": 1.6940658945086007e-21,
+          "losses": [
+            0.04291053384748112,
+            0.040512137043185806
+          ],
+          "metadata_exact": true,
+          "seal": "92a16d66bcd8d9e06fff3b5541290416c271d7656038f94b053471c52ad1c437",
+          "gate_pass": false,
+          "jadhwa_time_ratio_peer_over_jadhwa": 0.7381505691098723,
+          "jadhwa_rss_reduction_fraction": 0.8128216157657442
+        }
+      },
+      "jadhwa_losses": [
+        0.04291053384748113,
+        0.04051213704318577
+      ],
+      "medians": {
+        "jadhwa": {
+          "seconds": 2.141118864004966,
+          "rss_kib": 46996
+        },
+        "torch": {
+          "seconds": 2.391392563993577,
+          "rss_kib": 280600
+        },
+        "jax": {
+          "seconds": 1.5804681079971488,
+          "rss_kib": 251076
+        }
+      },
+      "final_response_file_sha256": {
+        "jadhwa": "71573ad224477ff24e8180cccc6af7e816f584105400bc726422f5ba34eb69d8",
+        "torch": "89eefc0291419ea85acfb368d34bb66cf2f3cb1d2b5cfb91fd3ac778ad50844d",
+        "jax": "ee9e15053c7107a8020fef5bdf246401fdd6036119aea6c94c123d25d4e48194"
+      }
+    },
+    {
+      "case": "16k",
+      "parameters": 16384,
+      "rows": 64,
+      "steps": 4,
+      "pairs": [
+        {
+          "jadhwa": {
+            "status": 0,
+            "seconds": 1.5058285370032536,
+            "rss_kib": 34460,
+            "stdout_bytes": 787233,
+            "stdout_sha256": "413ff0c65f95ae37fc79d80aa73d4696cdd42710579d34fcdac21e29b7375bee",
+            "stderr": ""
+          },
+          "torch": {
+            "status": 0,
+            "seconds": 2.0916970610051067,
+            "rss_kib": 282484,
+            "stdout_bytes": 787233,
+            "stdout_sha256": "313d4e5b950bda4e011cdb1debf14ca459695e7f9160c8fcaaecf413afa7b547",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 0.6590379210028914,
+              "import_seconds": 0.8934889579977607,
+              "mode": "torch",
+              "parse_seconds": 0.02319901600276353,
+              "serialize_seconds": 0.002543931004765909,
+              "version": "2.9.1+cpu"
+            }
+          },
+          "jax": {
+            "status": 0,
+            "seconds": 1.510804053999891,
+            "rss_kib": 249348,
+            "stdout_bytes": 787233,
+            "stdout_sha256": "2b6df105e2a7b51e50c449ef77226dab2a7355c54efdd1af392a7a07b56ce61b",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 0.9357870050007477,
+              "import_seconds": 0.3909847430040827,
+              "mode": "jax",
+              "parse_seconds": 0.016759336001996417,
+              "serialize_seconds": 0.0017397890042047948,
+              "version": "0.12.2 / optax 0.2.9"
+            }
+          }
+        },
+        {
+          "jax": {
+            "status": 0,
+            "seconds": 1.4734874960049638,
+            "rss_kib": 249440,
+            "stdout_bytes": 787233,
+            "stdout_sha256": "2b6df105e2a7b51e50c449ef77226dab2a7355c54efdd1af392a7a07b56ce61b",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 0.8288261540001258,
+              "import_seconds": 0.39826284300215775,
+              "mode": "jax",
+              "parse_seconds": 0.01738121000380488,
+              "serialize_seconds": 0.001482489999034442,
+              "version": "0.12.2 / optax 0.2.9"
+            }
+          },
+          "jadhwa": {
+            "status": 0,
+            "seconds": 1.4845992219998152,
+            "rss_kib": 34420,
+            "stdout_bytes": 787233,
+            "stdout_sha256": "413ff0c65f95ae37fc79d80aa73d4696cdd42710579d34fcdac21e29b7375bee",
+            "stderr": ""
+          },
+          "torch": {
+            "status": 0,
+            "seconds": 2.1753922369971406,
+            "rss_kib": 282544,
+            "stdout_bytes": 787233,
+            "stdout_sha256": "313d4e5b950bda4e011cdb1debf14ca459695e7f9160c8fcaaecf413afa7b547",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 0.6556639920017915,
+              "import_seconds": 1.0316931979978108,
+              "mode": "torch",
+              "parse_seconds": 0.022409793993574567,
+              "serialize_seconds": 0.0016166569985216483,
+              "version": "2.9.1+cpu"
+            }
+          }
+        },
+        {
+          "torch": {
+            "status": 0,
+            "seconds": 2.0744662350043654,
+            "rss_kib": 282516,
+            "stdout_bytes": 787233,
+            "stdout_sha256": "313d4e5b950bda4e011cdb1debf14ca459695e7f9160c8fcaaecf413afa7b547",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 0.6035626049997518,
+              "import_seconds": 0.9634765740047442,
+              "mode": "torch",
+              "parse_seconds": 0.01592846399580594,
+              "serialize_seconds": 0.001721640997857321,
+              "version": "2.9.1+cpu"
+            }
+          },
+          "jax": {
+            "status": 0,
+            "seconds": 1.3636209039977985,
+            "rss_kib": 251848,
+            "stdout_bytes": 787233,
+            "stdout_sha256": "2b6df105e2a7b51e50c449ef77226dab2a7355c54efdd1af392a7a07b56ce61b",
+            "stderr": "",
+            "phases": {
+              "compute_seconds": 0.7987627199981944,
+              "import_seconds": 0.38798985900211846,
+              "mode": "jax",
+              "parse_seconds": 0.015000379004050046,
+              "serialize_seconds": 0.0014754790026927367,
+              "version": "0.12.2 / optax 0.2.9"
+            }
+          },
+          "jadhwa": {
+            "status": 0,
+            "seconds": 1.4451326659982442,
+            "rss_kib": 34328,
+            "stdout_bytes": 787233,
+            "stdout_sha256": "413ff0c65f95ae37fc79d80aa73d4696cdd42710579d34fcdac21e29b7375bee",
+            "stderr": ""
+          }
+        }
+      ],
+      "natural_peer": {
+        "torch": {
+          "weight_max_abs": 1.5747819714917455e-14,
+          "weight_outside_gate": 6055,
+          "moment1_max_abs": 2.5045070184415152e-17,
+          "moment2_max_abs": 4.341043854678289e-21,
+          "losses": [
+            4.15895196972399,
+            3.809154112337655
+          ],
+          "metadata_exact": true,
+          "seal": "3a628060a84c93adfae454a1a4d3c146f770dcf8485fd98036541bc951a7cb3a",
+          "gate_pass": false,
+          "jadhwa_time_ratio_peer_over_jadhwa": 1.4089304574654877,
+          "jadhwa_rss_reduction_fraction": 0.878166192357247
+        },
+        "jax": {
+          "weight_max_abs": 3.805983306293115e-14,
+          "weight_outside_gate": 7892,
+          "moment1_max_abs": 1.1319070680748666e-16,
+          "moment2_max_abs": 1.3446648037662018e-20,
+          "losses": [
+            4.15895196972399,
+            3.8091541123376547
+          ],
+          "metadata_exact": true,
+          "seal": "0d4d3739b82a3aff2bc71033383ebac78d27404b80cc203907a5897504312551",
+          "gate_pass": false,
+          "jadhwa_time_ratio_peer_over_jadhwa": 0.9925153362401177,
+          "jadhwa_rss_reduction_fraction": 0.8620109044259141
+        }
+      },
+      "jadhwa_losses": [
+        4.15895196972399,
+        3.809154112337655
+      ],
+      "medians": {
+        "jadhwa": {
+          "seconds": 1.4845992219998152,
+          "rss_kib": 34420
+        },
+        "torch": {
+          "seconds": 2.0916970610051067,
+          "rss_kib": 282516
+        },
+        "jax": {
+          "seconds": 1.4734874960049638,
+          "rss_kib": 249440
+        }
+      },
+      "final_response_file_sha256": {
+        "jadhwa": "c330f885ce3bb02c0e8a07ca350713231a3e3b3f07b51f675c4c8d11cc6ce175",
+        "torch": "1a966d00c58f9f91957364bdc828cb20a283c4e719f0fa5931b07af0e24252f4",
+        "jax": "b880dcdac99090d115080098a57c95269d5b2b4825238072228be47aeef2d9e4"
+      }
+    }
+  ],
+  "guards": [
+    {
+      "case": "digits",
+      "mode": "jadhwa",
+      "status": 1,
+      "seconds": 0.14729323100618785,
+      "rss_kib": 5052,
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "checkpoint digest"
+    },
+    {
+      "case": "digits",
+      "mode": "torch",
+      "status": 1,
+      "seconds": 1.3020821919999435,
+      "rss_kib": 214620,
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/f976135936a2/jadhwa-recovery-20261227/stage167-test/sealed_peer.py\", line 68, in <module>\n    t=time.monotonic();h,shape,n,steps,step,opt,X,Y,meta,ds,banks=parse();parse_seconds=time.monotonic()-t\n                                                                  ^^^^^^^\n  File \"/workspace/scratch/f976135936a2/jadhwa-recovery-20261227/stage167-test/sealed_peer.py\", line 52, in parse\n    assert h['seal']==s\n           ^^^^^^^^^^^^\nAssertionError"
+    },
+    {
+      "case": "digits",
+      "mode": "jax",
+      "status": 1,
+      "seconds": 0.4913563170048292,
+      "rss_kib": 147396,
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/f976135936a2/jadhwa-recovery-20261227/stage167-test/sealed_peer.py\", line 68, in <module>\n    t=time.monotonic();h,shape,n,steps,step,opt,X,Y,meta,ds,banks=parse();parse_seconds=time.monotonic()-t\n                                                                  ^^^^^^^\n  File \"/workspace/scratch/f976135936a2/jadhwa-recovery-20261227/stage167-test/sealed_peer.py\", line 52, in parse\n    assert h['seal']==s\n           ^^^^^^^^^^^^\nAssertionError"
+    },
+    {
+      "case": "16k",
+      "mode": "jadhwa",
+      "status": 1,
+      "seconds": 0.0840952409998863,
+      "rss_kib": 3304,
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "checkpoint digest"
+    },
+    {
+      "case": "16k",
+      "mode": "torch",
+      "status": 1,
+      "seconds": 1.0841592040014802,
+      "rss_kib": 212592,
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/f976135936a2/jadhwa-recovery-20261227/stage167-test/sealed_peer.py\", line 68, in <module>\n    t=time.monotonic();h,shape,n,steps,step,opt,X,Y,meta,ds,banks=parse();parse_seconds=time.monotonic()-t\n                                                                  ^^^^^^^\n  File \"/workspace/scratch/f976135936a2/jadhwa-recovery-20261227/stage167-test/sealed_peer.py\", line 52, in parse\n    assert h['seal']==s\n           ^^^^^^^^^^^^\nAssertionError"
+    },
+    {
+      "case": "16k",
+      "mode": "jax",
+      "status": 1,
+      "seconds": 0.5651283309998689,
+      "rss_kib": 143664,
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/f976135936a2/jadhwa-recovery-20261227/stage167-test/sealed_peer.py\", line 68, in <module>\n    t=time.monotonic();h,shape,n,steps,step,opt,X,Y,meta,ds,banks=parse();parse_seconds=time.monotonic()-t\n                                                                  ^^^^^^^\n  File \"/workspace/scratch/f976135936a2/jadhwa-recovery-20261227/stage167-test/sealed_peer.py\", line 52, in parse\n    assert h['seal']==s\n           ^^^^^^^^^^^^\nAssertionError"
+    }
+  ],
+  "reference_seed_sha256": "918c1a0e0ce4c505f3efadbd80b6978393acac82ff45e72299d9c0e9d6549524",
+  "classifier_sha256": "c34387d33aafedd011cb49f2a8ffe58e3ecbdd4ae7980ce294dfb45210167a22",
+  "external_script_sha256": {
+    "peer": "6e5f08a17df7bffcf55c5e9468b2d957fc6a8f2ae4c12d1c419f75e445845bc2",
+    "runner": "42189fea5277b44ead8af2619da908e9b7fec6a51b122b7cb7766f61d85acdf6"
+  },
+  "raw_log_sha256": "2d8747b1f669a4416134fe964295fadbb3adeeb3aa86d256d4f0c76114bca4b5",
+  "cpu": "AMD EPYC 9V74 one worker CPU0, process sampler CPU1, peer thread limits1",
+  "gate": 7e-18
+}
