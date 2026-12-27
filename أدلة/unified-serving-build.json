@@ -1,0 +1,34 @@
+{
+  "status": "from pinned artifacts, not public clean checkout",
+  "source_blob": "01142f4d3d909bb5b017ea8422be0c51aea3b903",
+  "base_ref": "61efc2f5792a1186de63c450f7fc5d516dff914f",
+  "byte_exact": {
+    "runtime_source": true,
+    "runtime_hex": true,
+    "compiler_source": true,
+    "seed": true,
+    "service_binary": true
+  },
+  "sha256": [
+    {
+      "sha": "de149271eecf9820f574bb1e44bb804d4518fc65789802460ef7cc302280ff68",
+      "artifact": "runtime.برهان"
+    },
+    {
+      "sha": "1925cff4d0207cb0a6ce3dee34331ab207e4082aeb56be3a0a2fea37aaf3f245",
+      "artifact": "runtime.hex"
+    },
+    {
+      "sha": "bc4928534011eb3357df91a9c7a29cc43c6a5ad8e3db3985721a4d6276013eaa",
+      "artifact": "compiler.برهان"
+    },
+    {
+      "sha": "21f8dba9ee3d86b35e8d9c84e984e257a48fade4d06065403b181e7d3bb3d815",
+      "artifact": "seed"
+    },
+    {
+      "sha": "b51a2f9399ea8bc2cd4604853db2c71922e6a3e31207c5f52ba34f695c544999",
+      "artifact": "service"
+    }
+  ]
+}
