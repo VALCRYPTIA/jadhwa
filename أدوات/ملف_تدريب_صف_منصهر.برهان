@@ -1,0 +1,20 @@
+دالة بدل_وحيد(متن،أصل،بديل)
+    اجعل أ = قسم(متن،أصل)
+    إن طول(أ)!=2
+        ارفض("fused training anchor")
+    نهاية
+    أرجع أ[0]+بديل+أ[1]
+نهاية
+اجعل متن = لينكس_اقرأ_ملف(لينكس_وسيط(1))
+إن متن==لاشيء
+    ارفض("source")
+نهاية
+اجعل س = "        وإلا إن طلب[\"op\"]==\"train-chain-resident-single-zero\"\n            اجعل أمر = \"train-rows-resident-single-zero\""
+اجعل متن = بدل_وحيد(متن،س،س+"\n        وإلا إن طلب[\"op\"]==\"train-chain-resident-single-fused\"\n            اجعل أمر = \"train-rows-resident-single-fused\"")
+اجعل س = " أو وضع==\"train-chain-resident-single-zero\"\n    تدريب_سلسلة(طلب،نموذج)"
+اجعل متن = بدل_وحيد(متن،س،" أو وضع==\"train-chain-resident-single-zero\" أو وضع==\"train-chain-resident-single-fused\"\n    تدريب_سلسلة(طلب،نموذج)")
+اجعل س = "اجعل صف_صفري = وضع==\"train-resident-single-zero\" أو وضع==\"train-rows-resident-single-zero\""
+اجعل متن = بدل_وحيد(متن،س،"اجعل صف_منصهر = وضع==\"train-resident-single-fused\" أو وضع==\"train-rows-resident-single-fused\"\nإن وضع==\"train-resident-single-fused\"\n    اجعل وضع = \"train-resident-single-zero\"\nوإلا إن وضع==\"train-rows-resident-single-fused\"\n    اجعل وضع = \"train-rows-resident-single-zero\"\nنهاية\n"+س)
+اجعل س = "إن صف_صفري\n    اجعل صفر_سريع = 2\nنهاية"
+اجعل متن = بدل_وحيد(متن،س،"إن صف_منصهر\n    اجعل صفر_سريع = 3\nوإلا إن صف_صفري\n    اجعل صفر_سريع = 2\nنهاية")
+اطبع متن
