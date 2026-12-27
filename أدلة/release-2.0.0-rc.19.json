@@ -1,0 +1,84 @@
+{
+  "version": "2.0.0-rc.19",
+  "integration_base": "21b161ccff17b60b3272b2405ae924b4622c5fff",
+  "main": "1.2.0",
+  "target": "Linux x86-64 FP64 CPU only, optional single-row zero accumulation",
+  "native_seed_sha256": "87e16ed8e93eb475066360d1f7a8a406d1aa586a47965b52aa9a7a997efa8584",
+  "single_zero_exe_sha256": "db30bcba6784f6432c9161d55ba31767686fd829369bbf6dac6e530c5f40071f",
+  "root_sha256": "fa2a0560af0084c4acf8ebb3bbf8b6381fd1f72a33c791c9737665b2dccf9741",
+  "independent_rebuild_exact": [
+    "seed",
+    "root",
+    "executable"
+  ],
+  "regression_exact": [
+    "اختبار_احتمالات_حد exact",
+    "اختبار_احتمالات_صفوف exact",
+    "اختبار_استدلال_منصهر exact",
+    "اختبار_استعادة_محزومة exact",
+    "اختبار_انكماش_استدلال exact",
+    "اختبار_بوابة_وحدة exact",
+    "اختبار_تصنيف exact",
+    "اختبار_جلسة_عميل exact",
+    "اختبار_حزمة_استدلال_تصنيف exact",
+    "اختبار_خام exact",
+    "اختبار_دفعة_استدلال exact",
+    "اختبار_دفعة_بوابة exact",
+    "اختبار_عميل_ثنائي exact",
+    "اختبار_فك_استدلال_أصلي exact",
+    "اختبار_مقيم_صفر exact",
+    "اختبار_مقيم_موسع_حدود exact",
+    "direct-test-atomic exact",
+    "direct-test-normal exact",
+    "direct-test-receipt exact",
+    "direct-test-train exact"
+  ],
+  "builds": [
+    "direct-test-normal built",
+    "direct-test-train built",
+    "direct-test-receipt built",
+    "direct-test-atomic built",
+    "session built",
+    "service built",
+    "receipt built",
+    "receipt-basic built",
+    "trainer built",
+    "normalize built",
+    "raw-train built",
+    "accumulated built",
+    "data built"
+  ],
+  "physical_optimizer_profiles": {
+    "first": {
+      "all_files_exact": true,
+      "seal": "fd8f20957a2bd4d2fbcd96583bea1f48c4a3170b63134f1c644834c45042af58",
+      "executable_sha256": "0d08d67ec6d5e1fecf257083793b138d9d04e9f5650631b95cbed43dfc521800"
+    },
+    "second": {
+      "all_files_exact": true,
+      "seal": "1dd2e79f9804fb4bfb365e32718df9663676309af4b5da4398314b742165e851",
+      "executable_sha256": "1cbdc6fb733cc0b395c501b8492b8ff3691c91cf3ca687fa864e1287bb0d9878"
+    },
+    "extended": {
+      "all_files_exact": true,
+      "seal": "b9d98aa82308e2b94d8d4c5872fddcc26acd35f41931fe3dfbc0aa34026e6814",
+      "executable_sha256": "d8fb16935159908211b755e1586594dc2771f479fa71c339d058ffed3a4d4cc2"
+    },
+    "parallel": {
+      "all_files_exact": true,
+      "seal": "8d3197c68707ba33c40266b0070dff50047eb0c1e3a2aad4ad2906de68af4bec",
+      "executable_sha256": "131ed519cd4ccfa92320657561b9695e8b72dfdf3cbf177091ae6dce5f7dc78a"
+    }
+  },
+  "stages": [
+    133,
+    134
+  ],
+  "natural_peer_gate_passed": false,
+  "evidence": {
+    "single-zero-map.json": "603bd1510c6d600b255b3e579decdd108c0bbdfd3f6a47facd32aa3f1958d75c",
+    "single-zero-chain.json": "3c194cdd7a3779e1ffbcc01490768e266be20440f07ffd603a724889e868a2fd",
+    "single-zero-training.json": "2e26acd1ff8c2832aad4308a45d767f8e18fe35919f8668092dadf55b257d167",
+    "single-zero-peers.json": "50582e230d00f45589bc243622397c2815f8be0e76f8a6524e625262efa315f1"
+  }
+}
