@@ -1,10 +1,18 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.23 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.24 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC23 guide](أدلة/release-2.0.0-rc.23.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC24 guide](أدلة/release-2.0.0-rc.24.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC23 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC24 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.24 operational candidate
+
+Shared AdamW restoration and composed data fingerprint: nine matched real Digits pairs (985 independent parameters × 1,024 rows), export −68.55%, one sealed update −55.01%, and four sealed updates in one request at 4.031 seconds versus 35.385 seconds for four old requests (8.78×), with unchanged fuel. Sampled VmHWM for a single update −49.49%. 10,311 exact differential fingerprint checks and matching checkpoint/rejection guards. Independent rebuild, 24 exact regression/direct tests, 13 interface builds and four true optimizer profiles. [Qualification](أدلة/release-2.0.0-rc.24.md) · [Direct benchmark](أدلة/combined-digits-restore.md).
+
+Real held-out Digits test: 739/773 (95.60%) and 773/773 class agreement with PyTorch and JAX after 112 updates, but natural peer W agreement at ≤7×10⁻¹⁸ has not passed. No general stable status, accelerator, or multi-host qualification. [Digits peer comparison](أدلة/digits-multiclass.md).
+
+The classifier interface `واجهة_تصنيف_آدم.برهان` with profile `dataset-1024` supports restore, training, and export. Existing row, parameter, and fuel bounds and prior raw paths remain intact. The following sections retain the earlier raw-training contract.
 
 ## 2.0.0-rc.23 operational candidate
 
