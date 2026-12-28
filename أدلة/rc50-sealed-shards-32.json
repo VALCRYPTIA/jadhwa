@@ -1,0 +1,493 @@
+{
+  "scope": "Staged sealed CPU FP64 training, existing bounded worker/publisher, 262144 independent parameters, 32 distinct rows (16 two-row shards), 8388608 products/update, two actual updates; no native single-call claim. Independent contract/worker/publisher replay, same diagnostic/assembler.",
+  "original": [
+    {
+      "step": 1,
+      "parameters": 262144,
+      "rows": 32,
+      "products": 8388608,
+      "state_seal": "59a148c30801b943c75867349366ed88730f386b4ed4b9660c7bc0cf22e80201",
+      "shard_seal": "4b60a512424ea794914adf4795db703fd149311cfea57431f5cab7718f12165b",
+      "gradient_seal": "2c4bbe35bb3362cad49ea1be11b873f4c56911199b44d263db548c6e925f48e1",
+      "new_state_seal": "c9c6b54466b25ae0f633671b42cc3b4cd486ce19911786f4fcd6cbb7a96d1b11",
+      "contract": {
+        "status": 0,
+        "seconds": 4.726677144994028,
+        "stdout_bytes": 337584,
+        "stderr": "",
+        "sha256": "2ecbbc7bb156d911bf224d4dff42be9a010cd64ad0631a1464ca689a60bb9648"
+      },
+      "worker_seconds": 97.09078652600874,
+      "publisher": {
+        "status": 0,
+        "seconds": 12.041507945992635,
+        "stdout_bytes": 13601,
+        "stderr": "",
+        "sha256": "f7746c746d8f3d5c3ee35490983b2f500bbb40ff549af0a65ce9b4db7def21ed"
+      },
+      "elapsed_including_guards": 237.95335972298926,
+      "high_sha256": "91f84167cc7c878ce92af893134fe482103d276061f5a4a941fa09f07186888b",
+      "low_sha256": "1cf173ae1365a294c046cacdaabd60519768e481c4e08332fdbab55b83726bf4",
+      "actual_high": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "outside_7e_18": 0,
+        "bit_exact": 262144
+      },
+      "natural_W": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "outside_7e_18": 0,
+        "bit_exact": 262144
+      },
+      "same_pair_WMV": {
+        "W": {
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "outside_7e_18": 0,
+          "bit_exact": 262144
+        },
+        "M": {
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "outside_7e_18": 0,
+          "bit_exact": 262144
+        },
+        "V": {
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "outside_7e_18": 0,
+          "bit_exact": 262144
+        }
+      },
+      "actual_WMV_sha256": "e8ae94d4126a23779128794b7edf8ccf2cbbe296aae3f82cf01b04423d61e818",
+      "guards": [
+        {
+          "case": "shard receipt order",
+          "status": 1,
+          "seconds": 5.81647204500041,
+          "stdout_bytes": 0,
+          "stderr": "gradient contract\n",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "case": "late block in last shard gradient",
+          "status": 1,
+          "seconds": 8.193174055006239,
+          "stdout_bytes": 0,
+          "stderr": "worker input digest\n",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "case": "batch crossing end",
+          "status": 1,
+          "seconds": 6.220795035012998,
+          "stdout_bytes": 0,
+          "stderr": "index or batch or step\n",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "case": "late worker receipt",
+          "status": 1,
+          "seconds": 8.739926825001021,
+          "stdout_bytes": 0,
+          "stderr": "worker receipt\n",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "case": "last output file tamper",
+          "status": 1,
+          "seconds": 9.838967193994904,
+          "stdout_bytes": 0,
+          "stderr": "output bank\n",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "case": "aggregate gradient file tamper",
+          "status": 1,
+          "seconds": 6.924246624010266,
+          "stdout_bytes": 0,
+          "stderr": "output bank\n",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "stages": {
+        "groups": {
+          "count": 64,
+          "manifest_sha256": "f35af4110baa4eeb133c38e4622190d9fb325bb0eebe8953d474c328a45ef08f",
+          "sum_seconds": 183.01943328994093,
+          "median_seconds": 2.9782702765005524
+        },
+        "assembler": {
+          "count": 48,
+          "manifest_sha256": "55cc0643565ed30a544329b4fcacf71db1f41fc7113d37436b59a4f617e5612d",
+          "sum_seconds": 91.24858120195859,
+          "median_seconds": 1.6049968185034231
+        },
+        "workers": {
+          "count": 32,
+          "manifest_sha256": "deb87f88b80669babb1c76b70a4ead09b13b174ed216c3e34297c1a53eb2733b",
+          "sum_seconds": 374.8560179619817,
+          "median_seconds": 11.683089543992537
+        }
+      }
+    },
+    {
+      "step": 2,
+      "parameters": 262144,
+      "rows": 32,
+      "products": 8388608,
+      "state_seal": "c9c6b54466b25ae0f633671b42cc3b4cd486ce19911786f4fcd6cbb7a96d1b11",
+      "shard_seal": "3c7eae8c5e45f7c1ae98ab7a9957c8d1b24049634054e367e47703e2142c25e1",
+      "gradient_seal": "7bc2e1a18b29969605a54400e74a29a52c27eb022c2c93439a0a2a46a6b048f7",
+      "new_state_seal": "3af215f32199c6da563ccccad120dddc70c4191d2f5b4487c086a178ee9f557b",
+      "contract": {
+        "status": 0,
+        "seconds": 6.0395812159986235,
+        "stdout_bytes": 337584,
+        "stderr": "",
+        "sha256": "a1a23ddeeee76f32d951e588fec3b79c33c2c626941c06229ded043377af14b7"
+      },
+      "worker_seconds": 66.15571123399423,
+      "publisher": {
+        "status": 0,
+        "seconds": 11.482485113010625,
+        "stdout_bytes": 13601,
+        "stderr": "",
+        "sha256": "431a639efe96341b83f48faee8320c11fbe5a44fd7230e58c0249027d8399f7c"
+      },
+      "elapsed_including_guards": 163.91142657199816,
+      "high_sha256": "54eac4cae94ef40f53bc98add70a458a6403222271edbeb1bf3a995011c40703",
+      "low_sha256": "0647cf16a7dd6db6dc0fdd16be61c1e713542da976812a4471bb55de3c1b7abc",
+      "actual_high": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "outside_7e_18": 0,
+        "bit_exact": 262144
+      },
+      "natural_W": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "outside_7e_18": 0,
+        "bit_exact": 262144
+      },
+      "same_pair_WMV": {
+        "W": {
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "outside_7e_18": 0,
+          "bit_exact": 262144
+        },
+        "M": {
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "outside_7e_18": 0,
+          "bit_exact": 262144
+        },
+        "V": {
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "outside_7e_18": 0,
+          "bit_exact": 262144
+        }
+      },
+      "actual_WMV_sha256": "98f57b4298c7569a3cd121f7154cc4e77e4e177700105b42cb06de1e32255d0e",
+      "guards": [],
+      "stages": {
+        "groups": {
+          "count": 64,
+          "manifest_sha256": "a8107e9eb6eac2c75c85bdcf7b76470de5c4c985a608c3e1cdcafc7ca117bf14",
+          "sum_seconds": 166.78411430302367,
+          "median_seconds": 2.2716043934997288
+        },
+        "assembler": {
+          "count": 48,
+          "manifest_sha256": "90cd200b4447fba224db3f9145587edfd522c7b987265b9ce7139efc2b52c743",
+          "sum_seconds": 110.13449287798721,
+          "median_seconds": 2.337765900498198
+        },
+        "workers": {
+          "count": 32,
+          "manifest_sha256": "e14070f0ddea7318b507794285500c0ffc2161231861f43d480edd3035aa8fb4",
+          "sum_seconds": 258.9559790299536,
+          "median_seconds": 7.776374350993137
+        }
+      }
+    }
+  ],
+  "independent": [
+    {
+      "step": 1,
+      "parameters": 262144,
+      "rows": 32,
+      "products": 8388608,
+      "state_seal": "59a148c30801b943c75867349366ed88730f386b4ed4b9660c7bc0cf22e80201",
+      "shard_seal": "4b60a512424ea794914adf4795db703fd149311cfea57431f5cab7718f12165b",
+      "gradient_seal": "2c4bbe35bb3362cad49ea1be11b873f4c56911199b44d263db548c6e925f48e1",
+      "new_state_seal": "c9c6b54466b25ae0f633671b42cc3b4cd486ce19911786f4fcd6cbb7a96d1b11",
+      "contract": {
+        "status": 0,
+        "seconds": 5.034152136999182,
+        "stdout_bytes": 337584,
+        "stderr": "",
+        "sha256": "2ecbbc7bb156d911bf224d4dff42be9a010cd64ad0631a1464ca689a60bb9648"
+      },
+      "worker_seconds": 56.732596963993274,
+      "publisher": {
+        "status": 0,
+        "seconds": 10.750978078998742,
+        "stdout_bytes": 13601,
+        "stderr": "",
+        "sha256": "f7746c746d8f3d5c3ee35490983b2f500bbb40ff549af0a65ce9b4db7def21ed"
+      },
+      "elapsed_including_guards": 168.9560263480089,
+      "high_sha256": "91f84167cc7c878ce92af893134fe482103d276061f5a4a941fa09f07186888b",
+      "low_sha256": "1cf173ae1365a294c046cacdaabd60519768e481c4e08332fdbab55b83726bf4",
+      "actual_high": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "outside_7e_18": 0,
+        "bit_exact": 262144
+      },
+      "natural_W": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "outside_7e_18": 0,
+        "bit_exact": 262144
+      },
+      "same_pair_WMV": {
+        "W": {
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "outside_7e_18": 0,
+          "bit_exact": 262144
+        },
+        "M": {
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "outside_7e_18": 0,
+          "bit_exact": 262144
+        },
+        "V": {
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "outside_7e_18": 0,
+          "bit_exact": 262144
+        }
+      },
+      "actual_WMV_sha256": "e8ae94d4126a23779128794b7edf8ccf2cbbe296aae3f82cf01b04423d61e818",
+      "guards": [
+        {
+          "case": "shard receipt order",
+          "status": 1,
+          "seconds": 4.444205994004733,
+          "stdout_bytes": 0,
+          "stderr": "gradient contract\n",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "case": "late block in last shard gradient",
+          "status": 1,
+          "seconds": 6.5694005679979455,
+          "stdout_bytes": 0,
+          "stderr": "worker input digest\n",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "case": "batch crossing end",
+          "status": 1,
+          "seconds": 5.742179330001818,
+          "stdout_bytes": 0,
+          "stderr": "index or batch or step\n",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "case": "late worker receipt",
+          "status": 1,
+          "seconds": 6.79695879900828,
+          "stdout_bytes": 0,
+          "stderr": "worker receipt\n",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "case": "last output file tamper",
+          "status": 1,
+          "seconds": 11.497745991000556,
+          "stdout_bytes": 0,
+          "stderr": "output bank\n",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "case": "aggregate gradient file tamper",
+          "status": 1,
+          "seconds": 7.125969365995843,
+          "stdout_bytes": 0,
+          "stderr": "output bank\n",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "stages": {
+        "groups": {
+          "count": 64,
+          "manifest_sha256": "f35af4110baa4eeb133c38e4622190d9fb325bb0eebe8953d474c328a45ef08f",
+          "sum_seconds": 118.05052447511116,
+          "median_seconds": 1.7633821775016258
+        },
+        "assembler": {
+          "count": 48,
+          "manifest_sha256": "55cc0643565ed30a544329b4fcacf71db1f41fc7113d37436b59a4f617e5612d",
+          "sum_seconds": 70.4478086490708,
+          "median_seconds": 1.4493794864974916
+        },
+        "workers": {
+          "count": 32,
+          "manifest_sha256": "deb87f88b80669babb1c76b70a4ead09b13b174ed216c3e34297c1a53eb2733b",
+          "sum_seconds": 224.27709608599253,
+          "median_seconds": 6.976880573500239
+        }
+      }
+    },
+    {
+      "step": 2,
+      "parameters": 262144,
+      "rows": 32,
+      "products": 8388608,
+      "state_seal": "c9c6b54466b25ae0f633671b42cc3b4cd486ce19911786f4fcd6cbb7a96d1b11",
+      "shard_seal": "3c7eae8c5e45f7c1ae98ab7a9957c8d1b24049634054e367e47703e2142c25e1",
+      "gradient_seal": "7bc2e1a18b29969605a54400e74a29a52c27eb022c2c93439a0a2a46a6b048f7",
+      "new_state_seal": "3af215f32199c6da563ccccad120dddc70c4191d2f5b4487c086a178ee9f557b",
+      "contract": {
+        "status": 0,
+        "seconds": 6.006476160997408,
+        "stdout_bytes": 337584,
+        "stderr": "",
+        "sha256": "a1a23ddeeee76f32d951e588fec3b79c33c2c626941c06229ded043377af14b7"
+      },
+      "worker_seconds": 61.35805834901112,
+      "publisher": {
+        "status": 0,
+        "seconds": 11.523500303999754,
+        "stdout_bytes": 13601,
+        "stderr": "",
+        "sha256": "431a639efe96341b83f48faee8320c11fbe5a44fd7230e58c0249027d8399f7c"
+      },
+      "elapsed_including_guards": 139.25552139399224,
+      "high_sha256": "54eac4cae94ef40f53bc98add70a458a6403222271edbeb1bf3a995011c40703",
+      "low_sha256": "0647cf16a7dd6db6dc0fdd16be61c1e713542da976812a4471bb55de3c1b7abc",
+      "actual_high": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "outside_7e_18": 0,
+        "bit_exact": 262144
+      },
+      "natural_W": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "outside_7e_18": 0,
+        "bit_exact": 262144
+      },
+      "same_pair_WMV": {
+        "W": {
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "outside_7e_18": 0,
+          "bit_exact": 262144
+        },
+        "M": {
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "outside_7e_18": 0,
+          "bit_exact": 262144
+        },
+        "V": {
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "outside_7e_18": 0,
+          "bit_exact": 262144
+        }
+      },
+      "actual_WMV_sha256": "98f57b4298c7569a3cd121f7154cc4e77e4e177700105b42cb06de1e32255d0e",
+      "guards": [],
+      "stages": {
+        "groups": {
+          "count": 64,
+          "manifest_sha256": "a8107e9eb6eac2c75c85bdcf7b76470de5c4c985a608c3e1cdcafc7ca117bf14",
+          "sum_seconds": 131.91693219300942,
+          "median_seconds": 1.925339781002549
+        },
+        "assembler": {
+          "count": 48,
+          "manifest_sha256": "90cd200b4447fba224db3f9145587edfd522c7b987265b9ce7139efc2b52c743",
+          "sum_seconds": 76.37029414996505,
+          "median_seconds": 1.5625962615013123
+        },
+        "workers": {
+          "count": 32,
+          "manifest_sha256": "e14070f0ddea7318b507794285500c0ffc2161231861f43d480edd3035aa8fb4",
+          "sum_seconds": 242.04924913802824,
+          "median_seconds": 7.251658599503571
+        }
+      }
+    }
+  ],
+  "peers": {
+    "torch": {
+      "mode": "torch",
+      "version": "2.9.1+cpu",
+      "params": 262144,
+      "rows": 32,
+      "import_seconds": 1.2229229709992069,
+      "compute_seconds": [
+        0.7381656009965809,
+        0.01932423799735261,
+        0.008654397002828773,
+        0.008974757998657878
+      ],
+      "warm_median": 0.008974757998657878,
+      "natural_W": {
+        "max_abs": 9.35015953551499e-16,
+        "mean_abs": 1.0071273748564808e-18,
+        "outside_7e_18": 3837,
+        "bit_exact": 199521
+      },
+      "high_G": {
+        "max_abs": 2.42861286636753e-17,
+        "mean_abs": 2.400869115511414e-21,
+        "outside_7e_18": 19,
+        "bit_exact": 161940
+      },
+      "loss": 4.160226728609714,
+      "W_sha256": "de0731b71de2c276c591c82ca5007b29c54ac40e8f20f720c0df4b80fbf3e59d",
+      "audit_contract": "in-memory no intermediate or sealed file transport"
+    },
+    "jax": {
+      "mode": "jax",
+      "version": "0.12.2/0.2.9",
+      "params": 262144,
+      "rows": 32,
+      "import_seconds": 0.5947984099984751,
+      "compute_seconds": [
+        1.133162218000507,
+        0.0216512650004006,
+        0.0086170460053836,
+        0.0075180479980190285
+      ],
+      "warm_median": 0.0086170460053836,
+      "natural_W": {
+        "max_abs": 1.502270530195915e-15,
+        "mean_abs": 9.204823347749004e-19,
+        "outside_7e_18": 3430,
+        "bit_exact": 244099
+      },
+      "high_G": {
+        "max_abs": 4.163336342344337e-17,
+        "mean_abs": 3.2969020325675057e-21,
+        "outside_7e_18": 31,
+        "bit_exact": 162438
+      },
+      "loss": 4.160226728609714,
+      "W_sha256": "8862de17a35b7f846d6c46ba037b918d950e5739464a280618733cf64ad4f2e1",
+      "audit_contract": "in-memory no intermediate or sealed file transport"
+    }
+  }
+}
