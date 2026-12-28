@@ -1,10 +1,14 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.49 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.50 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC49 guide](أدلة/release-2.0.0-rc.49.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC50 guide](أدلة/release-2.0.0-rc.50.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC49 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC50 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.50 research operational candidate
+
+Two consecutive staged sealed updates on **524,288 independent connected parameters across 32 layers × two rows**, plus two updates on **262,144 parameters × 32 rows** (8,388,608 parameter-row products/update). Zero mathematical high-G/W error on fixtures and independent exact replay. Optional selected native reads for 4/8 rows; four-row median 20.097→19.752 s. Native single-call envelope remains 16 rows. Peers are faster with different audit obligations; one million connected parameters is not a qualified two-step sealed profile yet. [Guide](أدلة/release-2.0.0-rc.50.md).
 
 ## 2.0.0-rc.49 research operational candidate
 
