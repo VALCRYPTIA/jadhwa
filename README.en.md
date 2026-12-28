@@ -1,10 +1,14 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.53 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.54 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC53 guide](أدلة/release-2.0.0-rc.53.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC54 guide](أدلة/release-2.0.0-rc.54.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC53 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC54 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.54 research operational candidate
+
+**2,085,120 independent connected parameters**, 64 layers and two rows (4,170,240 parameter-row products/update), two consecutive sealed actual updates and independent bit-identical replay. Zero mathematical G/W and conditional W/M/V error. Separate optional wide entry `واجهة_منسق_طبقات_واسعة.برهان`, byte-identical to the qualified executable; RC53 default unchanged. 432.910 s and independent 417.834 s; PyTorch 11.406 s and JAX 7.388 s under different audit obligations, W errors exceed 7e-18. No fuel increase or universal stability claim. [Guide](أدلة/release-2.0.0-rc.54.md).
 
 ## 2.0.0-rc.53 research operational candidate
 
