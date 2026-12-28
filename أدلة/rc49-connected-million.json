@@ -1,0 +1,394 @@
+{
+  "scope": "CPU x86-64 FP64 connected layer diagnostic, one actual optimizer update, not sealed integrated training",
+  "original": {
+    "complete": true,
+    "shape": [
+      64,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128
+    ],
+    "parameters": 1048576,
+    "rows": 2,
+    "products": 2097152,
+    "softmax": {
+      "label": "delta",
+      "status": 0,
+      "seconds": 0.005345504003344104,
+      "stdout_bytes": 8194,
+      "stderr": "",
+      "hashes": [
+        "3ce62d7fca0c3a15799fca8bc762b07a221cf5eb1b08599215f87d53115065cf",
+        "5f8ace40f75479642557c112ae4def03000be396747346bb930b6dd8944c689a"
+      ]
+    },
+    "actual_high": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "outside_7e_18": 0,
+      "bit_exact": 1048576
+    },
+    "high_sha256": "25fe1ab25ed9ed8c61bdc123fa9e5365231a4d4e0dc14b13326ece06869b4aef",
+    "low_sha256": "a7646a0180cbc21ef05eb1002ff163abaaff1cff8d746cb965d5645c31798361",
+    "natural_W": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "outside_7e_18": 0,
+      "bit_exact": 1048576
+    },
+    "same_pair_WMV": {
+      "W": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "outside_7e_18": 0,
+        "bit_exact": 1048576
+      },
+      "M": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "outside_7e_18": 0,
+        "bit_exact": 1048576
+      },
+      "V": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "outside_7e_18": 0,
+        "bit_exact": 1048576
+      }
+    },
+    "actual_WMV_sha256": "4f160fb258b7456c0366a046117cd0ae321dc917d50cfd78e68cfcd9eb0bffd6",
+    "gradient_seconds": 4.512208759995701,
+    "optimizer_seconds": 1.9190997480036458,
+    "artifact_counts": {
+      "forward": 64,
+      "backward": 64,
+      "blocks": 256
+    },
+    "artifact_manifest_sha256": {
+      "forward": "751ac0235bf4babd9a9f18a186a01838b06d601c77247820d985e55988807207",
+      "backward": "15adfebe4b3a60910127fc0d055d09c275832a7e34f6b30992023833ee9b4c68",
+      "blocks": "af9296d6c443370c6a82cf5888a5ab1fde3d3a9250be83155b8810c76c543944"
+    }
+  },
+  "independent": {
+    "complete": true,
+    "shape": [
+      64,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128
+    ],
+    "parameters": 1048576,
+    "rows": 2,
+    "products": 2097152,
+    "softmax": {
+      "label": "delta",
+      "status": 0,
+      "seconds": 0.005109698999149259,
+      "stdout_bytes": 8194,
+      "stderr": "",
+      "hashes": [
+        "3ce62d7fca0c3a15799fca8bc762b07a221cf5eb1b08599215f87d53115065cf",
+        "5f8ace40f75479642557c112ae4def03000be396747346bb930b6dd8944c689a"
+      ]
+    },
+    "actual_high": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "outside_7e_18": 0,
+      "bit_exact": 1048576
+    },
+    "high_sha256": "25fe1ab25ed9ed8c61bdc123fa9e5365231a4d4e0dc14b13326ece06869b4aef",
+    "low_sha256": "a7646a0180cbc21ef05eb1002ff163abaaff1cff8d746cb965d5645c31798361",
+    "natural_W": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "outside_7e_18": 0,
+      "bit_exact": 1048576
+    },
+    "same_pair_WMV": {
+      "W": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "outside_7e_18": 0,
+        "bit_exact": 1048576
+      },
+      "M": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "outside_7e_18": 0,
+        "bit_exact": 1048576
+      },
+      "V": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "outside_7e_18": 0,
+        "bit_exact": 1048576
+      }
+    },
+    "actual_WMV_sha256": "4f160fb258b7456c0366a046117cd0ae321dc917d50cfd78e68cfcd9eb0bffd6",
+    "gradient_seconds": 4.527222267002799,
+    "optimizer_seconds": 2.1824417790048756,
+    "artifact_counts": {
+      "forward": 64,
+      "backward": 64,
+      "blocks": 256
+    },
+    "artifact_manifest_sha256": {
+      "forward": "751ac0235bf4babd9a9f18a186a01838b06d601c77247820d985e55988807207",
+      "backward": "15adfebe4b3a60910127fc0d055d09c275832a7e34f6b30992023833ee9b4c68",
+      "blocks": "af9296d6c443370c6a82cf5888a5ab1fde3d3a9250be83155b8810c76c543944"
+    }
+  },
+  "peers": {
+    "403-peer524": {
+      "torch": {
+        "mode": "torch",
+        "version": "2.9.1+cpu",
+        "params": 524288,
+        "rows": 2,
+        "import_seconds": 0.9608393349990365,
+        "compute_seconds": [
+          0.6454697880035383,
+          0.017182446004881058,
+          0.01364863000344485,
+          0.03767903600237332
+        ],
+        "warm_median": 0.017182446004881058,
+        "natural_W": {
+          "max_abs": 6.288372600415926e-16,
+          "mean_abs": 3.618558781617159e-19,
+          "outside_7e_18": 1626,
+          "bit_exact": 428767
+        },
+        "high_G": {
+          "max_abs": 6.071532165918825e-18,
+          "mean_abs": 8.527377099798648e-22,
+          "outside_7e_18": 0,
+          "bit_exact": 388359
+        },
+        "loss": 4.85304550448196,
+        "W_sha256": "749866262205e6cbdb2b88136b263a57c6073ecc9a8cd7d29f155914848506fe",
+        "audit_contract": "in-memory no intermediate or sealed file transport"
+      },
+      "jax": {
+        "mode": "jax",
+        "version": "0.12.2/0.2.9",
+        "params": 524288,
+        "rows": 2,
+        "import_seconds": 0.4636158360008267,
+        "compute_seconds": [
+          0.5184401860024082,
+          0.01958925799408462,
+          0.015356484000221826,
+          0.014815647999057546
+        ],
+        "warm_median": 0.015356484000221826,
+        "natural_W": {
+          "max_abs": 1.2117043479697998e-15,
+          "mean_abs": 1.508841999318797e-19,
+          "outside_7e_18": 1596,
+          "bit_exact": 505341
+        },
+        "high_G": {
+          "max_abs": 8.456776945386935e-18,
+          "mean_abs": 5.882917426236124e-22,
+          "outside_7e_18": 1,
+          "bit_exact": 388236
+        },
+        "loss": 4.85304550448196,
+        "W_sha256": "768601c24a9e38bc57ed5371631ff2e817739c3b40169967bd2c5a1c04a0acce",
+        "audit_contract": "in-memory no intermediate or sealed file transport"
+      }
+    },
+    "404-peer-million": {
+      "torch": {
+        "mode": "torch",
+        "version": "2.9.1+cpu",
+        "params": 1048576,
+        "rows": 2,
+        "import_seconds": 0.7714310009978362,
+        "compute_seconds": [
+          0.685176238999702,
+          0.07535487099812599,
+          0.02612711699475767,
+          0.02403457100444939
+        ],
+        "warm_median": 0.02612711699475767,
+        "natural_W": {
+          "max_abs": 2.5673907444456745e-16,
+          "mean_abs": 2.641320213131687e-19,
+          "outside_7e_18": 1932,
+          "bit_exact": 884762
+        },
+        "high_G": {
+          "max_abs": 5.551115123125783e-17,
+          "mean_abs": 4.958839610470338e-22,
+          "outside_7e_18": 2,
+          "bit_exact": 783283
+        },
+        "loss": 4.846789003916431,
+        "W_sha256": "2fc5e20644c0ea9a9b15c1e8a9542a362b707cbf862838a35a10c13af6a9aabc",
+        "audit_contract": "in-memory no intermediate or sealed file transport"
+      },
+      "jax": {
+        "mode": "jax",
+        "version": "0.12.2/0.2.9",
+        "params": 1048576,
+        "rows": 2,
+        "import_seconds": 0.5354075680079404,
+        "compute_seconds": [
+          0.8966458289942238,
+          0.03931450200616382,
+          0.03533609400619753,
+          0.027915263010072522
+        ],
+        "warm_median": 0.03533609400619753,
+        "natural_W": {
+          "max_abs": 6.401129626354418e-16,
+          "mean_abs": 9.353953629160175e-20,
+          "outside_7e_18": 2080,
+          "bit_exact": 1030528
+        },
+        "high_G": {
+          "max_abs": 5.551115123125783e-17,
+          "mean_abs": 3.2441510781304743e-22,
+          "outside_7e_18": 4,
+          "bit_exact": 784083
+        },
+        "loss": 4.846789003916429,
+        "W_sha256": "0bbbac069445cc262608b6c2c39133b5fb4eb7585655707d488152f0743b748f",
+        "audit_contract": "in-memory no intermediate or sealed file transport"
+      }
+    }
+  },
+  "independent_build": {
+    "runtime.برهان": "0e9e15f4b67c74806dab983e05f0e66db08b00c29e75f4b838265a75cc69af2b",
+    "runtime.hex": "42bbe743ec820506946356a750b9629c58fb66c70038b04df77257d52fd4c0ad",
+    "compiler-compressed.برهان": "36a754e6b0754ada36109c53b920ffe4ca9e1775273176947e9dc31c5d6ba521",
+    "seed": "a6b230798c1d2f952ff7b76ac74c1f86bb926b915aded01d71de986da6c04743",
+    "coordinator": "053dc30e3081acaa4fccb3a0bc2e042a33020ffb0e61c57c6cd1750326146559"
+  }
+}
