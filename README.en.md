@@ -1,12 +1,16 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.65 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.66 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC65 guide](أدلة/release-2.0.0-rc.65.md) · [Historical repeated-batch SGD/MSE envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC66 guide](أدلة/release-2.0.0-rc.66.md) · [Historical repeated-batch SGD/MSE envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC65 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC66 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
 
-## 2.0.0-rc.65 operational candidate
+## 2.0.0-rc.66 operational candidate
+
+**8,340,480 independent connected parameters | two distinct physical rows per update | 16,680,960 parameter-row products per update.** Four actual consecutive updates in each of two independently rebuilt profiles across 256 layers and four sectors, from generation zero at LR 0.0001, not a continuation of RC65's high-rate trajectory. All five raw banks and responses bit-identical; zero mathematical G/W and conditional W/M/V error versus Decimal80/160 at every step. 66,723,840 products across four updates (not independent parameters). Pre-update loss 5.192857→5.184150; execution times 1045.791 and 1018.630 s (separate observations). [RC66 guide](أدلة/release-2.0.0-rc.66.md). Low-rate peer comparison underway; no universal stability or accelerator claim.
+
+## 2.0.0-rc.65 operational candidate (historical)
 
 **8,340,480 independent connected parameters | two distinct physical rows per update | 16,680,960 parameter-row products per update.** Three actual consecutive updates across 256 layers and four sectors at LR 0.02; gradients, weights and conditional moments were bit-exact against the mathematical reference in two independent builds. The 50,042,880 products across three updates are not independent parameters. The fourth update on this high-rate trajectory failed closed without publication. [Release guide](أدلة/release-2.0.0-rc.65.md) · [Actual PyTorch and JAX comparison](توثيق/مقارنة-ثلاث-خطوات-رباعية.md).
 
