@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.47 — 2026-12-28 (optional direct-part / staged eight-row research candidate, CPU FP64, not stable)
+
+- 364/366: staged sealed eight-row consecutive actual updates on 262,144 independent parameters, all W/G mathematically bit-exact and independently replayed, six reject guards.
+- 365/368/369/373–375: native direct-part four-row removes 20 MiB transport, exact independent replay and legacy compatibility incl RC46/RC44. Three matched interleaved cold A/B pairs, 22.673→19.930 s median, 12.10% lower time; family PSS 553223→546735 KiB median. No native eight-row claim. [Guide](أدلة/release-2.0.0-rc.47.md).
+
 ## 2.0.0-rc.46 — 2026-12-28 (optional native four-row research candidate, CPU FP64, not stable)
 
 - 358, 361–363: native single-call sealed four-row updates, exact independent build and replay; zero mathematical W/G, 4 fail-closed guards, 14 legacy cases and exact earlier RC44 native rerun. Original fuel and child limits retained; reversible seed compression stays within source bound. Observed native 24.726/23.747 s, independent 21.899/21.776 s; prior staged path remains faster in observed runs. [Guide](أدلة/release-2.0.0-rc.46.md).

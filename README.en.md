@@ -1,10 +1,14 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.46 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.47 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC46 guide](أدلة/release-2.0.0-rc.46.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC47 guide](أدلة/release-2.0.0-rc.47.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC46 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC47 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.47 research operational candidate
+
+Native direct-part 262,144 parameters × four rows, and staged eight-row qualification. Two consecutive physical updates each, zero mathematical G/W error and independently exact replay. Three interleaved same-contract native pairs: 22.673→19.930 s median (12.10% lower time, 3/3 wins), removing 20 MiB worker payload transport; median family PSS 553223→546735 KiB. Staged eight rows means 2,097,152 parameter-row products/update, not a native eight-row claim. Previous optional profiles, RC38 default and stable 1.2.0 retained. [Guide](أدلة/release-2.0.0-rc.47.md).
 
 ## 2.0.0-rc.46 research operational candidate
 
