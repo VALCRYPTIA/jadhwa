@@ -1,0 +1,52 @@
+{
+  "scope": "two independently built actual combined profiles, 529920 independent parameters x2 rows, 256 layers, CPU0-3; file modification wall timestamps bound approximate phases only, not direct instrumentation; G/W exact Decimal80/160 and both full banks/receipt match; no cap/guard/source change",
+  "pairs": [
+    {
+      "combined": {
+        "seconds": 130.3028984949924,
+        "phase_boundaries": {
+          "start_to_first_write": 34.806627738,
+          "first_to_last_write": 54.543078712,
+          "last_write_to_return": 40.953274075,
+          "child_user": 146.815669,
+          "child_sys": 3.6141,
+          "output_files": 1280
+        },
+        "raw_bank_hashes": {
+          "G_high": "c742b63245620032344eea1be27caa4fefe9a11b257e7cda2d97c19640003e73",
+          "G_low": "29ca7d8d2d4fa2bc8dd0c0dc8a80aff5699085ecda151b16109c2c95c6bef5ed",
+          "W": "e128f93f342e829fbfaf5e3f36f259ee8e5f352d1ab48340a45fe3a16412fe2a",
+          "M": "552d2f23c644122886f160cb8f181fbe039d51d14990f78b2d0671b3ff7780d4",
+          "V": "81515c4ceca40c19150b1155d620b0630a8f8c25c4e42088fc57d5de62420439"
+        },
+        "response_sha256": "9271100abf91d0e8de4174144770ccd430e3ddad1b060e5c9bec6597a9fe747e",
+        "fixture_sha256": "bddad20f5c12ec2bf672ceebe9db501f6e10940cb9fcf052ae370b0e62554f2f"
+      }
+    },
+    {
+      "combined": {
+        "seconds": 128.56258013099432,
+        "phase_boundaries": {
+          "start_to_first_write": 33.905779749,
+          "first_to_last_write": 53.619046117,
+          "last_write_to_return": 41.0377575,
+          "child_user": 144.626032,
+          "child_sys": 3.4806760000000003,
+          "output_files": 1280
+        },
+        "raw_bank_hashes": {
+          "G_high": "c742b63245620032344eea1be27caa4fefe9a11b257e7cda2d97c19640003e73",
+          "G_low": "29ca7d8d2d4fa2bc8dd0c0dc8a80aff5699085ecda151b16109c2c95c6bef5ed",
+          "W": "e128f93f342e829fbfaf5e3f36f259ee8e5f352d1ab48340a45fe3a16412fe2a",
+          "M": "552d2f23c644122886f160cb8f181fbe039d51d14990f78b2d0671b3ff7780d4",
+          "V": "81515c4ceca40c19150b1155d620b0630a8f8c25c4e42088fc57d5de62420439"
+        },
+        "response_sha256": "9271100abf91d0e8de4174144770ccd430e3ddad1b060e5c9bec6597a9fe747e",
+        "fixture_sha256": "bddad20f5c12ec2bf672ceebe9db501f6e10940cb9fcf052ae370b0e62554f2f"
+      }
+    }
+  ],
+  "median": {
+    "combined": 129.43273931299336
+  }
+}
