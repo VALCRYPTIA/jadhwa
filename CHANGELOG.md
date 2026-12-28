@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.38 — 2026-12-28 (optional native packed bank reader, CPU FP64 candidate, not stable)
+
+- 282–286: native reader 1151, exact wide and narrow replies, 65K×10 median 0.308→0.259 s; direct and resealed malformed guards; external mathematical sensitivity comparison, not operational W parity.
+- 287–289: independent rebuild and exact replay, 27 regressions, 13 builds, four optimizer profiles, 112 updates in 36.976 s, three sealed cold peer rotations. Natural W gate open; stable 1.2.0 frozen. [Guide](أدلة/release-2.0.0-rc.38.md).
+
 ## 2.0.0-rc.37 — 2026-12-28 (optional native canonical seal and wide mathematical audit, CPU FP64 candidate, not stable)
 
 - 275–278: native SHA256 chain 1145, 28 direct checks; exact 65K×10 matched responses, median 0.548→0.336 s; seven narrow responses exact and wide mathematical gradient/optimizer audit. Natural W gate open.
