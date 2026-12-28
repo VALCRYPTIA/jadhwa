@@ -1,5 +1,11 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.63 — 2026-12-28 (four actual connected 4.170M updates in separate low-rate fixture; CPU FP64, not stable)
+
+- 540/541: four consecutive actual updates from generation zero at LR 0.0001, independent exact replay and fresh mathematical oracles. All five raw bank hashes and publication responses identical; pre-update loss decreases modestly. RC62 larger first-update proof unchanged. [Guide](أدلة/release-2.0.0-rc.63.md).
+- 545: exact same-seed two-sector native variance matched first/resumed 4.17M trials, median 4.23%/9.31% lower. Optional, same numerical contract. 591 actual selected low-rate forward diagnostic, no publication or causal claim.
+- 592: Merkle generic-parser comparison correction against the optimized legacy reader; optimized baseline is faster, despite smaller Merkle messages. 589 native digest catalog full-step comparison also shows no material gain; neither becomes a default. [Supplement](أدلة/rc63-matched-variance-and-audit-correction.json).
+
 ## 2.0.0-rc.62 — 2026-12-28 (actual 8.340M connected parameters, 256 layers, four sectors, CPU FP64, not stable)
 
 - 529/533/544: actual first sealed update and independent exact replay, 8,340,480 independently stored connected FP64 parameters, two distinct rows, 16,680,960 parameter-row products. Five raw banks and publication response identical; mathematical G/W and conditional W/M/V bit-exact. Peers measured on same initial fixture with lighter audit; both exceed strict W gate. No source or cap changes, no second update or stable claim. [Guide](أدلة/release-2.0.0-rc.62.md).

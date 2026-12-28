@@ -1,10 +1,14 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.62 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.63 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC62 guide](أدلة/release-2.0.0-rc.62.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC63 guide](أدلة/release-2.0.0-rc.63.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC62 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC63 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.63 research operational candidate
+
+**Four actual consecutive updates on 4,170,240 independently stored connected parameters**, 128 layers, two distinct rows, LR 0.0001 in a separate fixture starting at generation zero. Two bit-identical independent runs, 33,361,920 parameter-row products across four updates (not independent parameter count); pre-update loss 5.190815→5.182125. Observed 1137.898 and 1160.336 s separately. RC62 remains the larger single-update proof. A separate native variance two-sector matched trial reduced median first/resumed step time by 4.23%/9.31% with exact banks and receipts. [Guide](أدلة/release-2.0.0-rc.63.md).
 
 ## 2.0.0-rc.62 research operational candidate
 
