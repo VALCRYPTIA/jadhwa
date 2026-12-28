@@ -1,10 +1,14 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.55 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.56 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC55 guide](أدلة/release-2.0.0-rc.55.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC56 guide](أدلة/release-2.0.0-rc.56.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC55 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC56 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.56 research operational candidate
+
+Four actual consecutive sealed updates on 2,085,120 connected parameters, 64 layers and two rows; 612.920 s and independent replay 608.418 s. All mathematical W and conditional W/M/V bit-exact; step-4 G maximum 1.515e-27, zero above 7e-18. PyTorch 20.370 s and JAX 15.976 s have lighter audit obligations and exceed the W gate. [Guide](أدلة/release-2.0.0-rc.56.md). [Segmented boundary proof](أدلة/segmented-boundary-proof.md) is small-scale experimental, not 4.17M training.
 
 ## 2.0.0-rc.55 research operational candidate
 

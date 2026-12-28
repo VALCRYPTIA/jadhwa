@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.56 — 2026-12-28 (four actual wide connected updates, optional CPU FP64, not stable)
+
+- 463/468/469: four actual 2.085M updates plus independent exact replay; W and conditional W/M/V bit-exact, step 4 G 1.515e-27 below gate. Four peer actual updates show faster compute with different audit and W errors above gate. 464 exact matched first-update A/B, 14.45% lower median.
+- 472–477: separate root and bridge research; 24 actual small 2-segment updates match unsegmented raw banks. No operating change or 4.17M actual training. [Guide](أدلة/release-2.0.0-rc.56.md).
+
 ## 2.0.0-rc.55 — 2026-12-28 (selective optional wide Adam preflight, CPU FP64, not stable)
 
 - 455–458/462: selective variance scan, exact fallback, seven regressions and independent executable rebuild. Three 524K matched pairs 24.33% lower median, two actual 2.085M updates plus independent exact replay, four zero-output guards. RC53 default unchanged. [Guide](أدلة/release-2.0.0-rc.55.md).
