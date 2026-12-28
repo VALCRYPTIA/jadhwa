@@ -1,0 +1,2257 @@
+{
+  "scope": "Optional separate Burhan profiles, experimental qualification only; no default/RC version change and no new capacity or speed claim.",
+  "date": "2026-12-28",
+  "sources": {
+    "منسق_قطاع_تباين.برهان": "8f29544e0b6fb4f02a6c621ef1fd1a582236f28e",
+    "أطفال_قطاع_تباين.برهان": "bc385c11b39dcba5a3a0c8285d4a532d66fa7d0b",
+    "منسق_قطاع_مراجعة.برهان": "ef7191c35884eea79ca47ffe1f8914fea5201a30",
+    "أطفال_قطاع_مراجعة.برهان": "284bb450b9d79d9cc1e822c3dfa7375acef0c779",
+    "طبقات_أطفال_مراجعة.برهان": "6b4820e21da7cdbba9a3e1a50346db3c8a7e3ead",
+    "أدوات/ملف_منسق_طبقات_مراجعة.برهان": "21cbc5a5f7a806f517d40ced78078abaf217c931",
+    "اختبارات/اختبار_تدقيق_سداسي_أصلي.برهان": "db35591c108152cc417dd1d5724eff4ae74a1c97",
+    "واجهة_منسق_طبقات_مراجعة.برهان": "375a35fbb7fb2c4febce6ed8a3bed4fdf0315497"
+  },
+  "builds": {
+    "review": {
+      "seed_sha256": "c341a1080f5890b8e0f66ec2829682075e4c326186559341650845e3fad1d93e",
+      "standalone_sha256": "7397c95134f75a0ff5896415167c8e4227fa6f9f205bba30a2c7e006a3bb3ab8",
+      "probe_sha256": "c292fc1721042a88ea208d2c19184b01d04c897c6c92beb25e020dbf29afaa61",
+      "segmented_sha256": "141c649ebcd9344088f41a5501e9bff89c89ab5424ed94261997144640428404"
+    },
+    "variance": {
+      "seed_sha256": "f04d322452b95cd08ec3e2665b54d7423bf6a789ab649e17f11361fe3df66962",
+      "segmented_sha256": "f8ba03ef4e528940aeb8b12f8bec8fca8a6dcd2dcd93ba60e3a81faa8128fce3"
+    }
+  },
+  "qualification": {
+    "stage510-native-review-test": [
+      {
+        "case": "0",
+        "count": 1,
+        "mode": 1,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "0",
+        "count": 1,
+        "mode": 2,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "9223372036854775808",
+        "count": 1,
+        "mode": 1,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "9223372036854775808",
+        "count": 1,
+        "mode": 2,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "1",
+        "count": 1,
+        "mode": 1,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "1",
+        "count": 1,
+        "mode": 2,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "9223372036854775809",
+        "count": 1,
+        "mode": 1,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "9223372036854775809",
+        "count": 1,
+        "mode": 2,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "4607182418800017408",
+        "count": 1,
+        "mode": 1,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "4607182418800017408",
+        "count": 1,
+        "mode": 2,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "13830554455654793216",
+        "count": 1,
+        "mode": 1,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "13830554455654793216",
+        "count": 1,
+        "mode": 2,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "9218868437227405311",
+        "count": 1,
+        "mode": 1,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "9218868437227405311",
+        "count": 1,
+        "mode": 2,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "18442240474082181119",
+        "count": 1,
+        "mode": 1,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "18442240474082181119",
+        "count": 1,
+        "mode": 2,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "9218868437227405312",
+        "count": 1,
+        "mode": 1,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "9218868437227405312",
+        "count": 1,
+        "mode": 2,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "18442240474082181120",
+        "count": 1,
+        "mode": 1,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "18442240474082181120",
+        "count": 1,
+        "mode": 2,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "9221120237041090560",
+        "count": 1,
+        "mode": 1,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "9221120237041090560",
+        "count": 1,
+        "mode": 2,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "uppercase",
+        "count": 1,
+        "mode": 1,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "invalid char",
+        "count": 1,
+        "mode": 1,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "wrong length",
+        "count": 1,
+        "mode": 1,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "129 cells",
+        "count": 129,
+        "mode": 1,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "full 32768",
+        "count": 32768,
+        "mode": 1,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "late infinity",
+        "count": 32768,
+        "mode": 1,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "uppercase",
+        "count": 1,
+        "mode": 2,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "invalid char",
+        "count": 1,
+        "mode": 2,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "wrong length",
+        "count": 1,
+        "mode": 2,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "129 cells",
+        "count": 129,
+        "mode": 2,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "full 32768",
+        "count": 32768,
+        "mode": 2,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "late infinity",
+        "count": 32768,
+        "mode": 2,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      }
+    ],
+    "stage530-review-independent": [
+      {
+        "case": "0",
+        "count": 1,
+        "mode": 1,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "0",
+        "count": 1,
+        "mode": 2,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "9223372036854775808",
+        "count": 1,
+        "mode": 1,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "9223372036854775808",
+        "count": 1,
+        "mode": 2,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "1",
+        "count": 1,
+        "mode": 1,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "1",
+        "count": 1,
+        "mode": 2,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "9223372036854775809",
+        "count": 1,
+        "mode": 1,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "9223372036854775809",
+        "count": 1,
+        "mode": 2,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "4607182418800017408",
+        "count": 1,
+        "mode": 1,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "4607182418800017408",
+        "count": 1,
+        "mode": 2,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "13830554455654793216",
+        "count": 1,
+        "mode": 1,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "13830554455654793216",
+        "count": 1,
+        "mode": 2,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "9218868437227405311",
+        "count": 1,
+        "mode": 1,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "9218868437227405311",
+        "count": 1,
+        "mode": 2,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "18442240474082181119",
+        "count": 1,
+        "mode": 1,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "18442240474082181119",
+        "count": 1,
+        "mode": 2,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "9218868437227405312",
+        "count": 1,
+        "mode": 1,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "9218868437227405312",
+        "count": 1,
+        "mode": 2,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "18442240474082181120",
+        "count": 1,
+        "mode": 1,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "18442240474082181120",
+        "count": 1,
+        "mode": 2,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "9221120237041090560",
+        "count": 1,
+        "mode": 1,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "9221120237041090560",
+        "count": 1,
+        "mode": 2,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "uppercase",
+        "count": 1,
+        "mode": 1,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "invalid char",
+        "count": 1,
+        "mode": 1,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "wrong length",
+        "count": 1,
+        "mode": 1,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "129 cells",
+        "count": 129,
+        "mode": 1,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "full 32768",
+        "count": 32768,
+        "mode": 1,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "late infinity",
+        "count": 32768,
+        "mode": 1,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "uppercase",
+        "count": 1,
+        "mode": 2,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "invalid char",
+        "count": 1,
+        "mode": 2,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "wrong length",
+        "count": 1,
+        "mode": 2,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      },
+      {
+        "case": "129 cells",
+        "count": 129,
+        "mode": 2,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "full 32768",
+        "count": 32768,
+        "mode": 2,
+        "expected": true,
+        "status": 0,
+        "stdout": "valid\n",
+        "stderr": ""
+      },
+      {
+        "case": "late infinity",
+        "count": 32768,
+        "mode": 2,
+        "expected": false,
+        "status": 0,
+        "stdout": "invalid\n",
+        "stderr": ""
+      }
+    ],
+    "stage531-segmented-native-review/actual": {
+      "scope": "actual file-based two-segment numerical proof; 2 rows, 4 consecutive actual updates per shape; independent oracle and unsegmented comparison",
+      "results": [
+        {
+          "shape": [
+            3,
+            4,
+            5,
+            4,
+            2
+          ],
+          "parameters": 75,
+          "step": 1,
+          "elapsed": 7.164385370007949,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 225
+          },
+          "stdout_sha256": "944de3ad592c8032e4d54757e530979abb0b33225826e217ae2bc9abd76a3368"
+        },
+        {
+          "shape": [
+            3,
+            4,
+            5,
+            4,
+            2
+          ],
+          "parameters": 75,
+          "step": 2,
+          "elapsed": 6.554030566010624,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 225
+          },
+          "stdout_sha256": "2fdefcf1d2373aa062225fc3a5c5593c9381d22805057b4318220d2987fd0200"
+        },
+        {
+          "shape": [
+            3,
+            4,
+            5,
+            4,
+            2
+          ],
+          "parameters": 75,
+          "step": 3,
+          "elapsed": 7.087250309006777,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 225
+          },
+          "stdout_sha256": "7e213c1857f3f6cfac5146dadf23cef845753f129aa0bbc8b34f3a57ed557758"
+        },
+        {
+          "shape": [
+            3,
+            4,
+            5,
+            4,
+            2
+          ],
+          "parameters": 75,
+          "step": 4,
+          "elapsed": 6.82465071300976,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 225
+          },
+          "stdout_sha256": "95404ad45cbde7b1de79b1013477b7f1a564e7a14961d26bd02d696f509fa7ae"
+        },
+        {
+          "shape": [
+            8,
+            16,
+            16,
+            16,
+            4
+          ],
+          "parameters": 756,
+          "step": 1,
+          "elapsed": 6.134295722993556,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 2268
+          },
+          "stdout_sha256": "87194fdb36eb21d9f2fb01cfa036e5a16fbcd512e2dfd56adfac4f7e221e93ed"
+        },
+        {
+          "shape": [
+            8,
+            16,
+            16,
+            16,
+            4
+          ],
+          "parameters": 756,
+          "step": 2,
+          "elapsed": 6.09354528800759,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 2268
+          },
+          "stdout_sha256": "d33328f0e86dfa9e703df2a3b5d3005237acc85b570080051ea4f60d7890cd71"
+        },
+        {
+          "shape": [
+            8,
+            16,
+            16,
+            16,
+            4
+          ],
+          "parameters": 756,
+          "step": 3,
+          "elapsed": 6.268078173001413,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 2268
+          },
+          "stdout_sha256": "84ec271583a74df6ec178816b8f0e0d614b9130ad8ad0328348eafe589a544dd"
+        },
+        {
+          "shape": [
+            8,
+            16,
+            16,
+            16,
+            4
+          ],
+          "parameters": 756,
+          "step": 4,
+          "elapsed": 6.606005408000783,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 2268
+          },
+          "stdout_sha256": "d57a2bb658d05461af4aa974a18c81d90ef8eb6d0445b7a2eecb489dd1b078c5"
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 1,
+          "elapsed": 6.668955290006124,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "stdout_sha256": "7ea561b4f6fade10a1d02e09474823073e34201c1fc0b5525dc190adccc63e5d"
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 2,
+          "elapsed": 6.516991323995171,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "stdout_sha256": "32ccf753396c47c48a3f45bd909ab2a13858e2ca6bf08a837e9345b54afa46f7"
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 3,
+          "elapsed": 5.78459025399934,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "stdout_sha256": "0f703c0485ad97dccd4ea81d5003a0788744affdcab3b4713cc47f07b053c514"
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 4,
+          "elapsed": 5.984090197001933,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "stdout_sha256": "336d886ad6bd4f9fa558b87a8b31377c0d9330cbb92187be738f4f81e1032fa3"
+        }
+      ]
+    },
+    "stage531-segmented-native-review/independent": {
+      "scope": "actual file-based two-segment numerical proof; 2 rows, 4 consecutive actual updates per shape; independent oracle and unsegmented comparison",
+      "results": [
+        {
+          "shape": [
+            3,
+            4,
+            5,
+            4,
+            2
+          ],
+          "parameters": 75,
+          "step": 1,
+          "elapsed": 6.528934469999513,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 225
+          },
+          "stdout_sha256": "944de3ad592c8032e4d54757e530979abb0b33225826e217ae2bc9abd76a3368"
+        },
+        {
+          "shape": [
+            3,
+            4,
+            5,
+            4,
+            2
+          ],
+          "parameters": 75,
+          "step": 2,
+          "elapsed": 5.885377390004578,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 225
+          },
+          "stdout_sha256": "2fdefcf1d2373aa062225fc3a5c5593c9381d22805057b4318220d2987fd0200"
+        },
+        {
+          "shape": [
+            3,
+            4,
+            5,
+            4,
+            2
+          ],
+          "parameters": 75,
+          "step": 3,
+          "elapsed": 6.028930550004588,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 225
+          },
+          "stdout_sha256": "7e213c1857f3f6cfac5146dadf23cef845753f129aa0bbc8b34f3a57ed557758"
+        },
+        {
+          "shape": [
+            3,
+            4,
+            5,
+            4,
+            2
+          ],
+          "parameters": 75,
+          "step": 4,
+          "elapsed": 5.9540502869931515,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 225
+          },
+          "stdout_sha256": "95404ad45cbde7b1de79b1013477b7f1a564e7a14961d26bd02d696f509fa7ae"
+        },
+        {
+          "shape": [
+            8,
+            16,
+            16,
+            16,
+            4
+          ],
+          "parameters": 756,
+          "step": 1,
+          "elapsed": 5.834243581994087,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 2268
+          },
+          "stdout_sha256": "87194fdb36eb21d9f2fb01cfa036e5a16fbcd512e2dfd56adfac4f7e221e93ed"
+        },
+        {
+          "shape": [
+            8,
+            16,
+            16,
+            16,
+            4
+          ],
+          "parameters": 756,
+          "step": 2,
+          "elapsed": 3.3217648889985867,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 2268
+          },
+          "stdout_sha256": "d33328f0e86dfa9e703df2a3b5d3005237acc85b570080051ea4f60d7890cd71"
+        },
+        {
+          "shape": [
+            8,
+            16,
+            16,
+            16,
+            4
+          ],
+          "parameters": 756,
+          "step": 3,
+          "elapsed": 3.2587680659926264,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 2268
+          },
+          "stdout_sha256": "84ec271583a74df6ec178816b8f0e0d614b9130ad8ad0328348eafe589a544dd"
+        },
+        {
+          "shape": [
+            8,
+            16,
+            16,
+            16,
+            4
+          ],
+          "parameters": 756,
+          "step": 4,
+          "elapsed": 3.2454240119986935,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 2268
+          },
+          "stdout_sha256": "d57a2bb658d05461af4aa974a18c81d90ef8eb6d0445b7a2eecb489dd1b078c5"
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 1,
+          "elapsed": 3.591363266998087,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "stdout_sha256": "7ea561b4f6fade10a1d02e09474823073e34201c1fc0b5525dc190adccc63e5d"
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 2,
+          "elapsed": 3.761753961996874,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "stdout_sha256": "32ccf753396c47c48a3f45bd909ab2a13858e2ca6bf08a837e9345b54afa46f7"
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 3,
+          "elapsed": 3.3321650340076303,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "stdout_sha256": "0f703c0485ad97dccd4ea81d5003a0788744affdcab3b4713cc47f07b053c514"
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 4,
+          "elapsed": 3.3189809049945325,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "stdout_sha256": "336d886ad6bd4f9fa558b87a8b31377c0d9330cbb92187be738f4f81e1032fa3"
+        }
+      ],
+      "guards": [
+        {
+          "case": "tampered input bank",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "layer file digest\nsector child framing\n"
+        },
+        {
+          "case": "late occupied sector output",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "layer exclusive part\nsector child framing\n"
+        },
+        {
+          "case": "trailing input",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "trailing\n"
+        },
+        {
+          "case": "swapped local headers",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "segment root binding\n"
+        }
+      ]
+    },
+    "stage543-segmented-variance-small/actual": {
+      "scope": "actual file-based two-segment numerical proof; 2 rows, 4 consecutive actual updates per shape; independent oracle and unsegmented comparison",
+      "results": [
+        {
+          "shape": [
+            3,
+            4,
+            5,
+            4,
+            2
+          ],
+          "parameters": 75,
+          "step": 1,
+          "elapsed": 3.3618472179950913,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 225
+          },
+          "stdout_sha256": "944de3ad592c8032e4d54757e530979abb0b33225826e217ae2bc9abd76a3368"
+        },
+        {
+          "shape": [
+            3,
+            4,
+            5,
+            4,
+            2
+          ],
+          "parameters": 75,
+          "step": 2,
+          "elapsed": 3.3044176590046845,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 225
+          },
+          "stdout_sha256": "2fdefcf1d2373aa062225fc3a5c5593c9381d22805057b4318220d2987fd0200"
+        },
+        {
+          "shape": [
+            3,
+            4,
+            5,
+            4,
+            2
+          ],
+          "parameters": 75,
+          "step": 3,
+          "elapsed": 3.0770472470030654,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 225
+          },
+          "stdout_sha256": "7e213c1857f3f6cfac5146dadf23cef845753f129aa0bbc8b34f3a57ed557758"
+        },
+        {
+          "shape": [
+            3,
+            4,
+            5,
+            4,
+            2
+          ],
+          "parameters": 75,
+          "step": 4,
+          "elapsed": 3.131171529996209,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 225
+          },
+          "stdout_sha256": "95404ad45cbde7b1de79b1013477b7f1a564e7a14961d26bd02d696f509fa7ae"
+        },
+        {
+          "shape": [
+            8,
+            16,
+            16,
+            16,
+            4
+          ],
+          "parameters": 756,
+          "step": 1,
+          "elapsed": 4.160318826005096,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 2268
+          },
+          "stdout_sha256": "87194fdb36eb21d9f2fb01cfa036e5a16fbcd512e2dfd56adfac4f7e221e93ed"
+        },
+        {
+          "shape": [
+            8,
+            16,
+            16,
+            16,
+            4
+          ],
+          "parameters": 756,
+          "step": 2,
+          "elapsed": 3.530699063994689,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 2268
+          },
+          "stdout_sha256": "d33328f0e86dfa9e703df2a3b5d3005237acc85b570080051ea4f60d7890cd71"
+        },
+        {
+          "shape": [
+            8,
+            16,
+            16,
+            16,
+            4
+          ],
+          "parameters": 756,
+          "step": 3,
+          "elapsed": 3.1514902069902746,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 2268
+          },
+          "stdout_sha256": "84ec271583a74df6ec178816b8f0e0d614b9130ad8ad0328348eafe589a544dd"
+        },
+        {
+          "shape": [
+            8,
+            16,
+            16,
+            16,
+            4
+          ],
+          "parameters": 756,
+          "step": 4,
+          "elapsed": 3.4315003939991584,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 2268
+          },
+          "stdout_sha256": "d57a2bb658d05461af4aa974a18c81d90ef8eb6d0445b7a2eecb489dd1b078c5"
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 1,
+          "elapsed": 3.963372836995404,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "stdout_sha256": "7ea561b4f6fade10a1d02e09474823073e34201c1fc0b5525dc190adccc63e5d"
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 2,
+          "elapsed": 3.5906610759993782,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "stdout_sha256": "32ccf753396c47c48a3f45bd909ab2a13858e2ca6bf08a837e9345b54afa46f7"
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 3,
+          "elapsed": 3.476352509998833,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "stdout_sha256": "0f703c0485ad97dccd4ea81d5003a0788744affdcab3b4713cc47f07b053c514"
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 4,
+          "elapsed": 3.551297195997904,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "stdout_sha256": "336d886ad6bd4f9fa558b87a8b31377c0d9330cbb92187be738f4f81e1032fa3"
+        }
+      ]
+    },
+    "stage543-segmented-variance-small/independent": {
+      "scope": "actual file-based two-segment numerical proof; 2 rows, 4 consecutive actual updates per shape; independent oracle and unsegmented comparison",
+      "results": [
+        {
+          "shape": [
+            3,
+            4,
+            5,
+            4,
+            2
+          ],
+          "parameters": 75,
+          "step": 1,
+          "elapsed": 3.4031193729897495,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 225
+          },
+          "stdout_sha256": "944de3ad592c8032e4d54757e530979abb0b33225826e217ae2bc9abd76a3368"
+        },
+        {
+          "shape": [
+            3,
+            4,
+            5,
+            4,
+            2
+          ],
+          "parameters": 75,
+          "step": 2,
+          "elapsed": 3.862499270006083,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 225
+          },
+          "stdout_sha256": "2fdefcf1d2373aa062225fc3a5c5593c9381d22805057b4318220d2987fd0200"
+        },
+        {
+          "shape": [
+            3,
+            4,
+            5,
+            4,
+            2
+          ],
+          "parameters": 75,
+          "step": 3,
+          "elapsed": 3.24106233198836,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 225
+          },
+          "stdout_sha256": "7e213c1857f3f6cfac5146dadf23cef845753f129aa0bbc8b34f3a57ed557758"
+        },
+        {
+          "shape": [
+            3,
+            4,
+            5,
+            4,
+            2
+          ],
+          "parameters": 75,
+          "step": 4,
+          "elapsed": 3.28056084200216,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 75
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 225
+          },
+          "stdout_sha256": "95404ad45cbde7b1de79b1013477b7f1a564e7a14961d26bd02d696f509fa7ae"
+        },
+        {
+          "shape": [
+            8,
+            16,
+            16,
+            16,
+            4
+          ],
+          "parameters": 756,
+          "step": 1,
+          "elapsed": 3.461736486002337,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 2268
+          },
+          "stdout_sha256": "87194fdb36eb21d9f2fb01cfa036e5a16fbcd512e2dfd56adfac4f7e221e93ed"
+        },
+        {
+          "shape": [
+            8,
+            16,
+            16,
+            16,
+            4
+          ],
+          "parameters": 756,
+          "step": 2,
+          "elapsed": 3.043122499002493,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 2268
+          },
+          "stdout_sha256": "d33328f0e86dfa9e703df2a3b5d3005237acc85b570080051ea4f60d7890cd71"
+        },
+        {
+          "shape": [
+            8,
+            16,
+            16,
+            16,
+            4
+          ],
+          "parameters": 756,
+          "step": 3,
+          "elapsed": 3.165830500991433,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 2268
+          },
+          "stdout_sha256": "84ec271583a74df6ec178816b8f0e0d614b9130ad8ad0328348eafe589a544dd"
+        },
+        {
+          "shape": [
+            8,
+            16,
+            16,
+            16,
+            4
+          ],
+          "parameters": 756,
+          "step": 4,
+          "elapsed": 3.108751942010713,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 756
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 2268
+          },
+          "stdout_sha256": "d57a2bb658d05461af4aa974a18c81d90ef8eb6d0445b7a2eecb489dd1b078c5"
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 1,
+          "elapsed": 3.1648789439932443,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "stdout_sha256": "7ea561b4f6fade10a1d02e09474823073e34201c1fc0b5525dc190adccc63e5d"
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 2,
+          "elapsed": 3.1504371789924335,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "stdout_sha256": "32ccf753396c47c48a3f45bd909ab2a13858e2ca6bf08a837e9345b54afa46f7"
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 3,
+          "elapsed": 3.1148137860000134,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "stdout_sha256": "0f703c0485ad97dccd4ea81d5003a0788744affdcab3b4713cc47f07b053c514"
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 4,
+          "elapsed": 3.540329794996069,
+          "all_banks_exact_to_unsegmented": true,
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "stdout_sha256": "336d886ad6bd4f9fa558b87a8b31377c0d9330cbb92187be738f4f81e1032fa3"
+        }
+      ],
+      "guards": [
+        {
+          "case": "tampered input bank",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "layer file digest\nsector child framing\n"
+        },
+        {
+          "case": "late occupied sector output",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "layer exclusive part\nsector child framing\n"
+        },
+        {
+          "case": "trailing input",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "trailing\n"
+        },
+        {
+          "case": "swapped local headers",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "segment root binding\n"
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Both profiles use a separate opcode 1168 and independently rebuilt compiler seed; do not combine them.",
+    "Nested test path import is rejected by the current compiler. In the isolated build workspace use the exact probe source at the root beside dependencies, as in both successful independent builds. No relaxation of import path protection.",
+    "Wide multi-step native review and first/resumed matched native variance trials are separately in progress. Benchmarked gains from other profiles must not be transferred to these unqualified workloads."
+  ]
+}
