@@ -1,10 +1,14 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.54 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.55 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC54 guide](أدلة/release-2.0.0-rc.54.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC55 guide](أدلة/release-2.0.0-rc.55.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC54 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC55 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.55 research operational candidate
+
+Selective variance preflight on the optional wide Adam path, same guarded fallback. At 524,288 parameters: 53.982→40.848 s (24.33% lower, three matched adaptive-wide pairs). At 2,085,120 connected parameters: two actual sealed updates and independent replay, 293.317 and 319.250 s (separate observations, not a matched RC54 speed claim). Zero mathematical G/W and conditional W/M/V error, four zero-output rejects; existing default unchanged. [Guide](أدلة/release-2.0.0-rc.55.md).
 
 ## 2.0.0-rc.54 research operational candidate
 

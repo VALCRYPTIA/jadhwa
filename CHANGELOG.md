@@ -1,5 +1,9 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.55 — 2026-12-28 (selective optional wide Adam preflight, CPU FP64, not stable)
+
+- 455–458/462: selective variance scan, exact fallback, seven regressions and independent executable rebuild. Three 524K matched pairs 24.33% lower median, two actual 2.085M updates plus independent exact replay, four zero-output guards. RC53 default unchanged. [Guide](أدلة/release-2.0.0-rc.55.md).
+
 ## 2.0.0-rc.54 — 2026-12-28 (isolated wide connected 2.085M, CPU FP64, not stable)
 
 - 437/442/443/449: initial second-step rejection; reversible scale preflight fixes it. Two consecutive actual sealed 2,085,120-parameter updates with independent exact replay and four zero-output rejection guards.
