@@ -1,10 +1,14 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.52 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.53 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC52 guide](أدلة/release-2.0.0-rc.52.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC53 guide](أدلة/release-2.0.0-rc.53.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC52 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC53 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.53 research operational candidate
+
+Fast canonical sealed state header with general-reader fallback, unchanged arithmetic and fuel. Three matched pairs per size: 524,288 from 47.011 to 35.122 s (−25.29%); 1,048,576 from 104.012 to 76.497 s (−26.45%), six of six wins, exact output files and receipts. Four sequential updates per size and independent exact replay; mathematical G/W and conditional W/M/V zero error. 22 header cases per build, 14 rejected without stdout. Four million-parameter updates total 306.330 s, independent 363.598 s. Peers faster under different audit obligations; stable 1.2.0 retained. [Guide](أدلة/release-2.0.0-rc.53.md).
 
 ## 2.0.0-rc.52 research operational candidate
 
