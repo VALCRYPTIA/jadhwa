@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.37 — 2026-12-28 (optional native canonical seal and wide mathematical audit, CPU FP64 candidate, not stable)
+
+- 275–278: native SHA256 chain 1145, 28 direct checks; exact 65K×10 matched responses, median 0.548→0.336 s; seven narrow responses exact and wide mathematical gradient/optimizer audit. Natural W gate open.
+- 279–281: independent rebuild and actual replay exact, 27 regressions, 13 builds, four optimizer profiles, 112 updates in 37.086 s, three sealed cold peer rotations. Stable 1.2.0 frozen. [Guide](أدلة/release-2.0.0-rc.37.md).
+
 ## 2.0.0-rc.36 — 2026-12-28 (optional native verified data and initialization, CPU FP64 candidate, not stable)
 
 - 263–271: cached fingerprint 1149, native one-hot 1150, native wide initialization; exact narrow and isolated wide reference checks. Actual 65K train16, resume10; unchanged cap, 16-row resume rejected. 112 Digits updates exact 37.568 s vs 58.122 s.
