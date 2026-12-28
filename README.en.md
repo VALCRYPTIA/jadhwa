@@ -1,10 +1,14 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.47 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.48 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC47 guide](أدلة/release-2.0.0-rc.47.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC48 guide](أدلة/release-2.0.0-rc.48.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC47 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC48 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.48 research operational candidate
+
+One native call for sealed training, 262,144 independent parameters × eight distinct rows, 2,097,152 parameter-row products/update, two consecutive actual updates with zero mathematical G/W error and independently identical files/seals. Six reject guards and 14 legacy cases plus native RC47 replay. Observed 33.069/34.275 s, staged second step 29.291 s remains faster; peers 2.037/2.341 s under different file-state audit obligations. [Guide](أدلة/release-2.0.0-rc.48.md).
 
 ## 2.0.0-rc.47 research operational candidate
 
