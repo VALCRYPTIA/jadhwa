@@ -1,10 +1,18 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.28 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.29 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC28 guide](أدلة/release-2.0.0-rc.28.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC29 guide](أدلة/release-2.0.0-rc.29.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC28 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC29 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.29 operational candidate
+
+Optional resident adaptive-target AdamW with compensated W. 112 real Digits updates; all 110,320 weight updates bit-exact to the independent mathematical oracle **given the same actual gradient**. Max W error zero; M=6.93889×10⁻¹⁸ and V=1.35525×10⁻²⁰ within the specified bound. Held-out 739/773 (95.60%). 28 four-step requests in 55.54 s versus 221.38 s for individual diagnostics; all grouped checkpoint states, losses and final model exact, 9 rejection guards. [Evidence](أدلة/adaptive-resident-compensated-training.md).
+
+`واجهة_آدم_هدف_تكيفي_مقيم.برهان` requires the optional seed, `math_profile: adaptive-target-compensated-w-v1` and `packed-fp64-v2`; separate checkpoint domain, step limit 128. Independently qualified: 27 exact tests, 13 builds, four physical optimizer profiles, exact full retraining. RC26 default and RC27/RC28 optional seeds retained.
+
+Natural peer agreement at ≤7×10⁻¹⁸ remains unqualified. On the two measured fixtures the natural PyTorch and JAX weights themselves differ by more than twice this tolerance, so a third weight cannot satisfy both bounds simultaneously. The tolerance is not changed, and no general superiority is claimed. [RC29 guide](أدلة/release-2.0.0-rc.29.md).
 
 ## 2.0.0-rc.28 operational candidate
 
