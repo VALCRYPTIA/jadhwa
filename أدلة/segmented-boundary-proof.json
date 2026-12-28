@@ -1,0 +1,1027 @@
+{
+  "scope": "Two-part boundary proof, descriptor-only 128 layer; actual numerical proof at 32/212/1552 parameters, two layers each, not wide production runtime",
+  "bridge_executable_sha256": "6e09b1b71260243d0a79c90d356c2029477f1d6876b367f6c3ea45072ee70fb2",
+  "numerical_executable_sha256": "2cfc9597cc97358e85caf2b5ad1041c4be66709914ba630af2bfa9d23808bd9a",
+  "bridge": {
+    "scope": "boundary receipt and canonical FP64 pair transport only; no full model execution",
+    "results": [
+      {
+        "case": "small forward",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 515,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "case": "small backward",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 515,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "case": "128-layer forward boundary",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 11587,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "case": "128-layer backward boundary",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 11587,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "case": "changed high payload",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "activation digest\n",
+        "passed": true
+      },
+      {
+        "case": "changed low payload",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "activation digest\n",
+        "passed": true
+      },
+      {
+        "case": "replaced root seal",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment bridge binding\n",
+        "passed": true
+      },
+      {
+        "case": "changed destination",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment bridge binding\n",
+        "passed": true
+      },
+      {
+        "case": "changed source receipt seal",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment bridge binding\n",
+        "passed": true
+      },
+      {
+        "case": "wrong direction",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "missing manifest field\n",
+        "passed": true
+      },
+      {
+        "case": "wrong forward index resealed",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "forward receipt\n",
+        "passed": true
+      },
+      {
+        "case": "wrong backward index resealed",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "backward receipt\n",
+        "passed": true
+      },
+      {
+        "case": "extra bridge field",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment bridge binding\n",
+        "passed": true
+      },
+      {
+        "case": "extra receipt field",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented unknown field\n",
+        "passed": true
+      },
+      {
+        "case": "other partition root same topology",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "forward receipt\n",
+        "passed": true
+      },
+      {
+        "case": "backward swapped high and low",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "activation digest\n",
+        "passed": true
+      }
+    ]
+  },
+  "bridge_independent": {
+    "scope": "boundary receipt and canonical FP64 pair transport only; no full model execution",
+    "results": [
+      {
+        "case": "small forward",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 515,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "case": "small backward",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 515,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "case": "128-layer forward boundary",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 11587,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "case": "128-layer backward boundary",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 11587,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "case": "changed high payload",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "activation digest\n",
+        "passed": true
+      },
+      {
+        "case": "changed low payload",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "activation digest\n",
+        "passed": true
+      },
+      {
+        "case": "replaced root seal",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment bridge binding\n",
+        "passed": true
+      },
+      {
+        "case": "changed destination",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment bridge binding\n",
+        "passed": true
+      },
+      {
+        "case": "changed source receipt seal",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment bridge binding\n",
+        "passed": true
+      },
+      {
+        "case": "wrong direction",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "missing manifest field\n",
+        "passed": true
+      },
+      {
+        "case": "wrong forward index resealed",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "forward receipt\n",
+        "passed": true
+      },
+      {
+        "case": "wrong backward index resealed",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "backward receipt\n",
+        "passed": true
+      },
+      {
+        "case": "extra bridge field",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment bridge binding\n",
+        "passed": true
+      },
+      {
+        "case": "extra receipt field",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented unknown field\n",
+        "passed": true
+      },
+      {
+        "case": "other partition root same topology",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "forward receipt\n",
+        "passed": true
+      },
+      {
+        "case": "backward swapped high and low",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "activation digest\n",
+        "passed": true
+      }
+    ]
+  },
+  "math": {
+    "scope": "actual two-layer two-segment numerical proof, not large shared runtime; 2 rows, 4 consecutive actual updates per shape; independent oracle and existing unsegmented bank comparison",
+    "results": [
+      {
+        "shape": [
+          3,
+          5,
+          2
+        ],
+        "parameters": 32,
+        "step": 1,
+        "elapsed": 0.6444795620045625,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 32
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 32
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 96
+        },
+        "stdout_sha256": "e8cbc4aa19f3453794a213bb982a6d0f3b752011e3f47c76fe7949c5f6b29434"
+      },
+      {
+        "shape": [
+          3,
+          5,
+          2
+        ],
+        "parameters": 32,
+        "step": 2,
+        "elapsed": 0.8176107339968439,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 32
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 32
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 96
+        },
+        "stdout_sha256": "98d4934d21c6af5e3098d2a9b741ce560b97e8ee1c566543735836220b99a7b9"
+      },
+      {
+        "shape": [
+          3,
+          5,
+          2
+        ],
+        "parameters": 32,
+        "step": 3,
+        "elapsed": 0.6230432439915603,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 32
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 32
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 96
+        },
+        "stdout_sha256": "2a223f964120f72923079490e9b98b9f849f26d183baca371889e1271d6090f2"
+      },
+      {
+        "shape": [
+          3,
+          5,
+          2
+        ],
+        "parameters": 32,
+        "step": 4,
+        "elapsed": 0.5410873439977877,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 32
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 32
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 96
+        },
+        "stdout_sha256": "e5e439058aa5a71378cbe8bf2c113a7ca9d8bc22e3ab9ff264a9a7cfacf5fd0e"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          4
+        ],
+        "parameters": 212,
+        "step": 1,
+        "elapsed": 0.6696522130077938,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 212
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 212
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 636
+        },
+        "stdout_sha256": "13e5824551d44b2559967d3f5568377939a4654fc1538f960ce08982afbd2bce"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          4
+        ],
+        "parameters": 212,
+        "step": 2,
+        "elapsed": 0.5624382740061264,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 212
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 212
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 636
+        },
+        "stdout_sha256": "d226cad527942def4903bbd8c9ff5ace8d718b2e195d81dc4fe6d81f8d19cb57"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          4
+        ],
+        "parameters": 212,
+        "step": 3,
+        "elapsed": 0.5824089180096053,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 212
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 212
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 636
+        },
+        "stdout_sha256": "fc509b6ce973e70cb06e58585641ad18f2608000a02bff89022de32b3c8b55ee"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          4
+        ],
+        "parameters": 212,
+        "step": 4,
+        "elapsed": 0.5874797610013047,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 212
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 212
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 636
+        },
+        "stdout_sha256": "fc7f687f7c125cd261df2cd17239f340276dfc74bcaa8cb63764e3160bb31c61"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          16
+        ],
+        "parameters": 1552,
+        "step": 1,
+        "elapsed": 0.5598235320067033,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 1552
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 1552
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 4656
+        },
+        "stdout_sha256": "f488291d5ae093392ec35ca14659a9465fff039b631a01a51946e06f7a3911ed"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          16
+        ],
+        "parameters": 1552,
+        "step": 2,
+        "elapsed": 0.620520287004183,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 1552
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 1552
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 4656
+        },
+        "stdout_sha256": "56307be8c81acfa391673a2e3aceeb5ef8273eb355468bc33c742478f0109ad8"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          16
+        ],
+        "parameters": 1552,
+        "step": 3,
+        "elapsed": 0.58376638199843,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 1552
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 1552
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 4656
+        },
+        "stdout_sha256": "f202d5a00e688ec779da30fd1fa3b383197ddb9a3554e29b71f0040a02467f9e"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          16
+        ],
+        "parameters": 1552,
+        "step": 4,
+        "elapsed": 0.5627652369876159,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 1552
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 1552
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 4656
+        },
+        "stdout_sha256": "2db190ea90020953b1873a3b5d1351205c4213b521c837517ba66d7bb766ded5"
+      }
+    ]
+  },
+  "math_independent": {
+    "scope": "actual two-layer two-segment numerical proof, not large shared runtime; 2 rows, 4 consecutive actual updates per shape; independent oracle and existing unsegmented bank comparison",
+    "results": [
+      {
+        "shape": [
+          3,
+          5,
+          2
+        ],
+        "parameters": 32,
+        "step": 1,
+        "elapsed": 0.5284219400055008,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 32
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 32
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 96
+        },
+        "stdout_sha256": "e8cbc4aa19f3453794a213bb982a6d0f3b752011e3f47c76fe7949c5f6b29434"
+      },
+      {
+        "shape": [
+          3,
+          5,
+          2
+        ],
+        "parameters": 32,
+        "step": 2,
+        "elapsed": 0.5528450230049202,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 32
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 32
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 96
+        },
+        "stdout_sha256": "98d4934d21c6af5e3098d2a9b741ce560b97e8ee1c566543735836220b99a7b9"
+      },
+      {
+        "shape": [
+          3,
+          5,
+          2
+        ],
+        "parameters": 32,
+        "step": 3,
+        "elapsed": 0.5506855470011942,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 32
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 32
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 96
+        },
+        "stdout_sha256": "2a223f964120f72923079490e9b98b9f849f26d183baca371889e1271d6090f2"
+      },
+      {
+        "shape": [
+          3,
+          5,
+          2
+        ],
+        "parameters": 32,
+        "step": 4,
+        "elapsed": 0.5207572319923202,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 32
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 32
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 96
+        },
+        "stdout_sha256": "e5e439058aa5a71378cbe8bf2c113a7ca9d8bc22e3ab9ff264a9a7cfacf5fd0e"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          4
+        ],
+        "parameters": 212,
+        "step": 1,
+        "elapsed": 0.5294831259961938,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 212
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 212
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 636
+        },
+        "stdout_sha256": "13e5824551d44b2559967d3f5568377939a4654fc1538f960ce08982afbd2bce"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          4
+        ],
+        "parameters": 212,
+        "step": 2,
+        "elapsed": 0.5571822130004875,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 212
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 212
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 636
+        },
+        "stdout_sha256": "d226cad527942def4903bbd8c9ff5ace8d718b2e195d81dc4fe6d81f8d19cb57"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          4
+        ],
+        "parameters": 212,
+        "step": 3,
+        "elapsed": 0.5933515310025541,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 212
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 212
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 636
+        },
+        "stdout_sha256": "fc509b6ce973e70cb06e58585641ad18f2608000a02bff89022de32b3c8b55ee"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          4
+        ],
+        "parameters": 212,
+        "step": 4,
+        "elapsed": 0.6048405829933472,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 212
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 212
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 636
+        },
+        "stdout_sha256": "fc7f687f7c125cd261df2cd17239f340276dfc74bcaa8cb63764e3160bb31c61"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          16
+        ],
+        "parameters": 1552,
+        "step": 1,
+        "elapsed": 0.5843243599956622,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 1552
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 1552
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 4656
+        },
+        "stdout_sha256": "f488291d5ae093392ec35ca14659a9465fff039b631a01a51946e06f7a3911ed"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          16
+        ],
+        "parameters": 1552,
+        "step": 2,
+        "elapsed": 0.6455030979996081,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 1552
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 1552
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 4656
+        },
+        "stdout_sha256": "56307be8c81acfa391673a2e3aceeb5ef8273eb355468bc33c742478f0109ad8"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          16
+        ],
+        "parameters": 1552,
+        "step": 3,
+        "elapsed": 0.5581963909935439,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 1552
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 1552
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 4656
+        },
+        "stdout_sha256": "f202d5a00e688ec779da30fd1fa3b383197ddb9a3554e29b71f0040a02467f9e"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          16
+        ],
+        "parameters": 1552,
+        "step": 4,
+        "elapsed": 0.52044581399241,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 1552
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 1552
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 4656
+        },
+        "stdout_sha256": "2db190ea90020953b1873a3b5d1351205c4213b521c837517ba66d7bb766ded5"
+      }
+    ],
+    "guards": [
+      {
+        "case": "tampered first bank",
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "computed bank digest\n"
+      },
+      {
+        "case": "trailing",
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "trailing\n"
+      },
+      {
+        "case": "missing bank",
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "نوع قيمة غير صالح لهذه العملية\n"
+      },
+      {
+        "case": "noncanonical root",
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "root canonical\n"
+      }
+    ]
+  }
+}

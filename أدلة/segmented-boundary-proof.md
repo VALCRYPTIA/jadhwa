@@ -1,0 +1,9 @@
+# Segmented boundary proof — experimental, not production-scale
+
+The Burhan-only bridge module `جسر_طبقات_هرمي.برهان` binds the source receipt, direction, both segment state seals, boundary width and high/low FP64 payload digests to the existing hierarchical root. `اختبار_جسر_طبقات_هرمي.برهان` validates and returns the canonical pair only after verification. Two independent byte-identical builds (SHA-256 6e09b1b71260243d0a79c90d356c2029477f1d6876b367f6c3ea45072ee70fb2); 16 cases each, 4 valid including synthetic 128-layer descriptors, 12 rejected with zero stdout per build.
+
+`اختبار_حساب_قطاعي.برهان` is a bounded two-segment mathematical proof using one real layer in each segment, not a production coordinator. It computes real forward activations, terminal delta, backward gradient and AdamW in Burhan, with a canonical high/low round-trip at each segment boundary. Three shapes [3,5,2], [8,16,4], [31,32,16] (32, 212, 1552 actual independent parameters), two distinct rows, four sequential actual updates each.
+
+Two independently compiled executables equal SHA-256 2cfc9597cc97358e85caf2b5ad1041c4be66709914ba630af2bfa9d23808bd9a. All 12 updates per build (24 total) reproduce the same response hashes, all five raw banks match the existing unsegmented coordinator bit-for-bit, and mathematical G/W plus conditional W/M/V are bit-exact to Decimal80/160. Four additional malformed inputs rejected with zero stdout. No time-to-quality, speed advantage, large-scale allocation, 128-layer physical training, accelerator or stable claim. Current operational RC55 unchanged.
+
+Next: bounded file-backed per-segment workers, all-or-nothing global root publication, larger actual connected training with the same audit obligations. [Evidence](segmented-boundary-proof.json) · [Root contract](segmented-root-contract.md).
