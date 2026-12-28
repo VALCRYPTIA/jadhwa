@@ -1,14 +1,18 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.61 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.62 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC61 guide](أدلة/release-2.0.0-rc.61.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC62 guide](أدلة/release-2.0.0-rc.62.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC61 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC62 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.62 research operational candidate
+
+**8,340,480 actual independently stored connected parameters**, 256 layers, four 64-layer file-backed sectors, two distinct rows and 16,680,960 parameter-row products in one actual update. Two separate actual observations (612.047 s and independent 602.267 s), all five raw banks and publication response identical; mathematical G/W and conditional W/M/V bit-exact. PyTorch 9.724 s and JAX 12.455 s with lighter audit obligations; 353,512 and 414,119 weights above 7e-18. No universal speed, second-update or stable claim. [Guide](أدلة/release-2.0.0-rc.62.md).
 
 ## 2.0.0-rc.61 research operational candidate
 
-**Two actual consecutive updates on 4,170,240 connected parameters**, 128 layers and two rows. Step 2 ingests exact captured first-generation state; 281.966 and 311.210 s independent replay (separate observations), all five raw banks and publication identical, zero mathematical G/W and conditional W/M/V error. RC59 first peer results remain documented; fresh second peer comparison in progress. [Guide](أدلة/release-2.0.0-rc.61.md).
+**Two actual consecutive updates on 4,170,240 connected parameters**, 128 layers and two rows. Step 2 ingests exact captured first-generation state; 281.966 and 311.210 s independent replay (separate observations), all five raw banks and publication identical, zero mathematical G/W and conditional W/M/V error. The two peer steps and rejected high-rate third update are [documented](أدلة/rc61-peer2-third-domain-review.json); the lower-rate path is a separate experiment. [Guide](أدلة/release-2.0.0-rc.61.md).
 
 ## 2.0.0-rc.60 research operational candidate
 
