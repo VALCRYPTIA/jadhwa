@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.66 — 2026-12-28 (four actual consecutive 8.340M connected updates, separate low-rate fixture; CPU FP64, not stable)
+
+- 615/616: LR 0.0001 from generation zero, four actual connected sealed updates in each independent build; all five banks and replies identical for each generation; fresh Decimal80/160 G/W and conditional W/M/V bit exact. 66,723,840 parameter-row products, 8,340,480 independent parameters, two rows per update. [Guide](أدلة/release-2.0.0-rc.66.md).
+- 617/618: same optional combined profile independently built and guarded, 8.34M separate first-update matched trial 553.124→254.901s, exact 2/2; 614 medium combined median 173.849→65.622s, 16 actual outputs exact. No source, default, fuel or guard change. Low-rate peer comparison pending; high-rate rejection unchanged.
+
 ## 2.0.0-rc.65 — 2026-12-28 (three actual consecutive 8.340M connected updates, CPU FP64, not stable)
 
 - 604/605: actual third sealed update from verified RC64 generation two, independent replay and all five raw banks/response exact. Fresh mathematical G/W and conditional W/M/V bit exact. 611/612: fourth actual attempt rejected on both builds with zero output and intact input banks; no guard relaxation. [Guide](أدلة/release-2.0.0-rc.65.md).
