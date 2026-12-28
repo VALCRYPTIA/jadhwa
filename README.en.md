@@ -1,14 +1,24 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.63 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.65 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC63 guide](أدلة/release-2.0.0-rc.63.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC65 guide](أدلة/release-2.0.0-rc.65.md) · [Historical repeated-batch SGD/MSE envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC63 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC65 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
 
-## 2.0.0-rc.63 research operational candidate
+## 2.0.0-rc.65 operational candidate
 
-**Four actual consecutive updates on 4,170,240 independently stored connected parameters**, 128 layers, two distinct rows, LR 0.0001 in a separate fixture starting at generation zero. Two bit-identical independent runs, 33,361,920 parameter-row products across four updates (not independent parameter count); pre-update loss 5.190815→5.182125. Observed 1137.898 and 1160.336 s separately. RC62 remains the larger single-update proof. A separate native variance two-sector matched trial reduced median first/resumed step time by 4.23%/9.31% with exact banks and receipts. [Guide](أدلة/release-2.0.0-rc.63.md).
+**8,340,480 independent connected parameters | two distinct physical rows per update | 16,680,960 parameter-row products per update.** Three actual consecutive updates across 256 layers and four sectors at LR 0.02; gradients, weights and conditional moments were bit-exact against the mathematical reference in two independent builds. The 50,042,880 products across three updates are not independent parameters. The fourth update on this high-rate trajectory failed closed without publication. [Release guide](أدلة/release-2.0.0-rc.65.md) · [Actual PyTorch and JAX comparison](توثيق/مقارنة-ثلاث-خطوات-رباعية.md).
+
+A subsequently qualified optional profile for the same first update: median 553.124→254.901 s across two alternating pairs (53.92% lower elapsed time), all five banks and response bit-identical across the four runs. This is an internal matched-contract result, not a competitor speed comparison. [Combined profile guide](توثيق/جمع-فك-التباين-والبصمة.md).
+
+## 2.0.0-rc.64 operational candidate (historical)
+
+Actual second connected update on 8,340,480 parameters from the verified first-generation state; 568.080 and 592.771 s in independent bit-identical builds, zero mathematical G/W and conditional W/M/V error. [Guide](أدلة/release-2.0.0-rc.64.md).
+
+## 2.0.0-rc.63 research operational candidate (historical)
+
+**Four actual consecutive updates on 4,170,240 independently stored connected parameters**, 128 layers, two distinct rows, LR 0.0001 in a separate fixture starting at generation zero. Two bit-identical independent runs, 33,361,920 parameter-row products across four updates (not independent parameter count); pre-update loss 5.190815→5.182125. Observed 1137.898 and 1160.336 s separately. At the time of RC63, RC62 was the larger single-update proof. A separate native variance two-sector matched trial reduced median first/resumed step time by 4.23%/9.31% with exact banks and receipts. [Guide](أدلة/release-2.0.0-rc.63.md).
 
 ## 2.0.0-rc.62 research operational candidate
 
