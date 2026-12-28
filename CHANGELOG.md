@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.33 — 2026-12-28 (optional native packed FP64 state, CPU candidate, not stable)
+
+- 246–250: phase-profiling, direct publication and native guarded bank decode 1144. Seven four-way complete responses exact; 16K 1.218→0.752 s, 112 actual updates exact in 60.511 s. Rejected slower high-level decode not adopted.
+- 251–252: exact independent rebuild and replay, 27 tests, 13 interface builds, four physical optimizer profiles, three rotations of sealed cold peer comparison. Natural W gate open; stable 1.2.0 frozen. [Guide](أدلة/release-2.0.0-rc.33.md).
+
 ## 2.0.0-rc.32 — 2026-12-28 (optional reference-exact native loss, CPU FP64 candidate, not stable)
 
 - 235–243: original native loss rejected at update 75 (one ULP); 242 restores reference arithmetic; 112 actual updates bit-exact, 64.863 s vs 240.280 s RC31, 3.70×. Seven full response samples exact, 11 rejection guards; no fuel increase.
