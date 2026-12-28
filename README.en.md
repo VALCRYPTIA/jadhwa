@@ -1,10 +1,16 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.35 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.36 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC35 guide](أدلة/release-2.0.0-rc.35.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC36 guide](أدلة/release-2.0.0-rc.36.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC35 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC36 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.36 operational candidate
+
+Optional native verified data and initialization: 65,536 independent parameters, initialization 2.015→0.178 s (11.32×), actual initial training on 16 rows in 0.274 s (1,048,576 parameter-row products). Largest measured resume is 10 rows; 16-row resume rejects without output. 196,608 W/M/V values exact against an isolated reference, not a complete sealed high-level reference. All 112 Digits updates exact in 37.568 s versus 58.122 s; exact independent rebuild, 27 regressions, 13 builds and four physical optimizer profiles.
+
+Sealed cold CPU0 FP64 comparison: Digits 0.323 s versus PyTorch 2.160 s and JAX 1.570 s; 16K two steps 0.189 s versus 1.882 s and 1.415 s; 65K×10 one step 0.598 s/24.4 MiB versus 1.953 s/289.2 MiB and 1.754 s/277.4 MiB. Includes process start and import/JIT, not kernel-only speed. Natural peer W gate remains open; precision and fuel unchanged. RC35, RC34, RC26 and stable 1.2.0 retained. [Guide](أدلة/release-2.0.0-rc.36.md).
 
 ## 2.0.0-rc.35 operational candidate
 
