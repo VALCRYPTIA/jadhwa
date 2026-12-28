@@ -1,10 +1,16 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.42 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.43 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC42 guide](أدلة/release-2.0.0-rc.42.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC43 guide](أدلة/release-2.0.0-rc.43.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC42 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC43 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.43 research operational candidate
+
+Complete staged file-sealed paired training at 262,144 independent parameters, two rows and two consecutive actual updates: 524,288 high G and mathematical W bit-exact, 1,572,864 W/M/V bit-exact conditioned on the actual pair. Independent exact execution, four parallel gradient groups, three bounded assembler slices, 16 batched workers and lighter publisher; five fail-closed guards. Prior physical block/publish profiles repeat exact (last parallel profile used external lanes).
+
+Three matched cold FP64 file-state rotations: RC43 11.971 s vs prior 26.309 s (54.50% less time), PyTorch 2.337 s, JAX 2.118 s. Jadhwa's mathematical W error is zero on the fixture; peers exceed 7e-18, with differing intermediate audit contracts and no universal speed claim. 262,144 × 2 = 524,288 parameter-row products. Staged, not one native call; RC38 default and stable 1.2.0 retained. [Guide](أدلة/release-2.0.0-rc.43.md).
 
 ## 2.0.0-rc.42 research operational candidate
 
