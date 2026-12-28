@@ -1,0 +1,1268 @@
+{
+  "scope": "Separate actual unsegmented Merkle publication contract, exact small and 524K first update evidence. Negative full timing; do not enable as default.",
+  "date": "2026-12-28",
+  "source_blobs": {
+    "سياق_طبقات_ميركل.برهان": "0cc88382cba5efb24bc5f8128ac66865d5b31156",
+    "أطفال_طبقات_ميركل.برهان": "2e15f8bc688567e7d1cb1f16cc518c1ce074e793",
+    "منسق_طبقات_ميركل.برهان": "dad857e2c80d499f42455f1076a870024582b4e0"
+  },
+  "coordinator_sha256": "d7cf7f8409c81adf7e7dbc39201c38f67e1e68580587973c4c1337232a4bb517",
+  "results": {
+    "stage574-merkle-worker-small": {
+      "scope": "separate Merkle state contract, 4 actual consecutive steps per shape; legacy mathematical and raw file equivalence; new publication seals, direct previous output offset2 after first",
+      "results": [
+        {
+          "shape": [
+            3,
+            4,
+            2
+          ],
+          "parameters": 26,
+          "step": 1,
+          "elapsed": 1.7014808429958066,
+          "prior_merkle_seal": "9635bab481278d4b11bbb590281cbce56fc42ef7d10162e8118a40562b1d5e5b",
+          "new_merkle_seal": "c141efc59e234248d8f637c57b58830d9c7cc3a1eb1899189713b388135cdab7",
+          "gradient_seal": "acf015699534e685229810c350a5208e42e937a9836c81f9576c0fb544089f78",
+          "stdout_sha256": "060744f5197f0770e5e833e15318d6f04cec95037dea258911e31fffbf973a49",
+          "raw_bank_hashes": {
+            "G_high": "e0b8b2fc17ef938d9f8ce1b8d2b9485f792991ddd33fdb928a8a412710c486a0",
+            "G_low": "2647b7fd11b48230a4a6e3181be4f42a61e7a752292d76cd4567d463e0c3da11",
+            "W": "34b1e2ede02f48c4a5eb4a48d7ac2b48712e6ea0f296b1d69a2c0003ff8d3847",
+            "M": "ac2dfbb63d9e5aa2163db8cf8480d0a70a8f1d46272bbe9baa9d3cb472a1608e",
+            "V": "726ac0a9a7aa92c8278ccfac69387b17304aeaeff4ff571b409b5f7f6687f9c0"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 26
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 26
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 78
+          },
+          "actual_next_offset": 0
+        },
+        {
+          "shape": [
+            3,
+            4,
+            2
+          ],
+          "parameters": 26,
+          "step": 2,
+          "elapsed": 2.0453256000037072,
+          "prior_merkle_seal": "c141efc59e234248d8f637c57b58830d9c7cc3a1eb1899189713b388135cdab7",
+          "new_merkle_seal": "8a421675599f57acc2e7f9633ff8a2573def6ab38ead53079b4ad8d2700f9bfb",
+          "gradient_seal": "74fe706f877adc728198738da788ddfe0c5fcdd02f0a35198b3583ac40689cdd",
+          "stdout_sha256": "87ba2be1348cc909deb94e9653f9a3d4bd4a85d87e0b68d6cd6119edb5e8593f",
+          "raw_bank_hashes": {
+            "G_high": "d2c500a65c1aed7f0d366a233a480d3ba919dda44733abf7bde316af1cc42291",
+            "G_low": "599462b760d5102ee5ea53ae9dc721cf2471b86b2d59548c1a7dd84fed40c17e",
+            "W": "67aa91b40c5e84a434021bc6c645f914fa6e677c3ca98724b43b2ad26f270b8d",
+            "M": "af14848e8451eab54ed589e688600806fa13ad98a297a7d49f3ee8dc8d91b573",
+            "V": "c3df9815e948ac01bb28e0d46ac966b51d9445eb04533159830c16ce704056e1"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 26
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 26
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 78
+          },
+          "actual_next_offset": 2
+        },
+        {
+          "shape": [
+            3,
+            4,
+            2
+          ],
+          "parameters": 26,
+          "step": 3,
+          "elapsed": 1.9198052720021224,
+          "prior_merkle_seal": "8a421675599f57acc2e7f9633ff8a2573def6ab38ead53079b4ad8d2700f9bfb",
+          "new_merkle_seal": "61070fd57aa38d632bfd7b873b5a4a815cbda3967c4f3060d655bc81efb48393",
+          "gradient_seal": "b7137687690b7d7f6c9ac18bc0b67a407518a0c1d9a3ea04407ff8947948620d",
+          "stdout_sha256": "83c77dc6fcc35ce37f065189ee4e2247cc68674bda82c4dce5fcab4447098dc3",
+          "raw_bank_hashes": {
+            "G_high": "98147a9e4f0186cd723ab3a993bdbe9f83edff3ea5c64446e7eca48bd0e4388f",
+            "G_low": "0d4c1506d4b9ee21e8aad55ee45987c3d293a4d968a19412625ad8a6d9a86579",
+            "W": "24663509b73cc5284e2576d9f6ecbb3d86c376d795cc489132b8f06e48c6cff6",
+            "M": "83e42711089feda8c8c4193e76d1516e98d130eff8704ed1dcadb4a1ae9b3ea4",
+            "V": "b57c1ef5d5b4d59fe0936a2feaf687c3e763112e83a95263d7a7d8cace66ae32"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 26
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 26
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 78
+          },
+          "actual_next_offset": 2
+        },
+        {
+          "shape": [
+            3,
+            4,
+            2
+          ],
+          "parameters": 26,
+          "step": 4,
+          "elapsed": 1.6422073029971216,
+          "prior_merkle_seal": "61070fd57aa38d632bfd7b873b5a4a815cbda3967c4f3060d655bc81efb48393",
+          "new_merkle_seal": "c138dc0da70edbd96d3c23d08ce80e66b0c9b8b8ec465c6c91c54b07587e233f",
+          "gradient_seal": "8c8f96b055c8bcfb1f9cd0123bd46bc04a34f8bc7333bbd20b903ffb820be7bb",
+          "stdout_sha256": "ea8dcc2bcb8a1f3fe370d10c93408d25316615cba5d62228583655da9b9056f9",
+          "raw_bank_hashes": {
+            "G_high": "2f2017a96fb26ffdc97e97e754cb2d96ac2e0874c98be8771dceaedf08742bd3",
+            "G_low": "8e09e108265914a81b9ef9c4d4e7e1439e2b500678db70cf85f81a307493a9cc",
+            "W": "3c49c63f92feb45656489b94a0020489af9de5f5e29d056277962fc18b7fe0a5",
+            "M": "0cb018d529e3e64b5112609bead2014af0c6021fbd33494b9a9977179611fc39",
+            "V": "aa2435fcf35aacd3402844e5aaa44948453fb694752423bc388b17cad16c6597"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 26
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 26
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 78
+          },
+          "actual_next_offset": 2
+        },
+        {
+          "shape": [
+            4,
+            5,
+            3,
+            2
+          ],
+          "parameters": 51,
+          "step": 1,
+          "elapsed": 2.4985756340029184,
+          "prior_merkle_seal": "fa2bb061bc73598eb40a3e08aa2d5984cae14ff31e6a52ff16f37fd9f72a1d86",
+          "new_merkle_seal": "00ec3ccf3aab937c282de347552b8d77f765a2c144d4aa361afa88a2499ec47d",
+          "gradient_seal": "d1e3b37b927bc9b41da51f6e6a5eecdf2d5e399052250d3b7a9e7f792ad7bef3",
+          "stdout_sha256": "16a1438c54feccb13990be900c174ecf9205740dc1445e668c1e3bb7836bf914",
+          "raw_bank_hashes": {
+            "G_high": "e4ac9d7e4312bf536c6ef79dea2838082c39dc52f9b4766bac3f1702f70547b1",
+            "G_low": "49bbe8428d0ad75192d2afb03d62a0beaf72258da9e8a81d1c86d037dc46ffe6",
+            "W": "6ed503600fbfa273c7f488c5e1fbcb96a1b5576d81183a11a07641dfaf5b9ccb",
+            "M": "9a1e6ac438f15a744f92ee70a5aa610f3557cf0607dc1b66815aee48bfacfa26",
+            "V": "36d080651e8303253fbb91f0c221aaae364eb51019d7bfad09e2ca2db7e56d0a"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 51
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 51
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 153
+          },
+          "actual_next_offset": 0
+        },
+        {
+          "shape": [
+            4,
+            5,
+            3,
+            2
+          ],
+          "parameters": 51,
+          "step": 2,
+          "elapsed": 2.469394887011731,
+          "prior_merkle_seal": "00ec3ccf3aab937c282de347552b8d77f765a2c144d4aa361afa88a2499ec47d",
+          "new_merkle_seal": "7a3637bf5be9e36f1ddc2ea6fc3080f7dc09ffdb35fd79fd762d6297ab938562",
+          "gradient_seal": "51e330fd16a6782d6ee9dddd331431b2f3c91e24f68a5ca3ded9caffe7a9f5f1",
+          "stdout_sha256": "f9eb9cea0b3ac9b1408a875b0dceb6ff5f9d9f29ebc78e4e6e7496da3b3969e8",
+          "raw_bank_hashes": {
+            "G_high": "5555ad83bdb0fe5975e01c6e35b7064d0ba154630e9972d458de0c6f327fca83",
+            "G_low": "c6e0c3095d4bcefba972c19f02164c21a3214e4d6f3d1d8f7072c8408405493b",
+            "W": "0a7508b4f1b8e5df71cc2f75c95450730e1b082f8660dce3ee091792fb552a93",
+            "M": "6f6be3e3a9e1a817a5cf3f83d2ba497d21d324f86dddabf25fae171203c79911",
+            "V": "d620b860aaadeb6991b4dff2212244402a7312802047d5413bcb870b49b22c09"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 51
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 51
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 153
+          },
+          "actual_next_offset": 2
+        },
+        {
+          "shape": [
+            4,
+            5,
+            3,
+            2
+          ],
+          "parameters": 51,
+          "step": 3,
+          "elapsed": 2.49802580299729,
+          "prior_merkle_seal": "7a3637bf5be9e36f1ddc2ea6fc3080f7dc09ffdb35fd79fd762d6297ab938562",
+          "new_merkle_seal": "a2040a1940f8a2d04ad4c90f25f300e542936aa4936a51391f5f49e22003989d",
+          "gradient_seal": "521170844e96353db2bd3daf7bf61213e7e5d0748f00530d175c822c3bd76794",
+          "stdout_sha256": "1b41a90b6b32a6381472d3ce90b910ce2a49be4d9206ebd6a1bd9012e89e290b",
+          "raw_bank_hashes": {
+            "G_high": "c265a0645bbb2c45b277426e8a2eb6e70a17a4ff65744a0a2943a6d4e42061b9",
+            "G_low": "fbcba31ec9946957d93b393ecd71489681083052967b473034b98fde36a59a86",
+            "W": "4e712606313aec62fa875d7e63eb14e0a0282c7654143975873c05756073d5e3",
+            "M": "17de24b8f86f81d00b593b6c9833c86113870aa1a87d046d8f413b1aa1bdfec8",
+            "V": "6919f45b2d15f017590841de12565f6b29c1116dd0c25d0469918c0f88e8f611"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 51
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 51
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 153
+          },
+          "actual_next_offset": 2
+        },
+        {
+          "shape": [
+            4,
+            5,
+            3,
+            2
+          ],
+          "parameters": 51,
+          "step": 4,
+          "elapsed": 2.368426680986886,
+          "prior_merkle_seal": "a2040a1940f8a2d04ad4c90f25f300e542936aa4936a51391f5f49e22003989d",
+          "new_merkle_seal": "9afe0e24978a1f79030023f38d1e9fcfc86efea898982f729a73a563d282cb5d",
+          "gradient_seal": "fe7a0964cda01df8940c9d6b445262bd4efdf001d73a8f59249e6f5f4b25ec1b",
+          "stdout_sha256": "82686a064d90747e787880913870685879c100a6557a19f3394f95d8652354e6",
+          "raw_bank_hashes": {
+            "G_high": "f4cb64e76e4d72cc2d6caafa19fb3e29f8bd61cb2e7375aba9613500c33baf1c",
+            "G_low": "efab71e068293509e42f5bca2fba0e5b27230c0e6d930e30fc37269c588be1a8",
+            "W": "4e880316ca2555bf7b3c57237796c29f177903244dcfcdd25d7d7c2a423e4449",
+            "M": "1a6a2be24465a3d88817855c171431494acdbf49c9a48c1f1bccb9ca2a6ad98c",
+            "V": "2ee2bfffa8b079898de3ec11f2073d6784497413147c0bfd3c7a82789a411f9e"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 51
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 51
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 153
+          },
+          "actual_next_offset": 2
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 1,
+          "elapsed": 3.8625096600007964,
+          "prior_merkle_seal": "f62ab4588ceb4a0cfa29fd1496799b029988354659e5c50e64148d9f352cb9cb",
+          "new_merkle_seal": "8f9d14529e4840ab9ee33fd48759f3e7330dc136d5f079d1ee46a757f07ff163",
+          "gradient_seal": "3b50b492f77f5223f5c386e9327b986c2a51e636a73751b108465fe6ca35daa1",
+          "stdout_sha256": "efb8053b4248bd69d0b6a870412ec76bb46772586f14d4c6c0d2b93fb919cf5c",
+          "raw_bank_hashes": {
+            "G_high": "a66e17bcc21b37118a82290c8e5129c9495097aec585f253024bf5bbbda8e944",
+            "G_low": "61158d2f9d75882da320c46343a2b46a49469f7d21c75dd8ae6c9ca53402ba50",
+            "W": "337dcafd4ba66147706409e9ccfa7ef8cadf8cb8a677552c960387e487083e00",
+            "M": "a1a6bdba0976e376d6840aa4d12f04da0e847a48a0c6302098157ff240de03c7",
+            "V": "3542ba0c5c661a28b1b271b0cfdb161e92184220df8342c5ba2627e1a226531c"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "actual_next_offset": 0
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 2,
+          "elapsed": 3.338143556000432,
+          "prior_merkle_seal": "8f9d14529e4840ab9ee33fd48759f3e7330dc136d5f079d1ee46a757f07ff163",
+          "new_merkle_seal": "da9ec41c294d32fb359261c54f4f3ea3c5f6f5df58496e06840d00f0ba971b49",
+          "gradient_seal": "3dd78d486509831a457163440fe3b822b0f24347c70cad9519d29ac6e8d8ad07",
+          "stdout_sha256": "841044f9894cd06ac500743ff63c4ae5318b8647506bce1778d738c1ff56df0d",
+          "raw_bank_hashes": {
+            "G_high": "e2d9bf9e7b4f09829d7b872e1be01a155e85304d1e697fdf4ab50910022e3db2",
+            "G_low": "4f4492a3e152d16a590669bdd10eb4a6d8fe975fcfadbb8faa6a3a16df2e09ca",
+            "W": "d6da04e9739d7216ae4b76402d5b448204c55b5d7c7cad5ad52daf4cde6f436d",
+            "M": "e810e6616325c2318963f945c6a4dbafa1beb936f0be841af200edea53cb5f32",
+            "V": "906eb4a42ccacafe1bc84da43e55b623931b2f50c6aaa4813a775d661bba4cf7"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "actual_next_offset": 2
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 3,
+          "elapsed": 3.5579404690070078,
+          "prior_merkle_seal": "da9ec41c294d32fb359261c54f4f3ea3c5f6f5df58496e06840d00f0ba971b49",
+          "new_merkle_seal": "e2d8ee72b74d54a381f3d83aa37bba7e95e5cacc154041a3917d93da8d486c01",
+          "gradient_seal": "c3aad00720a9b3ad425643e6f1204fbce653a3cd0003b85062c214e9cf1fd1cf",
+          "stdout_sha256": "b04aef7e59a48288f094dd5990aa44e00f205f110099c36a32596676f5eef4b2",
+          "raw_bank_hashes": {
+            "G_high": "2b158292fa11a83e5db9af073bad670f2398fec91100e7346fb99c9e8cc0876c",
+            "G_low": "897ba6dc9066a07773c2ef60d8139c238b88e5f49ddf18f300242b2a971fd1d4",
+            "W": "765e5cb4e26c6f0e71ac7b5be45ec12fea038dfa4780882b7c80a1b82d3b14c3",
+            "M": "e580ccb71379b656c2c90c2e11c5514b9b69b1ec13d2a16921b8109d50175520",
+            "V": "9580fae332b7b210f56020c28141dcc7c83bb2fcedd616691b9469adbc8587ed"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "actual_next_offset": 2
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 4,
+          "elapsed": 3.4965661419992102,
+          "prior_merkle_seal": "e2d8ee72b74d54a381f3d83aa37bba7e95e5cacc154041a3917d93da8d486c01",
+          "new_merkle_seal": "64cd01de8c345860635208735f2e6827fb0102c5637e44410eb778b8a74a48ba",
+          "gradient_seal": "823b380499032e4096f042fe755d97897e2dfa5c03a7470442b05d09124e98af",
+          "stdout_sha256": "2499a30754295cf64790355651a15ec7b9a5b10e5ddb7aa626d0329b342c67d6",
+          "raw_bank_hashes": {
+            "G_high": "7f944473bc993ab0e14fa03f2750e4348c3a48d84f957f79809ac116dcf566d4",
+            "G_low": "7b4c45d3f7f0597430d8bf5e93d89c4bef3fc669eb252b5ca14806e753754a0b",
+            "W": "6ac760c8bbd93b768968431a071574ffcad51206a63888251e4dd0bdfbc5d5e8",
+            "M": "3fa29af04f794873b6e8ea3ce57c8bed16eeab8cb8dbb03be572cefd541fac72",
+            "V": "756cf78f249f4c4ee1e0689f291b6213ab2b24e8f8f237052154b4a154b53ec8"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "actual_next_offset": 2
+        }
+      ]
+    },
+    "stage576-merkle-worker-independent/replay": {
+      "scope": "separate Merkle state contract, 4 actual consecutive steps per shape; legacy mathematical and raw file equivalence; new publication seals, direct previous output offset2 after first",
+      "results": [
+        {
+          "shape": [
+            3,
+            4,
+            2
+          ],
+          "parameters": 26,
+          "step": 1,
+          "elapsed": 1.9583138930029236,
+          "prior_merkle_seal": "9635bab481278d4b11bbb590281cbce56fc42ef7d10162e8118a40562b1d5e5b",
+          "new_merkle_seal": "c141efc59e234248d8f637c57b58830d9c7cc3a1eb1899189713b388135cdab7",
+          "gradient_seal": "acf015699534e685229810c350a5208e42e937a9836c81f9576c0fb544089f78",
+          "stdout_sha256": "060744f5197f0770e5e833e15318d6f04cec95037dea258911e31fffbf973a49",
+          "raw_bank_hashes": {
+            "G_high": "e0b8b2fc17ef938d9f8ce1b8d2b9485f792991ddd33fdb928a8a412710c486a0",
+            "G_low": "2647b7fd11b48230a4a6e3181be4f42a61e7a752292d76cd4567d463e0c3da11",
+            "W": "34b1e2ede02f48c4a5eb4a48d7ac2b48712e6ea0f296b1d69a2c0003ff8d3847",
+            "M": "ac2dfbb63d9e5aa2163db8cf8480d0a70a8f1d46272bbe9baa9d3cb472a1608e",
+            "V": "726ac0a9a7aa92c8278ccfac69387b17304aeaeff4ff571b409b5f7f6687f9c0"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 26
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 26
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 78
+          },
+          "actual_next_offset": 0
+        },
+        {
+          "shape": [
+            3,
+            4,
+            2
+          ],
+          "parameters": 26,
+          "step": 2,
+          "elapsed": 1.9523658200050704,
+          "prior_merkle_seal": "c141efc59e234248d8f637c57b58830d9c7cc3a1eb1899189713b388135cdab7",
+          "new_merkle_seal": "8a421675599f57acc2e7f9633ff8a2573def6ab38ead53079b4ad8d2700f9bfb",
+          "gradient_seal": "74fe706f877adc728198738da788ddfe0c5fcdd02f0a35198b3583ac40689cdd",
+          "stdout_sha256": "87ba2be1348cc909deb94e9653f9a3d4bd4a85d87e0b68d6cd6119edb5e8593f",
+          "raw_bank_hashes": {
+            "G_high": "d2c500a65c1aed7f0d366a233a480d3ba919dda44733abf7bde316af1cc42291",
+            "G_low": "599462b760d5102ee5ea53ae9dc721cf2471b86b2d59548c1a7dd84fed40c17e",
+            "W": "67aa91b40c5e84a434021bc6c645f914fa6e677c3ca98724b43b2ad26f270b8d",
+            "M": "af14848e8451eab54ed589e688600806fa13ad98a297a7d49f3ee8dc8d91b573",
+            "V": "c3df9815e948ac01bb28e0d46ac966b51d9445eb04533159830c16ce704056e1"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 26
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 26
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 78
+          },
+          "actual_next_offset": 2
+        },
+        {
+          "shape": [
+            3,
+            4,
+            2
+          ],
+          "parameters": 26,
+          "step": 3,
+          "elapsed": 1.979809951997595,
+          "prior_merkle_seal": "8a421675599f57acc2e7f9633ff8a2573def6ab38ead53079b4ad8d2700f9bfb",
+          "new_merkle_seal": "61070fd57aa38d632bfd7b873b5a4a815cbda3967c4f3060d655bc81efb48393",
+          "gradient_seal": "b7137687690b7d7f6c9ac18bc0b67a407518a0c1d9a3ea04407ff8947948620d",
+          "stdout_sha256": "83c77dc6fcc35ce37f065189ee4e2247cc68674bda82c4dce5fcab4447098dc3",
+          "raw_bank_hashes": {
+            "G_high": "98147a9e4f0186cd723ab3a993bdbe9f83edff3ea5c64446e7eca48bd0e4388f",
+            "G_low": "0d4c1506d4b9ee21e8aad55ee45987c3d293a4d968a19412625ad8a6d9a86579",
+            "W": "24663509b73cc5284e2576d9f6ecbb3d86c376d795cc489132b8f06e48c6cff6",
+            "M": "83e42711089feda8c8c4193e76d1516e98d130eff8704ed1dcadb4a1ae9b3ea4",
+            "V": "b57c1ef5d5b4d59fe0936a2feaf687c3e763112e83a95263d7a7d8cace66ae32"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 26
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 26
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 78
+          },
+          "actual_next_offset": 2
+        },
+        {
+          "shape": [
+            3,
+            4,
+            2
+          ],
+          "parameters": 26,
+          "step": 4,
+          "elapsed": 1.8492033399961656,
+          "prior_merkle_seal": "61070fd57aa38d632bfd7b873b5a4a815cbda3967c4f3060d655bc81efb48393",
+          "new_merkle_seal": "c138dc0da70edbd96d3c23d08ce80e66b0c9b8b8ec465c6c91c54b07587e233f",
+          "gradient_seal": "8c8f96b055c8bcfb1f9cd0123bd46bc04a34f8bc7333bbd20b903ffb820be7bb",
+          "stdout_sha256": "ea8dcc2bcb8a1f3fe370d10c93408d25316615cba5d62228583655da9b9056f9",
+          "raw_bank_hashes": {
+            "G_high": "2f2017a96fb26ffdc97e97e754cb2d96ac2e0874c98be8771dceaedf08742bd3",
+            "G_low": "8e09e108265914a81b9ef9c4d4e7e1439e2b500678db70cf85f81a307493a9cc",
+            "W": "3c49c63f92feb45656489b94a0020489af9de5f5e29d056277962fc18b7fe0a5",
+            "M": "0cb018d529e3e64b5112609bead2014af0c6021fbd33494b9a9977179611fc39",
+            "V": "aa2435fcf35aacd3402844e5aaa44948453fb694752423bc388b17cad16c6597"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 26
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 26
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 78
+          },
+          "actual_next_offset": 2
+        },
+        {
+          "shape": [
+            4,
+            5,
+            3,
+            2
+          ],
+          "parameters": 51,
+          "step": 1,
+          "elapsed": 3.004374968004413,
+          "prior_merkle_seal": "fa2bb061bc73598eb40a3e08aa2d5984cae14ff31e6a52ff16f37fd9f72a1d86",
+          "new_merkle_seal": "00ec3ccf3aab937c282de347552b8d77f765a2c144d4aa361afa88a2499ec47d",
+          "gradient_seal": "d1e3b37b927bc9b41da51f6e6a5eecdf2d5e399052250d3b7a9e7f792ad7bef3",
+          "stdout_sha256": "16a1438c54feccb13990be900c174ecf9205740dc1445e668c1e3bb7836bf914",
+          "raw_bank_hashes": {
+            "G_high": "e4ac9d7e4312bf536c6ef79dea2838082c39dc52f9b4766bac3f1702f70547b1",
+            "G_low": "49bbe8428d0ad75192d2afb03d62a0beaf72258da9e8a81d1c86d037dc46ffe6",
+            "W": "6ed503600fbfa273c7f488c5e1fbcb96a1b5576d81183a11a07641dfaf5b9ccb",
+            "M": "9a1e6ac438f15a744f92ee70a5aa610f3557cf0607dc1b66815aee48bfacfa26",
+            "V": "36d080651e8303253fbb91f0c221aaae364eb51019d7bfad09e2ca2db7e56d0a"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 51
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 51
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 153
+          },
+          "actual_next_offset": 0
+        },
+        {
+          "shape": [
+            4,
+            5,
+            3,
+            2
+          ],
+          "parameters": 51,
+          "step": 2,
+          "elapsed": 2.7565079070045613,
+          "prior_merkle_seal": "00ec3ccf3aab937c282de347552b8d77f765a2c144d4aa361afa88a2499ec47d",
+          "new_merkle_seal": "7a3637bf5be9e36f1ddc2ea6fc3080f7dc09ffdb35fd79fd762d6297ab938562",
+          "gradient_seal": "51e330fd16a6782d6ee9dddd331431b2f3c91e24f68a5ca3ded9caffe7a9f5f1",
+          "stdout_sha256": "f9eb9cea0b3ac9b1408a875b0dceb6ff5f9d9f29ebc78e4e6e7496da3b3969e8",
+          "raw_bank_hashes": {
+            "G_high": "5555ad83bdb0fe5975e01c6e35b7064d0ba154630e9972d458de0c6f327fca83",
+            "G_low": "c6e0c3095d4bcefba972c19f02164c21a3214e4d6f3d1d8f7072c8408405493b",
+            "W": "0a7508b4f1b8e5df71cc2f75c95450730e1b082f8660dce3ee091792fb552a93",
+            "M": "6f6be3e3a9e1a817a5cf3f83d2ba497d21d324f86dddabf25fae171203c79911",
+            "V": "d620b860aaadeb6991b4dff2212244402a7312802047d5413bcb870b49b22c09"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 51
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 51
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 153
+          },
+          "actual_next_offset": 2
+        },
+        {
+          "shape": [
+            4,
+            5,
+            3,
+            2
+          ],
+          "parameters": 51,
+          "step": 3,
+          "elapsed": 2.9211719799932325,
+          "prior_merkle_seal": "7a3637bf5be9e36f1ddc2ea6fc3080f7dc09ffdb35fd79fd762d6297ab938562",
+          "new_merkle_seal": "a2040a1940f8a2d04ad4c90f25f300e542936aa4936a51391f5f49e22003989d",
+          "gradient_seal": "521170844e96353db2bd3daf7bf61213e7e5d0748f00530d175c822c3bd76794",
+          "stdout_sha256": "1b41a90b6b32a6381472d3ce90b910ce2a49be4d9206ebd6a1bd9012e89e290b",
+          "raw_bank_hashes": {
+            "G_high": "c265a0645bbb2c45b277426e8a2eb6e70a17a4ff65744a0a2943a6d4e42061b9",
+            "G_low": "fbcba31ec9946957d93b393ecd71489681083052967b473034b98fde36a59a86",
+            "W": "4e712606313aec62fa875d7e63eb14e0a0282c7654143975873c05756073d5e3",
+            "M": "17de24b8f86f81d00b593b6c9833c86113870aa1a87d046d8f413b1aa1bdfec8",
+            "V": "6919f45b2d15f017590841de12565f6b29c1116dd0c25d0469918c0f88e8f611"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 51
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 51
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 153
+          },
+          "actual_next_offset": 2
+        },
+        {
+          "shape": [
+            4,
+            5,
+            3,
+            2
+          ],
+          "parameters": 51,
+          "step": 4,
+          "elapsed": 2.6667262870032573,
+          "prior_merkle_seal": "a2040a1940f8a2d04ad4c90f25f300e542936aa4936a51391f5f49e22003989d",
+          "new_merkle_seal": "9afe0e24978a1f79030023f38d1e9fcfc86efea898982f729a73a563d282cb5d",
+          "gradient_seal": "fe7a0964cda01df8940c9d6b445262bd4efdf001d73a8f59249e6f5f4b25ec1b",
+          "stdout_sha256": "82686a064d90747e787880913870685879c100a6557a19f3394f95d8652354e6",
+          "raw_bank_hashes": {
+            "G_high": "f4cb64e76e4d72cc2d6caafa19fb3e29f8bd61cb2e7375aba9613500c33baf1c",
+            "G_low": "efab71e068293509e42f5bca2fba0e5b27230c0e6d930e30fc37269c588be1a8",
+            "W": "4e880316ca2555bf7b3c57237796c29f177903244dcfcdd25d7d7c2a423e4449",
+            "M": "1a6a2be24465a3d88817855c171431494acdbf49c9a48c1f1bccb9ca2a6ad98c",
+            "V": "2ee2bfffa8b079898de3ec11f2073d6784497413147c0bfd3c7a82789a411f9e"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 51
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 51
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 153
+          },
+          "actual_next_offset": 2
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 1,
+          "elapsed": 3.5508617390005384,
+          "prior_merkle_seal": "f62ab4588ceb4a0cfa29fd1496799b029988354659e5c50e64148d9f352cb9cb",
+          "new_merkle_seal": "8f9d14529e4840ab9ee33fd48759f3e7330dc136d5f079d1ee46a757f07ff163",
+          "gradient_seal": "3b50b492f77f5223f5c386e9327b986c2a51e636a73751b108465fe6ca35daa1",
+          "stdout_sha256": "efb8053b4248bd69d0b6a870412ec76bb46772586f14d4c6c0d2b93fb919cf5c",
+          "raw_bank_hashes": {
+            "G_high": "a66e17bcc21b37118a82290c8e5129c9495097aec585f253024bf5bbbda8e944",
+            "G_low": "61158d2f9d75882da320c46343a2b46a49469f7d21c75dd8ae6c9ca53402ba50",
+            "W": "337dcafd4ba66147706409e9ccfa7ef8cadf8cb8a677552c960387e487083e00",
+            "M": "a1a6bdba0976e376d6840aa4d12f04da0e847a48a0c6302098157ff240de03c7",
+            "V": "3542ba0c5c661a28b1b271b0cfdb161e92184220df8342c5ba2627e1a226531c"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "actual_next_offset": 0
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 2,
+          "elapsed": 3.577919130999362,
+          "prior_merkle_seal": "8f9d14529e4840ab9ee33fd48759f3e7330dc136d5f079d1ee46a757f07ff163",
+          "new_merkle_seal": "da9ec41c294d32fb359261c54f4f3ea3c5f6f5df58496e06840d00f0ba971b49",
+          "gradient_seal": "3dd78d486509831a457163440fe3b822b0f24347c70cad9519d29ac6e8d8ad07",
+          "stdout_sha256": "841044f9894cd06ac500743ff63c4ae5318b8647506bce1778d738c1ff56df0d",
+          "raw_bank_hashes": {
+            "G_high": "e2d9bf9e7b4f09829d7b872e1be01a155e85304d1e697fdf4ab50910022e3db2",
+            "G_low": "4f4492a3e152d16a590669bdd10eb4a6d8fe975fcfadbb8faa6a3a16df2e09ca",
+            "W": "d6da04e9739d7216ae4b76402d5b448204c55b5d7c7cad5ad52daf4cde6f436d",
+            "M": "e810e6616325c2318963f945c6a4dbafa1beb936f0be841af200edea53cb5f32",
+            "V": "906eb4a42ccacafe1bc84da43e55b623931b2f50c6aaa4813a775d661bba4cf7"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "actual_next_offset": 2
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 3,
+          "elapsed": 3.5520102779992158,
+          "prior_merkle_seal": "da9ec41c294d32fb359261c54f4f3ea3c5f6f5df58496e06840d00f0ba971b49",
+          "new_merkle_seal": "e2d8ee72b74d54a381f3d83aa37bba7e95e5cacc154041a3917d93da8d486c01",
+          "gradient_seal": "c3aad00720a9b3ad425643e6f1204fbce653a3cd0003b85062c214e9cf1fd1cf",
+          "stdout_sha256": "b04aef7e59a48288f094dd5990aa44e00f205f110099c36a32596676f5eef4b2",
+          "raw_bank_hashes": {
+            "G_high": "2b158292fa11a83e5db9af073bad670f2398fec91100e7346fb99c9e8cc0876c",
+            "G_low": "897ba6dc9066a07773c2ef60d8139c238b88e5f49ddf18f300242b2a971fd1d4",
+            "W": "765e5cb4e26c6f0e71ac7b5be45ec12fea038dfa4780882b7c80a1b82d3b14c3",
+            "M": "e580ccb71379b656c2c90c2e11c5514b9b69b1ec13d2a16921b8109d50175520",
+            "V": "9580fae332b7b210f56020c28141dcc7c83bb2fcedd616691b9469adbc8587ed"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "actual_next_offset": 2
+        },
+        {
+          "shape": [
+            31,
+            32,
+            32,
+            32,
+            16
+          ],
+          "parameters": 3664,
+          "step": 4,
+          "elapsed": 3.5555945950036403,
+          "prior_merkle_seal": "e2d8ee72b74d54a381f3d83aa37bba7e95e5cacc154041a3917d93da8d486c01",
+          "new_merkle_seal": "64cd01de8c345860635208735f2e6827fb0102c5637e44410eb778b8a74a48ba",
+          "gradient_seal": "823b380499032e4096f042fe755d97897e2dfa5c03a7470442b05d09124e98af",
+          "stdout_sha256": "2499a30754295cf64790355651a15ec7b9a5b10e5ddb7aa626d0329b342c67d6",
+          "raw_bank_hashes": {
+            "G_high": "7f944473bc993ab0e14fa03f2750e4348c3a48d84f957f79809ac116dcf566d4",
+            "G_low": "7b4c45d3f7f0597430d8bf5e93d89c4bef3fc669eb252b5ca14806e753754a0b",
+            "W": "6ac760c8bbd93b768968431a071574ffcad51206a63888251e4dd0bdfbc5d5e8",
+            "M": "3fa29af04f794873b6e8ea3ce57c8bed16eeab8cb8dbb03be572cefd541fac72",
+            "V": "756cf78f249f4c4ee1e0689f291b6213ab2b24e8f8f237052154b4a154b53ec8"
+          },
+          "math_G": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "math_W": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 3664
+          },
+          "conditional_WMV": {
+            "max_abs": 0,
+            "mean_abs": 0,
+            "outside_7e_18": 0,
+            "bit_exact": 10992
+          },
+          "actual_next_offset": 2
+        }
+      ]
+    },
+    "stage577-merkle-worker-guards": {
+      "scope": "separate actual Merkle training worker; both independent builds, compact proof and physical guards, fail closed no stdout",
+      "guards": [
+        {
+          "binary": "coordinator stage573-merkle-worker",
+          "case": "missing proof",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle local proof count\n"
+        },
+        {
+          "binary": "coordinator stage573-merkle-worker",
+          "case": "wrong current proof",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle required current proof\n"
+        },
+        {
+          "binary": "coordinator stage573-merkle-worker",
+          "case": "duplicate proof",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle duplicate local proof\n"
+        },
+        {
+          "binary": "coordinator stage573-merkle-worker",
+          "case": "unnecessary proof",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle required current proof\n"
+        },
+        {
+          "binary": "coordinator stage573-merkle-worker",
+          "case": "tampered digest",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle membership\n"
+        },
+        {
+          "binary": "coordinator stage573-merkle-worker",
+          "case": "extra envelope field",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle unknown field\n"
+        },
+        {
+          "binary": "coordinator stage573-merkle-worker",
+          "case": "extra proof field",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle unknown field\n"
+        },
+        {
+          "binary": "coordinator stage573-merkle-worker",
+          "case": "missing previous proof",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle required current proof\n"
+        },
+        {
+          "binary": "coordinator stage573-merkle-worker",
+          "case": "trailing child input",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "trailing\n"
+        },
+        {
+          "binary": "coordinator stage573-merkle-worker",
+          "case": "tampered physical W",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "layer file digest\n"
+        },
+        {
+          "binary": "stage573-merkle-worker",
+          "case": "mismatched catalog proof root",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle full catalog root\n"
+        },
+        {
+          "binary": "stage573-merkle-worker",
+          "case": "late occupied output",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "layer exclusive part\nlayer child framing\n"
+        },
+        {
+          "binary": "stage573-merkle-worker",
+          "case": "trailing coordinator",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "trailing\n"
+        },
+        {
+          "binary": "coordinator stage576-merkle-worker-independent",
+          "case": "missing proof",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle local proof count\n"
+        },
+        {
+          "binary": "coordinator stage576-merkle-worker-independent",
+          "case": "wrong current proof",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle required current proof\n"
+        },
+        {
+          "binary": "coordinator stage576-merkle-worker-independent",
+          "case": "duplicate proof",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle duplicate local proof\n"
+        },
+        {
+          "binary": "coordinator stage576-merkle-worker-independent",
+          "case": "unnecessary proof",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle required current proof\n"
+        },
+        {
+          "binary": "coordinator stage576-merkle-worker-independent",
+          "case": "tampered digest",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle membership\n"
+        },
+        {
+          "binary": "coordinator stage576-merkle-worker-independent",
+          "case": "extra envelope field",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle unknown field\n"
+        },
+        {
+          "binary": "coordinator stage576-merkle-worker-independent",
+          "case": "extra proof field",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle unknown field\n"
+        },
+        {
+          "binary": "coordinator stage576-merkle-worker-independent",
+          "case": "missing previous proof",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle required current proof\n"
+        },
+        {
+          "binary": "coordinator stage576-merkle-worker-independent",
+          "case": "trailing child input",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "trailing\n"
+        },
+        {
+          "binary": "coordinator stage576-merkle-worker-independent",
+          "case": "tampered physical W",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "layer file digest\n"
+        },
+        {
+          "binary": "stage576-merkle-worker-independent",
+          "case": "mismatched catalog proof root",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle full catalog root\n"
+        },
+        {
+          "binary": "stage576-merkle-worker-independent",
+          "case": "late occupied output",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "layer exclusive part\nlayer child framing\n"
+        },
+        {
+          "binary": "stage576-merkle-worker-independent",
+          "case": "trailing coordinator",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "trailing\n"
+        }
+      ]
+    },
+    "stage578-merkle-worker-ab": {
+      "scope": "actual 524288 connected unsegmented first update, same initial fixture CPU8, legacy chain vs distinct Merkle state/publish contract; physical files and mathematical previously qualified raw banks unchanged, seals intentionally different; candidate independent build in pair3",
+      "pairs": [
+        {
+          "legacy": {
+            "seconds": 50.40608158700343,
+            "raw_hashes": {
+              "actual_WMV_sha256": "9055dc324a310bf465030eabadbbbf4416f29f446a0cfeabcc3c9bcd7871340c",
+              "high_sha256": "44dcdb057f46138329739f7b053277ce46c152981bf4064f7fb4b5c0611ec85c",
+              "low_sha256": "2145c2b21c42522d671cb446b8538b9cf6870aede7d3934bf3421e97915d3959"
+            },
+            "response_sha256": "b796e2f3f058d5b2949a05c92c0a84949ea4fa66b2d29309810d8b09e51b1eee",
+            "binary": "jadhwa462-selective-isolated.V8dEaq"
+          },
+          "merkle": {
+            "seconds": 65.0610170239961,
+            "raw_hashes": {
+              "actual_WMV_sha256": "9055dc324a310bf465030eabadbbbf4416f29f446a0cfeabcc3c9bcd7871340c",
+              "high_sha256": "44dcdb057f46138329739f7b053277ce46c152981bf4064f7fb4b5c0611ec85c",
+              "low_sha256": "2145c2b21c42522d671cb446b8538b9cf6870aede7d3934bf3421e97915d3959"
+            },
+            "response_sha256": "94e99fbc9a64b4267905cff9059f7dfc3b7d36deb32e0e4399a44ec8f29bc279",
+            "binary": "stage573-merkle-worker"
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 61.17252615300822,
+            "raw_hashes": {
+              "actual_WMV_sha256": "9055dc324a310bf465030eabadbbbf4416f29f446a0cfeabcc3c9bcd7871340c",
+              "high_sha256": "44dcdb057f46138329739f7b053277ce46c152981bf4064f7fb4b5c0611ec85c",
+              "low_sha256": "2145c2b21c42522d671cb446b8538b9cf6870aede7d3934bf3421e97915d3959"
+            },
+            "response_sha256": "94e99fbc9a64b4267905cff9059f7dfc3b7d36deb32e0e4399a44ec8f29bc279",
+            "binary": "stage573-merkle-worker"
+          },
+          "legacy": {
+            "seconds": 43.41473698800837,
+            "raw_hashes": {
+              "actual_WMV_sha256": "9055dc324a310bf465030eabadbbbf4416f29f446a0cfeabcc3c9bcd7871340c",
+              "high_sha256": "44dcdb057f46138329739f7b053277ce46c152981bf4064f7fb4b5c0611ec85c",
+              "low_sha256": "2145c2b21c42522d671cb446b8538b9cf6870aede7d3934bf3421e97915d3959"
+            },
+            "response_sha256": "b796e2f3f058d5b2949a05c92c0a84949ea4fa66b2d29309810d8b09e51b1eee",
+            "binary": "jadhwa462-selective-isolated.V8dEaq"
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 47.17067555600079,
+            "raw_hashes": {
+              "actual_WMV_sha256": "9055dc324a310bf465030eabadbbbf4416f29f446a0cfeabcc3c9bcd7871340c",
+              "high_sha256": "44dcdb057f46138329739f7b053277ce46c152981bf4064f7fb4b5c0611ec85c",
+              "low_sha256": "2145c2b21c42522d671cb446b8538b9cf6870aede7d3934bf3421e97915d3959"
+            },
+            "response_sha256": "b796e2f3f058d5b2949a05c92c0a84949ea4fa66b2d29309810d8b09e51b1eee",
+            "binary": "jadhwa462-selective-isolated.V8dEaq"
+          },
+          "merkle": {
+            "seconds": 67.61191381700337,
+            "raw_hashes": {
+              "actual_WMV_sha256": "9055dc324a310bf465030eabadbbbf4416f29f446a0cfeabcc3c9bcd7871340c",
+              "high_sha256": "44dcdb057f46138329739f7b053277ce46c152981bf4064f7fb4b5c0611ec85c",
+              "low_sha256": "2145c2b21c42522d671cb446b8538b9cf6870aede7d3934bf3421e97915d3959"
+            },
+            "response_sha256": "94e99fbc9a64b4267905cff9059f7dfc3b7d36deb32e0e4399a44ec8f29bc279",
+            "binary": "stage576-merkle-worker-independent"
+          }
+        }
+      ],
+      "median": {
+        "legacy": 47.17067555600079,
+        "merkle": 65.0610170239961
+      }
+    }
+  }
+}
