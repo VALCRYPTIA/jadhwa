@@ -1,10 +1,14 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.59 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.60 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC59 guide](أدلة/release-2.0.0-rc.59.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC60 guide](أدلة/release-2.0.0-rc.60.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC59 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC60 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.60 research operational candidate
+
+**256 actual connected layers**, 5,120 parameters and two rows, four 64-layer file-backed sectors. One actual sealed update and independent exact replay; zero G/W and conditional W/M/V error. Depth proof, not actual 8.34M capacity; connected 4.17M actual size remains documented in RC59. [Guide](أدلة/release-2.0.0-rc.60.md).
 
 ## 2.0.0-rc.59 research operational candidate
 
