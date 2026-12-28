@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.45 — 2026-12-28 (optional staged sealed four-row research candidate, CPU FP64, not stable)
+
+- 340–355: native equal-shard FP64 reduction, independent exact diagnostics 4/8/16/32 actual rows with 262,144 independent parameters, zero mathematical W/G on fixtures; peer comparisons at 4 and 32 rows.
+- 352, 356–357, 359: staged sealed four-row actual consecutive updates, independently identical builds and files/receipts/seals; compact re-ingestible state, six rejection guards. Worker 19.189→5.846 s observed, full second update 32.746→19.283 s. Peer cold file-state medians 1.911/2.125 s with differing intermediate audit contracts. Stable 1.2.0 and RC38 default frozen. [Guide](أدلة/release-2.0.0-rc.45.md).
+
 ## 2.0.0-rc.44 — 2026-12-28 (optional native direct-file 262K research candidate, CPU FP64, not stable)
 
 - 330–334: one native coordinator call, four bounded children, two sealed actual updates and independent exact rebuild.
