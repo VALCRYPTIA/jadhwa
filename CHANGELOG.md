@@ -1,5 +1,9 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.60 — 2026-12-28 (optional actual 256-layer four-sector depth, CPU FP64, not stable)
+
+- 514/515/517/518/521/523/528: independent four-sector topology/guards, actual 256-layer narrow step plus exact replay. Mathematical G/W and conditional W/M/V bit-exact. No change to RC59 size proof, no actual 8.34M claim, no cap change. [Guide](أدلة/release-2.0.0-rc.60.md).
+
 ## 2.0.0-rc.59 — 2026-12-28 (actual 4.170M connected segmented first step, CPU FP64, not stable)
 
 - 483/500/501/503: actual first sealed update, 128 layers and 4,170,240 independent connected parameters, two rows, independent replay and identical five raw hashes/publication; mathematical and conditional oracles bit-exact. Same-fixture peer comparison with different audit contract; no broader superiority or second update claim. [Guide](أدلة/release-2.0.0-rc.59.md).
