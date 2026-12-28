@@ -1,5 +1,12 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.50 — 2026-12-28 (optional layered and staged 32-row operational candidate, CPU FP64, not stable)
+
+- 408/410: 524,288 independent connected parameters, 32 layers, two rows, two actual sealed staged updates; exact independent replay, zero mathematical W/G, target/receipt/file guards.
+- 370/376/382/390/392/409/413: selective native reads at 4/8 rows, exact consecutive updates, independent replay and legacy cases. Four-row matched median 1.72% lower.
+- 395/414: staged 32 rows, 262,144 parameters, 8,388,608 products/update, two independent exact updates and six guards. No native 32-row claim.
+- 416: cold file-state peer comparisons at 524K/1M; contracts differ. [Guide](أدلة/release-2.0.0-rc.50.md).
+
 ## 2.0.0-rc.49 — 2026-12-28 (optional native sixteen-row research candidate, CPU FP64, not stable)
 
 - 371/386/387/401/406/407: two consecutive sealed native sixteen-row updates on 262,144 independent parameters, mathematically exact G/W, independent bit-identical replay, six guards per build, 14 legacy cases and RC48 native replay.
