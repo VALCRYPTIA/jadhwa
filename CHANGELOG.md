@@ -1,5 +1,9 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.46 — 2026-12-28 (optional native four-row research candidate, CPU FP64, not stable)
+
+- 358, 361–363: native single-call sealed four-row updates, exact independent build and replay; zero mathematical W/G, 4 fail-closed guards, 14 legacy cases and exact earlier RC44 native rerun. Original fuel and child limits retained; reversible seed compression stays within source bound. Observed native 24.726/23.747 s, independent 21.899/21.776 s; prior staged path remains faster in observed runs. [Guide](أدلة/release-2.0.0-rc.46.md).
+
 ## 2.0.0-rc.45 — 2026-12-28 (optional staged sealed four-row research candidate, CPU FP64, not stable)
 
 - 340–355: native equal-shard FP64 reduction, independent exact diagnostics 4/8/16/32 actual rows with 262,144 independent parameters, zero mathematical W/G on fixtures; peer comparisons at 4 and 32 rows.
