@@ -1,10 +1,16 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.37 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.38 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC37 guide](أدلة/release-2.0.0-rc.37.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC38 guide](أدلة/release-2.0.0-rc.38.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC37 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC38 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.38 operational candidate
+
+Optional native packed bank reader 1151: 65K×10 0.308→0.259 s (−15.9%) with exact full reply; 16K one step 0.122→0.102 s. 20 direct valid reads and 24 rejects, three accepted separator/EOF variants, six production guards and eight wide guards including four resealed malformed inputs. Independent 27 regressions, 13 builds, four optimizer profiles, 112 exact Digits updates in 36.976 s.
+
+Sealed cold CPU0 FP64: Digits 0.323 s vs PyTorch 2.136 s and JAX 1.589 s; 16K two steps 0.131 s vs 1.910 s and 1.425 s; 65K×10 0.268 s/23.4 MiB vs 2.055 s/289.1 MiB and 1.933 s/275.4 MiB. Includes process start and import/JIT; input cap, fuel and precision unchanged. Natural W gate remains open; RC37 and stable 1.2.0 retained. [Guide](أدلة/release-2.0.0-rc.38.md).
 
 ## 2.0.0-rc.37 operational candidate
 
