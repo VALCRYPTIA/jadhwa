@@ -1,10 +1,14 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.58 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.59 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC58 guide](أدلة/release-2.0.0-rc.58.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC59 guide](أدلة/release-2.0.0-rc.59.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC58 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC59 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.59 research operational candidate
+
+**4,170,240 actual independently stored connected parameters**, 128 layers, two rows, 8,340,480 parameter-row products. Actual first sealed update and independent replay, all five raw banks and publication receipt identical, zero mathematical G/W and conditional W/M/V error. Observed 424.659 and 292.663 s (separate runs). PyTorch 7.215 s and JAX 6.454 s under lighter audit obligations, 407,243 and 455,431 W values above 7e-18. [Guide](أدلة/release-2.0.0-rc.59.md). No trillion, second-update or stable claim.
 
 ## 2.0.0-rc.58 research operational candidate
 
