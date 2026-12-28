@@ -1,10 +1,16 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.32 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.33 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC32 guide](أدلة/release-2.0.0-rc.32.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC33 guide](أدلة/release-2.0.0-rc.33.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC32 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC33 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.33 operational candidate
+
+Optional native packed FP64 state decode and direct publication, opcode 1144: seven four-way complete responses byte-identical; 16K one step 1.218→0.752 s (−38.24%); 112 real Digits updates in 60.511 s versus 64.863 s RC32, all weights, state, losses, seals and model exact. Independent rebuild: 27 regressions, 13 builds, four physical optimizer profiles and exact 61.510 s replay. Sealed cold CPU0: Digits Jadhwa 0.534 s/12.8 MiB, PyTorch 2.224 s, JAX 1.581 s; 16K two steps Jadhwa 0.789 s/17.1 MiB, PyTorch 2.033 s, JAX 1.399 s. [Guide and evidence](أدلة/release-2.0.0-rc.33.md).
+
+`واجهة_آدم_حالة_أصلية.برهان`, same RC32 checkpoint domain and packed FP64-v2. Native canonical type/finite/negative zero/negative V checks, unchanged fuel cap. Natural peer W gate remains open; RC26 default and stable 1.2.0 preserved, no universal stable claim.
 
 ## 2.0.0-rc.32 operational candidate
 
