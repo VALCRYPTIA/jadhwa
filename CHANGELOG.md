@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.65 — 2026-12-28 (three actual consecutive 8.340M connected updates, CPU FP64, not stable)
+
+- 604/605: actual third sealed update from verified RC64 generation two, independent replay and all five raw banks/response exact. Fresh mathematical G/W and conditional W/M/V bit exact. 611/612: fourth actual attempt rejected on both builds with zero output and intact input banks; no guard relaxation. [Guide](أدلة/release-2.0.0-rc.65.md).
+- 600–610: optional long SHA and combined contiguous variance+SHA profile. Balanced four-arm 524K actual 43.279→22.050s, exact 16 runs, two independent builds. SHA-only medium 195.259→142.907s, exact 3/3. No default activation. [Combined evidence](أدلة/combined-sha-variance-524k.json).
+
 ## 2.0.0-rc.64 — 2026-12-28 (actual consecutive second 8.340M connected update, CPU FP64, not stable)
 
 - 547/548: actual second sealed update from verified RC62 generation one, independent replay; all five raw banks and publication reply exact. Mathematical G/W and conditional W/M/V bit-exact. No cap or default changes. [Guide](أدلة/release-2.0.0-rc.64.md).
