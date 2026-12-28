@@ -1,0 +1,2191 @@
+{
+  "scope": "Actual 128-layer narrow 2,560-parameter connected file-backed proof, not 4.17M training; exact-field cardinality optimization; no cap change",
+  "fast_executable_sha256": "383bc5cfb838a84f4fdbbb08f2cdf0062306a3999e9f3995345590f12a5706b3",
+  "baseline_executable_sha256": "7b0cfde2300df6b028f314479f3c5e963f8dd13ed45a194e2b4fd559189a4bba",
+  "old_narrow": {
+    "scope": "actual file-based two-segment numerical proof; 2 rows, one actual update; independent mathematical oracle; no unsegmented comparison",
+    "results": [
+      {
+        "shape": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "parameters": 2560,
+        "step": 1,
+        "elapsed": 400.84511632000795,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 2560
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 2560
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 7680
+        },
+        "stdout_sha256": "a9eced2195f695da028f293d363a2e61457247ed68ac1d9f9b1930c409aaeb14"
+      }
+    ]
+  },
+  "fast_narrow": {
+    "scope": "actual file-based two-segment numerical proof; 2 rows, one actual update; independent mathematical oracle; no unsegmented comparison",
+    "results": [
+      {
+        "shape": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "parameters": 2560,
+        "step": 1,
+        "elapsed": 169.5564966959937,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 2560
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 2560
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 7680
+        },
+        "stdout_sha256": "a9eced2195f695da028f293d363a2e61457247ed68ac1d9f9b1930c409aaeb14"
+      }
+    ]
+  },
+  "fast_independent_narrow": {
+    "scope": "actual file-based two-segment numerical proof; 2 rows, one actual update; independent mathematical oracle; no unsegmented comparison",
+    "results": [
+      {
+        "shape": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "parameters": 2560,
+        "step": 1,
+        "elapsed": 200.54311281499395,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 2560
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 2560
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 7680
+        },
+        "stdout_sha256": "a9eced2195f695da028f293d363a2e61457247ed68ac1d9f9b1930c409aaeb14"
+      }
+    ]
+  },
+  "fast_root": {
+    "scope": "descriptor-only; no numerical training or parameter allocation",
+    "shape_parameters": 4170240,
+    "layers": 128,
+    "results": [
+      {
+        "case": "small valid",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 65,
+        "stderr": "",
+        "seal": "6c5446a2ad638f788fe1c66470b668c34bbca89ea62a948d22b600d59f754cea",
+        "passed": true
+      },
+      {
+        "case": "4.170M descriptor valid",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 65,
+        "stderr": "",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "resealed wrong parameter total",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented root seal\n",
+        "seal": "4ef61ea94c1b038e2682ea12531d2dd5e7d9ca6497d32439a848aee8c0e5ec37",
+        "passed": true
+      },
+      {
+        "case": "resealed wrong layer total",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented root seal\n",
+        "seal": "5729c5eae194ccaff0d20accbcbc7f0d75172f0c5b8550e4d8692d72a252394d",
+        "passed": true
+      },
+      {
+        "case": "resealed wrong adjacency",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment adjacency\n",
+        "seal": "9e00ee6f8f5b83ac9822ceb8c0f0c98022359b312a4b1f764b0582e2eb66ef25",
+        "passed": true
+      },
+      {
+        "case": "resealed wrong segment order",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment descriptor bounds\n",
+        "seal": "8649f20ddde9a6f0e83143acc55251a2d383c8693d04ee629ab70db861294621",
+        "passed": true
+      },
+      {
+        "case": "resealed oversized layer count",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment descriptor bounds\n",
+        "seal": "b62c336a912a6d650a074a1924a65235ddc4ff4ac4ef8b92ee2f7b1d89c79fd0",
+        "passed": true
+      },
+      {
+        "case": "resealed local allocation mismatch",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented root seal\n",
+        "seal": "e25720566c000d98c8555654144ca98c29b7d761152a45c8695c55f0a0068ec7",
+        "passed": true
+      },
+      {
+        "case": "wrong root seal",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented root seal\n",
+        "seal": "0000000000000000000000000000000000000000000000000000000000000000",
+        "passed": true
+      },
+      {
+        "case": "swapped local headers",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment root binding\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "resealed local bank swap",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment root binding\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "wrong local step",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment root binding\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "root extra field",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented unknown field\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "local extra field",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented unknown field\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "wrong local rows",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "layer state bounds\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "missing local header",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "manifest line\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "trailing input",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "trailing\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "duplicate root key",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "manifest JSON\n",
+        "passed": true
+      },
+      {
+        "case": "noncanonical whitespace",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "noncanonical root\n",
+        "passed": true
+      },
+      {
+        "case": "duplicate local key",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "manifest JSON\n",
+        "passed": true
+      }
+    ]
+  },
+  "fast_bridge": {
+    "scope": "boundary receipt and canonical FP64 pair transport only; no full model execution",
+    "results": [
+      {
+        "case": "small forward",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 515,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "case": "small backward",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 515,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "case": "128-layer forward boundary",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 11587,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "case": "128-layer backward boundary",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 11587,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "case": "changed high payload",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "activation digest\n",
+        "passed": true
+      },
+      {
+        "case": "changed low payload",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "activation digest\n",
+        "passed": true
+      },
+      {
+        "case": "replaced root seal",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment bridge binding\n",
+        "passed": true
+      },
+      {
+        "case": "changed destination",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment bridge binding\n",
+        "passed": true
+      },
+      {
+        "case": "changed source receipt seal",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment bridge binding\n",
+        "passed": true
+      },
+      {
+        "case": "wrong direction",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented unknown field\n",
+        "passed": true
+      },
+      {
+        "case": "wrong forward index resealed",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "forward receipt\n",
+        "passed": true
+      },
+      {
+        "case": "wrong backward index resealed",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "backward receipt\n",
+        "passed": true
+      },
+      {
+        "case": "extra bridge field",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment bridge binding\n",
+        "passed": true
+      },
+      {
+        "case": "extra receipt field",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented unknown field\n",
+        "passed": true
+      },
+      {
+        "case": "other partition root same topology",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "forward receipt\n",
+        "passed": true
+      },
+      {
+        "case": "backward swapped high and low",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "activation digest\n",
+        "passed": true
+      }
+    ]
+  },
+  "fast_worker": {
+    "scope": "per-segment synthetic receipts, not file audit or execution",
+    "results": [
+      {
+        "layers": 2,
+        "segment": 0,
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 3467,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "layers": 2,
+        "segment": 0,
+        "case": "wrong first forward",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "forward receipt\n",
+        "passed": true
+      },
+      {
+        "layers": 2,
+        "segment": 0,
+        "case": "wrong final review",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment review seal\n",
+        "passed": true
+      },
+      {
+        "layers": 2,
+        "segment": 1,
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 3467,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "layers": 2,
+        "segment": 1,
+        "case": "wrong first forward",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "forward receipt\n",
+        "passed": true
+      },
+      {
+        "layers": 2,
+        "segment": 1,
+        "case": "wrong final review",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment review seal\n",
+        "passed": true
+      },
+      {
+        "layers": 64,
+        "segment": 0,
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 16189,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "layers": 64,
+        "segment": 0,
+        "case": "wrong first forward",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "forward receipt\n",
+        "passed": true
+      },
+      {
+        "layers": 64,
+        "segment": 0,
+        "case": "wrong final review",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment review seal\n",
+        "passed": true
+      },
+      {
+        "layers": 64,
+        "segment": 1,
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 16189,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "layers": 64,
+        "segment": 1,
+        "case": "wrong first forward",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "forward receipt\n",
+        "passed": true
+      },
+      {
+        "layers": 64,
+        "segment": 1,
+        "case": "wrong final review",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment review seal\n",
+        "passed": true
+      }
+    ]
+  },
+  "fast_small": {
+    "scope": "actual file-based two-segment numerical proof; 2 rows, 4 consecutive actual updates per shape; independent oracle and unsegmented comparison",
+    "results": [
+      {
+        "shape": [
+          3,
+          4,
+          5,
+          4,
+          2
+        ],
+        "parameters": 75,
+        "step": 1,
+        "elapsed": 6.1872232030000305,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 225
+        },
+        "stdout_sha256": "944de3ad592c8032e4d54757e530979abb0b33225826e217ae2bc9abd76a3368"
+      },
+      {
+        "shape": [
+          3,
+          4,
+          5,
+          4,
+          2
+        ],
+        "parameters": 75,
+        "step": 2,
+        "elapsed": 6.2237841859896434,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 225
+        },
+        "stdout_sha256": "2fdefcf1d2373aa062225fc3a5c5593c9381d22805057b4318220d2987fd0200"
+      },
+      {
+        "shape": [
+          3,
+          4,
+          5,
+          4,
+          2
+        ],
+        "parameters": 75,
+        "step": 3,
+        "elapsed": 7.110797461005859,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 225
+        },
+        "stdout_sha256": "7e213c1857f3f6cfac5146dadf23cef845753f129aa0bbc8b34f3a57ed557758"
+      },
+      {
+        "shape": [
+          3,
+          4,
+          5,
+          4,
+          2
+        ],
+        "parameters": 75,
+        "step": 4,
+        "elapsed": 6.265834915000596,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 225
+        },
+        "stdout_sha256": "95404ad45cbde7b1de79b1013477b7f1a564e7a14961d26bd02d696f509fa7ae"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          16,
+          16,
+          4
+        ],
+        "parameters": 756,
+        "step": 1,
+        "elapsed": 6.026985849995981,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 2268
+        },
+        "stdout_sha256": "87194fdb36eb21d9f2fb01cfa036e5a16fbcd512e2dfd56adfac4f7e221e93ed"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          16,
+          16,
+          4
+        ],
+        "parameters": 756,
+        "step": 2,
+        "elapsed": 6.736144780006725,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 2268
+        },
+        "stdout_sha256": "d33328f0e86dfa9e703df2a3b5d3005237acc85b570080051ea4f60d7890cd71"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          16,
+          16,
+          4
+        ],
+        "parameters": 756,
+        "step": 3,
+        "elapsed": 6.845128536995617,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 2268
+        },
+        "stdout_sha256": "84ec271583a74df6ec178816b8f0e0d614b9130ad8ad0328348eafe589a544dd"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          16,
+          16,
+          4
+        ],
+        "parameters": 756,
+        "step": 4,
+        "elapsed": 6.3728738319914555,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 2268
+        },
+        "stdout_sha256": "d57a2bb658d05461af4aa974a18c81d90ef8eb6d0445b7a2eecb489dd1b078c5"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          32,
+          32,
+          16
+        ],
+        "parameters": 3664,
+        "step": 1,
+        "elapsed": 7.260180937999394,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 10992
+        },
+        "stdout_sha256": "7ea561b4f6fade10a1d02e09474823073e34201c1fc0b5525dc190adccc63e5d"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          32,
+          32,
+          16
+        ],
+        "parameters": 3664,
+        "step": 2,
+        "elapsed": 7.527637273989967,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 10992
+        },
+        "stdout_sha256": "32ccf753396c47c48a3f45bd909ab2a13858e2ca6bf08a837e9345b54afa46f7"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          32,
+          32,
+          16
+        ],
+        "parameters": 3664,
+        "step": 3,
+        "elapsed": 9.243452363996767,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 10992
+        },
+        "stdout_sha256": "0f703c0485ad97dccd4ea81d5003a0788744affdcab3b4713cc47f07b053c514"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          32,
+          32,
+          16
+        ],
+        "parameters": 3664,
+        "step": 4,
+        "elapsed": 7.3622084359958535,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 10992
+        },
+        "stdout_sha256": "336d886ad6bd4f9fa558b87a8b31377c0d9330cbb92187be738f4f81e1032fa3"
+      }
+    ],
+    "guards": [
+      {
+        "case": "tampered input bank",
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "layer file digest\nsector child framing\n"
+      },
+      {
+        "case": "late occupied sector output",
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "layer exclusive part\nsector child framing\n"
+      },
+      {
+        "case": "trailing input",
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "trailing\n"
+      },
+      {
+        "case": "swapped local headers",
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment root binding\n"
+      }
+    ]
+  },
+  "independent_root": {
+    "scope": "descriptor-only; no numerical training or parameter allocation",
+    "shape_parameters": 4170240,
+    "layers": 128,
+    "results": [
+      {
+        "case": "small valid",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 65,
+        "stderr": "",
+        "seal": "6c5446a2ad638f788fe1c66470b668c34bbca89ea62a948d22b600d59f754cea",
+        "passed": true
+      },
+      {
+        "case": "4.170M descriptor valid",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 65,
+        "stderr": "",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "resealed wrong parameter total",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented root seal\n",
+        "seal": "4ef61ea94c1b038e2682ea12531d2dd5e7d9ca6497d32439a848aee8c0e5ec37",
+        "passed": true
+      },
+      {
+        "case": "resealed wrong layer total",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented root seal\n",
+        "seal": "5729c5eae194ccaff0d20accbcbc7f0d75172f0c5b8550e4d8692d72a252394d",
+        "passed": true
+      },
+      {
+        "case": "resealed wrong adjacency",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment adjacency\n",
+        "seal": "9e00ee6f8f5b83ac9822ceb8c0f0c98022359b312a4b1f764b0582e2eb66ef25",
+        "passed": true
+      },
+      {
+        "case": "resealed wrong segment order",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment descriptor bounds\n",
+        "seal": "8649f20ddde9a6f0e83143acc55251a2d383c8693d04ee629ab70db861294621",
+        "passed": true
+      },
+      {
+        "case": "resealed oversized layer count",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment descriptor bounds\n",
+        "seal": "b62c336a912a6d650a074a1924a65235ddc4ff4ac4ef8b92ee2f7b1d89c79fd0",
+        "passed": true
+      },
+      {
+        "case": "resealed local allocation mismatch",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented root seal\n",
+        "seal": "e25720566c000d98c8555654144ca98c29b7d761152a45c8695c55f0a0068ec7",
+        "passed": true
+      },
+      {
+        "case": "wrong root seal",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented root seal\n",
+        "seal": "0000000000000000000000000000000000000000000000000000000000000000",
+        "passed": true
+      },
+      {
+        "case": "swapped local headers",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment root binding\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "resealed local bank swap",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment root binding\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "wrong local step",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment root binding\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "root extra field",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented unknown field\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "local extra field",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented unknown field\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "wrong local rows",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "layer state bounds\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "missing local header",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "manifest line\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "trailing input",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "trailing\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "duplicate root key",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "manifest JSON\n",
+        "passed": true
+      },
+      {
+        "case": "noncanonical whitespace",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "noncanonical root\n",
+        "passed": true
+      },
+      {
+        "case": "duplicate local key",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "manifest JSON\n",
+        "passed": true
+      }
+    ]
+  },
+  "independent_bridge": {
+    "scope": "boundary receipt and canonical FP64 pair transport only; no full model execution",
+    "results": [
+      {
+        "case": "small forward",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 515,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "case": "small backward",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 515,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "case": "128-layer forward boundary",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 11587,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "case": "128-layer backward boundary",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 11587,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "case": "changed high payload",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "activation digest\n",
+        "passed": true
+      },
+      {
+        "case": "changed low payload",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "activation digest\n",
+        "passed": true
+      },
+      {
+        "case": "replaced root seal",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment bridge binding\n",
+        "passed": true
+      },
+      {
+        "case": "changed destination",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment bridge binding\n",
+        "passed": true
+      },
+      {
+        "case": "changed source receipt seal",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment bridge binding\n",
+        "passed": true
+      },
+      {
+        "case": "wrong direction",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented unknown field\n",
+        "passed": true
+      },
+      {
+        "case": "wrong forward index resealed",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "forward receipt\n",
+        "passed": true
+      },
+      {
+        "case": "wrong backward index resealed",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "backward receipt\n",
+        "passed": true
+      },
+      {
+        "case": "extra bridge field",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment bridge binding\n",
+        "passed": true
+      },
+      {
+        "case": "extra receipt field",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented unknown field\n",
+        "passed": true
+      },
+      {
+        "case": "other partition root same topology",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "forward receipt\n",
+        "passed": true
+      },
+      {
+        "case": "backward swapped high and low",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "activation digest\n",
+        "passed": true
+      }
+    ]
+  },
+  "independent_worker": {
+    "scope": "per-segment synthetic receipts, not file audit or execution",
+    "results": [
+      {
+        "layers": 2,
+        "segment": 0,
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 3467,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "layers": 2,
+        "segment": 0,
+        "case": "wrong first forward",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "forward receipt\n",
+        "passed": true
+      },
+      {
+        "layers": 2,
+        "segment": 0,
+        "case": "wrong final review",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment review seal\n",
+        "passed": true
+      },
+      {
+        "layers": 2,
+        "segment": 1,
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 3467,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "layers": 2,
+        "segment": 1,
+        "case": "wrong first forward",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "forward receipt\n",
+        "passed": true
+      },
+      {
+        "layers": 2,
+        "segment": 1,
+        "case": "wrong final review",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment review seal\n",
+        "passed": true
+      },
+      {
+        "layers": 64,
+        "segment": 0,
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 16189,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "layers": 64,
+        "segment": 0,
+        "case": "wrong first forward",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "forward receipt\n",
+        "passed": true
+      },
+      {
+        "layers": 64,
+        "segment": 0,
+        "case": "wrong final review",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment review seal\n",
+        "passed": true
+      },
+      {
+        "layers": 64,
+        "segment": 1,
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 16189,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "layers": 64,
+        "segment": 1,
+        "case": "wrong first forward",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "forward receipt\n",
+        "passed": true
+      },
+      {
+        "layers": 64,
+        "segment": 1,
+        "case": "wrong final review",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment review seal\n",
+        "passed": true
+      }
+    ]
+  },
+  "independent_small": {
+    "scope": "actual file-based two-segment numerical proof; 2 rows, 4 consecutive actual updates per shape; independent oracle and unsegmented comparison",
+    "results": [
+      {
+        "shape": [
+          3,
+          4,
+          5,
+          4,
+          2
+        ],
+        "parameters": 75,
+        "step": 1,
+        "elapsed": 10.568179647991201,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 225
+        },
+        "stdout_sha256": "944de3ad592c8032e4d54757e530979abb0b33225826e217ae2bc9abd76a3368"
+      },
+      {
+        "shape": [
+          3,
+          4,
+          5,
+          4,
+          2
+        ],
+        "parameters": 75,
+        "step": 2,
+        "elapsed": 7.909509888006141,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 225
+        },
+        "stdout_sha256": "2fdefcf1d2373aa062225fc3a5c5593c9381d22805057b4318220d2987fd0200"
+      },
+      {
+        "shape": [
+          3,
+          4,
+          5,
+          4,
+          2
+        ],
+        "parameters": 75,
+        "step": 3,
+        "elapsed": 6.070966052997392,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 225
+        },
+        "stdout_sha256": "7e213c1857f3f6cfac5146dadf23cef845753f129aa0bbc8b34f3a57ed557758"
+      },
+      {
+        "shape": [
+          3,
+          4,
+          5,
+          4,
+          2
+        ],
+        "parameters": 75,
+        "step": 4,
+        "elapsed": 8.637120886996854,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 225
+        },
+        "stdout_sha256": "95404ad45cbde7b1de79b1013477b7f1a564e7a14961d26bd02d696f509fa7ae"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          16,
+          16,
+          4
+        ],
+        "parameters": 756,
+        "step": 1,
+        "elapsed": 8.210584139989805,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 2268
+        },
+        "stdout_sha256": "87194fdb36eb21d9f2fb01cfa036e5a16fbcd512e2dfd56adfac4f7e221e93ed"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          16,
+          16,
+          4
+        ],
+        "parameters": 756,
+        "step": 2,
+        "elapsed": 7.68723631100147,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 2268
+        },
+        "stdout_sha256": "d33328f0e86dfa9e703df2a3b5d3005237acc85b570080051ea4f60d7890cd71"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          16,
+          16,
+          4
+        ],
+        "parameters": 756,
+        "step": 3,
+        "elapsed": 7.185499147002702,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 2268
+        },
+        "stdout_sha256": "84ec271583a74df6ec178816b8f0e0d614b9130ad8ad0328348eafe589a544dd"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          16,
+          16,
+          4
+        ],
+        "parameters": 756,
+        "step": 4,
+        "elapsed": 6.853177253011381,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 2268
+        },
+        "stdout_sha256": "d57a2bb658d05461af4aa974a18c81d90ef8eb6d0445b7a2eecb489dd1b078c5"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          32,
+          32,
+          16
+        ],
+        "parameters": 3664,
+        "step": 1,
+        "elapsed": 9.474603850001586,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 10992
+        },
+        "stdout_sha256": "7ea561b4f6fade10a1d02e09474823073e34201c1fc0b5525dc190adccc63e5d"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          32,
+          32,
+          16
+        ],
+        "parameters": 3664,
+        "step": 2,
+        "elapsed": 9.710057224001503,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 10992
+        },
+        "stdout_sha256": "32ccf753396c47c48a3f45bd909ab2a13858e2ca6bf08a837e9345b54afa46f7"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          32,
+          32,
+          16
+        ],
+        "parameters": 3664,
+        "step": 3,
+        "elapsed": 10.213834934998886,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 10992
+        },
+        "stdout_sha256": "0f703c0485ad97dccd4ea81d5003a0788744affdcab3b4713cc47f07b053c514"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          32,
+          32,
+          16
+        ],
+        "parameters": 3664,
+        "step": 4,
+        "elapsed": 11.327776078003808,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 10992
+        },
+        "stdout_sha256": "336d886ad6bd4f9fa558b87a8b31377c0d9330cbb92187be738f4f81e1032fa3"
+      }
+    ],
+    "guards": [
+      {
+        "case": "tampered input bank",
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "layer file digest\nsector child framing\n"
+      },
+      {
+        "case": "late occupied sector output",
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "layer exclusive part\nsector child framing\n"
+      },
+      {
+        "case": "trailing input",
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "trailing\n"
+      },
+      {
+        "case": "swapped local headers",
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment root binding\n"
+      }
+    ]
+  }
+}
