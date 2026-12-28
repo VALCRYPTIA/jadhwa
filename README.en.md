@@ -1,10 +1,14 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.44 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.45 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC44 guide](أدلة/release-2.0.0-rc.44.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC45 guide](أدلة/release-2.0.0-rc.45.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC44 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC45 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.45 research operational candidate
+
+Staged file-sealed training of 262,144 independent parameters × four distinct rows, two consecutive actual updates, zero mathematical W and high G error. Independent exact rebuild, re-ingestible compact state, six reject guards. Worker 19.189→5.846 s, second full step 32.746→19.283 s observed. Prior peer cold file-state comparison faster (PyTorch 1.911 s, JAX 2.125 s), differing intermediate audit contracts. 32 rows remain an unsealed diagnostic, not sealed capacity. RC44 native two-row, RC38 default and stable 1.2.0 retained. [Guide](أدلة/release-2.0.0-rc.45.md).
 
 ## 2.0.0-rc.44 research operational candidate
 
