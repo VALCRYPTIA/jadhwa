@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.62 — 2026-12-28 (actual 8.340M connected parameters, 256 layers, four sectors, CPU FP64, not stable)
+
+- 529/533/544: actual first sealed update and independent exact replay, 8,340,480 independently stored connected FP64 parameters, two distinct rows, 16,680,960 parameter-row products. Five raw banks and publication response identical; mathematical G/W and conditional W/M/V bit-exact. Peers measured on same initial fixture with lighter audit; both exceed strict W gate. No source or cap changes, no second update or stable claim. [Guide](أدلة/release-2.0.0-rc.62.md).
+- 539/546: RC61 peer second-step and bounded third-step rejection evidence; two independent optional review/variance research profiles, 48 actual small updates and 8 fail-closed guards, no new default. [Evidence](أدلة/segmented-isolated-review-variance-small.json).
+
 ## 2.0.0-rc.61 — 2026-12-28 (actual consecutive second 4.170M update, CPU FP64, not stable)
 
 - 503/504/505/512: actual first-generation W/M/V captured and verified, actual second sealed update plus independent replay at 4.17M connected. All five hashes, publication response, G/W and conditional W/M/V exact. No source, cap or stable change. [Guide](أدلة/release-2.0.0-rc.61.md).
