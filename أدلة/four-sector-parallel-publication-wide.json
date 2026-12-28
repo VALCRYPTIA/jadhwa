@@ -1,0 +1,119 @@
+{
+  "scope": "two alternating actual sealed first-update pairs; 8,340,480 independent params x2 rows, 256 layers, CPU0-3, original RC62 fixture; combined baseline vs optional parallel sector publication; all five raw outputs and receipt exactly match independently mathematically qualified RC62. Memory observer attempted process tree but only coordinator sampled (max processes 1); /proc task children unavailable, verified independently. Thus PSS/RSS values coordinator-only, not tree. Matched wall and phase times separate observations; no attribution to publication alone; no cap or guard change.",
+  "pairs": [
+    {
+      "baseline": {
+        "seconds": 241.8290475429967,
+        "phase_boundaries": {
+          "start_to_first_write": 44.840070623,
+          "first_to_last_write": 147.301490326,
+          "last_write_to_return": 49.687485192,
+          "child_user": 273.41065,
+          "child_sys": 8.937877
+        },
+        "raw_bank_hashes": {
+          "G_high": "894c2002842ae3d4f2b99ee5b5c9146cd8c6fc5e08af19d3c6e4fe5dbb2375ef",
+          "G_low": "7f43de1894a8d923abb5be9df6d4f294c46dcc7278cf010f2720375d6f3d4720",
+          "W": "540f15c5eb9de86b436e10c8b1503aa7ef78e3c059497794b809117da1ee8f5e",
+          "M": "d32aa0eeaeb6bc18e98ca72e146a2b8f1cb1582c9dab433efcafc9ebd50c6571",
+          "V": "10fb7c6f65508a398cd4dc7092e6e7a1efbd7f74ea7e0c0730e8588b29e774df"
+        },
+        "response_sha256": "e589afe47d430952cadfbe2092844add8601d5809d7d5a8b79a26b7739d2651b",
+        "fixture_sha256": "9c2b65307973ba33419ba66b9681718a397cf1eda8194c07b5274013ad099bb0",
+        "coordinator_only_sampled_memory": {
+          "samples": 1203,
+          "max_sampled_tree_pss_kib": 45492,
+          "max_sampled_tree_rss_kib": 45492,
+          "max_sampled_processes": 1,
+          "missing_or_raced_process_reads": 0
+        }
+      },
+      "candidate": {
+        "seconds": 383.5293214090052,
+        "phase_boundaries": {
+          "start_to_first_write": 45.694151043,
+          "first_to_last_write": 274.546948066,
+          "last_write_to_return": 63.288220788,
+          "child_user": 540.3452990000001,
+          "child_sys": 12.800635
+        },
+        "raw_bank_hashes": {
+          "G_high": "894c2002842ae3d4f2b99ee5b5c9146cd8c6fc5e08af19d3c6e4fe5dbb2375ef",
+          "G_low": "7f43de1894a8d923abb5be9df6d4f294c46dcc7278cf010f2720375d6f3d4720",
+          "W": "540f15c5eb9de86b436e10c8b1503aa7ef78e3c059497794b809117da1ee8f5e",
+          "M": "d32aa0eeaeb6bc18e98ca72e146a2b8f1cb1582c9dab433efcafc9ebd50c6571",
+          "V": "10fb7c6f65508a398cd4dc7092e6e7a1efbd7f74ea7e0c0730e8588b29e774df"
+        },
+        "response_sha256": "e589afe47d430952cadfbe2092844add8601d5809d7d5a8b79a26b7739d2651b",
+        "fixture_sha256": "9c2b65307973ba33419ba66b9681718a397cf1eda8194c07b5274013ad099bb0",
+        "coordinator_only_sampled_memory": {
+          "samples": 1906,
+          "max_sampled_tree_pss_kib": 45644,
+          "max_sampled_tree_rss_kib": 45644,
+          "max_sampled_processes": 1,
+          "missing_or_raced_process_reads": 0
+        }
+      }
+    },
+    {
+      "candidate": {
+        "seconds": 357.34018602799915,
+        "phase_boundaries": {
+          "start_to_first_write": 44.023803912,
+          "first_to_last_write": 259.995502179,
+          "last_write_to_return": 53.320878514,
+          "child_user": 493.80624,
+          "child_sys": 10.467208999999997
+        },
+        "raw_bank_hashes": {
+          "G_high": "894c2002842ae3d4f2b99ee5b5c9146cd8c6fc5e08af19d3c6e4fe5dbb2375ef",
+          "G_low": "7f43de1894a8d923abb5be9df6d4f294c46dcc7278cf010f2720375d6f3d4720",
+          "W": "540f15c5eb9de86b436e10c8b1503aa7ef78e3c059497794b809117da1ee8f5e",
+          "M": "d32aa0eeaeb6bc18e98ca72e146a2b8f1cb1582c9dab433efcafc9ebd50c6571",
+          "V": "10fb7c6f65508a398cd4dc7092e6e7a1efbd7f74ea7e0c0730e8588b29e774df"
+        },
+        "response_sha256": "e589afe47d430952cadfbe2092844add8601d5809d7d5a8b79a26b7739d2651b",
+        "fixture_sha256": "9c2b65307973ba33419ba66b9681718a397cf1eda8194c07b5274013ad099bb0",
+        "coordinator_only_sampled_memory": {
+          "samples": 1778,
+          "max_sampled_tree_pss_kib": 45220,
+          "max_sampled_tree_rss_kib": 45220,
+          "max_sampled_processes": 1,
+          "missing_or_raced_process_reads": 1
+        }
+      },
+      "baseline": {
+        "seconds": 226.94452631199965,
+        "phase_boundaries": {
+          "start_to_first_write": 42.765241894,
+          "first_to_last_write": 139.025640886,
+          "last_write_to_return": 45.15364232,
+          "child_user": 255.79314999999997,
+          "child_sys": 7.251620000000003
+        },
+        "raw_bank_hashes": {
+          "G_high": "894c2002842ae3d4f2b99ee5b5c9146cd8c6fc5e08af19d3c6e4fe5dbb2375ef",
+          "G_low": "7f43de1894a8d923abb5be9df6d4f294c46dcc7278cf010f2720375d6f3d4720",
+          "W": "540f15c5eb9de86b436e10c8b1503aa7ef78e3c059497794b809117da1ee8f5e",
+          "M": "d32aa0eeaeb6bc18e98ca72e146a2b8f1cb1582c9dab433efcafc9ebd50c6571",
+          "V": "10fb7c6f65508a398cd4dc7092e6e7a1efbd7f74ea7e0c0730e8588b29e774df"
+        },
+        "response_sha256": "e589afe47d430952cadfbe2092844add8601d5809d7d5a8b79a26b7739d2651b",
+        "fixture_sha256": "9c2b65307973ba33419ba66b9681718a397cf1eda8194c07b5274013ad099bb0",
+        "coordinator_only_sampled_memory": {
+          "samples": 1130,
+          "max_sampled_tree_pss_kib": 45240,
+          "max_sampled_tree_rss_kib": 45240,
+          "max_sampled_processes": 1,
+          "missing_or_raced_process_reads": 0
+        }
+      }
+    }
+  ],
+  "median": {
+    "candidate": 370.4347537185022,
+    "baseline": 234.38678692749818
+  },
+  "candidate_relative_elapsed_increase": 0.5804421340230543,
+  "memory_scope": "coordinator-only, sampled every ~200ms, no worker-memory qualification"
+}
