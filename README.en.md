@@ -1,10 +1,16 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.29 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.30 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC29 guide](أدلة/release-2.0.0-rc.29.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC30 guide](أدلة/release-2.0.0-rc.30.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC29 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC30 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.30 operational candidate
+
+Optional sparse resident AdamW with compensated weights and both moments. 112 real Digits updates; all 330,960 W/M/V values bit-exact to the independent Decimal80/160 oracle **given the same actual gradient**. Max error zero for all three; held-out 739/773 (95.60%). 88 successful requests in 176.95 s versus 237.58 s for individual diagnostics in sequential runs, plus three rejected fuel attempts (~4.06 s). Independent rebuild exact, 27 passing regression tests, 13 builds, four physical optimizer profiles and exact full replay. [Guide and peer results](أدلة/release-2.0.0-rc.30.md).
+
+`واجهة_آدم_صفر_عزوم_مقيم.برهان` requires the optional seed, `math_profile: sparse-four-lane-compensated-moments-v1` and `packed-fp64-v2`. Separate checkpoint domain and step limit 128; RC26 default and earlier candidates retained. Natural mathematical gradient sample: 6,890/6,895 within tolerance, five violations (max 1.04×10⁻¹⁷). Natural PyTorch/JAX W agreement remains unqualified. No tolerance change or universal stable-release claim.
 
 ## 2.0.0-rc.29 operational candidate
 
