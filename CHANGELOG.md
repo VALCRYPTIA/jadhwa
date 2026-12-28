@@ -1,5 +1,9 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.57 — 2026-12-28 (optional segmented actual depth 128, CPU FP64, not stable)
+
+- 482/484/485/489/495: actual 128 connected layers at 2,560 parameters, three identical responses and mathematical G/W/conditional W/M/V bit-exact; exact-field validation removes redundant serialization without modifying canonical checks or caps. Two independent fast builds and 24 small actual updates verified; no matched timing or 4.17M claim. [Guide](أدلة/release-2.0.0-rc.57.md).
+
 ## 2.0.0-rc.56 — 2026-12-28 (four actual wide connected updates, optional CPU FP64, not stable)
 
 - 463/468/469: four actual 2.085M updates plus independent exact replay; W and conditional W/M/V bit-exact, step 4 G 1.515e-27 below gate. Four peer actual updates show faster compute with different audit and W errors above gate. 464 exact matched first-update A/B, 14.45% lower median.
