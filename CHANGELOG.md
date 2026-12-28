@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.59 — 2026-12-28 (actual 4.170M connected segmented first step, CPU FP64, not stable)
+
+- 483/500/501/503: actual first sealed update, 128 layers and 4,170,240 independent connected parameters, two rows, independent replay and identical five raw hashes/publication; mathematical and conditional oracles bit-exact. Same-fixture peer comparison with different audit contract; no broader superiority or second update claim. [Guide](أدلة/release-2.0.0-rc.59.md).
+- 508: actual 75-parameter cut invariance at 1|3, 2|2, 3|1, raw banks exact and independent same-cut receipts, direct next-generation file ingestion. Existing code unchanged.
+
 ## 2.0.0-rc.58 — 2026-12-28 (optional separate native variance profile, CPU FP64, not stable)
 
 - 466/467/470/471/486: bounded native predicate, two exact rebuilt seeds, four actual wide updates plus independent replay and four zero-output guards. Matched first-update medians improve 13.70% at 524K and 7.77% at 2.085M, all exact. RC56/57 and prior paths unchanged. [Guide](أدلة/release-2.0.0-rc.58.md).
