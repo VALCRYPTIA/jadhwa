@@ -1,10 +1,16 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.30 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.31 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC30 guide](أدلة/release-2.0.0-rc.30.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC31 guide](أدلة/release-2.0.0-rc.31.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC30 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC31 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.31 operational candidate
+
+Full-residual FP64 training: 112 real Digits updates; all 110,320 mathematical gradient values within 7×10⁻¹⁸ against independent Decimal80/160, max 3.46945×10⁻¹⁸. All 330,960 W/M/V values bit-exact to the mathematical oracle **given the same actual gradient**. Held-out 739/773 (95.60%). 112 resident single-step requests; all checkpoint endpoints, losses and final model exact; 11 rejection guards. Independent rebuild exact, 27 regressions, 13 builds, four physical optimizer profiles and exact full replay. [RC31 guide and peer results](أدلة/release-2.0.0-rc.31.md).
+
+`واجهة_آدم_بواقي_مقيم.برهان` requires the optional seed, `math_profile: residual-full-compensated-moments-v1` and `packed-fp64-v2`. Separate checkpoint domain, step limit 128; Digits two-step fuel-rejected, connected 16K two-step verified. RC26 default and previous candidates preserved. Natural PyTorch/JAX W agreement remains unqualified; no tolerance change or general stable-release claim.
 
 ## 2.0.0-rc.30 operational candidate
 
