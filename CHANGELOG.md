@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.41 — 2026-12-28 (light full-residual wide research candidate, CPU FP64, not stable)
+
+- 306: four subsequent actual updates, all G and W/M/V conditioned on G bit-exact; one mathematical W cell exceeds the 7e-18 gate on wide8 step four. Rounded-gradient sensitivity, not optimizer arithmetic regression.
+- 307 and peer comparison: four batched workers, exact full sealed replies in 24 matched pairs across identical builds; five batch guards, previous rounded profiles intact, matched sealed cold peer comparison. Same independently qualified RC40 seed. Natural peer W gate open; RC38 default and stable 1.2.0 frozen. [Guide](أدلة/release-2.0.0-rc.41.md).
+
 ## 2.0.0-rc.40 — 2026-12-28 (optional full-residual wide parallel research candidate, CPU FP64, not stable)
 
 - 296–303: full compensated residual gradient, fixed self-executed group workers and optimizer/publisher; six actual sealed updates, mathematical W gate satisfied for every measured parameter, bit-exact G and W/M/V conditioned on G.
