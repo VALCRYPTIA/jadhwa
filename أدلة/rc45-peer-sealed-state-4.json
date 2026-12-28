@@ -1,0 +1,138 @@
+{
+  "parameters": 262144,
+  "rows": 4,
+  "steps": 1,
+  "pairs": [
+    {
+      "torch": {
+        "seconds": 3.1855152279968024,
+        "phases": {
+          "banks_sha256": "5f77d018c9b11f0388c4e008099fa73295f002aa5200482cfafc1f893196f3dd",
+          "compute_seconds": 0.887276916000701,
+          "import_seconds": 1.5694096270017326,
+          "loss": 4.16050916798051,
+          "mode": "torch",
+          "parse_seconds": 0.06114905499998713,
+          "serialize_seconds": 0.09389592200022889,
+          "version": "2.9.1+cpu"
+        },
+        "state_seal": "92ca3a9b712fcfc3d5cb5101502d3b1186847631ed87e6906b5ea20a8c8f7596",
+        "W_math": {
+          "max_abs": 1.8856444183867893e-15,
+          "mean_abs": 9.060022480451446e-19,
+          "outside_7e_18": 1385,
+          "bit_exact": 201756
+        }
+      },
+      "jax": {
+        "seconds": 2.6819565979967592,
+        "phases": {
+          "banks_sha256": "d481994f0f4a4a204c2067cdb71091eecabc896dbbc2101adc4802425337dab3",
+          "compute_seconds": 1.5658393759949831,
+          "import_seconds": 0.6989467730018077,
+          "loss": 4.160509167980509,
+          "mode": "jax",
+          "parse_seconds": 0.0609257530013565,
+          "serialize_seconds": 0.07273754000198096,
+          "version": "0.12.2 / optax 0.2.9"
+        },
+        "state_seal": "c89cda687a8cf869ae3b8d1faf38150b46a8fa676939cbdc7dbc8db30ffa2323",
+        "W_math": {
+          "max_abs": 1.9311809096311805e-15,
+          "mean_abs": 5.909246719225478e-19,
+          "outside_7e_18": 1425,
+          "bit_exact": 245038
+        }
+      }
+    },
+    {
+      "jax": {
+        "seconds": 2.115120750000642,
+        "phases": {
+          "banks_sha256": "d481994f0f4a4a204c2067cdb71091eecabc896dbbc2101adc4802425337dab3",
+          "compute_seconds": 1.4324616259982577,
+          "import_seconds": 0.3340763419982977,
+          "loss": 4.160509167980509,
+          "mode": "jax",
+          "parse_seconds": 0.03393023300304776,
+          "serialize_seconds": 0.0626193760035676,
+          "version": "0.12.2 / optax 0.2.9"
+        },
+        "state_seal": "c89cda687a8cf869ae3b8d1faf38150b46a8fa676939cbdc7dbc8db30ffa2323",
+        "W_math": {
+          "max_abs": 1.9311809096311805e-15,
+          "mean_abs": 5.909246719225478e-19,
+          "outside_7e_18": 1425,
+          "bit_exact": 245038
+        }
+      },
+      "torch": {
+        "seconds": 1.9114311169978464,
+        "phases": {
+          "banks_sha256": "5f77d018c9b11f0388c4e008099fa73295f002aa5200482cfafc1f893196f3dd",
+          "compute_seconds": 0.521664381994924,
+          "import_seconds": 0.8173027899974841,
+          "loss": 4.16050916798051,
+          "mode": "torch",
+          "parse_seconds": 0.03431724199617747,
+          "serialize_seconds": 0.04852059599943459,
+          "version": "2.9.1+cpu"
+        },
+        "state_seal": "92ca3a9b712fcfc3d5cb5101502d3b1186847631ed87e6906b5ea20a8c8f7596",
+        "W_math": {
+          "max_abs": 1.8856444183867893e-15,
+          "mean_abs": 9.060022480451446e-19,
+          "outside_7e_18": 1385,
+          "bit_exact": 201756
+        }
+      }
+    },
+    {
+      "torch": {
+        "seconds": 1.8941985269993893,
+        "phases": {
+          "banks_sha256": "5f77d018c9b11f0388c4e008099fa73295f002aa5200482cfafc1f893196f3dd",
+          "compute_seconds": 0.5372931790043367,
+          "import_seconds": 0.7727963739962433,
+          "loss": 4.16050916798051,
+          "mode": "torch",
+          "parse_seconds": 0.03518717199767707,
+          "serialize_seconds": 0.07509240599756595,
+          "version": "2.9.1+cpu"
+        },
+        "state_seal": "92ca3a9b712fcfc3d5cb5101502d3b1186847631ed87e6906b5ea20a8c8f7596",
+        "W_math": {
+          "max_abs": 1.8856444183867893e-15,
+          "mean_abs": 9.060022480451446e-19,
+          "outside_7e_18": 1385,
+          "bit_exact": 201756
+        }
+      },
+      "jax": {
+        "seconds": 2.1246928729960928,
+        "phases": {
+          "banks_sha256": "d481994f0f4a4a204c2067cdb71091eecabc896dbbc2101adc4802425337dab3",
+          "compute_seconds": 1.4090716889986652,
+          "import_seconds": 0.33554260399978375,
+          "loss": 4.160509167980509,
+          "mode": "jax",
+          "parse_seconds": 0.0346593229987775,
+          "serialize_seconds": 0.07843298400257481,
+          "version": "0.12.2 / optax 0.2.9"
+        },
+        "state_seal": "c89cda687a8cf869ae3b8d1faf38150b46a8fa676939cbdc7dbc8db30ffa2323",
+        "W_math": {
+          "max_abs": 1.9311809096311805e-15,
+          "mean_abs": 5.909246719225478e-19,
+          "outside_7e_18": 1425,
+          "bit_exact": 245038
+        }
+      }
+    }
+  ],
+  "medians": {
+    "torch": 1.9114311169978464,
+    "jax": 2.1246928729960928
+  },
+  "contract": "Cold read and verify physical state, actual update, revalidate actual W/M/V files and publish manifest. No intermediate paired gradients or shard receipts in peer contract. No matched Jadhwa timing rotation."
+}
