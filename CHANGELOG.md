@@ -1,5 +1,9 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.48 — 2026-12-28 (optional native eight-row research candidate, CPU FP64, not stable)
+
+- 367, 377, 380–381: two actual consecutive native sealed eight-row updates, 262,144 independent parameters, exact independent replay, zero mathematical W/G, six guards, 14 legacy cases and prior RC47 direct four-row replay. Split child ingress keeps original bounds. Same eight-row peer file-state medians 2.037/2.341 s; native 33.069/34.275 s observed, differing audit obligations. [Guide](أدلة/release-2.0.0-rc.48.md).
+
 ## 2.0.0-rc.47 — 2026-12-28 (optional direct-part / staged eight-row research candidate, CPU FP64, not stable)
 
 - 364/366: staged sealed eight-row consecutive actual updates on 262,144 independent parameters, all W/G mathematically bit-exact and independently replayed, six reject guards.
