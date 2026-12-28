@@ -1,10 +1,16 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.41 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.42 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC41 guide](أدلة/release-2.0.0-rc.41.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC42 guide](أدلة/release-2.0.0-rc.42.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC41 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC42 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.42 research operational candidate
+
+Paired residual gradient sealed through AdamW: ten full actual updates on 65,536 independent parameters, eight or ten rows. All 655,360 high G and mathematical W bit-exact; 1,966,080 W/M/V bit-exact conditioned on the actual pair. Independent exact rebuild, 17 reject guards, 27 prior regressions and 13 builds, 112 prior-profile Digits updates exact in 37.916 s. New full physical optimizer repeat is pending. Independent 262,144-parameter diagnostic is not a sealed training service at that size.
+
+Cold sealed CPU0–3 FP64 (65K×10): RC42 1.548 s, RC41 1.520 s, RC38 0.266 s, PyTorch 2.289 s, JAX 1.728 s. Natural peer W gate remains open; parent RSS is not a qualified process-family peak. RC38 default and stable 1.2.0 retained. [Guide](أدلة/release-2.0.0-rc.42.md).
 
 ## 2.0.0-rc.41 research operational candidate
 
