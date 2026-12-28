@@ -1,0 +1,305 @@
+{
+  "fixture_sha256": "467f12343f25a5941c92aaba10f2777557d90369eef745aefff1eb5e25c5b64d",
+  "layers": 256,
+  "parameters": 529920,
+  "results": [
+    {
+      "bank_raw_sha256": [
+        "cd55947c200286fb81812557b9e5641294ea8890fcdfc7526a50f5d7ecf7252d",
+        "119b8a5228d6d451a7933895987577376e6a746ae25fb0e7cfb033c27562de41",
+        "a501bee340399b80ee131c33488650397d6f6e985b1b71763c251173908ee8d8",
+        "b030d1306a234356757e7e67e4b4983175bd7367f442b1f801d5fc988c3e2aba",
+        "5ed3284888be2b4cc5f56172614320c969b1884e269b3666e08ad53925710e42"
+      ],
+      "child_sys_s": 4.076164,
+      "child_user_s": 198.57577,
+      "complete_family_samples": 1536,
+      "complete_samples": 1592,
+      "conditional_WMV": [
+        {
+          "bit_exact": 529920,
+          "count": 529920,
+          "max_abs": 0,
+          "outside_gate": 0
+        },
+        {
+          "bit_exact": 529920,
+          "count": 529920,
+          "max_abs": 0,
+          "outside_gate": 0
+        },
+        {
+          "bit_exact": 529920,
+          "count": 529920,
+          "max_abs": 0,
+          "outside_gate": 0
+        }
+      ],
+      "files": 1280,
+      "first_write_s": 41.759659907,
+      "last_write_s": 106.244991945,
+      "math_G": {
+        "bit_exact": 529920,
+        "count": 529920,
+        "max_abs": 0,
+        "outside_gate": 0
+      },
+      "math_W": {
+        "bit_exact": 529920,
+        "count": 529920,
+        "max_abs": 0,
+        "outside_gate": 0
+      },
+      "max_sampled_processes": 5,
+      "receipt_sha256": "5acfe6a2731e7c822f4c82aa9ef66da1df1417191f61360f8d6074fe67ddffd4",
+      "sample_count": 1611,
+      "sampled_sum_pss_kib": 90300,
+      "sampled_sum_rss_kib": 91168,
+      "seconds": 164.00165240499973,
+      "which": "coordinator"
+    },
+    {
+      "bank_raw_sha256": [
+        "cd55947c200286fb81812557b9e5641294ea8890fcdfc7526a50f5d7ecf7252d",
+        "119b8a5228d6d451a7933895987577376e6a746ae25fb0e7cfb033c27562de41",
+        "a501bee340399b80ee131c33488650397d6f6e985b1b71763c251173908ee8d8",
+        "b030d1306a234356757e7e67e4b4983175bd7367f442b1f801d5fc988c3e2aba",
+        "5ed3284888be2b4cc5f56172614320c969b1884e269b3666e08ad53925710e42"
+      ],
+      "child_sys_s": 5.132861,
+      "child_user_s": 221.534327,
+      "complete_family_samples": 1396,
+      "complete_samples": 1449,
+      "conditional_WMV": [
+        {
+          "bit_exact": 529920,
+          "count": 529920,
+          "max_abs": 0,
+          "outside_gate": 0
+        },
+        {
+          "bit_exact": 529920,
+          "count": 529920,
+          "max_abs": 0,
+          "outside_gate": 0
+        },
+        {
+          "bit_exact": 529920,
+          "count": 529920,
+          "max_abs": 0,
+          "outside_gate": 0
+        }
+      ],
+      "files": 1280,
+      "first_write_s": 45.594508466,
+      "last_write_s": 119.227977408,
+      "math_G": {
+        "bit_exact": 529920,
+        "count": 529920,
+        "max_abs": 0,
+        "outside_gate": 0
+      },
+      "math_W": {
+        "bit_exact": 529920,
+        "count": 529920,
+        "max_abs": 0,
+        "outside_gate": 0
+      },
+      "max_sampled_processes": 5,
+      "receipt_sha256": "5acfe6a2731e7c822f4c82aa9ef66da1df1417191f61360f8d6074fe67ddffd4",
+      "sample_count": 1458,
+      "sampled_sum_pss_kib": 267009,
+      "sampled_sum_rss_kib": 270404,
+      "seconds": 148.8528341709998,
+      "which": "parallel"
+    },
+    {
+      "bank_raw_sha256": [
+        "cd55947c200286fb81812557b9e5641294ea8890fcdfc7526a50f5d7ecf7252d",
+        "119b8a5228d6d451a7933895987577376e6a746ae25fb0e7cfb033c27562de41",
+        "a501bee340399b80ee131c33488650397d6f6e985b1b71763c251173908ee8d8",
+        "b030d1306a234356757e7e67e4b4983175bd7367f442b1f801d5fc988c3e2aba",
+        "5ed3284888be2b4cc5f56172614320c969b1884e269b3666e08ad53925710e42"
+      ],
+      "child_sys_s": 3.9032970000000002,
+      "child_user_s": 203.75823200000002,
+      "complete_family_samples": 1241,
+      "complete_samples": 1291,
+      "conditional_WMV": [
+        {
+          "bit_exact": 529920,
+          "count": 529920,
+          "max_abs": 0,
+          "outside_gate": 0
+        },
+        {
+          "bit_exact": 529920,
+          "count": 529920,
+          "max_abs": 0,
+          "outside_gate": 0
+        },
+        {
+          "bit_exact": 529920,
+          "count": 529920,
+          "max_abs": 0,
+          "outside_gate": 0
+        }
+      ],
+      "files": 1280,
+      "first_write_s": 41.153964485,
+      "last_write_s": 103.93919355,
+      "math_G": {
+        "bit_exact": 529920,
+        "count": 529920,
+        "max_abs": 0,
+        "outside_gate": 0
+      },
+      "math_W": {
+        "bit_exact": 529920,
+        "count": 529920,
+        "max_abs": 0,
+        "outside_gate": 0
+      },
+      "max_sampled_processes": 5,
+      "receipt_sha256": "5acfe6a2731e7c822f4c82aa9ef66da1df1417191f61360f8d6074fe67ddffd4",
+      "sample_count": 1302,
+      "sampled_sum_pss_kib": 265805,
+      "sampled_sum_rss_kib": 269200,
+      "seconds": 132.26847302400074,
+      "which": "parallel"
+    },
+    {
+      "bank_raw_sha256": [
+        "cd55947c200286fb81812557b9e5641294ea8890fcdfc7526a50f5d7ecf7252d",
+        "119b8a5228d6d451a7933895987577376e6a746ae25fb0e7cfb033c27562de41",
+        "a501bee340399b80ee131c33488650397d6f6e985b1b71763c251173908ee8d8",
+        "b030d1306a234356757e7e67e4b4983175bd7367f442b1f801d5fc988c3e2aba",
+        "5ed3284888be2b4cc5f56172614320c969b1884e269b3666e08ad53925710e42"
+      ],
+      "child_sys_s": 5.290730999999999,
+      "child_user_s": 209.91475400000002,
+      "complete_family_samples": 1691,
+      "complete_samples": 1741,
+      "conditional_WMV": [
+        {
+          "bit_exact": 529920,
+          "count": 529920,
+          "max_abs": 0,
+          "outside_gate": 0
+        },
+        {
+          "bit_exact": 529920,
+          "count": 529920,
+          "max_abs": 0,
+          "outside_gate": 0
+        },
+        {
+          "bit_exact": 529920,
+          "count": 529920,
+          "max_abs": 0,
+          "outside_gate": 0
+        }
+      ],
+      "files": 1280,
+      "first_write_s": 44.027540291,
+      "last_write_s": 122.953072463,
+      "math_G": {
+        "bit_exact": 529920,
+        "count": 529920,
+        "max_abs": 0,
+        "outside_gate": 0
+      },
+      "math_W": {
+        "bit_exact": 529920,
+        "count": 529920,
+        "max_abs": 0,
+        "outside_gate": 0
+      },
+      "max_sampled_processes": 5,
+      "receipt_sha256": "5acfe6a2731e7c822f4c82aa9ef66da1df1417191f61360f8d6074fe67ddffd4",
+      "sample_count": 1745,
+      "sampled_sum_pss_kib": 90636,
+      "sampled_sum_rss_kib": 91492,
+      "seconds": 178.22751337699992,
+      "which": "coordinator"
+    }
+  ],
+  "rows": 2,
+  "scope": "new explicitly reproducible dense dyadic fixture (not historical stage621); external sampled process-family benchmark, 4 pinned CPU cores",
+  "provenance": {
+    "jadhwa_source": "b4527f14e04d98c0158952232b812e0951c3256d",
+    "burhan_source": "51f8123aeda5235eae640b3403be4e10d062c135",
+    "seed_sha256": "6b691174a88edb3d31fba0972ebfcb1c7d6dd19f14bd620bb571972803c6aa8c",
+    "seed_matches_archived": true,
+    "pretransform_contract_sha256": "cd879f1f71d3e26c9a89a91a6f9c806103e3cc9ce72a5de046db9587d76306ac",
+    "builds_independently_reproduced": true,
+    "current_executable_sha256": {
+      "coordinator": "dc098d1e924612cf1b5be71a9240d35fd7992071f38473fb6478c53d260863a7",
+      "parallel": "0d663912e164050127d438ac4a1ad1091b874044a3cb9bdafcb770c1a8d6e339"
+    },
+    "archived_executable_sha256": {
+      "coordinator": "4bce63f32f8dd02615d6a448eb36abc4317e0ae81188f287c5f1c5773343e3c1",
+      "parallel": "6d995ab7c69f39a965eb049eabfe7de2642c6ace00e211ee0859f452cbc0c2fd"
+    },
+    "historical_executables_match": false,
+    "reason": "Unknown; fresh build and workload after environment reset, not reproduction of prior timing."
+  },
+  "fixture": {
+    "width": 45,
+    "depth": 256,
+    "sectors": 4,
+    "all_weights_and_biases_independently_stored": true,
+    "parameter_row_products": 1059840,
+    "rows": 2,
+    "rows_values": [
+      0.0625,
+      0.125
+    ],
+    "targets": "One-hot classes 0 and 1 respectively",
+    "weights": "All non-dominant coefficients 1/1024; dominant coefficient 1-(width-1)/1024 at column (row+layer) mod width, zero biases; row and column sums exactly one",
+    "moments": "zero",
+    "optimizer": [
+      0.0001,
+      0.9,
+      0.999,
+      1e-8,
+      0
+    ],
+    "step": 0,
+    "canonical_json_and_seals_preflight": true,
+    "nonzero_gradients": 529920,
+    "oracle_decimal_precisions": [
+      80,
+      160
+    ],
+    "oracle_fp64_outputs_bit_identical": true,
+    "conditional_moments": "computed independently from emitted G+G_low via Decimal80/160; identical raw banks across all four runs"
+  },
+  "measurement": {
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "worker_cpu_affinity": "0-3",
+    "observer_cpu_affinity": "8",
+    "sampling_interval_seconds": 0.1,
+    "tree": "recursive PPid enumeration from /proc/status, smaps_rollup for each descendant; complete samples only",
+    "limits": "Sampled family PSS/RSS maxima not guaranteed absolute peaks; RSS sums can count shared mappings twice; page cache not measured. Single host, CPU only. Results apply to this workload, not peers.",
+    "pair_order": [
+      "baseline",
+      "parallel",
+      "parallel",
+      "baseline"
+    ]
+  },
+  "summary": {
+    "baseline_seconds": 171.11458289099983,
+    "parallel_seconds": 140.56065359750028,
+    "baseline_pss_kib": 90468,
+    "parallel_pss_kib": 266407,
+    "baseline_rss_kib": 91330,
+    "parallel_rss_kib": 269802,
+    "baseline_child_user": 204.24526200000003,
+    "parallel_child_user": 212.6462795,
+    "time_reduction_percent": 17.85583015619565,
+    "pss_ratio": 2.9447649997789274
+  },
+  "decision": "Keep parallel publication optional: both pairs faster here but sampled family PSS ~2.94x, previous wide workload regressed; no default change or release bump."
+}
