@@ -15,3 +15,5 @@ Both fast builds also pass 20 root cases, 16 bridge cases, 12 synthetic worker c
 RC56 peer times / strict gate comparison remain [documented](release-2.0.0-rc.56.md). No new peer speed ranking from this narrow functional proof; full 4.17M actual trial separately in progress. No multihost or accelerators qualified.
 
 [Machine-readable evidence](rc57-segmented-depth.json) · [File-backed proof](segmented-file-small.md).
+
+**Subsequent matched follow-up:** [stage502 exact-field validation](rc57-field-validation-matched.md) shows 34.94% lower median on synthetic 64-layer sector publication and 32.74% lower median on an actual four-layer 3,664-parameter first update; 3/3 wins in each, exact outputs. No matched 128-layer or wider claim.
