@@ -1,0 +1,24 @@
+استورد "مقارنة_بصمات_رباعية.برهان"
+استورد "برهان/جيسون"
+دالة تحقق(شرط)
+    إن ليس شرط
+        ارفض("digest equivalence")
+    نهاية
+نهاية
+اجعل أ = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+اجعل ب = "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+اجعل ج = "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+اجعل د = "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+اجعل ه = "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+اجعل حالات = [[أ،ب]،[ب،أ]،[أ،أ]،[أ]،[]،[أ،ب،ج،د،ه]،[أ،ب،ج،ه،د]،[أ،1]،[أ،[ب]]،[أ،لاشيء]،{}،أ،1،لاشيء]
+اجعل عدد = 0
+لكل يسار في [[أ،ب]،[أ،ب،ج،د،ه]]
+    لكل يمين في حالات
+        اجعل مرجع = اكتب_JSON(يسار)
+        اجعل نظير = اكتب_JSON(يمين)
+        اجعل قديم = مرجع["نجاح"] و نظير["نجاح"] و مرجع["نص"]==نظير["نص"]
+        تحقق(رباعي_بصمات_متساوية(يسار،يمين،طول(يسار))==قديم)
+        اجعل عدد = عدد+1
+    نهاية
+نهاية
+اطبع_سطر عدد
