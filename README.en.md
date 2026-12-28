@@ -1,10 +1,14 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.51 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.52 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC51 guide](أدلة/release-2.0.0-rc.51.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC52 guide](أدلة/release-2.0.0-rc.52.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC51 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC52 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.52 research operational candidate
+
+Four actual consecutive native sealed updates on **1,048,576 independent connected parameters**, 64 layers, two rows, and 524,288 parameters; independent bit-identical replay of all generations and receipts. Mathematical G/W and conditional W/M/V all exactly match Decimal80/160. Million four-update total 403.026 s, independent 442.463 s. Four consecutive peer trajectories: PyTorch 12.671 s, JAX 12.206 s; maximum mathematical W errors on their own prior states 6.6960e-16 and 4.6421e-15. Peers faster under different audits, both above 7e-18. Same optional RC51 seed; no fuel increase, accelerators, or universal stability claim. [Guide](أدلة/release-2.0.0-rc.52.md).
 
 ## 2.0.0-rc.51 research operational candidate
 
