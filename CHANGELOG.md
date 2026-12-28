@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.49 — 2026-12-28 (optional native sixteen-row research candidate, CPU FP64, not stable)
+
+- 371/386/387/401/406/407: two consecutive sealed native sixteen-row updates on 262,144 independent parameters, mathematically exact G/W, independent bit-identical replay, six guards per build, 14 legacy cases and RC48 native replay.
+- 385/389/396/397/402–404: connected layer primitive and mathematical diagnostic at 524,288 and 1,048,576 independent parameters, no sealed million-parameter claim. Comparisons and limitations in [guide](أدلة/release-2.0.0-rc.49.md).
+
 ## 2.0.0-rc.48 — 2026-12-28 (optional native eight-row research candidate, CPU FP64, not stable)
 
 - 367, 377, 380–381: two actual consecutive native sealed eight-row updates, 262,144 independent parameters, exact independent replay, zero mathematical W/G, six guards, 14 legacy cases and prior RC47 direct four-row replay. Split child ingress keeps original bounds. Same eight-row peer file-state medians 2.037/2.341 s; native 33.069/34.275 s observed, differing audit obligations. [Guide](أدلة/release-2.0.0-rc.48.md).
