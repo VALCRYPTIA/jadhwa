@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.52 — 2026-12-28 (optional four-step connected native million, CPU FP64, not stable)
+
+- 428–432: four consecutive actual native sealed updates on 62, 524,288 and 1,048,576 independent connected parameters. Exact G/W mathematical and W/M/V conditional, independent large-profile replay and ten zero-output rejections.
+- 434: actual four-step cold file-state PyTorch/JAX comparison; peers faster under different audits, strict mathematical W gate fails on their own preceding states. No new seed or runtime caps. [Guide](أدلة/release-2.0.0-rc.52.md).
+
 ## 2.0.0-rc.51 — 2026-12-28 (optional native connected million, CPU FP64, not stable)
 
 - 419–422: exact scaling of tiny optimizer variance; staged sealed 1,048,576 connected parameters, two consecutive updates, exact independent replay.
