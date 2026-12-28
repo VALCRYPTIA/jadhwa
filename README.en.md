@@ -1,10 +1,16 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.31 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.32 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC31 guide](أدلة/release-2.0.0-rc.31.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC32 guide](أدلة/release-2.0.0-rc.32.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC31 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC32 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.32 operational candidate
+
+Optional reference-exact native loss: all 112 real Digits update seals, losses, state and final model bit-identical to RC31; 64.863 s versus 240.280 s (3.70×), 11 rejection guards. Independent rebuild exact, 27 regressions, 13 builds and four physical optimizer profiles; 64.268 s exact replay. Sealed cold CPU0 comparison: Digits one step Jadhwa 0.574 s/13.9 MiB, PyTorch 1.954 s/274.0 MiB, JAX 1.553 s/243.3 MiB; 16K two steps Jadhwa 1.250 s/28.5 MiB, PyTorch 2.038 s, JAX 1.365 s. [Guide and evidence](أدلة/release-2.0.0-rc.32.md).
+
+`واجهة_آدم_خسارة_أصلية.برهان` with `math_profile: residual-full-compensated-moments-v1` and `packed-fp64-v2`; stage 242 correction mandatory, same RC31 seal domain and fuel bound. Natural peer W gate remains unqualified; RC26 default and stable 1.2.0 retained; no universal stable claim.
 
 ## 2.0.0-rc.31 operational candidate
 
