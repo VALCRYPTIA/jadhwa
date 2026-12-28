@@ -1,5 +1,9 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.61 — 2026-12-28 (actual consecutive second 4.170M update, CPU FP64, not stable)
+
+- 503/504/505/512: actual first-generation W/M/V captured and verified, actual second sealed update plus independent replay at 4.17M connected. All five hashes, publication response, G/W and conditional W/M/V exact. No source, cap or stable change. [Guide](أدلة/release-2.0.0-rc.61.md).
+
 ## 2.0.0-rc.60 — 2026-12-28 (optional actual 256-layer four-sector depth, CPU FP64, not stable)
 
 - 514/515/517/518/521/523/528: independent four-sector topology/guards, actual 256-layer narrow step plus exact replay. Mathematical G/W and conditional W/M/V bit-exact. No change to RC59 size proof, no actual 8.34M claim, no cap change. [Guide](أدلة/release-2.0.0-rc.60.md).
