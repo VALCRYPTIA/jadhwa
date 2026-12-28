@@ -9,3 +9,5 @@ Two actual consecutive updates of 2,085,120 independent connected parameters (64
 Prior actual two-update peer comparison (RC54): PyTorch 11.406 s, JAX 7.388 s, both faster under different audit semantics; mathematical W errors 1.4017e-15 and 5.1001e-16 exceed 7e-18. RC55 outputs are bit-identical to RC54; no new peer timings and no broad superiority claim. CPU only; no accelerator or multi-host qualification. The four-update wide run and actual-wide matched A/B are separate in-progress qualifications, not claimed here. Frozen stable 1.2.0 unchanged.
 
 [Machine-readable evidence](rc55-selective-wide.json) · [RC54](release-2.0.0-rc.54.md).
+
+**Subsequent qualified supplement:** [three actual wide matched first-update pairs](rc55-wide-matched-ab.md) show 179.683→153.711 s median (14.45% lower), exact state/gradient/receipt hashes. [Segmented root descriptor validation](segmented-root-contract.md) is research-only, not a larger operational training claim.
