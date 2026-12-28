@@ -1,10 +1,16 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.36 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.37 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC36 guide](أدلة/release-2.0.0-rc.36.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC37 guide](أدلة/release-2.0.0-rc.37.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC36 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC37 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.37 operational candidate
+
+Optional native canonical seal and wide mathematical audit: 65,536×10, 0.548→0.336 s (−38.7%) with exact complete reply; 16K one step 0.170→0.118 s. 28 direct seal checks, 27 regressions, 13 builds, four physical optimizer profiles, all 112 Digits updates exact in 37.086 s. Wide mathematical audit: all 131,072 G values within 7×10⁻¹⁸; 393,216 W/M/V values bit-exact conditioned on actual G. Natural W gate remains open.
+
+Sealed cold CPU0 FP64: Digits 0.320 s vs PyTorch 2.009 s and JAX 1.504 s; 16K two steps 0.140 s vs 1.932 s and 1.429 s; 65K×10 one step 0.327 s/23.6 MiB vs 2.080 s/289.1 MiB and 1.874 s/276.1 MiB. Includes process start and import/JIT. Precision and fuel unchanged, 11–16 row resume rejects; RC36 and stable 1.2.0 retained. [Guide](أدلة/release-2.0.0-rc.37.md).
 
 ## 2.0.0-rc.36 operational candidate
 
