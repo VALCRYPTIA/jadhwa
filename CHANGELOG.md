@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.64 — 2026-12-28 (actual consecutive second 8.340M connected update, CPU FP64, not stable)
+
+- 547/548: actual second sealed update from verified RC62 generation one, independent replay; all five raw banks and publication reply exact. Mathematical G/W and conditional W/M/V bit-exact. No cap or default changes. [Guide](أدلة/release-2.0.0-rc.64.md).
+- 594–599: separate optional contiguous variance decoder, 524K and 2.085M matched actual updates, median 16.76%/33.96% lower, exact banks and receipts; no default activation. 593: four low-rate peer updates each, fresh own-trajectory oracle; both exceed strict W gate, faster separate lighter-audit observations. [Evidence](أدلة/rc63-low-rate-peer-four.json).
+
 ## 2.0.0-rc.63 — 2026-12-28 (four actual connected 4.170M updates in separate low-rate fixture; CPU FP64, not stable)
 
 - 540/541: four consecutive actual updates from generation zero at LR 0.0001, independent exact replay and fresh mathematical oracles. All five raw bank hashes and publication responses identical; pre-update loss decreases modestly. RC62 larger first-update proof unchanged. [Guide](أدلة/release-2.0.0-rc.63.md).
