@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.53 — 2026-12-28 (fast canonical state header, optional CPU FP64, not stable)
+
+- 438–441/444–447: bounded fast header/general fallback, same seed, six matched cold pairs exact (25.29% and 26.45% lower median), four actual consecutive updates per large profile and independent replay; 22 state cases per build, 14 zero-output rejections.
+- 433/435: overlap experiment did not deliver material gain; not promoted. No fuel or math change. [Guide](أدلة/release-2.0.0-rc.53.md).
+
 ## 2.0.0-rc.52 — 2026-12-28 (optional four-step connected native million, CPU FP64, not stable)
 
 - 428–432: four consecutive actual native sealed updates on 62, 524,288 and 1,048,576 independent connected parameters. Exact G/W mathematical and W/M/V conditional, independent large-profile replay and ten zero-output rejections.
