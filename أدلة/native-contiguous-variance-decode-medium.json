@@ -1,0 +1,69 @@
+{
+  "pairs": [
+    {
+      "serial": {
+        "seconds": 181.42870207200758,
+        "new_state_seal": "f88d214490a00ba393f1d02d1afbb8036c95476e7d0b1a3eed1b75d125ee09e8",
+        "gradient_seal": "465c8830bb8268661917a891b8512f20f60e97b6616d18d12e37b2e79ec4cc0d",
+        "actual_WMV_sha256": "24cf215c0c6c9f8714e90daee46547e02357683e7466aa4856b63139c3219e5c",
+        "high_sha256": "9f8ea348c31aba093971031657e75cc7473c8c868b1c86dc2ada730b1e05e01b",
+        "low_sha256": "dcc67722f3887d7ff362b01c9bbb35294999ceeec04bb1c5927a49094287449d",
+        "stdout_sha256": "24d5988ff53dbd07964f337561cb3750500c2244f84307bfcf29ab24518353cf"
+      },
+      "selective": {
+        "seconds": 120.00137057900429,
+        "new_state_seal": "f88d214490a00ba393f1d02d1afbb8036c95476e7d0b1a3eed1b75d125ee09e8",
+        "gradient_seal": "465c8830bb8268661917a891b8512f20f60e97b6616d18d12e37b2e79ec4cc0d",
+        "actual_WMV_sha256": "24cf215c0c6c9f8714e90daee46547e02357683e7466aa4856b63139c3219e5c",
+        "high_sha256": "9f8ea348c31aba093971031657e75cc7473c8c868b1c86dc2ada730b1e05e01b",
+        "low_sha256": "dcc67722f3887d7ff362b01c9bbb35294999ceeec04bb1c5927a49094287449d",
+        "stdout_sha256": "24d5988ff53dbd07964f337561cb3750500c2244f84307bfcf29ab24518353cf"
+      }
+    },
+    {
+      "selective": {
+        "seconds": 119.81037813700095,
+        "new_state_seal": "f88d214490a00ba393f1d02d1afbb8036c95476e7d0b1a3eed1b75d125ee09e8",
+        "gradient_seal": "465c8830bb8268661917a891b8512f20f60e97b6616d18d12e37b2e79ec4cc0d",
+        "actual_WMV_sha256": "24cf215c0c6c9f8714e90daee46547e02357683e7466aa4856b63139c3219e5c",
+        "high_sha256": "9f8ea348c31aba093971031657e75cc7473c8c868b1c86dc2ada730b1e05e01b",
+        "low_sha256": "dcc67722f3887d7ff362b01c9bbb35294999ceeec04bb1c5927a49094287449d",
+        "stdout_sha256": "24d5988ff53dbd07964f337561cb3750500c2244f84307bfcf29ab24518353cf"
+      },
+      "serial": {
+        "seconds": 179.91337520899833,
+        "new_state_seal": "f88d214490a00ba393f1d02d1afbb8036c95476e7d0b1a3eed1b75d125ee09e8",
+        "gradient_seal": "465c8830bb8268661917a891b8512f20f60e97b6616d18d12e37b2e79ec4cc0d",
+        "actual_WMV_sha256": "24cf215c0c6c9f8714e90daee46547e02357683e7466aa4856b63139c3219e5c",
+        "high_sha256": "9f8ea348c31aba093971031657e75cc7473c8c868b1c86dc2ada730b1e05e01b",
+        "low_sha256": "dcc67722f3887d7ff362b01c9bbb35294999ceeec04bb1c5927a49094287449d",
+        "stdout_sha256": "24d5988ff53dbd07964f337561cb3750500c2244f84307bfcf29ab24518353cf"
+      }
+    },
+    {
+      "serial": {
+        "seconds": 182.82092517799174,
+        "new_state_seal": "f88d214490a00ba393f1d02d1afbb8036c95476e7d0b1a3eed1b75d125ee09e8",
+        "gradient_seal": "465c8830bb8268661917a891b8512f20f60e97b6616d18d12e37b2e79ec4cc0d",
+        "actual_WMV_sha256": "24cf215c0c6c9f8714e90daee46547e02357683e7466aa4856b63139c3219e5c",
+        "high_sha256": "9f8ea348c31aba093971031657e75cc7473c8c868b1c86dc2ada730b1e05e01b",
+        "low_sha256": "dcc67722f3887d7ff362b01c9bbb35294999ceeec04bb1c5927a49094287449d",
+        "stdout_sha256": "24d5988ff53dbd07964f337561cb3750500c2244f84307bfcf29ab24518353cf"
+      },
+      "selective": {
+        "seconds": 109.10249911500432,
+        "new_state_seal": "f88d214490a00ba393f1d02d1afbb8036c95476e7d0b1a3eed1b75d125ee09e8",
+        "gradient_seal": "465c8830bb8268661917a891b8512f20f60e97b6616d18d12e37b2e79ec4cc0d",
+        "actual_WMV_sha256": "24cf215c0c6c9f8714e90daee46547e02357683e7466aa4856b63139c3219e5c",
+        "high_sha256": "9f8ea348c31aba093971031657e75cc7473c8c868b1c86dc2ada730b1e05e01b",
+        "low_sha256": "dcc67722f3887d7ff362b01c9bbb35294999ceeec04bb1c5927a49094287449d",
+        "stdout_sha256": "24d5988ff53dbd07964f337561cb3750500c2244f84307bfcf29ab24518353cf"
+      }
+    }
+  ],
+  "median": {
+    "serial": 181.42870207200758,
+    "selective": 119.81037813700095
+  },
+  "scope": "same source profile, compiler rebuilt with sole native contiguous variance file decode, CPU8, 2085120 independent parameters \u00d72 rows, cold sealed actual output, exact byte-level state, gradient and receipt matches"
+}
