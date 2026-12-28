@@ -1,10 +1,16 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.39 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.40 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC39 guide](أدلة/release-2.0.0-rc.39.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC40 guide](أدلة/release-2.0.0-rc.40.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC39 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC40 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.40 research operational candidate
+
+Optional full-residual wide parallel path 1154–1156: six actual sealed updates on 65,536 independent parameters, eight or ten rows; 393,216 G bit-exact, 393,216 W within 7×10⁻¹⁸, 1,179,648 W/M/V bit-exact conditioned on actual G. Independent exact rebuild, 27 regressions, 13 builds, four optimizer profiles and 112 previous-profile Digits updates exact in 37.218 s.
+
+Cold sealed CPU0–3 FP64 (65K×10): RC40 1.980 s, rounded 1.856 s, RC38 0.267 s, PyTorch 2.223 s, JAX 1.923 s. Natural peer W gate remains open; sampled coordinator RSS is not a qualified process-family peak. RC38 default and stable 1.2.0 retained; unchanged precision and per-process fuel. [Guide](أدلة/release-2.0.0-rc.40.md).
 
 ## 2.0.0-rc.39 research operational candidate
 
