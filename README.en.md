@@ -1,10 +1,14 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.57 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.58 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC57 guide](أدلة/release-2.0.0-rc.57.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC58 guide](أدلة/release-2.0.0-rc.58.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC57 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC58 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.58 research operational candidate
+
+Separate optional native variance preflight. At 524,288 parameters 40.184→34.678 s (13.70% lower); at 2,085,120 parameters 137.941→127.221 s (7.77% lower); three matched exact actual first-update pairs each. Four consecutive wide updates and independent replay reproduce RC56 exactly; mathematical W and conditional W/M/V bit-exact, step-4 G 1.515e-27 below gate. Existing profiles and caps unchanged. [Guide](أدلة/release-2.0.0-rc.58.md).
 
 ## 2.0.0-rc.57 research operational candidate
 
