@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.44 — 2026-12-28 (optional native direct-file 262K research candidate, CPU FP64, not stable)
+
+- 330–334: one native coordinator call, four bounded children, two sealed actual updates and independent exact rebuild.
+- 335–339: direct file children, exact complete W/M/V/G and seals, zero mathematical W error, 14 legacy outputs exact, tamper and late collisions fail closed; 15.763/15.510→13.241/13.053 s observed, not interleaved A/B. Prior staged path faster. Stage 340 four-row probe rejected at unchanged fuel. [Guide](أدلة/release-2.0.0-rc.44.md).
+
 ## 2.0.0-rc.43 — 2026-12-28 (optional staged file-sealed 262K paired research candidate, CPU FP64, not stable)
 
 - 318–323: exact independent 262K paired diagnostic, block repacking, actual file-sealed gradient group stage, nine guards. Prior physical optimizer block/publish profiles repeat exact; last parallel executable used four external lanes.
