@@ -22,8 +22,10 @@ Once the [pinned portable Burhan compiler](أدلة/release-1.1.0-rc.1.md) is av
 
 اجعل خطة = محرك_خطة([[2،3]،[3،2]]،[["ضرب"،0،1]]،2)
 اجعل مزود = محرك_اختر("CPU"،"FP64-ordered"،باطل)
+
 اجعل أ = [2،3،[1،2،3،4،5،6]]
 اجعل ب = [3،2،[7،8،9،10،11،12]]
+
 اجعل ر = محرك_نفذ(مزود،خطة،[أ،ب])
 
 اطبع_سطر ر
@@ -31,12 +33,16 @@ Once the [pinned portable Burhan compiler](أدلة/release-1.1.0-rc.1.md) is av
 
 From the repository root, set `BURHAN` to the absolute path of the pinned portable compiler, then stage and run in an isolated directory:
 
-```sh
+```bash
 work=$(mktemp -d)
 cp ./*.برهان "$work/"
 cp أمثلة/رسم_محمول.برهان "$work/"
 cp -R اعتماديات "$work/"
-(cd "$work" && "$BURHAN" رسم_محمول.برهان -o رسم && ./رسم)
+(
+  cd "$work" || exit 1
+  "$BURHAN" رسم_محمول.برهان -o رسم || exit 1
+  ./رسم
+)
 ```
 
 Numerical result: `[58,64,139,154]`. The portable and native graph entry points must not be imported together.
