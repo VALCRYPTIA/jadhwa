@@ -1,0 +1,1015 @@
+{
+  "scope": "Actual local file-backed partitioned four-layer training proof only; synthetic 128-layer receipt validation split across workers; no 128-layer numerical qualification claimed",
+  "executable_sha256": "7b0cfde2300df6b028f314479f3c5e963f8dd13ed45a194e2b4fd559189a4bba",
+  "worker_executable_sha256": "130b5208559204502c442000926b3b3c4a0cb9c7776227270524b7d4237939bd",
+  "monolithic_synthetic": {
+    "scope": "synthetic receipt publication contract, no file audits or actual training",
+    "results": [
+      {
+        "case": "four layer valid",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 2292,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "case": "128 layer synthetic receipt chain step4",
+        "valid": true,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "تجاوز حد خطوات التنفيذ\n",
+        "passed": false
+      },
+      {
+        "case": "wrong backward bridge",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "publication bridge seal\n",
+        "passed": true
+      },
+      {
+        "case": "wrong forward bridge",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "publication bridge seal\n",
+        "passed": true
+      },
+      {
+        "case": "swapped reviews",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment review identity\n",
+        "passed": true
+      },
+      {
+        "case": "wrong late review seal",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment review seal\n",
+        "passed": true
+      },
+      {
+        "case": "changed gradient digest",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "backward receipt\n",
+        "passed": true
+      },
+      {
+        "case": "wrong terminal connection",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "delta receipt\n",
+        "passed": true
+      },
+      {
+        "case": "wrong data",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "publication data\n",
+        "passed": true
+      },
+      {
+        "case": "swapped local headers",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment root binding\n",
+        "passed": true
+      }
+    ]
+  },
+  "split_synthetic": {
+    "scope": "per-segment synthetic receipts, not file audit or execution",
+    "results": [
+      {
+        "layers": 2,
+        "segment": 0,
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 3467,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "layers": 2,
+        "segment": 0,
+        "case": "wrong first forward",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "forward receipt\n",
+        "passed": true
+      },
+      {
+        "layers": 2,
+        "segment": 0,
+        "case": "wrong final review",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment review seal\n",
+        "passed": true
+      },
+      {
+        "layers": 2,
+        "segment": 1,
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 3467,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "layers": 2,
+        "segment": 1,
+        "case": "wrong first forward",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "forward receipt\n",
+        "passed": true
+      },
+      {
+        "layers": 2,
+        "segment": 1,
+        "case": "wrong final review",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment review seal\n",
+        "passed": true
+      },
+      {
+        "layers": 64,
+        "segment": 0,
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 16189,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "layers": 64,
+        "segment": 0,
+        "case": "wrong first forward",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "forward receipt\n",
+        "passed": true
+      },
+      {
+        "layers": 64,
+        "segment": 0,
+        "case": "wrong final review",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment review seal\n",
+        "passed": true
+      },
+      {
+        "layers": 64,
+        "segment": 1,
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 16189,
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "layers": 64,
+        "segment": 1,
+        "case": "wrong first forward",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "forward receipt\n",
+        "passed": true
+      },
+      {
+        "layers": 64,
+        "segment": 1,
+        "case": "wrong final review",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment review seal\n",
+        "passed": true
+      }
+    ]
+  },
+  "actual": {
+    "scope": "actual file-based two-segment numerical proof; 2 rows, 4 consecutive actual updates per shape; independent oracle and unsegmented comparison",
+    "results": [
+      {
+        "shape": [
+          3,
+          4,
+          5,
+          4,
+          2
+        ],
+        "parameters": 75,
+        "step": 1,
+        "elapsed": 4.86616436499753,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 225
+        },
+        "stdout_sha256": "944de3ad592c8032e4d54757e530979abb0b33225826e217ae2bc9abd76a3368"
+      },
+      {
+        "shape": [
+          3,
+          4,
+          5,
+          4,
+          2
+        ],
+        "parameters": 75,
+        "step": 2,
+        "elapsed": 5.6759074949950445,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 225
+        },
+        "stdout_sha256": "2fdefcf1d2373aa062225fc3a5c5593c9381d22805057b4318220d2987fd0200"
+      },
+      {
+        "shape": [
+          3,
+          4,
+          5,
+          4,
+          2
+        ],
+        "parameters": 75,
+        "step": 3,
+        "elapsed": 5.0027068729978055,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 225
+        },
+        "stdout_sha256": "7e213c1857f3f6cfac5146dadf23cef845753f129aa0bbc8b34f3a57ed557758"
+      },
+      {
+        "shape": [
+          3,
+          4,
+          5,
+          4,
+          2
+        ],
+        "parameters": 75,
+        "step": 4,
+        "elapsed": 5.0721536810015095,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 225
+        },
+        "stdout_sha256": "95404ad45cbde7b1de79b1013477b7f1a564e7a14961d26bd02d696f509fa7ae"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          16,
+          16,
+          4
+        ],
+        "parameters": 756,
+        "step": 1,
+        "elapsed": 4.727173587001744,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 2268
+        },
+        "stdout_sha256": "87194fdb36eb21d9f2fb01cfa036e5a16fbcd512e2dfd56adfac4f7e221e93ed"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          16,
+          16,
+          4
+        ],
+        "parameters": 756,
+        "step": 2,
+        "elapsed": 4.997414086989011,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 2268
+        },
+        "stdout_sha256": "d33328f0e86dfa9e703df2a3b5d3005237acc85b570080051ea4f60d7890cd71"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          16,
+          16,
+          4
+        ],
+        "parameters": 756,
+        "step": 3,
+        "elapsed": 4.9183902520017,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 2268
+        },
+        "stdout_sha256": "84ec271583a74df6ec178816b8f0e0d614b9130ad8ad0328348eafe589a544dd"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          16,
+          16,
+          4
+        ],
+        "parameters": 756,
+        "step": 4,
+        "elapsed": 4.915886183996918,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 2268
+        },
+        "stdout_sha256": "d57a2bb658d05461af4aa974a18c81d90ef8eb6d0445b7a2eecb489dd1b078c5"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          32,
+          32,
+          16
+        ],
+        "parameters": 3664,
+        "step": 1,
+        "elapsed": 6.113439039007062,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 10992
+        },
+        "stdout_sha256": "7ea561b4f6fade10a1d02e09474823073e34201c1fc0b5525dc190adccc63e5d"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          32,
+          32,
+          16
+        ],
+        "parameters": 3664,
+        "step": 2,
+        "elapsed": 7.84687374799978,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 10992
+        },
+        "stdout_sha256": "32ccf753396c47c48a3f45bd909ab2a13858e2ca6bf08a837e9345b54afa46f7"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          32,
+          32,
+          16
+        ],
+        "parameters": 3664,
+        "step": 3,
+        "elapsed": 6.757358307993854,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 10992
+        },
+        "stdout_sha256": "0f703c0485ad97dccd4ea81d5003a0788744affdcab3b4713cc47f07b053c514"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          32,
+          32,
+          16
+        ],
+        "parameters": 3664,
+        "step": 4,
+        "elapsed": 6.263138407986844,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 10992
+        },
+        "stdout_sha256": "336d886ad6bd4f9fa558b87a8b31377c0d9330cbb92187be738f4f81e1032fa3"
+      }
+    ]
+  },
+  "actual_independent": {
+    "scope": "actual file-based two-segment numerical proof; 2 rows, 4 consecutive actual updates per shape; independent oracle and unsegmented comparison",
+    "results": [
+      {
+        "shape": [
+          3,
+          4,
+          5,
+          4,
+          2
+        ],
+        "parameters": 75,
+        "step": 1,
+        "elapsed": 4.739923672997975,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 225
+        },
+        "stdout_sha256": "944de3ad592c8032e4d54757e530979abb0b33225826e217ae2bc9abd76a3368"
+      },
+      {
+        "shape": [
+          3,
+          4,
+          5,
+          4,
+          2
+        ],
+        "parameters": 75,
+        "step": 2,
+        "elapsed": 4.624394696002128,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 225
+        },
+        "stdout_sha256": "2fdefcf1d2373aa062225fc3a5c5593c9381d22805057b4318220d2987fd0200"
+      },
+      {
+        "shape": [
+          3,
+          4,
+          5,
+          4,
+          2
+        ],
+        "parameters": 75,
+        "step": 3,
+        "elapsed": 5.0940602339978795,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 225
+        },
+        "stdout_sha256": "7e213c1857f3f6cfac5146dadf23cef845753f129aa0bbc8b34f3a57ed557758"
+      },
+      {
+        "shape": [
+          3,
+          4,
+          5,
+          4,
+          2
+        ],
+        "parameters": 75,
+        "step": 4,
+        "elapsed": 4.758590356999775,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 75
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 225
+        },
+        "stdout_sha256": "95404ad45cbde7b1de79b1013477b7f1a564e7a14961d26bd02d696f509fa7ae"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          16,
+          16,
+          4
+        ],
+        "parameters": 756,
+        "step": 1,
+        "elapsed": 4.653698494992568,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 2268
+        },
+        "stdout_sha256": "87194fdb36eb21d9f2fb01cfa036e5a16fbcd512e2dfd56adfac4f7e221e93ed"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          16,
+          16,
+          4
+        ],
+        "parameters": 756,
+        "step": 2,
+        "elapsed": 4.6596778120001545,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 2268
+        },
+        "stdout_sha256": "d33328f0e86dfa9e703df2a3b5d3005237acc85b570080051ea4f60d7890cd71"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          16,
+          16,
+          4
+        ],
+        "parameters": 756,
+        "step": 3,
+        "elapsed": 9.99220533100015,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 2268
+        },
+        "stdout_sha256": "84ec271583a74df6ec178816b8f0e0d614b9130ad8ad0328348eafe589a544dd"
+      },
+      {
+        "shape": [
+          8,
+          16,
+          16,
+          16,
+          4
+        ],
+        "parameters": 756,
+        "step": 4,
+        "elapsed": 9.218662710001809,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 756
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 2268
+        },
+        "stdout_sha256": "d57a2bb658d05461af4aa974a18c81d90ef8eb6d0445b7a2eecb489dd1b078c5"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          32,
+          32,
+          16
+        ],
+        "parameters": 3664,
+        "step": 1,
+        "elapsed": 9.441165556010674,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 10992
+        },
+        "stdout_sha256": "7ea561b4f6fade10a1d02e09474823073e34201c1fc0b5525dc190adccc63e5d"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          32,
+          32,
+          16
+        ],
+        "parameters": 3664,
+        "step": 2,
+        "elapsed": 9.58257878900622,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 10992
+        },
+        "stdout_sha256": "32ccf753396c47c48a3f45bd909ab2a13858e2ca6bf08a837e9345b54afa46f7"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          32,
+          32,
+          16
+        ],
+        "parameters": 3664,
+        "step": 3,
+        "elapsed": 9.593780223993235,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 10992
+        },
+        "stdout_sha256": "0f703c0485ad97dccd4ea81d5003a0788744affdcab3b4713cc47f07b053c514"
+      },
+      {
+        "shape": [
+          31,
+          32,
+          32,
+          32,
+          16
+        ],
+        "parameters": 3664,
+        "step": 4,
+        "elapsed": 9.779866210999899,
+        "all_banks_exact_to_unsegmented": true,
+        "math_G": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "math_W": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 3664
+        },
+        "conditional_WMV": {
+          "max_abs": 0,
+          "mean_abs": 0,
+          "outside_7e_18": 0,
+          "bit_exact": 10992
+        },
+        "stdout_sha256": "336d886ad6bd4f9fa558b87a8b31377c0d9330cbb92187be738f4f81e1032fa3"
+      }
+    ],
+    "guards": [
+      {
+        "case": "tampered input bank",
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "layer file digest\nsector child framing\n"
+      },
+      {
+        "case": "late occupied sector output",
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "layer exclusive part\nsector child framing\n"
+      },
+      {
+        "case": "trailing input",
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "trailing\n"
+      },
+      {
+        "case": "swapped local headers",
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment root binding\n"
+      }
+    ]
+  }
+}
