@@ -12,7 +12,7 @@ Review-only separate seed SHA-256 c341a1080f5890b8e0f66ec2829682075e4c3261865593
 | 4 | 5.1821251958 | 292.678 | 293.350 |
 | Total | — | 1137.898 | 1160.336 |
 
-Loss across these observations decreases 0.167%, not a convergence or task-quality claim. Separate run observations, not an A/B. No fresh peer comparison on the new low-rate fixture; RC62/RC61 peer results pertain to their distinct fixtures.
+Loss across these observations decreases 0.167%, not a convergence or task-quality claim. Separate run observations, not an A/B. Subsequent stage593 peer comparison on the same low-rate initial fixture is documented in [the four-step supplement](rc63-low-rate-peer-four.json); each engine follows its own actual trajectory, and timings have distinct audit contracts. RC62/RC61 peer results pertain to their distinct fixtures.
 
 Actual forward-child diagnostic on the captured generation 3 low-rate state: 128 layers and validated bridge, largest absolute high activation 0.8799050, zero values outside original guard range; output headroom is diagnostic only, not causal proof or additional optimizer publication. High-rate rejection remains documented separately.
 
