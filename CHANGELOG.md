@@ -1,5 +1,11 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.54 — 2026-12-28 (isolated wide connected 2.085M, CPU FP64, not stable)
+
+- 437/442/443/449: initial second-step rejection; reversible scale preflight fixes it. Two consecutive actual sealed 2,085,120-parameter updates with independent exact replay and four zero-output rejection guards.
+- 452: actual two sequential peer updates, different audit contract; PyTorch/JAX faster but mathematical W above 7e-18.
+- 456/460/461: seven exact/rejected optimizer fixtures, separate wide entry point, executable and regression rebuild byte-identical to qualified profile. RC53 existing source unchanged. [Guide](أدلة/release-2.0.0-rc.54.md).
+
 ## 2.0.0-rc.53 — 2026-12-28 (fast canonical state header, optional CPU FP64, not stable)
 
 - 438–441/444–447: bounded fast header/general fallback, same seed, six matched cold pairs exact (25.29% and 26.45% lower median), four actual consecutive updates per large profile and independent replay; 22 state cases per build, 14 zero-output rejections.
