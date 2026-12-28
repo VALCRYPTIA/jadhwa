@@ -1,0 +1,389 @@
+{
+  "torch": {
+    "steps": [
+      {
+        "step": 1,
+        "seconds": 10.663338359998306,
+        "phases": {
+          "banks_sha256": "2f0adbb56a40838acbb057de6e33fe6da49f712c5bc9a3756371539990596db5",
+          "compute_seconds": 1.6752179230097681,
+          "gradient_high_bank_seal": "2cbff1ef0d4c0e58a8c7b7d41caafb8abc7e0afe9fc44f666a7533dec225dfe5",
+          "gradient_sha256": "19aadc407950e8b5ad8fd047c398f87c4250c40170ed0fb3461ba5828d9e883c",
+          "import_seconds": 2.567893471001298,
+          "loss": 5.192856907076667,
+          "mode": "torch",
+          "parse_seconds": 1.0633945560111897,
+          "serialize_seconds": 3.2325105759955477,
+          "version": "2.9.1+cpu"
+        },
+        "W_math": {
+          "max_abs": 1.5959455978986625e-16,
+          "mean_abs": 1.6669324435941381e-18,
+          "outside_7e_18": 353512,
+          "bit_exact": 3854081
+        },
+        "G_math": {
+          "max_abs": 4.718447854656915e-16,
+          "mean_abs": 4.737731336375496e-21,
+          "outside_7e_18": 181,
+          "bit_exact": 231833
+        },
+        "fixture_sha256": "9c2b65307973ba33419ba66b9681718a397cf1eda8194c07b5274013ad099bb0",
+        "scope": "own actual prior state; same high-rate initial fixture as RC62/64/65, CPU4-7; flat file audit, no low G or segmented per-layer receipts"
+      },
+      {
+        "step": 2,
+        "seconds": 9.875228061995585,
+        "phases": {
+          "banks_sha256": "c3285026ddc356d0802ddfa0a43195d1af1ebdccef1739ca019d1ecf98320085",
+          "compute_seconds": 1.6870935879996978,
+          "gradient_high_bank_seal": "d590ae231ba0c562d6a026d799504a83442b942a2377756075e14986faf1ac0d",
+          "gradient_sha256": "361764c4ff66802136a511b5a5553fc2abd0ad1ac626977f5fff7e228b0df582",
+          "import_seconds": 1.6245032459992217,
+          "loss": 4.9198265038125335,
+          "mode": "torch",
+          "parse_seconds": 1.0927385529939784,
+          "serialize_seconds": 3.0761024840030586,
+          "version": "2.9.1+cpu"
+        },
+        "W_math": {
+          "max_abs": 2.220446049250313e-16,
+          "mean_abs": 2.0222874491678372e-17,
+          "outside_7e_18": 2245192,
+          "bit_exact": 3171604
+        },
+        "G_math": {
+          "max_abs": 2.7755575615628914e-16,
+          "mean_abs": 9.237935687709414e-22,
+          "outside_7e_18": 141,
+          "bit_exact": 3942529
+        },
+        "fixture_sha256": "9c2b65307973ba33419ba66b9681718a397cf1eda8194c07b5274013ad099bb0",
+        "scope": "own actual prior state; same high-rate initial fixture as RC62/64/65, CPU4-7; flat file audit, no low G or segmented per-layer receipts"
+      },
+      {
+        "step": 3,
+        "seconds": 19.698962954993476,
+        "phases": {
+          "banks_sha256": "2c37334b1fb526de6a7cb2170e9fac7525922db331715f445426ec66b991b1cb",
+          "compute_seconds": 5.001169853989268,
+          "gradient_high_bank_seal": "c82b4628ddddd3bba54c59c31c69dc04b99dbcfd872a450f3d3ba3cbb82a0467",
+          "gradient_sha256": "803c814658007a80a4f65b9ebd31e1dc44885138c13e215fc51b3ad71ec0ef40",
+          "import_seconds": 2.112985061001382,
+          "loss": 4.373374051206638,
+          "mode": "torch",
+          "parse_seconds": 2.1635117350087967,
+          "serialize_seconds": 5.520878094001091,
+          "version": "2.9.1+cpu"
+        },
+        "W_math": {
+          "max_abs": 1.0720591081536668e-15,
+          "mean_abs": 2.7396837413230978e-18,
+          "outside_7e_18": 307861,
+          "bit_exact": 2421869
+        },
+        "G_math": {
+          "max_abs": 3.3306690738754696e-16,
+          "mean_abs": 7.41262342769192e-21,
+          "outside_7e_18": 462,
+          "bit_exact": 3656996
+        },
+        "fixture_sha256": "9c2b65307973ba33419ba66b9681718a397cf1eda8194c07b5274013ad099bb0",
+        "scope": "own actual prior state; same high-rate initial fixture as RC62/64/65, CPU4-7; flat file audit, no low G or segmented per-layer receipts"
+      }
+    ],
+    "total_cold_seconds": 40.23752937698737
+  },
+  "jax": {
+    "steps": [
+      {
+        "step": 1,
+        "seconds": 18.5133098459919,
+        "phases": {
+          "banks_sha256": "6e36c5d048870ea541e4d930cb2522e9de800199174d54b680c0650d66bd32fc",
+          "compute_seconds": 9.66781112200988,
+          "gradient_high_bank_seal": "d0a1e6a1dda0c6a565f54e983541e9f179343a4936601b96d0c01ad913860b2e",
+          "gradient_sha256": "995468093fdfac387d90606b09c622a864c2f0982ef9c68ee0bc30c13dfa2fc4",
+          "import_seconds": 1.0762709160044324,
+          "loss": 5.192856907076667,
+          "mode": "jax",
+          "parse_seconds": 1.3551925789943198,
+          "serialize_seconds": 3.7568170110025676,
+          "version": "0.12.2 / optax 0.2.9"
+        },
+        "W_math": {
+          "max_abs": 1.196959198423997e-16,
+          "mean_abs": 1.3968107311422043e-18,
+          "outside_7e_18": 414119,
+          "bit_exact": 5189555
+        },
+        "G_math": {
+          "max_abs": 5.551115123125783e-16,
+          "mean_abs": 5.753508549891109e-21,
+          "outside_7e_18": 222,
+          "bit_exact": 199486
+        },
+        "fixture_sha256": "9c2b65307973ba33419ba66b9681718a397cf1eda8194c07b5274013ad099bb0",
+        "scope": "own actual prior state; same high-rate initial fixture as RC62/64/65, CPU4-7; flat file audit, no low G or segmented per-layer receipts"
+      },
+      {
+        "step": 2,
+        "seconds": 11.952831310001784,
+        "phases": {
+          "banks_sha256": "ac6b6c6580b236ed9dcda08d9789bc7b5c88e597251baf0c49b3a0a79884a4f3",
+          "compute_seconds": 6.254158106996329,
+          "gradient_high_bank_seal": "964fb7e00e63fe1ddae4c95126ccfec15a17bc58143ca7a8f724902b1f8da92f",
+          "gradient_sha256": "b3b160456f792c26949e5180d5961f542b2f538d4631aee7f7a0ff8847d81385",
+          "import_seconds": 0.7614104890089948,
+          "loss": 4.9198265038125335,
+          "mode": "jax",
+          "parse_seconds": 1.0572120549913961,
+          "serialize_seconds": 2.5949040100094862,
+          "version": "0.12.2 / optax 0.2.9"
+        },
+        "W_math": {
+          "max_abs": 1.457167719820518e-16,
+          "mean_abs": 2.0360892395043982e-17,
+          "outside_7e_18": 2245829,
+          "bit_exact": 4097200
+        },
+        "G_math": {
+          "max_abs": 1.1102230246251565e-16,
+          "mean_abs": 4.0957751610966596e-22,
+          "outside_7e_18": 103,
+          "bit_exact": 3962772
+        },
+        "fixture_sha256": "9c2b65307973ba33419ba66b9681718a397cf1eda8194c07b5274013ad099bb0",
+        "scope": "own actual prior state; same high-rate initial fixture as RC62/64/65, CPU4-7; flat file audit, no low G or segmented per-layer receipts"
+      },
+      {
+        "step": 3,
+        "seconds": 12.18866891801008,
+        "phases": {
+          "banks_sha256": "0e9dfd48c1c05994a400b70d9634d56c10bb663445ef16dbabd1d76970984b55",
+          "compute_seconds": 6.083992893996765,
+          "gradient_high_bank_seal": "c6a4b6f2f48b4af1e4263ff806a36be798c287a45b1cac383357e99b585e16d0",
+          "gradient_sha256": "de3d61411eb57beed20cb27358e5665b2f7c5527ddcf41a667e4141ae44acf61",
+          "import_seconds": 0.7387144590029493,
+          "loss": 4.373374051206639,
+          "mode": "jax",
+          "parse_seconds": 1.11584110900003,
+          "serialize_seconds": 2.8655092750123003,
+          "version": "0.12.2 / optax 0.2.9"
+        },
+        "W_math": {
+          "max_abs": 1.0538445116559103e-15,
+          "mean_abs": 2.8038345645114896e-18,
+          "outside_7e_18": 334117,
+          "bit_exact": 2462580
+        },
+        "G_math": {
+          "max_abs": 1.6653345369377348e-16,
+          "mean_abs": 5.0240331401022935e-21,
+          "outside_7e_18": 228,
+          "bit_exact": 3726555
+        },
+        "fixture_sha256": "9c2b65307973ba33419ba66b9681718a397cf1eda8194c07b5274013ad099bb0",
+        "scope": "own actual prior state; same high-rate initial fixture as RC62/64/65, CPU4-7; flat file audit, no low G or segmented per-layer receipts"
+      }
+    ],
+    "total_cold_seconds": 42.65481007400376
+  },
+  "jadhwa_primary": [
+    {
+      "parameters": 8340480,
+      "step": 1,
+      "elapsed": 612.0471257129975,
+      "fixture_sha256": "9c2b65307973ba33419ba66b9681718a397cf1eda8194c07b5274013ad099bb0",
+      "raw_bank_hashes": {
+        "G_high": "894c2002842ae3d4f2b99ee5b5c9146cd8c6fc5e08af19d3c6e4fe5dbb2375ef",
+        "G_low": "7f43de1894a8d923abb5be9df6d4f294c46dcc7278cf010f2720375d6f3d4720",
+        "W": "540f15c5eb9de86b436e10c8b1503aa7ef78e3c059497794b809117da1ee8f5e",
+        "M": "d32aa0eeaeb6bc18e98ca72e146a2b8f1cb1582c9dab433efcafc9ebd50c6571",
+        "V": "10fb7c6f65508a398cd4dc7092e6e7a1efbd7f74ea7e0c0730e8588b29e774df"
+      },
+      "math_G": {
+        "max_abs": 0,
+        "mean_abs": 0,
+        "outside_7e_18": 0,
+        "bit_exact": 8340480
+      },
+      "math_W": {
+        "max_abs": 0,
+        "mean_abs": 0,
+        "outside_7e_18": 0,
+        "bit_exact": 8340480
+      },
+      "conditional_WMV": {
+        "max_abs": 0,
+        "mean_abs": 0,
+        "outside_7e_18": 0,
+        "bit_exact": 25021440
+      },
+      "stdout_sha256": "e589afe47d430952cadfbe2092844add8601d5809d7d5a8b79a26b7739d2651b"
+    },
+    {
+      "parameters": 8340480,
+      "step": 2,
+      "elapsed": 568.0801790340047,
+      "fixture_sha256": "9c2b65307973ba33419ba66b9681718a397cf1eda8194c07b5274013ad099bb0",
+      "raw_bank_hashes": {
+        "G_high": "0693fa4441cc20284339e3425ed2ff41279ab01ca5dfc0940a691e725e65ba65",
+        "G_low": "9f0e91646f6517f5adcbec03d385c5696716d399bb2017664ee4d344005f8a44",
+        "W": "a6e9a01e9e78e33a07dcab980664468246580308c0ed00af116bb8301b24e468",
+        "M": "f05ea482361ac37e9294df223e2918dd25481569f496ad1f70f6b65c0ad0785c",
+        "V": "1c70e13571e6a2db58c5b803c7e5bdfb5eb76292701ccf0497923ee541b3bb9b"
+      },
+      "math_G": {
+        "max_abs": 0,
+        "mean_abs": 0,
+        "outside_7e_18": 0,
+        "bit_exact": 8340480
+      },
+      "math_W": {
+        "max_abs": 0,
+        "mean_abs": 0,
+        "outside_7e_18": 0,
+        "bit_exact": 8340480
+      },
+      "conditional_WMV": {
+        "max_abs": 0,
+        "mean_abs": 0,
+        "outside_7e_18": 0,
+        "bit_exact": 25021440
+      },
+      "stdout_sha256": "48d48bc32c6a746430b4fa71ee394586eb63347b66466cfadec18d2eb65ad422"
+    },
+    {
+      "parameters": 8340480,
+      "step": 3,
+      "elapsed": 578.7431959920068,
+      "fixture_sha256": "9c2b65307973ba33419ba66b9681718a397cf1eda8194c07b5274013ad099bb0",
+      "raw_bank_hashes": {
+        "G_high": "c7adf24991acfad3376863c63e2fc760a3afa4f185dcd20710d2c328fa35b463",
+        "G_low": "30a9ebfc5905dda2dece9a313deeda3975a910e2264a9940b3dc32e128d7f22b",
+        "W": "1c6d211ca1557f6a9d63510e9051a21b6043d5ac60f772ef16cc2dd398b66664",
+        "M": "6491a96527905aed7f97f4bc995b8532a3d3d6e6c1f2e13e867b9e9ecaa7374b",
+        "V": "91cd1c2f27d76108100e5f6fc313ec45529d17421214d434ff3957d2d328ba80"
+      },
+      "math_G": {
+        "max_abs": 0,
+        "mean_abs": 0,
+        "outside_7e_18": 0,
+        "bit_exact": 8340480
+      },
+      "math_W": {
+        "max_abs": 0,
+        "mean_abs": 0,
+        "outside_7e_18": 0,
+        "bit_exact": 8340480
+      },
+      "conditional_WMV": {
+        "max_abs": 0,
+        "mean_abs": 0,
+        "outside_7e_18": 0,
+        "bit_exact": 25021440
+      },
+      "stdout_sha256": "1c89ce201f4920294b3259de6fc4c15f01dda229fa4bfdb27cbab2be6d0cad08"
+    }
+  ],
+  "jadhwa_independent": [
+    {
+      "parameters": 8340480,
+      "step": 1,
+      "elapsed": 602.2669101000065,
+      "fixture_sha256": "9c2b65307973ba33419ba66b9681718a397cf1eda8194c07b5274013ad099bb0",
+      "raw_bank_hashes": {
+        "G_high": "894c2002842ae3d4f2b99ee5b5c9146cd8c6fc5e08af19d3c6e4fe5dbb2375ef",
+        "G_low": "7f43de1894a8d923abb5be9df6d4f294c46dcc7278cf010f2720375d6f3d4720",
+        "W": "540f15c5eb9de86b436e10c8b1503aa7ef78e3c059497794b809117da1ee8f5e",
+        "M": "d32aa0eeaeb6bc18e98ca72e146a2b8f1cb1582c9dab433efcafc9ebd50c6571",
+        "V": "10fb7c6f65508a398cd4dc7092e6e7a1efbd7f74ea7e0c0730e8588b29e774df"
+      },
+      "math_G": {
+        "max_abs": 0,
+        "mean_abs": 0,
+        "outside_7e_18": 0,
+        "bit_exact": 8340480
+      },
+      "math_W": {
+        "max_abs": 0,
+        "mean_abs": 0,
+        "outside_7e_18": 0,
+        "bit_exact": 8340480
+      },
+      "conditional_WMV": {
+        "max_abs": 0,
+        "mean_abs": 0,
+        "outside_7e_18": 0,
+        "bit_exact": 25021440
+      },
+      "stdout_sha256": "e589afe47d430952cadfbe2092844add8601d5809d7d5a8b79a26b7739d2651b"
+    },
+    {
+      "parameters": 8340480,
+      "step": 2,
+      "elapsed": 592.7713282420009,
+      "fixture_sha256": "9c2b65307973ba33419ba66b9681718a397cf1eda8194c07b5274013ad099bb0",
+      "raw_bank_hashes": {
+        "G_high": "0693fa4441cc20284339e3425ed2ff41279ab01ca5dfc0940a691e725e65ba65",
+        "G_low": "9f0e91646f6517f5adcbec03d385c5696716d399bb2017664ee4d344005f8a44",
+        "W": "a6e9a01e9e78e33a07dcab980664468246580308c0ed00af116bb8301b24e468",
+        "M": "f05ea482361ac37e9294df223e2918dd25481569f496ad1f70f6b65c0ad0785c",
+        "V": "1c70e13571e6a2db58c5b803c7e5bdfb5eb76292701ccf0497923ee541b3bb9b"
+      },
+      "math_G": {
+        "max_abs": 0,
+        "mean_abs": 0,
+        "outside_7e_18": 0,
+        "bit_exact": 8340480
+      },
+      "math_W": {
+        "max_abs": 0,
+        "mean_abs": 0,
+        "outside_7e_18": 0,
+        "bit_exact": 8340480
+      },
+      "conditional_WMV": {
+        "max_abs": 0,
+        "mean_abs": 0,
+        "outside_7e_18": 0,
+        "bit_exact": 25021440
+      },
+      "stdout_sha256": "48d48bc32c6a746430b4fa71ee394586eb63347b66466cfadec18d2eb65ad422"
+    },
+    {
+      "parameters": 8340480,
+      "step": 3,
+      "elapsed": 649.3441337069962,
+      "fixture_sha256": "9c2b65307973ba33419ba66b9681718a397cf1eda8194c07b5274013ad099bb0",
+      "raw_bank_hashes": {
+        "G_high": "c7adf24991acfad3376863c63e2fc760a3afa4f185dcd20710d2c328fa35b463",
+        "G_low": "30a9ebfc5905dda2dece9a313deeda3975a910e2264a9940b3dc32e128d7f22b",
+        "W": "1c6d211ca1557f6a9d63510e9051a21b6043d5ac60f772ef16cc2dd398b66664",
+        "M": "6491a96527905aed7f97f4bc995b8532a3d3d6e6c1f2e13e867b9e9ecaa7374b",
+        "V": "91cd1c2f27d76108100e5f6fc313ec45529d17421214d434ff3957d2d328ba80"
+      },
+      "math_G": {
+        "max_abs": 0,
+        "mean_abs": 0,
+        "outside_7e_18": 0,
+        "bit_exact": 8340480
+      },
+      "math_W": {
+        "max_abs": 0,
+        "mean_abs": 0,
+        "outside_7e_18": 0,
+        "bit_exact": 8340480
+      },
+      "conditional_WMV": {
+        "max_abs": 0,
+        "mean_abs": 0,
+        "outside_7e_18": 0,
+        "bit_exact": 25021440
+      },
+      "stdout_sha256": "1c89ce201f4920294b3259de6fc4c15f01dda229fa4bfdb27cbab2be6d0cad08"
+    }
+  ],
+  "scope": "Same initial 8,340,480 parameter FP64 high-rate 0.02 fixture, 256 layers, 2 rows, three actual steps each on own trajectory. Jadhwa CPU0-3 sealed four-sector protocol; peers CPU4-7 flat audit without low G/per-layer receipts, nonconcurrent Jadhwa runs; peers concurrent with separate CPU8 internal benchmark. Timing not equivalent-contract speed; no peer memory measurement or stable claim."
+}
