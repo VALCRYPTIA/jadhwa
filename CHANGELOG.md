@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.35 — 2026-12-28 (optional 65,536-parameter wide connected FP64 training, CPU candidate, not stable)
+
+- 260–264: wide canonical native bank services 1147/1148; 65,536 independent connected parameters, 8 measured rows/update, actual single-step training, resume, export and prediction. Prior narrow contracts unchanged. 16 rows/two-step reject, high-level reference update not completed.
+- 265: independent rebuild and exact wide repeat, 27 regression tests, 13 builds, four optimizer profiles, 112 exact narrow updates. Three matched wide sealed peer rotations; natural W gate open. [Guide](أدلة/release-2.0.0-rc.35.md).
+
 ## 2.0.0-rc.34 — 2026-12-28 (optional integrated native FP64 state, CPU candidate, not stable)
 
 - 253–257: profile, direct session reconstruction, native canonical publish 1146. Seven four-way whole responses exact; 16K 0.765→0.222 s, 112 actual updates exact in 59.258 s. Reversible additional compression.
