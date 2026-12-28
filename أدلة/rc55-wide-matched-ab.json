@@ -1,0 +1,69 @@
+{
+  "pairs": [
+    {
+      "serial": {
+        "seconds": 172.7343056039972,
+        "new_state_seal": "f88d214490a00ba393f1d02d1afbb8036c95476e7d0b1a3eed1b75d125ee09e8",
+        "gradient_seal": "465c8830bb8268661917a891b8512f20f60e97b6616d18d12e37b2e79ec4cc0d",
+        "actual_WMV_sha256": "24cf215c0c6c9f8714e90daee46547e02357683e7466aa4856b63139c3219e5c",
+        "high_sha256": "9f8ea348c31aba093971031657e75cc7473c8c868b1c86dc2ada730b1e05e01b",
+        "low_sha256": "dcc67722f3887d7ff362b01c9bbb35294999ceeec04bb1c5927a49094287449d",
+        "stdout_sha256": "24d5988ff53dbd07964f337561cb3750500c2244f84307bfcf29ab24518353cf"
+      },
+      "fast": {
+        "seconds": 157.76220017801097,
+        "new_state_seal": "f88d214490a00ba393f1d02d1afbb8036c95476e7d0b1a3eed1b75d125ee09e8",
+        "gradient_seal": "465c8830bb8268661917a891b8512f20f60e97b6616d18d12e37b2e79ec4cc0d",
+        "actual_WMV_sha256": "24cf215c0c6c9f8714e90daee46547e02357683e7466aa4856b63139c3219e5c",
+        "high_sha256": "9f8ea348c31aba093971031657e75cc7473c8c868b1c86dc2ada730b1e05e01b",
+        "low_sha256": "dcc67722f3887d7ff362b01c9bbb35294999ceeec04bb1c5927a49094287449d",
+        "stdout_sha256": "24d5988ff53dbd07964f337561cb3750500c2244f84307bfcf29ab24518353cf"
+      }
+    },
+    {
+      "fast": {
+        "seconds": 153.71118508200743,
+        "new_state_seal": "f88d214490a00ba393f1d02d1afbb8036c95476e7d0b1a3eed1b75d125ee09e8",
+        "gradient_seal": "465c8830bb8268661917a891b8512f20f60e97b6616d18d12e37b2e79ec4cc0d",
+        "actual_WMV_sha256": "24cf215c0c6c9f8714e90daee46547e02357683e7466aa4856b63139c3219e5c",
+        "high_sha256": "9f8ea348c31aba093971031657e75cc7473c8c868b1c86dc2ada730b1e05e01b",
+        "low_sha256": "dcc67722f3887d7ff362b01c9bbb35294999ceeec04bb1c5927a49094287449d",
+        "stdout_sha256": "24d5988ff53dbd07964f337561cb3750500c2244f84307bfcf29ab24518353cf"
+      },
+      "serial": {
+        "seconds": 179.6826778609975,
+        "new_state_seal": "f88d214490a00ba393f1d02d1afbb8036c95476e7d0b1a3eed1b75d125ee09e8",
+        "gradient_seal": "465c8830bb8268661917a891b8512f20f60e97b6616d18d12e37b2e79ec4cc0d",
+        "actual_WMV_sha256": "24cf215c0c6c9f8714e90daee46547e02357683e7466aa4856b63139c3219e5c",
+        "high_sha256": "9f8ea348c31aba093971031657e75cc7473c8c868b1c86dc2ada730b1e05e01b",
+        "low_sha256": "dcc67722f3887d7ff362b01c9bbb35294999ceeec04bb1c5927a49094287449d",
+        "stdout_sha256": "24d5988ff53dbd07964f337561cb3750500c2244f84307bfcf29ab24518353cf"
+      }
+    },
+    {
+      "serial": {
+        "seconds": 185.66828330300632,
+        "new_state_seal": "f88d214490a00ba393f1d02d1afbb8036c95476e7d0b1a3eed1b75d125ee09e8",
+        "gradient_seal": "465c8830bb8268661917a891b8512f20f60e97b6616d18d12e37b2e79ec4cc0d",
+        "actual_WMV_sha256": "24cf215c0c6c9f8714e90daee46547e02357683e7466aa4856b63139c3219e5c",
+        "high_sha256": "9f8ea348c31aba093971031657e75cc7473c8c868b1c86dc2ada730b1e05e01b",
+        "low_sha256": "dcc67722f3887d7ff362b01c9bbb35294999ceeec04bb1c5927a49094287449d",
+        "stdout_sha256": "24d5988ff53dbd07964f337561cb3750500c2244f84307bfcf29ab24518353cf"
+      },
+      "fast": {
+        "seconds": 148.35559545799333,
+        "new_state_seal": "f88d214490a00ba393f1d02d1afbb8036c95476e7d0b1a3eed1b75d125ee09e8",
+        "gradient_seal": "465c8830bb8268661917a891b8512f20f60e97b6616d18d12e37b2e79ec4cc0d",
+        "actual_WMV_sha256": "24cf215c0c6c9f8714e90daee46547e02357683e7466aa4856b63139c3219e5c",
+        "high_sha256": "9f8ea348c31aba093971031657e75cc7473c8c868b1c86dc2ada730b1e05e01b",
+        "low_sha256": "dcc67722f3887d7ff362b01c9bbb35294999ceeec04bb1c5927a49094287449d",
+        "stdout_sha256": "24d5988ff53dbd07964f337561cb3750500c2244f84307bfcf29ab24518353cf"
+      }
+    }
+  ],
+  "median": {
+    "serial": 179.6826778609975,
+    "fast": 153.71118508200743
+  },
+  "scope": "same seed, CPU0-3, 2085120 independent parameters \u00d72 rows, cold sealed actual output, exact byte-level state, gradient and receipt matches"
+}

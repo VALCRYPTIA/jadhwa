@@ -1,0 +1,330 @@
+{
+  "scope": "Optional descriptor-only contract, no parameter allocation or gradient execution",
+  "independent_executable_sha256": "f239fbecd8562cb0b7917b011be69a4e70e5f375cccbf51bf974ca66f6c8cfb7",
+  "initial": {
+    "scope": "descriptor-only; no numerical training or parameter allocation",
+    "shape_parameters": 4170240,
+    "layers": 128,
+    "results": [
+      {
+        "case": "small valid",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 65,
+        "stderr": "",
+        "seal": "6c5446a2ad638f788fe1c66470b668c34bbca89ea62a948d22b600d59f754cea",
+        "passed": true
+      },
+      {
+        "case": "4.170M descriptor valid",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 65,
+        "stderr": "",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "resealed wrong parameter total",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented root seal\n",
+        "seal": "4ef61ea94c1b038e2682ea12531d2dd5e7d9ca6497d32439a848aee8c0e5ec37",
+        "passed": true
+      },
+      {
+        "case": "resealed wrong layer total",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented root seal\n",
+        "seal": "5729c5eae194ccaff0d20accbcbc7f0d75172f0c5b8550e4d8692d72a252394d",
+        "passed": true
+      },
+      {
+        "case": "resealed wrong adjacency",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment adjacency\n",
+        "seal": "9e00ee6f8f5b83ac9822ceb8c0f0c98022359b312a4b1f764b0582e2eb66ef25",
+        "passed": true
+      },
+      {
+        "case": "resealed wrong segment order",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment descriptor bounds\n",
+        "seal": "8649f20ddde9a6f0e83143acc55251a2d383c8693d04ee629ab70db861294621",
+        "passed": true
+      },
+      {
+        "case": "resealed oversized layer count",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment descriptor bounds\n",
+        "seal": "b62c336a912a6d650a074a1924a65235ddc4ff4ac4ef8b92ee2f7b1d89c79fd0",
+        "passed": true
+      },
+      {
+        "case": "resealed local allocation mismatch",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented root seal\n",
+        "seal": "e25720566c000d98c8555654144ca98c29b7d761152a45c8695c55f0a0068ec7",
+        "passed": true
+      },
+      {
+        "case": "wrong root seal",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented root seal\n",
+        "seal": "0000000000000000000000000000000000000000000000000000000000000000",
+        "passed": true
+      },
+      {
+        "case": "swapped local headers",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment root binding\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "resealed local bank swap",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment root binding\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "wrong local step",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment root binding\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "root extra field",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented unknown field\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "missing local header",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "manifest line\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "trailing input",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "trailing\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      }
+    ]
+  },
+  "independent": {
+    "scope": "descriptor-only; no numerical training or parameter allocation",
+    "shape_parameters": 4170240,
+    "layers": 128,
+    "results": [
+      {
+        "case": "small valid",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 65,
+        "stderr": "",
+        "seal": "6c5446a2ad638f788fe1c66470b668c34bbca89ea62a948d22b600d59f754cea",
+        "passed": true
+      },
+      {
+        "case": "4.170M descriptor valid",
+        "valid": true,
+        "status": 0,
+        "stdout_bytes": 65,
+        "stderr": "",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "resealed wrong parameter total",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented root seal\n",
+        "seal": "4ef61ea94c1b038e2682ea12531d2dd5e7d9ca6497d32439a848aee8c0e5ec37",
+        "passed": true
+      },
+      {
+        "case": "resealed wrong layer total",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented root seal\n",
+        "seal": "5729c5eae194ccaff0d20accbcbc7f0d75172f0c5b8550e4d8692d72a252394d",
+        "passed": true
+      },
+      {
+        "case": "resealed wrong adjacency",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment adjacency\n",
+        "seal": "9e00ee6f8f5b83ac9822ceb8c0f0c98022359b312a4b1f764b0582e2eb66ef25",
+        "passed": true
+      },
+      {
+        "case": "resealed wrong segment order",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment descriptor bounds\n",
+        "seal": "8649f20ddde9a6f0e83143acc55251a2d383c8693d04ee629ab70db861294621",
+        "passed": true
+      },
+      {
+        "case": "resealed oversized layer count",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment descriptor bounds\n",
+        "seal": "b62c336a912a6d650a074a1924a65235ddc4ff4ac4ef8b92ee2f7b1d89c79fd0",
+        "passed": true
+      },
+      {
+        "case": "resealed local allocation mismatch",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented root seal\n",
+        "seal": "e25720566c000d98c8555654144ca98c29b7d761152a45c8695c55f0a0068ec7",
+        "passed": true
+      },
+      {
+        "case": "wrong root seal",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented root seal\n",
+        "seal": "0000000000000000000000000000000000000000000000000000000000000000",
+        "passed": true
+      },
+      {
+        "case": "swapped local headers",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment root binding\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "resealed local bank swap",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment root binding\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "wrong local step",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segment root binding\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "root extra field",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented unknown field\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "local extra field",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "segmented unknown field\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "wrong local rows",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "layer state bounds\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "missing local header",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "manifest line\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "trailing input",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "trailing\n",
+        "seal": "ee8ec144d9d4592a75507dd348c66e1f701eb0ad1ee24bbf8e334640ec650c01",
+        "passed": true
+      },
+      {
+        "case": "duplicate root key",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "manifest JSON\n",
+        "passed": true
+      },
+      {
+        "case": "noncanonical whitespace",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "noncanonical root\n",
+        "passed": true
+      },
+      {
+        "case": "duplicate local key",
+        "valid": false,
+        "status": 1,
+        "stdout_bytes": 0,
+        "stderr": "manifest JSON\n",
+        "passed": true
+      }
+    ]
+  }
+}

@@ -10,6 +10,9 @@ Jadhwa brings together dense tensors, reverse-mode differentiation, numerical ke
 
 Selective variance preflight on the optional wide Adam path, same guarded fallback. At 524,288 parameters: 53.982→40.848 s (24.33% lower, three matched adaptive-wide pairs). At 2,085,120 connected parameters: two actual sealed updates and independent replay, 293.317 and 319.250 s (separate observations, not a matched RC54 speed claim). Zero mathematical G/W and conditional W/M/V error, four zero-output rejects; existing default unchanged. [Guide](أدلة/release-2.0.0-rc.55.md).
 
+
+**Qualified RC55 supplement:** [three matched wide pairs](أدلة/rc55-wide-matched-ab.md), 2,085,120 parameters, 179.683→153.711 s median (14.45% lower). [Experimental segmented root contract](أدلة/segmented-root-contract.md) validates 4,170,240 described parameter positions, not actual allocation or training.
+
 ## 2.0.0-rc.54 research operational candidate
 
 **2,085,120 independent connected parameters**, 64 layers and two rows (4,170,240 parameter-row products/update), two consecutive sealed actual updates and independent bit-identical replay. Zero mathematical G/W and conditional W/M/V error. Separate optional wide entry `واجهة_منسق_طبقات_واسعة.برهان`, byte-identical to the qualified executable; RC53 default unchanged. 432.910 s and independent 417.834 s; PyTorch 11.406 s and JAX 7.388 s under different audit obligations, W errors exceed 7e-18. No fuel increase or universal stability claim. [Guide](أدلة/release-2.0.0-rc.54.md).
