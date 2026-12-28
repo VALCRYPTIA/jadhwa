@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.36 — 2026-12-28 (optional native verified data and initialization, CPU FP64 candidate, not stable)
+
+- 263–271: cached fingerprint 1149, native one-hot 1150, native wide initialization; exact narrow and isolated wide reference checks. Actual 65K train16, resume10; unchanged cap, 16-row resume rejected. 112 Digits updates exact 37.568 s vs 58.122 s.
+- 272–274: exact independent rebuild/replay, 27 regressions, 13 builds, four physical optimizer profiles and three sealed cold peer rotations. Natural W gate open; stable 1.2.0 frozen. [Guide](أدلة/release-2.0.0-rc.36.md).
+
 ## 2.0.0-rc.35 — 2026-12-28 (optional 65,536-parameter wide connected FP64 training, CPU candidate, not stable)
 
 - 260–264: wide canonical native bank services 1147/1148; 65,536 independent connected parameters, 8 measured rows/update, actual single-step training, resume, export and prediction. Prior narrow contracts unchanged. 16 rows/two-step reject, high-level reference update not completed.
