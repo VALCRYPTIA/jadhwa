@@ -1,10 +1,16 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.40 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.41 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC40 guide](أدلة/release-2.0.0-rc.40.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC41 guide](أدلة/release-2.0.0-rc.41.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC40 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC41 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.41 research operational candidate
+
+Light coordinator: four workers instead of 16, identical RC40 seed and fuel contract. Twenty-four paired complete replies exact across two identical builds; 65K×10 1.919→1.476 s, independent 2.015→1.493 s. Five malformed batch guards reject without output; previous rounded profiles exact. Fourth-step extension found one mathematical W cell outside 7×10⁻¹⁸ (1.388×10⁻¹⁷ on eight rows), despite all G bit-exact and W/M/V exact conditioned on actual G.
+
+Cold sealed CPU0–3 FP64 (65K×10): RC41 1.632 s, rounded 2.018 s, RC38 0.266 s, PyTorch 2.383 s, JAX 1.605 s. Natural peer W gate remains open; sampled coordinator RSS is not a qualified process-family peak. RC38 default and stable 1.2.0 retained. [Guide](أدلة/release-2.0.0-rc.41.md).
 
 ## 2.0.0-rc.40 research operational candidate
 
