@@ -1,0 +1,533 @@
+{
+  "scope": "actual 75-parameter cut invariance, 1|3 2|2 3|1, two consecutive file-ingested updates, 2 independent builds; raw banks match unsegmented, receipts only compared within same cut",
+  "results": [
+    {
+      "cut": [
+        1,
+        3
+      ],
+      "mode": "fast",
+      "step": 1,
+      "offset": 0,
+      "parameters": 75,
+      "raw_banks_exact_to_unsegmented": true,
+      "receipt_sha256": "61fec432115f5923604bedc1b2f35db1fca3a47eb4bebe339b87c4758aabfc24",
+      "bank_hashes": [
+        [
+          "c880a5d26d454e46e4768e188b0badea2dc59175cb9fbe835aa6c457818aab40",
+          "5636eac3f1f7ed698ad17c646054b528b130eff2ef0f848474b41b112ee1e0c4",
+          "ab7efdfb21a14104d17500aa551efe06ca744a24e9f851173338f0b0eb4af515",
+          "4edd30a471ca4b7cdc3c98579ec43b369041980a78749c97dd71587c65a1a34f"
+        ],
+        [
+          "ed499a25338f961c84294a9e9f2c8134a830f24f196136bfa8f1f955fb99c3cd",
+          "de0d713369c6a2c66f43f59f9cc6d4407badefa897402251cacae551515b9aeb",
+          "2f7301a7cba3bf73d3b89602311f2a1e593fba9c60904b70c47684e6aef10eb4",
+          "fe7c4b24b96a266e53f47684de75a9b5642473613f475edfa06e15e96f0b4aae"
+        ],
+        [
+          "17f829a6f09849468be075de84a0d21263a8d5a16ab169bcf29a54fc6ff0edd1",
+          "c2d4ec3aeb5ac6144acffb4276f3ea9b6d3f425fc9836c22d6da6d2ac3b3f9f9",
+          "a5ba5ca11565136f21670a030beb30d686f39a3be4214617a7188ecb866338f7",
+          "e9be38c0e10aca3450eac781336d71fcf4f6e08a233976dfb38539f8eeb1889d"
+        ],
+        [
+          "9a348171bda2fbd37ea2e2a5f741266b7040c5c76d19bd0bbe1ce693ba42bed6",
+          "49f05705a50f7ae34708f4b5cb7fab34c47c73287f4050e1f197d44d9e3a983b",
+          "a3200eb293ec2cc216cd7551363966bca35c0f3f89f647028fcd9ab881a429da",
+          "978935852502d2ba2a92564aec8a446b1e3d9d5d8987fed8a96fcad4a528acb5"
+        ],
+        [
+          "2c3f21558024127e2b3328af1c13f2f1a95934e587001babc80836e9ffa7efbd",
+          "457979dfcd213ddd147a500fb04f94976d728e1893307498f1a6803cd8bfb2a0",
+          "bc1ecf3a9eff836404799785b016845aa9ae085098286208490d790e17fb8b3e",
+          "72fd9713d304eaad7ba941abc51b37924c98c932a3a5f24e1058a8bc96832321"
+        ]
+      ]
+    },
+    {
+      "cut": [
+        1,
+        3
+      ],
+      "mode": "fast",
+      "step": 2,
+      "offset": 2,
+      "parameters": 75,
+      "raw_banks_exact_to_unsegmented": true,
+      "receipt_sha256": "a7587c0880e1b95338f56c81b9bef848c7ee168fe277490b24a21f275ff6da68",
+      "bank_hashes": [
+        [
+          "67f022195ee405142968ca1b53ae2513a8bab0404d70577785316fa95218e8ba",
+          "50c1b8a6d69f6885e854b347a963d19970e78c2b81a5db3225c57129e1e87b8d",
+          "f63bf534ebf9d4b7f5a8c5a15a93f1c1c3383e208249907decaef76d52b6f9b9",
+          "a726837ec0e49d70425d03a6efd90bf7783bc755eb168f742a34e220f9de1a7e"
+        ],
+        [
+          "67f022195ee405142968ca1b53ae2513a8bab0404d70577785316fa95218e8ba",
+          "50c1b8a6d69f6885e854b347a963d19970e78c2b81a5db3225c57129e1e87b8d",
+          "f63bf534ebf9d4b7f5a8c5a15a93f1c1c3383e208249907decaef76d52b6f9b9",
+          "2705ea4c33e9d24f63d1d8d90b864834a36150cb5213a020e13107d138bff00c"
+        ],
+        [
+          "73adc4b497024e7770d0aba1044e29e2496057e4fe195fcd7d23a4b61d32734b",
+          "076ffe5f1cdf1e754e52d47b0a8851d07a9229b2cdaae9c1b509558a76b74550",
+          "acf48463ce04ac39e341494b0b99c17383100405644691481b05b84b13c8d902",
+          "515515c7cf21c0bb80f6a3482aaa223c0bb2ed295cc62010ff1a2ff71ae5e4bb"
+        ],
+        [
+          "6fb1102573546f969aa3e5f94247b4578efaad2e2b5b2dffcb7751e0e298a50d",
+          "5a6d5b460428441b8f1aebf96d20de8512a002949df04f5eb5d47bcae720a3c4",
+          "4bd343d6e8f9332d3fccc79e49ecbfd732b0830ce0e881c58dd926f77ef3e812",
+          "f124c6dc62978d71d2cd12d7e63f87a24b2d08bb9158a93378e11c45dcaf25de"
+        ],
+        [
+          "b1b1e4044d1009001c530e680c47263abc85ce770fe63b5db535c15beab3cd79",
+          "6a532492ebdd2ecec2438da40f35ac7ef679660d8b8eb46d5a5504cd01ef1f89",
+          "c42c29311ac4aa861a791a6af4dba844adbac453eb248b27545bb49b816539dd",
+          "244492d8e408a19b7d43fb1aa1b7f8a7fa9ee60b769679ee251403d58c965a26"
+        ]
+      ]
+    },
+    {
+      "cut": [
+        1,
+        3
+      ],
+      "mode": "independent",
+      "step": 1,
+      "offset": 0,
+      "parameters": 75,
+      "raw_banks_exact_to_unsegmented": true,
+      "receipt_sha256": "61fec432115f5923604bedc1b2f35db1fca3a47eb4bebe339b87c4758aabfc24",
+      "bank_hashes": [
+        [
+          "c880a5d26d454e46e4768e188b0badea2dc59175cb9fbe835aa6c457818aab40",
+          "5636eac3f1f7ed698ad17c646054b528b130eff2ef0f848474b41b112ee1e0c4",
+          "ab7efdfb21a14104d17500aa551efe06ca744a24e9f851173338f0b0eb4af515",
+          "4edd30a471ca4b7cdc3c98579ec43b369041980a78749c97dd71587c65a1a34f"
+        ],
+        [
+          "ed499a25338f961c84294a9e9f2c8134a830f24f196136bfa8f1f955fb99c3cd",
+          "de0d713369c6a2c66f43f59f9cc6d4407badefa897402251cacae551515b9aeb",
+          "2f7301a7cba3bf73d3b89602311f2a1e593fba9c60904b70c47684e6aef10eb4",
+          "fe7c4b24b96a266e53f47684de75a9b5642473613f475edfa06e15e96f0b4aae"
+        ],
+        [
+          "17f829a6f09849468be075de84a0d21263a8d5a16ab169bcf29a54fc6ff0edd1",
+          "c2d4ec3aeb5ac6144acffb4276f3ea9b6d3f425fc9836c22d6da6d2ac3b3f9f9",
+          "a5ba5ca11565136f21670a030beb30d686f39a3be4214617a7188ecb866338f7",
+          "e9be38c0e10aca3450eac781336d71fcf4f6e08a233976dfb38539f8eeb1889d"
+        ],
+        [
+          "9a348171bda2fbd37ea2e2a5f741266b7040c5c76d19bd0bbe1ce693ba42bed6",
+          "49f05705a50f7ae34708f4b5cb7fab34c47c73287f4050e1f197d44d9e3a983b",
+          "a3200eb293ec2cc216cd7551363966bca35c0f3f89f647028fcd9ab881a429da",
+          "978935852502d2ba2a92564aec8a446b1e3d9d5d8987fed8a96fcad4a528acb5"
+        ],
+        [
+          "2c3f21558024127e2b3328af1c13f2f1a95934e587001babc80836e9ffa7efbd",
+          "457979dfcd213ddd147a500fb04f94976d728e1893307498f1a6803cd8bfb2a0",
+          "bc1ecf3a9eff836404799785b016845aa9ae085098286208490d790e17fb8b3e",
+          "72fd9713d304eaad7ba941abc51b37924c98c932a3a5f24e1058a8bc96832321"
+        ]
+      ]
+    },
+    {
+      "cut": [
+        1,
+        3
+      ],
+      "mode": "independent",
+      "step": 2,
+      "offset": 2,
+      "parameters": 75,
+      "raw_banks_exact_to_unsegmented": true,
+      "receipt_sha256": "a7587c0880e1b95338f56c81b9bef848c7ee168fe277490b24a21f275ff6da68",
+      "bank_hashes": [
+        [
+          "67f022195ee405142968ca1b53ae2513a8bab0404d70577785316fa95218e8ba",
+          "50c1b8a6d69f6885e854b347a963d19970e78c2b81a5db3225c57129e1e87b8d",
+          "f63bf534ebf9d4b7f5a8c5a15a93f1c1c3383e208249907decaef76d52b6f9b9",
+          "a726837ec0e49d70425d03a6efd90bf7783bc755eb168f742a34e220f9de1a7e"
+        ],
+        [
+          "67f022195ee405142968ca1b53ae2513a8bab0404d70577785316fa95218e8ba",
+          "50c1b8a6d69f6885e854b347a963d19970e78c2b81a5db3225c57129e1e87b8d",
+          "f63bf534ebf9d4b7f5a8c5a15a93f1c1c3383e208249907decaef76d52b6f9b9",
+          "2705ea4c33e9d24f63d1d8d90b864834a36150cb5213a020e13107d138bff00c"
+        ],
+        [
+          "73adc4b497024e7770d0aba1044e29e2496057e4fe195fcd7d23a4b61d32734b",
+          "076ffe5f1cdf1e754e52d47b0a8851d07a9229b2cdaae9c1b509558a76b74550",
+          "acf48463ce04ac39e341494b0b99c17383100405644691481b05b84b13c8d902",
+          "515515c7cf21c0bb80f6a3482aaa223c0bb2ed295cc62010ff1a2ff71ae5e4bb"
+        ],
+        [
+          "6fb1102573546f969aa3e5f94247b4578efaad2e2b5b2dffcb7751e0e298a50d",
+          "5a6d5b460428441b8f1aebf96d20de8512a002949df04f5eb5d47bcae720a3c4",
+          "4bd343d6e8f9332d3fccc79e49ecbfd732b0830ce0e881c58dd926f77ef3e812",
+          "f124c6dc62978d71d2cd12d7e63f87a24b2d08bb9158a93378e11c45dcaf25de"
+        ],
+        [
+          "b1b1e4044d1009001c530e680c47263abc85ce770fe63b5db535c15beab3cd79",
+          "6a532492ebdd2ecec2438da40f35ac7ef679660d8b8eb46d5a5504cd01ef1f89",
+          "c42c29311ac4aa861a791a6af4dba844adbac453eb248b27545bb49b816539dd",
+          "244492d8e408a19b7d43fb1aa1b7f8a7fa9ee60b769679ee251403d58c965a26"
+        ]
+      ]
+    },
+    {
+      "cut": [
+        2,
+        2
+      ],
+      "mode": "fast",
+      "step": 1,
+      "offset": 0,
+      "parameters": 75,
+      "raw_banks_exact_to_unsegmented": true,
+      "receipt_sha256": "944de3ad592c8032e4d54757e530979abb0b33225826e217ae2bc9abd76a3368",
+      "bank_hashes": [
+        [
+          "c880a5d26d454e46e4768e188b0badea2dc59175cb9fbe835aa6c457818aab40",
+          "5636eac3f1f7ed698ad17c646054b528b130eff2ef0f848474b41b112ee1e0c4",
+          "ab7efdfb21a14104d17500aa551efe06ca744a24e9f851173338f0b0eb4af515",
+          "4edd30a471ca4b7cdc3c98579ec43b369041980a78749c97dd71587c65a1a34f"
+        ],
+        [
+          "ed499a25338f961c84294a9e9f2c8134a830f24f196136bfa8f1f955fb99c3cd",
+          "de0d713369c6a2c66f43f59f9cc6d4407badefa897402251cacae551515b9aeb",
+          "2f7301a7cba3bf73d3b89602311f2a1e593fba9c60904b70c47684e6aef10eb4",
+          "fe7c4b24b96a266e53f47684de75a9b5642473613f475edfa06e15e96f0b4aae"
+        ],
+        [
+          "17f829a6f09849468be075de84a0d21263a8d5a16ab169bcf29a54fc6ff0edd1",
+          "c2d4ec3aeb5ac6144acffb4276f3ea9b6d3f425fc9836c22d6da6d2ac3b3f9f9",
+          "a5ba5ca11565136f21670a030beb30d686f39a3be4214617a7188ecb866338f7",
+          "e9be38c0e10aca3450eac781336d71fcf4f6e08a233976dfb38539f8eeb1889d"
+        ],
+        [
+          "9a348171bda2fbd37ea2e2a5f741266b7040c5c76d19bd0bbe1ce693ba42bed6",
+          "49f05705a50f7ae34708f4b5cb7fab34c47c73287f4050e1f197d44d9e3a983b",
+          "a3200eb293ec2cc216cd7551363966bca35c0f3f89f647028fcd9ab881a429da",
+          "978935852502d2ba2a92564aec8a446b1e3d9d5d8987fed8a96fcad4a528acb5"
+        ],
+        [
+          "2c3f21558024127e2b3328af1c13f2f1a95934e587001babc80836e9ffa7efbd",
+          "457979dfcd213ddd147a500fb04f94976d728e1893307498f1a6803cd8bfb2a0",
+          "bc1ecf3a9eff836404799785b016845aa9ae085098286208490d790e17fb8b3e",
+          "72fd9713d304eaad7ba941abc51b37924c98c932a3a5f24e1058a8bc96832321"
+        ]
+      ]
+    },
+    {
+      "cut": [
+        2,
+        2
+      ],
+      "mode": "fast",
+      "step": 2,
+      "offset": 2,
+      "parameters": 75,
+      "raw_banks_exact_to_unsegmented": true,
+      "receipt_sha256": "2fdefcf1d2373aa062225fc3a5c5593c9381d22805057b4318220d2987fd0200",
+      "bank_hashes": [
+        [
+          "67f022195ee405142968ca1b53ae2513a8bab0404d70577785316fa95218e8ba",
+          "50c1b8a6d69f6885e854b347a963d19970e78c2b81a5db3225c57129e1e87b8d",
+          "f63bf534ebf9d4b7f5a8c5a15a93f1c1c3383e208249907decaef76d52b6f9b9",
+          "a726837ec0e49d70425d03a6efd90bf7783bc755eb168f742a34e220f9de1a7e"
+        ],
+        [
+          "67f022195ee405142968ca1b53ae2513a8bab0404d70577785316fa95218e8ba",
+          "50c1b8a6d69f6885e854b347a963d19970e78c2b81a5db3225c57129e1e87b8d",
+          "f63bf534ebf9d4b7f5a8c5a15a93f1c1c3383e208249907decaef76d52b6f9b9",
+          "2705ea4c33e9d24f63d1d8d90b864834a36150cb5213a020e13107d138bff00c"
+        ],
+        [
+          "73adc4b497024e7770d0aba1044e29e2496057e4fe195fcd7d23a4b61d32734b",
+          "076ffe5f1cdf1e754e52d47b0a8851d07a9229b2cdaae9c1b509558a76b74550",
+          "acf48463ce04ac39e341494b0b99c17383100405644691481b05b84b13c8d902",
+          "515515c7cf21c0bb80f6a3482aaa223c0bb2ed295cc62010ff1a2ff71ae5e4bb"
+        ],
+        [
+          "6fb1102573546f969aa3e5f94247b4578efaad2e2b5b2dffcb7751e0e298a50d",
+          "5a6d5b460428441b8f1aebf96d20de8512a002949df04f5eb5d47bcae720a3c4",
+          "4bd343d6e8f9332d3fccc79e49ecbfd732b0830ce0e881c58dd926f77ef3e812",
+          "f124c6dc62978d71d2cd12d7e63f87a24b2d08bb9158a93378e11c45dcaf25de"
+        ],
+        [
+          "b1b1e4044d1009001c530e680c47263abc85ce770fe63b5db535c15beab3cd79",
+          "6a532492ebdd2ecec2438da40f35ac7ef679660d8b8eb46d5a5504cd01ef1f89",
+          "c42c29311ac4aa861a791a6af4dba844adbac453eb248b27545bb49b816539dd",
+          "244492d8e408a19b7d43fb1aa1b7f8a7fa9ee60b769679ee251403d58c965a26"
+        ]
+      ]
+    },
+    {
+      "cut": [
+        2,
+        2
+      ],
+      "mode": "independent",
+      "step": 1,
+      "offset": 0,
+      "parameters": 75,
+      "raw_banks_exact_to_unsegmented": true,
+      "receipt_sha256": "944de3ad592c8032e4d54757e530979abb0b33225826e217ae2bc9abd76a3368",
+      "bank_hashes": [
+        [
+          "c880a5d26d454e46e4768e188b0badea2dc59175cb9fbe835aa6c457818aab40",
+          "5636eac3f1f7ed698ad17c646054b528b130eff2ef0f848474b41b112ee1e0c4",
+          "ab7efdfb21a14104d17500aa551efe06ca744a24e9f851173338f0b0eb4af515",
+          "4edd30a471ca4b7cdc3c98579ec43b369041980a78749c97dd71587c65a1a34f"
+        ],
+        [
+          "ed499a25338f961c84294a9e9f2c8134a830f24f196136bfa8f1f955fb99c3cd",
+          "de0d713369c6a2c66f43f59f9cc6d4407badefa897402251cacae551515b9aeb",
+          "2f7301a7cba3bf73d3b89602311f2a1e593fba9c60904b70c47684e6aef10eb4",
+          "fe7c4b24b96a266e53f47684de75a9b5642473613f475edfa06e15e96f0b4aae"
+        ],
+        [
+          "17f829a6f09849468be075de84a0d21263a8d5a16ab169bcf29a54fc6ff0edd1",
+          "c2d4ec3aeb5ac6144acffb4276f3ea9b6d3f425fc9836c22d6da6d2ac3b3f9f9",
+          "a5ba5ca11565136f21670a030beb30d686f39a3be4214617a7188ecb866338f7",
+          "e9be38c0e10aca3450eac781336d71fcf4f6e08a233976dfb38539f8eeb1889d"
+        ],
+        [
+          "9a348171bda2fbd37ea2e2a5f741266b7040c5c76d19bd0bbe1ce693ba42bed6",
+          "49f05705a50f7ae34708f4b5cb7fab34c47c73287f4050e1f197d44d9e3a983b",
+          "a3200eb293ec2cc216cd7551363966bca35c0f3f89f647028fcd9ab881a429da",
+          "978935852502d2ba2a92564aec8a446b1e3d9d5d8987fed8a96fcad4a528acb5"
+        ],
+        [
+          "2c3f21558024127e2b3328af1c13f2f1a95934e587001babc80836e9ffa7efbd",
+          "457979dfcd213ddd147a500fb04f94976d728e1893307498f1a6803cd8bfb2a0",
+          "bc1ecf3a9eff836404799785b016845aa9ae085098286208490d790e17fb8b3e",
+          "72fd9713d304eaad7ba941abc51b37924c98c932a3a5f24e1058a8bc96832321"
+        ]
+      ]
+    },
+    {
+      "cut": [
+        2,
+        2
+      ],
+      "mode": "independent",
+      "step": 2,
+      "offset": 2,
+      "parameters": 75,
+      "raw_banks_exact_to_unsegmented": true,
+      "receipt_sha256": "2fdefcf1d2373aa062225fc3a5c5593c9381d22805057b4318220d2987fd0200",
+      "bank_hashes": [
+        [
+          "67f022195ee405142968ca1b53ae2513a8bab0404d70577785316fa95218e8ba",
+          "50c1b8a6d69f6885e854b347a963d19970e78c2b81a5db3225c57129e1e87b8d",
+          "f63bf534ebf9d4b7f5a8c5a15a93f1c1c3383e208249907decaef76d52b6f9b9",
+          "a726837ec0e49d70425d03a6efd90bf7783bc755eb168f742a34e220f9de1a7e"
+        ],
+        [
+          "67f022195ee405142968ca1b53ae2513a8bab0404d70577785316fa95218e8ba",
+          "50c1b8a6d69f6885e854b347a963d19970e78c2b81a5db3225c57129e1e87b8d",
+          "f63bf534ebf9d4b7f5a8c5a15a93f1c1c3383e208249907decaef76d52b6f9b9",
+          "2705ea4c33e9d24f63d1d8d90b864834a36150cb5213a020e13107d138bff00c"
+        ],
+        [
+          "73adc4b497024e7770d0aba1044e29e2496057e4fe195fcd7d23a4b61d32734b",
+          "076ffe5f1cdf1e754e52d47b0a8851d07a9229b2cdaae9c1b509558a76b74550",
+          "acf48463ce04ac39e341494b0b99c17383100405644691481b05b84b13c8d902",
+          "515515c7cf21c0bb80f6a3482aaa223c0bb2ed295cc62010ff1a2ff71ae5e4bb"
+        ],
+        [
+          "6fb1102573546f969aa3e5f94247b4578efaad2e2b5b2dffcb7751e0e298a50d",
+          "5a6d5b460428441b8f1aebf96d20de8512a002949df04f5eb5d47bcae720a3c4",
+          "4bd343d6e8f9332d3fccc79e49ecbfd732b0830ce0e881c58dd926f77ef3e812",
+          "f124c6dc62978d71d2cd12d7e63f87a24b2d08bb9158a93378e11c45dcaf25de"
+        ],
+        [
+          "b1b1e4044d1009001c530e680c47263abc85ce770fe63b5db535c15beab3cd79",
+          "6a532492ebdd2ecec2438da40f35ac7ef679660d8b8eb46d5a5504cd01ef1f89",
+          "c42c29311ac4aa861a791a6af4dba844adbac453eb248b27545bb49b816539dd",
+          "244492d8e408a19b7d43fb1aa1b7f8a7fa9ee60b769679ee251403d58c965a26"
+        ]
+      ]
+    },
+    {
+      "cut": [
+        3,
+        1
+      ],
+      "mode": "fast",
+      "step": 1,
+      "offset": 0,
+      "parameters": 75,
+      "raw_banks_exact_to_unsegmented": true,
+      "receipt_sha256": "febd0e5166b0eaf812c73c42f821917cab8d408bc39631a4b1dea90acc4f0759",
+      "bank_hashes": [
+        [
+          "c880a5d26d454e46e4768e188b0badea2dc59175cb9fbe835aa6c457818aab40",
+          "5636eac3f1f7ed698ad17c646054b528b130eff2ef0f848474b41b112ee1e0c4",
+          "ab7efdfb21a14104d17500aa551efe06ca744a24e9f851173338f0b0eb4af515",
+          "4edd30a471ca4b7cdc3c98579ec43b369041980a78749c97dd71587c65a1a34f"
+        ],
+        [
+          "ed499a25338f961c84294a9e9f2c8134a830f24f196136bfa8f1f955fb99c3cd",
+          "de0d713369c6a2c66f43f59f9cc6d4407badefa897402251cacae551515b9aeb",
+          "2f7301a7cba3bf73d3b89602311f2a1e593fba9c60904b70c47684e6aef10eb4",
+          "fe7c4b24b96a266e53f47684de75a9b5642473613f475edfa06e15e96f0b4aae"
+        ],
+        [
+          "17f829a6f09849468be075de84a0d21263a8d5a16ab169bcf29a54fc6ff0edd1",
+          "c2d4ec3aeb5ac6144acffb4276f3ea9b6d3f425fc9836c22d6da6d2ac3b3f9f9",
+          "a5ba5ca11565136f21670a030beb30d686f39a3be4214617a7188ecb866338f7",
+          "e9be38c0e10aca3450eac781336d71fcf4f6e08a233976dfb38539f8eeb1889d"
+        ],
+        [
+          "9a348171bda2fbd37ea2e2a5f741266b7040c5c76d19bd0bbe1ce693ba42bed6",
+          "49f05705a50f7ae34708f4b5cb7fab34c47c73287f4050e1f197d44d9e3a983b",
+          "a3200eb293ec2cc216cd7551363966bca35c0f3f89f647028fcd9ab881a429da",
+          "978935852502d2ba2a92564aec8a446b1e3d9d5d8987fed8a96fcad4a528acb5"
+        ],
+        [
+          "2c3f21558024127e2b3328af1c13f2f1a95934e587001babc80836e9ffa7efbd",
+          "457979dfcd213ddd147a500fb04f94976d728e1893307498f1a6803cd8bfb2a0",
+          "bc1ecf3a9eff836404799785b016845aa9ae085098286208490d790e17fb8b3e",
+          "72fd9713d304eaad7ba941abc51b37924c98c932a3a5f24e1058a8bc96832321"
+        ]
+      ]
+    },
+    {
+      "cut": [
+        3,
+        1
+      ],
+      "mode": "fast",
+      "step": 2,
+      "offset": 2,
+      "parameters": 75,
+      "raw_banks_exact_to_unsegmented": true,
+      "receipt_sha256": "1abe330deea92a9e4a24773e6d76db5ec212bcc2e91edb69210f6e826f9ab874",
+      "bank_hashes": [
+        [
+          "67f022195ee405142968ca1b53ae2513a8bab0404d70577785316fa95218e8ba",
+          "50c1b8a6d69f6885e854b347a963d19970e78c2b81a5db3225c57129e1e87b8d",
+          "f63bf534ebf9d4b7f5a8c5a15a93f1c1c3383e208249907decaef76d52b6f9b9",
+          "a726837ec0e49d70425d03a6efd90bf7783bc755eb168f742a34e220f9de1a7e"
+        ],
+        [
+          "67f022195ee405142968ca1b53ae2513a8bab0404d70577785316fa95218e8ba",
+          "50c1b8a6d69f6885e854b347a963d19970e78c2b81a5db3225c57129e1e87b8d",
+          "f63bf534ebf9d4b7f5a8c5a15a93f1c1c3383e208249907decaef76d52b6f9b9",
+          "2705ea4c33e9d24f63d1d8d90b864834a36150cb5213a020e13107d138bff00c"
+        ],
+        [
+          "73adc4b497024e7770d0aba1044e29e2496057e4fe195fcd7d23a4b61d32734b",
+          "076ffe5f1cdf1e754e52d47b0a8851d07a9229b2cdaae9c1b509558a76b74550",
+          "acf48463ce04ac39e341494b0b99c17383100405644691481b05b84b13c8d902",
+          "515515c7cf21c0bb80f6a3482aaa223c0bb2ed295cc62010ff1a2ff71ae5e4bb"
+        ],
+        [
+          "6fb1102573546f969aa3e5f94247b4578efaad2e2b5b2dffcb7751e0e298a50d",
+          "5a6d5b460428441b8f1aebf96d20de8512a002949df04f5eb5d47bcae720a3c4",
+          "4bd343d6e8f9332d3fccc79e49ecbfd732b0830ce0e881c58dd926f77ef3e812",
+          "f124c6dc62978d71d2cd12d7e63f87a24b2d08bb9158a93378e11c45dcaf25de"
+        ],
+        [
+          "b1b1e4044d1009001c530e680c47263abc85ce770fe63b5db535c15beab3cd79",
+          "6a532492ebdd2ecec2438da40f35ac7ef679660d8b8eb46d5a5504cd01ef1f89",
+          "c42c29311ac4aa861a791a6af4dba844adbac453eb248b27545bb49b816539dd",
+          "244492d8e408a19b7d43fb1aa1b7f8a7fa9ee60b769679ee251403d58c965a26"
+        ]
+      ]
+    },
+    {
+      "cut": [
+        3,
+        1
+      ],
+      "mode": "independent",
+      "step": 1,
+      "offset": 0,
+      "parameters": 75,
+      "raw_banks_exact_to_unsegmented": true,
+      "receipt_sha256": "febd0e5166b0eaf812c73c42f821917cab8d408bc39631a4b1dea90acc4f0759",
+      "bank_hashes": [
+        [
+          "c880a5d26d454e46e4768e188b0badea2dc59175cb9fbe835aa6c457818aab40",
+          "5636eac3f1f7ed698ad17c646054b528b130eff2ef0f848474b41b112ee1e0c4",
+          "ab7efdfb21a14104d17500aa551efe06ca744a24e9f851173338f0b0eb4af515",
+          "4edd30a471ca4b7cdc3c98579ec43b369041980a78749c97dd71587c65a1a34f"
+        ],
+        [
+          "ed499a25338f961c84294a9e9f2c8134a830f24f196136bfa8f1f955fb99c3cd",
+          "de0d713369c6a2c66f43f59f9cc6d4407badefa897402251cacae551515b9aeb",
+          "2f7301a7cba3bf73d3b89602311f2a1e593fba9c60904b70c47684e6aef10eb4",
+          "fe7c4b24b96a266e53f47684de75a9b5642473613f475edfa06e15e96f0b4aae"
+        ],
+        [
+          "17f829a6f09849468be075de84a0d21263a8d5a16ab169bcf29a54fc6ff0edd1",
+          "c2d4ec3aeb5ac6144acffb4276f3ea9b6d3f425fc9836c22d6da6d2ac3b3f9f9",
+          "a5ba5ca11565136f21670a030beb30d686f39a3be4214617a7188ecb866338f7",
+          "e9be38c0e10aca3450eac781336d71fcf4f6e08a233976dfb38539f8eeb1889d"
+        ],
+        [
+          "9a348171bda2fbd37ea2e2a5f741266b7040c5c76d19bd0bbe1ce693ba42bed6",
+          "49f05705a50f7ae34708f4b5cb7fab34c47c73287f4050e1f197d44d9e3a983b",
+          "a3200eb293ec2cc216cd7551363966bca35c0f3f89f647028fcd9ab881a429da",
+          "978935852502d2ba2a92564aec8a446b1e3d9d5d8987fed8a96fcad4a528acb5"
+        ],
+        [
+          "2c3f21558024127e2b3328af1c13f2f1a95934e587001babc80836e9ffa7efbd",
+          "457979dfcd213ddd147a500fb04f94976d728e1893307498f1a6803cd8bfb2a0",
+          "bc1ecf3a9eff836404799785b016845aa9ae085098286208490d790e17fb8b3e",
+          "72fd9713d304eaad7ba941abc51b37924c98c932a3a5f24e1058a8bc96832321"
+        ]
+      ]
+    },
+    {
+      "cut": [
+        3,
+        1
+      ],
+      "mode": "independent",
+      "step": 2,
+      "offset": 2,
+      "parameters": 75,
+      "raw_banks_exact_to_unsegmented": true,
+      "receipt_sha256": "1abe330deea92a9e4a24773e6d76db5ec212bcc2e91edb69210f6e826f9ab874",
+      "bank_hashes": [
+        [
+          "67f022195ee405142968ca1b53ae2513a8bab0404d70577785316fa95218e8ba",
+          "50c1b8a6d69f6885e854b347a963d19970e78c2b81a5db3225c57129e1e87b8d",
+          "f63bf534ebf9d4b7f5a8c5a15a93f1c1c3383e208249907decaef76d52b6f9b9",
+          "a726837ec0e49d70425d03a6efd90bf7783bc755eb168f742a34e220f9de1a7e"
+        ],
+        [
+          "67f022195ee405142968ca1b53ae2513a8bab0404d70577785316fa95218e8ba",
+          "50c1b8a6d69f6885e854b347a963d19970e78c2b81a5db3225c57129e1e87b8d",
+          "f63bf534ebf9d4b7f5a8c5a15a93f1c1c3383e208249907decaef76d52b6f9b9",
+          "2705ea4c33e9d24f63d1d8d90b864834a36150cb5213a020e13107d138bff00c"
+        ],
+        [
+          "73adc4b497024e7770d0aba1044e29e2496057e4fe195fcd7d23a4b61d32734b",
+          "076ffe5f1cdf1e754e52d47b0a8851d07a9229b2cdaae9c1b509558a76b74550",
+          "acf48463ce04ac39e341494b0b99c17383100405644691481b05b84b13c8d902",
+          "515515c7cf21c0bb80f6a3482aaa223c0bb2ed295cc62010ff1a2ff71ae5e4bb"
+        ],
+        [
+          "6fb1102573546f969aa3e5f94247b4578efaad2e2b5b2dffcb7751e0e298a50d",
+          "5a6d5b460428441b8f1aebf96d20de8512a002949df04f5eb5d47bcae720a3c4",
+          "4bd343d6e8f9332d3fccc79e49ecbfd732b0830ce0e881c58dd926f77ef3e812",
+          "f124c6dc62978d71d2cd12d7e63f87a24b2d08bb9158a93378e11c45dcaf25de"
+        ],
+        [
+          "b1b1e4044d1009001c530e680c47263abc85ce770fe63b5db535c15beab3cd79",
+          "6a532492ebdd2ecec2438da40f35ac7ef679660d8b8eb46d5a5504cd01ef1f89",
+          "c42c29311ac4aa861a791a6af4dba844adbac453eb248b27545bb49b816539dd",
+          "244492d8e408a19b7d43fb1aa1b7f8a7fa9ee60b769679ee251403d58c965a26"
+        ]
+      ]
+    }
+  ]
+}

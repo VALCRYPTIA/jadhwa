@@ -1,0 +1,3 @@
+# Segmented execution — actual asymmetric cut invariance
+
+Same four-layer [3,4,5,4,2] shape, 75 independent connected parameters, two distinct rows. Actual file-backed runs with cuts 1|3, 2|2 and 3|1, two consecutive updates per cut, each using two independently rebuilt RC57 fast executables. The second update ingests the preceding actual sealed output directly (offset 2); first uses input offset 0. All five raw bank digests at every global layer match the actual unsegmented reference for each update. Root and publication receipt hashes match between independent builds of the identical cut; different cuts legitimately have different root receipts. Twelve actual updates verified. No new maximum capacity or speed claim. [Evidence](segmented-cut-invariance.json).
