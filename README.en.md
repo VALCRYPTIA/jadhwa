@@ -1,10 +1,14 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.50 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.51 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC50 guide](أدلة/release-2.0.0-rc.50.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC51 guide](أدلة/release-2.0.0-rc.51.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC50 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC51 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.51 research operational candidate
+
+One native invocation per sealed update with **1,048,576 independent connected parameters**, 64 layers and two distinct rows (2,097,152 parameter-row products/update). Two consecutive updates, independent exact replay of G/W/M/V, receipts and seals; zero mathematical G/W error on the fixture. Observed 104.553/100.303 s, independent 95.632/104.910 s. Also qualified 62 and 524,288; 12 zero-output rejections. Optional separate seed, RC50 seeds and stable 1.2.0 retained. PyTorch/JAX are faster with different audits (2.513/2.316 s), but W errors exceed 7e-18. No broad speed, accelerator, or stability claim. [Guide](أدلة/release-2.0.0-rc.51.md).
 
 ## 2.0.0-rc.50 research operational candidate
 

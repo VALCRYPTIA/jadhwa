@@ -1,5 +1,11 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.51 — 2026-12-28 (optional native connected million, CPU FP64, not stable)
+
+- 419–422: exact scaling of tiny optimizer variance; staged sealed 1,048,576 connected parameters, two consecutive updates, exact independent replay.
+- 423–426: separate native layered coordinator, 62/524,288/1,048,576 independent parameters, two sequential sealed updates each in two identical independent builds. Exact staged oracle/receipt replay, 12 zero-output rejections.
+- 427: combined seed rejected by original runtime buffer guard; earlier seeds preserved. No speed win or accelerator qualification. [Guide](أدلة/release-2.0.0-rc.51.md).
+
 ## 2.0.0-rc.50 — 2026-12-28 (optional layered and staged 32-row operational candidate, CPU FP64, not stable)
 
 - 408/410: 524,288 independent connected parameters, 32 layers, two rows, two actual sealed staged updates; exact independent replay, zero mathematical W/G, target/receipt/file guards.
