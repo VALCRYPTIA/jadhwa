@@ -1,5 +1,11 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.43 — 2026-12-28 (optional staged file-sealed 262K paired research candidate, CPU FP64, not stable)
+
+- 318–323: exact independent 262K paired diagnostic, block repacking, actual file-sealed gradient group stage, nine guards. Prior physical optimizer block/publish profiles repeat exact; last parallel executable used four external lanes.
+- 325–326: two actual consecutive sealed 262K × 2 updates, 524,288 high G and mathematical W bit-exact, 1,572,864 W/M/V bit-exact conditioned on actual pair, complete identical independent replies and seals, five guards.
+- 327–329: four group processes, three bounded assembler slices, four blocks per optimizer request, lighter publisher, exact independent full replay. Three cold file-state rotations 26.309→11.971 s, Torch 2.337 s, JAX 2.118 s; intermediate audit contracts differ, peer mathematical W gate unpassed. RC38 default and stable 1.2.0 frozen. [Guide](أدلة/release-2.0.0-rc.43.md).
+
 ## 2.0.0-rc.42 — 2026-12-28 (optional paired residual wide research candidate, CPU FP64, not stable)
 
 - 308: independently rebuilt connected 262,144-parameter diagnostic, all G exact, W within the 7e-18 gate and W/M/V exact with actual G; six prior compatibility checks and eight reject guards. Not a sealed production service.
