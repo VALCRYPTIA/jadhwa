@@ -1,5 +1,11 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.42 — 2026-12-28 (optional paired residual wide research candidate, CPU FP64, not stable)
+
+- 308: independently rebuilt connected 262,144-parameter diagnostic, all G exact, W within the 7e-18 gate and W/M/V exact with actual G; six prior compatibility checks and eight reject guards. Not a sealed production service.
+- 312–317: paired residual gradient preserved through AdamW, ten actual complete sealed updates independently reproduced; all 655,360 mathematical W and G high bit-exact, 1,966,080 W/M/V bit-exact conditioned on actual pair. Seventeen reject guards; matched cold sealed peer comparison, natural peer W gate open.
+- 319: 27 prior regressions, 13 builds, 112 exact previous-profile updates. New physical optimizer repeat pending; RC38 default and stable 1.2.0 frozen. [Guide](أدلة/release-2.0.0-rc.42.md).
+
 ## 2.0.0-rc.41 — 2026-12-28 (light full-residual wide research candidate, CPU FP64, not stable)
 
 - 306: four subsequent actual updates, all G and W/M/V conditioned on G bit-exact; one mathematical W cell exceeds the 7e-18 gate on wide8 step four. Rounded-gradient sensitivity, not optimizer arithmetic regression.
