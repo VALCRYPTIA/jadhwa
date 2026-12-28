@@ -1,0 +1,163 @@
+{
+  "stage199_full_native_diagnostic": {
+    "digits": {
+      "n": 985,
+      "rows": 1024,
+      "default_unchanged": true,
+      "old_diagnostic_unchanged": true,
+      "gradient_and_state_seals_verified": true,
+      "old_gradient_vs_math": {
+        "max_abs": 3.5561831257524545e-17,
+        "mean_abs": 2.240749926976048e-18,
+        "outside_7e_18": 105,
+        "bit_exact": 343
+      },
+      "new_gradient_vs_math": {
+        "max_abs": 6.5052130349130266e-18,
+        "mean_abs": 2.8854344932333056e-19,
+        "outside_7e_18": 0,
+        "bit_exact": 363
+      },
+      "old_compensated_W_vs_natural_math": {
+        "max_abs": 2.220446049250313e-16,
+        "mean_abs": 1.7664240065022715e-18,
+        "outside_7e_18": 31,
+        "bit_exact": 943
+      },
+      "new_compensated_W_vs_natural_math": {
+        "max_abs": 1.1102230246251565e-16,
+        "mean_abs": 2.183814325087554e-19,
+        "outside_7e_18": 4,
+        "bit_exact": 980
+      },
+      "new_compensated_W_vs_same_gradient_math": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "outside_7e_18": 0,
+        "bit_exact": 985
+      },
+      "default_seconds": 2.239774825000495,
+      "old_diagnostic_seconds": 2.2425492969996412,
+      "stable_diagnostic_seconds": 2.45815437699639,
+      "gradient_seal": "7a0b80eeb3f55ff16dc023802afa2368a878b8fcca48d581812ef933b014abcb",
+      "state_seal": "41585d6480df02e0f00d9bb5ae2683ef4311d0b6070fbe19e261c109e315a0fe"
+    },
+    "16k": {
+      "n": 16384,
+      "rows": 64,
+      "default_unchanged": true,
+      "old_diagnostic_unchanged": true,
+      "gradient_and_state_seals_verified": true,
+      "old_gradient_vs_math": {
+        "max_abs": 2.134523027080837e-18,
+        "mean_abs": 1.680933533906237e-20,
+        "outside_7e_18": 0,
+        "bit_exact": 10771
+      },
+      "new_gradient_vs_math": {
+        "max_abs": 2.134523027080837e-18,
+        "mean_abs": 1.680933533906237e-20,
+        "outside_7e_18": 0,
+        "bit_exact": 10771
+      },
+      "old_compensated_W_vs_natural_math": {
+        "max_abs": 2.403546112139665e-14,
+        "mean_abs": 7.50361010809718e-18,
+        "outside_7e_18": 605,
+        "bit_exact": 14499
+      },
+      "new_compensated_W_vs_natural_math": {
+        "max_abs": 2.403546112139665e-14,
+        "mean_abs": 7.50361010809718e-18,
+        "outside_7e_18": 605,
+        "bit_exact": 14499
+      },
+      "new_compensated_W_vs_same_gradient_math": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "outside_7e_18": 0,
+        "bit_exact": 16384
+      },
+      "default_seconds": 1.604816603998188,
+      "old_diagnostic_seconds": 1.6197317849946558,
+      "stable_diagnostic_seconds": 1.6811557519977214,
+      "gradient_seal": "5bfb71dc0d8bdb28820f6af74f6acdf8177218517ce0cc0e50d3a25c80be4ecd",
+      "state_seal": "4fc60dc95cc33d583230cd1ab03846abee60c764d70f3c9dfa2ef7bd40b14b8f"
+    }
+  },
+  "exact_gradient_to_stage196": {
+    "digits": {
+      "complete_gradient_response_exact": true,
+      "full_gradient_exact_to_gradient_only": true
+    },
+    "16k": {
+      "complete_gradient_response_exact": true,
+      "full_gradient_exact_to_gradient_only": true
+    }
+  },
+  "stage196_gradient_only_reference": {
+    "digits": {
+      "n": 985,
+      "rows": 1024,
+      "input_and_gradient_seals_verified": true,
+      "no_state_publication": true,
+      "old_gradient_vs_math": {
+        "max_abs": 3.5561831257524545e-17,
+        "mean_abs": 2.240749926976048e-18,
+        "outside_7e_18": 105,
+        "bit_exact": 343
+      },
+      "new_gradient_vs_math": {
+        "max_abs": 6.5052130349130266e-18,
+        "mean_abs": 2.8854344932333056e-19,
+        "outside_7e_18": 0,
+        "bit_exact": 363
+      },
+      "mathematical_W_with_new_G_vs_natural_math": {
+        "max_abs": 1.1102230246251565e-16,
+        "mean_abs": 2.183814325087554e-19,
+        "outside_7e_18": 4,
+        "bit_exact": 980
+      },
+      "external_oracle_only_not_native_W": true,
+      "gradient_only_seconds": 1.5850756559957517,
+      "gradient_seal": "7a0b80eeb3f55ff16dc023802afa2368a878b8fcca48d581812ef933b014abcb"
+    },
+    "16k": {
+      "n": 16384,
+      "rows": 64,
+      "input_and_gradient_seals_verified": true,
+      "no_state_publication": true,
+      "old_gradient_vs_math": {
+        "max_abs": 2.134523027080837e-18,
+        "mean_abs": 1.680933533906237e-20,
+        "outside_7e_18": 0,
+        "bit_exact": 10771
+      },
+      "new_gradient_vs_math": {
+        "max_abs": 2.134523027080837e-18,
+        "mean_abs": 1.680933533906237e-20,
+        "outside_7e_18": 0,
+        "bit_exact": 10771
+      },
+      "mathematical_W_with_new_G_vs_natural_math": {
+        "max_abs": 2.403546112139665e-14,
+        "mean_abs": 7.50361010809718e-18,
+        "outside_7e_18": 605,
+        "bit_exact": 14499
+      },
+      "external_oracle_only_not_native_W": true,
+      "gradient_only_seconds": 0.8667955339988112,
+      "gradient_seal": "5bfb71dc0d8bdb28820f6af74f6acdf8177218517ce0cc0e50d3a25c80be4ecd"
+    }
+  },
+  "fuel_cost": "96 per actual four-lane SIMD multiply/accumulate group, 64 per scalar tail product, 8 per output; same global ceiling, no reset; four-lane primitives use same arithmetic per lane and no FMA",
+  "seed_sha256": "7a2be4cd26fad22e89fc642d12541d26c33e8692a809c8a66c43fe841e1e1393",
+  "gradient_sha256": "c523661b7bbed1f15e0a7450f3c999edb3daced3c2472660a2bcc724a449ba5a",
+  "diagnostic_sha256": "5fcca838aa101f70e539850bd5f4a4025bc4c314d5dfca4083d0d40498fae9a6",
+  "compiler_chars": 519433,
+  "lossless_runtime_compression": true,
+  "runtime_sha256": "ae341d203e09aa73ecf43470079e68c9ed5c0c6d6a1de0480305b0b63ca591ec",
+  "natural_peer_gate_passed": false,
+  "no_default_change": true
+}
