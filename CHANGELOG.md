@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.40 — 2026-12-28 (optional full-residual wide parallel research candidate, CPU FP64, not stable)
+
+- 296–303: full compensated residual gradient, fixed self-executed group workers and optimizer/publisher; six actual sealed updates, mathematical W gate satisfied for every measured parameter, bit-exact G and W/M/V conditioned on G.
+- 304–305: independent exact rebuild and replay, 27 regressions, 13 builds, four physical optimizer profiles, 112 exact prior-profile updates; three matched sealed cold CPU0–3 peer rotations. Natural peer W gate remains open; RC38 default and stable 1.2.0 frozen. [Guide](أدلة/release-2.0.0-rc.40.md).
+
 ## 2.0.0-rc.39 — 2026-12-28 (optional rounded wide staged research candidate, CPU FP64, not stable)
 
 - 290–295: actual first-step mathematical gate on two 65K fixtures, native sealed stages and fixed-child self-exec coordinator. Two-step actual sealed replies, second mathematical W gate remains open.
