@@ -1,10 +1,16 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.34 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.35 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC34 guide](أدلة/release-2.0.0-rc.34.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC35 guide](أدلة/release-2.0.0-rc.35.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC34 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC35 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.35 operational candidate
+
+Optional wide connected training: 65,536 independent FP64 parameters, 16 layers, 8 measured rows per update, 524,288 parameter-row products per update. Two real single-step updates, resume, export and prediction; exact independent rebuild and replay of state, seals, export and prediction. Sealed cold one-step CPU0: Jadhwa 0.566 s/24.4 MiB, PyTorch 1.991 s, JAX 1.726 s. Sixteen rows and a grouped two-step request rejected without output under the unchanged fuel cap. Full high-level 65K reference never completed under the bound; its complete-response parity is not claimed. Natural peer W gate remains open. [Guide and evidence](أدلة/release-2.0.0-rc.35.md).
+
+`واجهة_آدم_حالة_عريضة.برهان`, optional wide entry only. RC34 narrow, RC26 default and stable 1.2.0 retained; 27 regressions, 13 builds, four physical optimizer profiles, 112 exact Digits updates in 58.122 s.
 
 ## 2.0.0-rc.34 operational candidate
 
