@@ -1,0 +1,1326 @@
+{
+  "scope": "Separate Merkle catalog contract with strict field checks, authenticated membership and actual physical three-bank audit. No training, publication or default claim.",
+  "date": "2026-12-28",
+  "source_blobs": {
+    "بنك_طبقات_ميركل.برهان": "852ce97628394641b9806ed4623808e729e38d37",
+    "اختبارات/اختبار_بنك_طبقات_ميركل.برهان": "73b5191e677b530f5d33a585f547dfe329836eaa",
+    "اختبارات/اختبار_ملف_ميركل.برهان": "bd74154010958dcaf7c4f9e448ba03438819c055"
+  },
+  "independent_builds": {
+    "compare_sha256": "58881ff644486ca0db35aeff10a63ea4e2316bd2cd2d7cc9fd7b30be1d0a3017",
+    "physical_sha256": "6de8ccded81e687af47aaf07a5741ecd27a9ee67e2552fccb5880e5af6871c57"
+  },
+  "initial_failure": "Original helper checked required field presence but accepted an extra proof property. Corrected exact field count for state/proof/request/conversion. No rejected variant promoted.",
+  "results": {
+    "stage567-merkle-strict-tests": {
+      "scope": "separate new Merkle-authenticated metadata contract, synthetic bank digests only, no actual trainer or speed claim beyond one membership validation; old root preserved separately",
+      "valid": [
+        {
+          "layers": 1,
+          "verified": 1,
+          "root": "d13be438b46606716f5cd1f452d5c44bcdb4cb6388ca9b2b42639badf00ffc74",
+          "proof_depth": 0,
+          "legacy_header_bytes": 627,
+          "merkle_header_bytes": 489,
+          "proof_bytes": 238
+        },
+        {
+          "layers": 2,
+          "verified": 2,
+          "root": "218dafa150944b0170736dc4a4f4a5596c066877778d34b21af5c72a47c90493",
+          "proof_depth": 1,
+          "legacy_header_bytes": 832,
+          "merkle_header_bytes": 493,
+          "proof_bytes": 304
+        },
+        {
+          "layers": 3,
+          "verified": 3,
+          "root": "dc01c6739a59418ee21ffd070c4b0e580e67f9b3fa128a5c4fc13214ae60a07e",
+          "proof_depth": 2,
+          "legacy_header_bytes": 1037,
+          "merkle_header_bytes": 497,
+          "proof_bytes": 371
+        },
+        {
+          "layers": 7,
+          "verified": 7,
+          "root": "a75b402988659d3caf0ddbea8f162063b0761978b727e3a7b07b872a346581a1",
+          "proof_depth": 3,
+          "legacy_header_bytes": 1858,
+          "merkle_header_bytes": 514,
+          "proof_bytes": 438
+        },
+        {
+          "layers": 16,
+          "verified": 16,
+          "root": "0260a9ec0381b23f67d891fd3c12244a3aa18d8d99e3d55abd532a972c9622ef",
+          "proof_depth": 4,
+          "legacy_header_bytes": 3703,
+          "merkle_header_bytes": 550,
+          "proof_bytes": 505
+        },
+        {
+          "layers": 31,
+          "verified": 31,
+          "root": "c55d17f68e347870a29fb917e5000e2c2d9e0c7943132206a7c5849f8b5f00c6",
+          "proof_depth": 5,
+          "legacy_header_bytes": 6779,
+          "merkle_header_bytes": 611,
+          "proof_bytes": 572
+        },
+        {
+          "layers": 63,
+          "verified": 63,
+          "root": "0b942290559510ddd4c718699ba5b74322b5d5ea1100164923599f18bc901285",
+          "proof_depth": 6,
+          "legacy_header_bytes": 13339,
+          "merkle_header_bytes": 739,
+          "proof_bytes": 639
+        },
+        {
+          "layers": 64,
+          "verified": 64,
+          "root": "b326fb676f7216bbf75ff50d4025b055e4e6070d83f0b82fb5958bfbcd4d8df9",
+          "proof_depth": 6,
+          "legacy_header_bytes": 13544,
+          "merkle_header_bytes": 743,
+          "proof_bytes": 639
+        }
+      ],
+      "guards": [
+        {
+          "case": "tampered digest",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle membership\n"
+        },
+        {
+          "case": "tampered sibling",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle membership\n"
+        },
+        {
+          "case": "reordered siblings",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle membership\n"
+        },
+        {
+          "case": "short sibling list",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "receipt hash count\n"
+        },
+        {
+          "case": "long sibling list",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "receipt hash count\n"
+        },
+        {
+          "case": "wrong index",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle proof index\n"
+        },
+        {
+          "case": "matching wrong proof index",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle membership\n"
+        },
+        {
+          "case": "out of range padding index",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle proof index\n"
+        },
+        {
+          "case": "wrong root and resealed header",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle membership\n"
+        },
+        {
+          "case": "wrong header seal",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle header seal\n"
+        },
+        {
+          "case": "uppercase sibling",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "receipt hash\n"
+        },
+        {
+          "case": "extra proof field",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle unknown field\n"
+        },
+        {
+          "case": "extra root field",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle unknown field\n"
+        },
+        {
+          "case": "extra request field",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle unknown field\n"
+        },
+        {
+          "case": "extra legacy conversion field",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle unknown field\n"
+        },
+        {
+          "case": "trailing",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "trailing\n"
+        },
+        {
+          "case": "wrong parameter count resealed",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle header bounds\n"
+        },
+        {
+          "case": "wrong step resealed",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle header bounds\n"
+        }
+      ],
+      "pairs": [
+        {
+          "legacy": {
+            "seconds": 0.5084116119978717,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          },
+          "merkle": {
+            "seconds": 0.08979545200418215,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.13894538200111128,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          },
+          "legacy": {
+            "seconds": 0.661344303007354,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 0.48757164299604483,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          },
+          "merkle": {
+            "seconds": 0.170847572007915,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.11834623500180896,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          },
+          "legacy": {
+            "seconds": 0.5776600320095895,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 0.5249979180080118,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          },
+          "merkle": {
+            "seconds": 0.10806920900358818,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.10063754499424249,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          },
+          "legacy": {
+            "seconds": 0.6567322869959753,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 0.6472807649988681,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          },
+          "merkle": {
+            "seconds": 0.13980981800705194,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.16663691100256983,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          },
+          "legacy": {
+            "seconds": 0.5615380230010487,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 0.6345069179951679,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          },
+          "merkle": {
+            "seconds": 0.12368876799882855,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.1023661910003284,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          },
+          "legacy": {
+            "seconds": 0.4819893160020001,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 0.636391228006687,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          },
+          "merkle": {
+            "seconds": 0.11701602899120189,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.11229710299812723,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          },
+          "legacy": {
+            "seconds": 0.7148455120041035,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 0.7041768549970584,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          },
+          "merkle": {
+            "seconds": 0.16949553799349815,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.10605707499780692,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          },
+          "legacy": {
+            "seconds": 0.5620792770059779,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 0.6687469110038364,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          },
+          "merkle": {
+            "seconds": 0.16281578100461047,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.10533517700969242,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          },
+          "legacy": {
+            "seconds": 0.5523247779929079,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 0.6497572310036048,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          },
+          "merkle": {
+            "seconds": 0.10111995501210913,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.09818075399380177,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          },
+          "legacy": {
+            "seconds": 0.46260632200574037,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 0.548521090997383,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          },
+          "merkle": {
+            "seconds": 0.1556752649921691,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.1557187989965314,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          },
+          "legacy": {
+            "seconds": 0.5162305279955035,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          }
+        }
+      ],
+      "median": {
+        "legacy": 0.5698696545077837,
+        "merkle": 0.11768113199650543
+      }
+    },
+    "stage568-merkle-strict-physical": {
+      "scope": "actual captured RC59 first-generation state, 64-layer segment, three physical FP64 banks per selected layer, same digest and canonical decode in legacy vs separate Merkle V1; no training or publication claim",
+      "legacy_seal": "c87f3ccd7b197a949fe8ad0f825eb17636e8b786471173edb071c5a093d3e6e8",
+      "merkle_root": "38e2e8d4ab27af9da50c59be5017468a44f0f5c302778511dad3a3ba589fed38",
+      "records": [
+        {
+          "index": 0,
+          "parameters": 32580,
+          "physical_FP64_values": 97740,
+          "legacy": {
+            "seconds": 1.3795266750094015,
+            "input_bytes": 13564,
+            "stdout_sha256": "b44226ec9cbdc1603053dfdf6426ae2925625fbd59bc8fdb7f54010152538f29"
+          },
+          "merkle": {
+            "seconds": 0.8880901009979425,
+            "input_bytes": 1411,
+            "stdout_sha256": "b44226ec9cbdc1603053dfdf6426ae2925625fbd59bc8fdb7f54010152538f29"
+          }
+        },
+        {
+          "index": 17,
+          "parameters": 32580,
+          "physical_FP64_values": 97740,
+          "legacy": {
+            "seconds": 1.345001642999705,
+            "input_bytes": 13565,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          },
+          "merkle": {
+            "seconds": 0.958260536994203,
+            "input_bytes": 1413,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          }
+        },
+        {
+          "index": 63,
+          "parameters": 32580,
+          "physical_FP64_values": 97740,
+          "legacy": {
+            "seconds": 1.3705098339996766,
+            "input_bytes": 13565,
+            "stdout_sha256": "e5df88515271baa0bc2825b8151a4d555700624d1e7f5b8bb5bda93ad8d9008c"
+          },
+          "merkle": {
+            "seconds": 1.0792347100068582,
+            "input_bytes": 1413,
+            "stdout_sha256": "e5df88515271baa0bc2825b8151a4d555700624d1e7f5b8bb5bda93ad8d9008c"
+          }
+        }
+      ],
+      "guards": [
+        {
+          "case": "tampered physical bank 0",
+          "mode": "legacy",
+          "status": 1,
+          "stdout_bytes": 0
+        },
+        {
+          "case": "tampered physical bank 0",
+          "mode": "merkle",
+          "status": 1,
+          "stdout_bytes": 0
+        },
+        {
+          "case": "tampered physical bank 1",
+          "mode": "legacy",
+          "status": 1,
+          "stdout_bytes": 0
+        },
+        {
+          "case": "tampered physical bank 1",
+          "mode": "merkle",
+          "status": 1,
+          "stdout_bytes": 0
+        },
+        {
+          "case": "tampered physical bank 2",
+          "mode": "legacy",
+          "status": 1,
+          "stdout_bytes": 0
+        },
+        {
+          "case": "tampered physical bank 2",
+          "mode": "merkle",
+          "status": 1,
+          "stdout_bytes": 0
+        },
+        {
+          "case": "tampered membership",
+          "mode": "merkle",
+          "status": 1,
+          "stdout_bytes": 0
+        }
+      ],
+      "pairs": [
+        {
+          "legacy": {
+            "seconds": 1.364327677001711,
+            "input_bytes": 13565,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          },
+          "merkle": {
+            "seconds": 1.039474461998907,
+            "input_bytes": 1413,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.8817029670026386,
+            "input_bytes": 1413,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          },
+          "legacy": {
+            "seconds": 1.4120025110023562,
+            "input_bytes": 13565,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 1.1656472089962335,
+            "input_bytes": 13565,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          },
+          "merkle": {
+            "seconds": 0.9904430219903588,
+            "input_bytes": 1413,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.84835397900315,
+            "input_bytes": 1413,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          },
+          "legacy": {
+            "seconds": 1.3209006779943593,
+            "input_bytes": 13565,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 1.3289633609965676,
+            "input_bytes": 13565,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          },
+          "merkle": {
+            "seconds": 0.8070080059987959,
+            "input_bytes": 1413,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 1.0717850840010215,
+            "input_bytes": 1413,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          },
+          "legacy": {
+            "seconds": 1.4903203949943418,
+            "input_bytes": 13565,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 1.3932856890023686,
+            "input_bytes": 13565,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          },
+          "merkle": {
+            "seconds": 1.012979868988623,
+            "input_bytes": 1413,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.8186908010102343,
+            "input_bytes": 1413,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          },
+          "legacy": {
+            "seconds": 1.5027992200048175,
+            "input_bytes": 13565,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 1.5082744849933079,
+            "input_bytes": 13565,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          },
+          "merkle": {
+            "seconds": 0.9255570859968429,
+            "input_bytes": 1413,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 1.1958911460096715,
+            "input_bytes": 1413,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          },
+          "legacy": {
+            "seconds": 1.3106780189991696,
+            "input_bytes": 13565,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          }
+        }
+      ],
+      "median": {
+        "legacy": 1.3788066830020398,
+        "merkle": 0.9580000539936009
+      }
+    },
+    "stage571-merkle-independent/metadata": {
+      "scope": "separate new Merkle-authenticated metadata contract, synthetic bank digests only, no actual trainer or speed claim beyond one membership validation; old root preserved separately",
+      "valid": [
+        {
+          "layers": 1,
+          "verified": 1,
+          "root": "d13be438b46606716f5cd1f452d5c44bcdb4cb6388ca9b2b42639badf00ffc74",
+          "proof_depth": 0,
+          "legacy_header_bytes": 627,
+          "merkle_header_bytes": 489,
+          "proof_bytes": 238
+        },
+        {
+          "layers": 2,
+          "verified": 2,
+          "root": "218dafa150944b0170736dc4a4f4a5596c066877778d34b21af5c72a47c90493",
+          "proof_depth": 1,
+          "legacy_header_bytes": 832,
+          "merkle_header_bytes": 493,
+          "proof_bytes": 304
+        },
+        {
+          "layers": 3,
+          "verified": 3,
+          "root": "dc01c6739a59418ee21ffd070c4b0e580e67f9b3fa128a5c4fc13214ae60a07e",
+          "proof_depth": 2,
+          "legacy_header_bytes": 1037,
+          "merkle_header_bytes": 497,
+          "proof_bytes": 371
+        },
+        {
+          "layers": 7,
+          "verified": 7,
+          "root": "a75b402988659d3caf0ddbea8f162063b0761978b727e3a7b07b872a346581a1",
+          "proof_depth": 3,
+          "legacy_header_bytes": 1858,
+          "merkle_header_bytes": 514,
+          "proof_bytes": 438
+        },
+        {
+          "layers": 16,
+          "verified": 16,
+          "root": "0260a9ec0381b23f67d891fd3c12244a3aa18d8d99e3d55abd532a972c9622ef",
+          "proof_depth": 4,
+          "legacy_header_bytes": 3703,
+          "merkle_header_bytes": 550,
+          "proof_bytes": 505
+        },
+        {
+          "layers": 31,
+          "verified": 31,
+          "root": "c55d17f68e347870a29fb917e5000e2c2d9e0c7943132206a7c5849f8b5f00c6",
+          "proof_depth": 5,
+          "legacy_header_bytes": 6779,
+          "merkle_header_bytes": 611,
+          "proof_bytes": 572
+        },
+        {
+          "layers": 63,
+          "verified": 63,
+          "root": "0b942290559510ddd4c718699ba5b74322b5d5ea1100164923599f18bc901285",
+          "proof_depth": 6,
+          "legacy_header_bytes": 13339,
+          "merkle_header_bytes": 739,
+          "proof_bytes": 639
+        },
+        {
+          "layers": 64,
+          "verified": 64,
+          "root": "b326fb676f7216bbf75ff50d4025b055e4e6070d83f0b82fb5958bfbcd4d8df9",
+          "proof_depth": 6,
+          "legacy_header_bytes": 13544,
+          "merkle_header_bytes": 743,
+          "proof_bytes": 639
+        }
+      ],
+      "guards": [
+        {
+          "case": "tampered digest",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle membership\n"
+        },
+        {
+          "case": "tampered sibling",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle membership\n"
+        },
+        {
+          "case": "reordered siblings",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle membership\n"
+        },
+        {
+          "case": "short sibling list",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "receipt hash count\n"
+        },
+        {
+          "case": "long sibling list",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "receipt hash count\n"
+        },
+        {
+          "case": "wrong index",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle proof index\n"
+        },
+        {
+          "case": "matching wrong proof index",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle membership\n"
+        },
+        {
+          "case": "out of range padding index",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle proof index\n"
+        },
+        {
+          "case": "wrong root and resealed header",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle membership\n"
+        },
+        {
+          "case": "wrong header seal",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle header seal\n"
+        },
+        {
+          "case": "uppercase sibling",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "receipt hash\n"
+        },
+        {
+          "case": "extra proof field",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle unknown field\n"
+        },
+        {
+          "case": "extra root field",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle unknown field\n"
+        },
+        {
+          "case": "extra request field",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle unknown field\n"
+        },
+        {
+          "case": "extra legacy conversion field",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle unknown field\n"
+        },
+        {
+          "case": "trailing",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "trailing\n"
+        },
+        {
+          "case": "wrong parameter count resealed",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle header bounds\n"
+        },
+        {
+          "case": "wrong step resealed",
+          "status": 1,
+          "stdout_bytes": 0,
+          "stderr": "merkle header bounds\n"
+        }
+      ],
+      "pairs": [
+        {
+          "legacy": {
+            "seconds": 0.6998531199933495,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          },
+          "merkle": {
+            "seconds": 0.12862732500070706,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.15287212299881503,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          },
+          "legacy": {
+            "seconds": 0.7137108379974961,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 0.708713964006165,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          },
+          "merkle": {
+            "seconds": 0.12325672700535506,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.14779881499998737,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          },
+          "legacy": {
+            "seconds": 0.6301950819906779,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 0.6876604419958312,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          },
+          "merkle": {
+            "seconds": 0.16240566900523845,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.11453709000488743,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          },
+          "legacy": {
+            "seconds": 0.5165829530014889,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 0.6235939809994306,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          },
+          "merkle": {
+            "seconds": 0.1384934639936546,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.12134371099818964,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          },
+          "legacy": {
+            "seconds": 0.6103009430080419,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 0.5079073990054894,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          },
+          "merkle": {
+            "seconds": 0.11307328401017003,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.10128106700722128,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          },
+          "legacy": {
+            "seconds": 0.5249387149960967,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 0.49839782099297736,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          },
+          "merkle": {
+            "seconds": 0.10115563299041241,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.09638754600018729,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          },
+          "legacy": {
+            "seconds": 0.4725726640026551,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 0.5025558960041963,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          },
+          "merkle": {
+            "seconds": 0.09851407799578737,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.09761391500069294,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          },
+          "legacy": {
+            "seconds": 0.5081045849947259,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 0.6386447679979028,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          },
+          "merkle": {
+            "seconds": 0.10422284800733905,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.09678900400467683,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          },
+          "legacy": {
+            "seconds": 0.6561101480037905,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 0.6584958109888248,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          },
+          "merkle": {
+            "seconds": 0.11645424699236173,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.09771974199975375,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          },
+          "legacy": {
+            "seconds": 0.445443101998535,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 0.5121181159920525,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          },
+          "merkle": {
+            "seconds": 0.09475382900564,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.10057325799425598,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 1413
+          },
+          "legacy": {
+            "seconds": 0.5119400379917352,
+            "sha256": "e5ce15857c08e0ac1ff07191a06fdf948dd27987eb5542c496c25891e6b27c0a",
+            "input_bytes": 13565
+          }
+        }
+      ],
+      "median": {
+        "legacy": 0.5676198290020693,
+        "merkle": 0.10864806600875454
+      }
+    },
+    "stage571-merkle-independent/physical": {
+      "scope": "actual captured RC59 first-generation state, 64-layer segment, three physical FP64 banks per selected layer, same digest and canonical decode in legacy vs separate Merkle V1; no training or publication claim",
+      "legacy_seal": "c87f3ccd7b197a949fe8ad0f825eb17636e8b786471173edb071c5a093d3e6e8",
+      "merkle_root": "38e2e8d4ab27af9da50c59be5017468a44f0f5c302778511dad3a3ba589fed38",
+      "records": [
+        {
+          "index": 0,
+          "parameters": 32580,
+          "physical_FP64_values": 97740,
+          "legacy": {
+            "seconds": 1.1699979539989727,
+            "input_bytes": 13564,
+            "stdout_sha256": "b44226ec9cbdc1603053dfdf6426ae2925625fbd59bc8fdb7f54010152538f29"
+          },
+          "merkle": {
+            "seconds": 0.9928069199959282,
+            "input_bytes": 1411,
+            "stdout_sha256": "b44226ec9cbdc1603053dfdf6426ae2925625fbd59bc8fdb7f54010152538f29"
+          }
+        },
+        {
+          "index": 17,
+          "parameters": 32580,
+          "physical_FP64_values": 97740,
+          "legacy": {
+            "seconds": 1.2894588820054196,
+            "input_bytes": 13565,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          },
+          "merkle": {
+            "seconds": 0.9038549090037122,
+            "input_bytes": 1413,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          }
+        },
+        {
+          "index": 63,
+          "parameters": 32580,
+          "physical_FP64_values": 97740,
+          "legacy": {
+            "seconds": 1.3980954910075525,
+            "input_bytes": 13565,
+            "stdout_sha256": "e5df88515271baa0bc2825b8151a4d555700624d1e7f5b8bb5bda93ad8d9008c"
+          },
+          "merkle": {
+            "seconds": 0.7696982290071901,
+            "input_bytes": 1413,
+            "stdout_sha256": "e5df88515271baa0bc2825b8151a4d555700624d1e7f5b8bb5bda93ad8d9008c"
+          }
+        }
+      ],
+      "guards": [
+        {
+          "case": "tampered physical bank 0",
+          "mode": "legacy",
+          "status": 1,
+          "stdout_bytes": 0
+        },
+        {
+          "case": "tampered physical bank 0",
+          "mode": "merkle",
+          "status": 1,
+          "stdout_bytes": 0
+        },
+        {
+          "case": "tampered physical bank 1",
+          "mode": "legacy",
+          "status": 1,
+          "stdout_bytes": 0
+        },
+        {
+          "case": "tampered physical bank 1",
+          "mode": "merkle",
+          "status": 1,
+          "stdout_bytes": 0
+        },
+        {
+          "case": "tampered physical bank 2",
+          "mode": "legacy",
+          "status": 1,
+          "stdout_bytes": 0
+        },
+        {
+          "case": "tampered physical bank 2",
+          "mode": "merkle",
+          "status": 1,
+          "stdout_bytes": 0
+        },
+        {
+          "case": "tampered membership",
+          "mode": "merkle",
+          "status": 1,
+          "stdout_bytes": 0
+        }
+      ],
+      "pairs": [
+        {
+          "legacy": {
+            "seconds": 1.2056304219877347,
+            "input_bytes": 13565,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          },
+          "merkle": {
+            "seconds": 0.957853209998575,
+            "input_bytes": 1413,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.9401858360070037,
+            "input_bytes": 1413,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          },
+          "legacy": {
+            "seconds": 1.61892232199898,
+            "input_bytes": 13565,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 1.3667244230018696,
+            "input_bytes": 13565,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          },
+          "merkle": {
+            "seconds": 0.9937357029994018,
+            "input_bytes": 1413,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.8870478859898867,
+            "input_bytes": 1413,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          },
+          "legacy": {
+            "seconds": 1.326882053996087,
+            "input_bytes": 13565,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 1.3001492280018283,
+            "input_bytes": 13565,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          },
+          "merkle": {
+            "seconds": 0.9521271640114719,
+            "input_bytes": 1413,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.9160044500022195,
+            "input_bytes": 1413,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          },
+          "legacy": {
+            "seconds": 1.5530851439980324,
+            "input_bytes": 13565,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 1.513833720004186,
+            "input_bytes": 13565,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          },
+          "merkle": {
+            "seconds": 1.0342516669916222,
+            "input_bytes": 1413,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 1.0228361180052161,
+            "input_bytes": 1413,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          },
+          "legacy": {
+            "seconds": 1.4996183359908173,
+            "input_bytes": 13565,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          }
+        },
+        {
+          "legacy": {
+            "seconds": 1.4512223530036863,
+            "input_bytes": 13565,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          },
+          "merkle": {
+            "seconds": 0.922174534003716,
+            "input_bytes": 1413,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          }
+        },
+        {
+          "merkle": {
+            "seconds": 0.7942173769988585,
+            "input_bytes": 1413,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          },
+          "legacy": {
+            "seconds": 1.3326912829943467,
+            "input_bytes": 13565,
+            "stdout_sha256": "a79a0786de07397bc682a2678606a4568d20a79c9985fc5541f747cb7cc41e7e"
+          }
+        }
+      ],
+      "median": {
+        "legacy": 1.408973388002778,
+        "merkle": 0.9461565000092378
+      }
+    }
+  }
+}
