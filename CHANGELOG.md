@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.39 — 2026-12-28 (optional rounded wide staged research candidate, CPU FP64, not stable)
+
+- 290–295: actual first-step mathematical gate on two 65K fixtures, native sealed stages and fixed-child self-exec coordinator. Two-step actual sealed replies, second mathematical W gate remains open.
+- 297–299: independent build, exact four complete replies, 10 coordinator guards, 27 regressions, 13 builds, four profiles and 112 exact previous-profile updates; cold sealed CPU0 comparison. RC38 default and stable 1.2.0 frozen. [Guide](أدلة/release-2.0.0-rc.39.md).
+
 ## 2.0.0-rc.38 — 2026-12-28 (optional native packed bank reader, CPU FP64 candidate, not stable)
 
 - 282–286: native reader 1151, exact wide and narrow replies, 65K×10 median 0.308→0.259 s; direct and resealed malformed guards; external mathematical sensitivity comparison, not operational W parity.

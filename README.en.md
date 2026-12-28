@@ -1,10 +1,16 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.38 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.39 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC38 guide](أدلة/release-2.0.0-rc.38.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC39 guide](أدلة/release-2.0.0-rc.39.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC38 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC39 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.39 research operational candidate
+
+Optional rounded wide sealed coordinator 1153: one request, at most 18 fixed self-executed children, unchanged per-process fuel. Four full sealed replies exact to the separate stages (65K×8 and ×10, two updates). First mathematical W max 5.2042×10⁻¹⁸ and 6.9389×10⁻¹⁸, zero exceedances; second fails at 1.7868×10⁻¹⁶ and 2.5587×10⁻¹⁷. All W/M/V exact conditioned on actual G. Independent 27 regressions, 13 builds, four optimizer profiles, 112 prior-profile Digits updates exact in 36.543 s.
+
+Cold sealed CPU0 FP64 one step 65K×10: Rounded 3.475 s, RC38 0.269 s, PyTorch 2.460 s, JAX 2.156 s. Sampled parent RSS only; child-family peak not qualified. No universal speed or stability claim; RC38 default and stable 1.2.0 retained. [Guide](أدلة/release-2.0.0-rc.39.md).
 
 ## 2.0.0-rc.38 operational candidate
 
