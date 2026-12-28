@@ -18,7 +18,7 @@ Four consecutive actual sealed updates (unchanged RC52 states, high/low G, W/M/V
 | 524,288 | 2 | 140.167 | 151.461 |
 | 1,048,576 | 2 | 306.330 | 363.598 |
 
-Independent builds produce identical coordinator and probe bytes. 22 header cases per build: 14 reject with zero stdout; 8 accepted, including spaced and escaped-key fallback and actual native next-generation stdout accelerated. Four actual training runs each reject tampered input and late occupied output with zero stdout. Full mathematical exactness is fixture-specific. RC52 prior four-update million observations 403.026/442.463 s, timings not matched pairs. Extra million matched A/B is separate work.
+Independent builds produce identical coordinator and probe bytes. 22 header cases per build: 14 reject with zero stdout; 8 accepted, including spaced and escaped-key fallback and actual native next-generation stdout accelerated. Four actual training runs each reject tampered input and late occupied output with zero stdout. Full mathematical exactness is fixture-specific. RC52 prior four-update million observations 403.026/442.463 s, timings not matched pairs. Additional three matched million-parameter cold first-update pairs: 117.964→76.497 s, 104.012→68.704 s, 102.410→89.525 s; median 104.012→76.497 s (26.45% lower), three of three wins, exact receipts/state/gradient/WMV on the same CPU0–3 and seed. [Million A/B evidence](rc53-fast-million-ab.json).
 
 The earlier four-step file-state peer measurements (PyTorch 12.671s/JAX 12.206s, W errors 6.6960e-16/4.6421e-15 on their own preceding states) use fewer audit obligations and are faster; not a same-contract speed claim. Frozen stable 1.2.0 remains, no fifth update, broad stability, accelerators, multi-host, authentication or power-loss claim.
 
