@@ -24,3 +24,7 @@ cd "$work"
 الكود التنفيذي للاختبارات كله ببرهان. لا تحتاج إلى نسخ ملف اختبار إلى جذر المستودع أو تعديل أي ملف مصدر من أجل البناء. ملف [حالات](حالات.tsv) يحدد اختبارات الانحدار العادية والبذرة والرفض المنتظر عند الفيض؛ للاختبارات ذات المدخلات ونقاط الاستعادة ارجع إلى [سجل تأهيل 1.1.0](../أدلة/release-1.1.0-rc.1-tests.json). اختبارات الجيل والبنك تحتاج إلى المجلدات التي يحددها [دليل 1.2.0](../أدلة/release-1.2.0.md).
 
 **English:** Tests are stored here, with their original Burhan imports unchanged. Stage the library, test files, and vendored dependencies in a clean temporary directory using the commands above; then invoke the exact pinned compiler from the release guide. The original release evidence remains immutable. All library and test implementation is Burhan.
+
+## تنظيم جديد
+
+نُقلت برامج `اختبار_*.برهان` و`تحقق_*.برهان` المستقلة من الجذر إلى هذه الدار دون تغيير أي بايت؛ برامج `قياس_*.برهان` في [قياسات/](../قياسات/README.md). لإعادة القياسات التاريخية من الشجرة الحالية أضف `cp قياسات/*.برهان "$work/"` إلى التجهيز المسطح قبل الانتقال إلى مجلد العمل. وحدات التدريب المترابطة `تدريب_مقيم_99` تبقى في الجذر لأنها وحدات تستوردها الواجهات، وليست برامج اختبار مستقلة.
