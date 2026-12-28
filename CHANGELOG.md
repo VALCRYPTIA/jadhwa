@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.32 — 2026-12-28 (optional reference-exact native loss, CPU FP64 candidate, not stable)
+
+- 235–243: original native loss rejected at update 75 (one ULP); 242 restores reference arithmetic; 112 actual updates bit-exact, 64.863 s vs 240.280 s RC31, 3.70×. Seven full response samples exact, 11 rejection guards; no fuel increase.
+- 244–245: independent rebuild and replay exact, 27 tests, 13 builds, four real optimizer profiles; three matched sealed cold comparisons against PyTorch/JAX. Natural peer W gate remains open. [Guide](أدلة/release-2.0.0-rc.32.md).
+
 ## 2.0.0-rc.31 — 2026-12-28 (optional full residual compensated AdamW, CPU FP64 candidate, not stable)
 
 - 222: 112 تحديثًا فعليًا، كل 110,320 قيمة G ضمن 7×10⁻¹⁸، و330,960 قيمة W/M/V مطابقة بتّيًا للمرجع الرياضي عند G الفعلي. 223–224: 112 طلبًا مقيمًا منفردًا مطابقًا بالكامل، 11 حارس رفض، 16K خطوتان مطابقتان، Digits الثنائي مرفوض للوقود.
