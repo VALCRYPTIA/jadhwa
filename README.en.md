@@ -1,10 +1,16 @@
 # Jadhwa | جذوة
 
-**An Arabic deep learning framework written in Burhan — 2.0.0-rc.33 operational candidate (local CPU FP64)**
+**An Arabic deep learning framework written in Burhan — 2.0.0-rc.34 operational candidate (local CPU FP64)**
 
-[العربية](README.md) · [RC33 guide](أدلة/release-2.0.0-rc.33.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
+[العربية](README.md) · [RC34 guide](أدلة/release-2.0.0-rc.34.md) · [Operating envelope](أدلة/operating-envelope.md) · [MIT](LICENSE)
 
-Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC33 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+Jadhwa brings together dense tensors, reverse-mode differentiation, numerical kernels, training and checkpoint/restart, and provider-neutral operation graphs. **Main carries the RC34 operational candidate.** The prior stable 1.2.0 is preserved on [its frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable). This integration is not a general stable-release declaration.
+
+## 2.0.0-rc.34 operational candidate
+
+Optional integrated native packed state and direct restoration: seven four-way actual complete responses byte-identical, 16K one step 0.765→0.222 s (3.45×), 112 exact real Digits updates in 59.258 s. Independent rebuild: 27 regressions, 13 interface builds, four physical optimizer profiles, exact 58.446 s replay. Sealed cold CPU0: Digits Jadhwa 0.565 s/12.2 MiB, PyTorch 2.151 s, JAX 1.702 s; 16K two steps Jadhwa 0.270 s/9.7 MiB, PyTorch 2.026 s, JAX 1.559 s. [Guide and evidence](أدلة/release-2.0.0-rc.34.md).
+
+`واجهة_آدم_حالة_متكاملة.برهان`, same FP64-v2 domain. No fuel or precision change; natural peer W gate remains open. RC26 default and stable 1.2.0 preserved.
 
 ## 2.0.0-rc.33 operational candidate
 

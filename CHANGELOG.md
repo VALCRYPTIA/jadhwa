@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.34 — 2026-12-28 (optional integrated native FP64 state, CPU candidate, not stable)
+
+- 253–257: profile, direct session reconstruction, native canonical publish 1146. Seven four-way whole responses exact; 16K 0.765→0.222 s, 112 actual updates exact in 59.258 s. Reversible additional compression.
+- 258–259: independent rebuild/replay exact, 27 tests, 13 builds, four optimizer profiles and three rotations of sealed cold peer comparison. Natural W gate open; stable 1.2.0 frozen. [Guide](أدلة/release-2.0.0-rc.34.md).
+
 ## 2.0.0-rc.33 — 2026-12-28 (optional native packed FP64 state, CPU candidate, not stable)
 
 - 246–250: phase-profiling, direct publication and native guarded bank decode 1144. Seven four-way complete responses exact; 16K 1.218→0.752 s, 112 actual updates exact in 60.511 s. Rejected slower high-level decode not adopted.
