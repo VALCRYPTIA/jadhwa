@@ -1,0 +1,169 @@
+{
+  "stage204_compensated_moments": {
+    "cases": {
+      "digits": {
+        "parameters": 985,
+        "rows": 1024,
+        "G_and_old_behavior_exact": true,
+        "seals_verified": true,
+        "W_unchanged": true,
+        "old_math": {
+          "W": {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "outside_7e_18": 0,
+            "bit_exact": 985
+          },
+          "M": {
+            "max_abs": 4.336808689942018e-19,
+            "mean_abs": 7.756669164277381e-21,
+            "outside_7e_18": 0,
+            "bit_exact": 822
+          },
+          "V": {
+            "max_abs": 1.3552527156068805e-20,
+            "mean_abs": 8.182142024353925e-23,
+            "outside_7e_18": 0,
+            "bit_exact": 824
+          }
+        },
+        "new_math": {
+          "W": {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "outside_7e_18": 0,
+            "bit_exact": 985
+          },
+          "M": {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "outside_7e_18": 0,
+            "bit_exact": 985
+          },
+          "V": {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "outside_7e_18": 0,
+            "bit_exact": 985
+          }
+        },
+        "old_seconds": 2.378949724006816,
+        "new_seconds": 2.392839358995843,
+        "state_seal": "d4a32e27734c587ae6a10ac242c4a8412175b686ac0c09a434cad14d2317abda"
+      },
+      "16k": {
+        "parameters": 16384,
+        "rows": 64,
+        "G_and_old_behavior_exact": true,
+        "seals_verified": true,
+        "W_unchanged": true,
+        "old_math": {
+          "W": {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "outside_7e_18": 0,
+            "bit_exact": 16384
+          },
+          "M": {
+            "max_abs": 1.3552527156068805e-20,
+            "mean_abs": 4.9780224920525174e-23,
+            "outside_7e_18": 0,
+            "bit_exact": 14886
+          },
+          "V": {
+            "max_abs": 2.5849394142282115e-26,
+            "mean_abs": 5.926527952794452e-29,
+            "outside_7e_18": 0,
+            "bit_exact": 14429
+          }
+        },
+        "new_math": {
+          "W": {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "outside_7e_18": 0,
+            "bit_exact": 16384
+          },
+          "M": {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "outside_7e_18": 0,
+            "bit_exact": 16384
+          },
+          "V": {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "outside_7e_18": 0,
+            "bit_exact": 16384
+          }
+        },
+        "old_seconds": 1.7045681419986067,
+        "new_seconds": 1.7042803989970707,
+        "state_seal": "da34c21defb30d468cb8bf95c882b7933ef1a27f1b2dd812fed03ca939c1efc5"
+      }
+    },
+    "exact_weight_moment_values": 52107,
+    "same_G_oracle_precision": [
+      80,
+      160
+    ],
+    "extra_fuel_per_parameter": 16,
+    "same_global_ceiling": true,
+    "no_default_change": true,
+    "seed_sha256": "90632de868f51e5447c3829c2ff3ccbb195c94885d117c3d6776f9274ef90f50",
+    "diagnostic_sha256": "c403d665269362078a3edebc78320b3177668c0452fa4ae7eac0afd1bce0ac6e",
+    "compiler_chars": 520211,
+    "lossless_runtime_compression": true,
+    "natural_peer_gate_passed": false
+  },
+  "stage205_sparse_forward": {
+    "digits": {
+      "complete_response_exact": true,
+      "pairs": [
+        {
+          "previous": 2.4013698769995244,
+          "sparse": 2.2880177359984373
+        },
+        {
+          "sparse": 2.229038515004504,
+          "previous": 2.386545589004527
+        },
+        {
+          "previous": 2.2917450189997908,
+          "sparse": 2.585700971998449
+        }
+      ],
+      "previous_median": 2.386545589004527,
+      "sparse_median": 2.2880177359984373,
+      "input_zero_count": 32162,
+      "input_cells": 65536
+    },
+    "16k": {
+      "complete_response_exact": true,
+      "pairs": [
+        {
+          "previous": 1.6912833989990759,
+          "sparse": 1.6428651949972846
+        },
+        {
+          "sparse": 1.6881644909954048,
+          "previous": 1.6074441410019062
+        },
+        {
+          "previous": 1.7452582050027559,
+          "sparse": 1.7614853169943672
+        }
+      ],
+      "previous_median": 1.6912833989990759,
+      "sparse_median": 1.6881644909954048,
+      "input_zero_count": 44,
+      "input_cells": 3840
+    }
+  },
+  "sparse_seed_sha256": "b1bcc71635471c33a768f9ca31ab99b7b3db1e4503271e78a2f18218fc07bd6c",
+  "sparse_diag_sha256": "cbaa51ebdf29e85953ce71081b9318da1ce20450045975808156e3c1243904a8",
+  "compiler_chars": 521554,
+  "lossless_runtime_compression": true,
+  "global_fuel_unchanged": true,
+  "no_default_change": true
+}
