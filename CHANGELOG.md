@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.58 — 2026-12-28 (optional separate native variance profile, CPU FP64, not stable)
+
+- 466/467/470/471/486: bounded native predicate, two exact rebuilt seeds, four actual wide updates plus independent replay and four zero-output guards. Matched first-update medians improve 13.70% at 524K and 7.77% at 2.085M, all exact. RC56/57 and prior paths unchanged. [Guide](أدلة/release-2.0.0-rc.58.md).
+- 496–499/502: separate small positional proof and RC57 field validation matched evidence, not universal speed or larger capacity claims.
+
 ## 2.0.0-rc.57 — 2026-12-28 (optional segmented actual depth 128, CPU FP64, not stable)
 
 - 482/484/485/489/495: actual 128 connected layers at 2,560 parameters, three identical responses and mathematical G/W/conditional W/M/V bit-exact; exact-field validation removes redundant serialization without modifying canonical checks or caps. Two independent fast builds and 24 small actual updates verified; no matched timing or 4.17M claim. [Guide](أدلة/release-2.0.0-rc.57.md).
