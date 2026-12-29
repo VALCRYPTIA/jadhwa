@@ -13,6 +13,8 @@
 
 RC66: 16,680,960 parameter-row products per step, 66,723,840 over four; neither number is an independent parameter count. Strict gate 7×10⁻¹⁸. Qualified on Linux x86-64 CPU only; no general stability or qualified GPU/TPU/NPU claim. [Actual PyTorch and JAX comparison](توثيق/مقارنة-أربع-خطوات-رباعية.md) distinguishes numerical accuracy and different audit contracts.
 
+[Shareable native evidence gallery](docs/community/index.html) · [Public URL after Pages deployment](https://valcryptia.github.io/jadhwa/community/) · [Reproduction and badge](docs/community/README.md). Recorded native results, not a live engine.
+
 ## Start in 30 seconds
 
 Download the [pinned portable Burhan compiler archive (Linux x86-64)](https://github.com/LeaderX404/Burhan/blob/231ffa78d6d3877f9cf6b2a3fa534a867ebcdb0f/release-preview/2026-12-23-public/Burhan-Linux-x86_64.tar.gz) from its GitHub file page, verify [SHA256SUMS](https://github.com/LeaderX404/Burhan/blob/231ffa78d6d3877f9cf6b2a3fa534a867ebcdb0f/release-preview/2026-12-23-public/SHA256SUMS), and extract it. The compiler is `Burhan-Linux-x86_64/burhan`; this archive was tested with the example below in a clean directory. See the [portable runtime contract](أدلة/release-1.1.0-rc.1.md).

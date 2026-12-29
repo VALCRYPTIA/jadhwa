@@ -13,6 +13,9 @@
 
 RC66: 16,680,960 حاصل معامل×صف لكل خطوة و66,723,840 عبر الأربع، لا تُخلط بعدد المعاملات. حد الدقة 7×10⁻¹⁸. التأهيل الحالي CPU Linux x86-64 فقط؛ لا استقرار شامل أو GPU/TPU/NPU مؤهل. [المقارنة مع PyTorch وJAX](توثيق/مقارنة-أربع-خطوات-رباعية.md) تبيّن فرق الدقة والأزمنة المختلفة في عقد التدقيق.
 
+
+[مختبر جذوة القابل للمشاركة](docs/community/index.html) · [التجربة العامة بعد نشر Pages](https://valcryptia.github.io/jadhwa/community/) · [إعادة الإنتاج وشارة المجتمع](docs/community/README.md). يعرض المختبر نواتج تشغيل أصلية مثبتة؛ ليس محركًا حيًا في المتصفح.
+
 ## ابدأ في 30 ثانية
 
 نزّل [أرشيف مترجم برهان المحمول المثبت (Linux x86-64)](https://github.com/LeaderX404/Burhan/blob/231ffa78d6d3877f9cf6b2a3fa534a867ebcdb0f/release-preview/2026-12-23-public/Burhan-Linux-x86_64.tar.gz) من صفحة GitHub، وتحقّق من [SHA256SUMS](https://github.com/LeaderX404/Burhan/blob/231ffa78d6d3877f9cf6b2a3fa534a867ebcdb0f/release-preview/2026-12-23-public/SHA256SUMS) ثم فكّ الأرشيف. المترجم داخل `Burhan-Linux-x86_64/burhan`؛ اختُبر هذا الأرشيف مع المثال أدناه في مجلد نظيف. [عقد التشغيل المحمول](أدلة/release-1.1.0-rc.1.md).
