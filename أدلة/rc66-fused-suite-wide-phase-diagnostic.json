@@ -1,0 +1,133 @@
+{
+  "scope": "One actual first sealed update, 8,340,480 independent connected FP64 parameters, depth256 width180, two rows, 16,680,960 parameter-row products. Same fixture as prior phase diagnostic and same sampled phase approach on CPU0–3. Separate runs, not matched independent performance qualification.",
+  "candidate_executable_sha256": "5c0b20875ab3afa9b7f3cfacdb892abba277d5126e4e1984322f1e93cd0fa9ea",
+  "reference_executable_sha256": "57a28c88cc9f77eb0378886a5c445ee7aa405435d049afbfc4ed766f223d078c",
+  "qualified_source_main": "fa4ea2151a4807a156b83a6d24779c3ec8e4e5df",
+  "exact_bank_and_receipt": true,
+  "prior": {
+    "scope": "Diagnostic only, exact actual first update on already qualified 8.34M fixture; sample union mode occupancy and observed tick lower bounds, not causal or exact per-phase timings. Child lifetime and CPU between final observation and exit can be missed. Parent-only includes unobserved fast children. No comparison to prior timed runs because sampler changed.",
+    "actual": {
+      "seconds": 327.7063865780001,
+      "files": 1280,
+      "bank_raw_sha256": [
+        "be450e71e96522f4ef711927d5601bf05ff383792fcc8a0f8f8c00556bd58810",
+        "273776a8835ccbe9020da2f260c5919d0b3a4eeb8d1e91be85e942c17ec80310",
+        "bfd7941db0e50599f3dff6f21cc673edcfc2130c0bb06138bbf5ee3442da49fb",
+        "f80cbadfb04bf5f0117d48e92996a740c7e3f627ffbb329d4046e07f47e537c9",
+        "577128a790847f69807ccc87642073af496e0bf359c06fb10c85569935a0e4fb"
+      ],
+      "receipt_sha256": "1b2c269565d665176c80a72ffbf06166dc8a44bbf875af79e47c77f72190b267",
+      "first_write_s": 69.373800091,
+      "last_write_s": 284.469402308,
+      "child_user_s": 413.556625,
+      "child_sys_s": 20.243663,
+      "sample_count": 3153,
+      "complete_samples": 3096,
+      "complete_family_samples": 3026,
+      "max_sampled_processes": 5,
+      "sampled_sum_pss_kib": 171891,
+      "sampled_sum_rss_kib": 175556
+    },
+    "phase_sampled_wall_seconds": {
+      "parent-unknown": 0.10313557100016624,
+      "parent-only-or-unobserved": 8.672536013036733,
+      "layer-forward-child": 65.08792779598298,
+      "layer-backward-child": 213.63599648698437,
+      "layer-review-child": 30.998463696996623,
+      "layer-publish-child": 9.205433497998456
+    },
+    "phase_sample_counts": {
+      "parent-unknown": 1,
+      "parent-only-or-unobserved": 84,
+      "layer-forward-child": 633,
+      "layer-backward-child": 2060,
+      "layer-review-child": 290,
+      "layer-publish-child": 85
+    },
+    "observed_process_instances_lower_bound": {
+      "parent-unknown": 1,
+      "coordinate-layered-file": 2,
+      "layer-forward-child": 257,
+      "layer-backward-child": 256,
+      "layer-review-child": 256,
+      "layer-publish-child": 4
+    },
+    "observed_cpu_seconds_lower_bound": {
+      "parent-unknown": 0.0,
+      "coordinate-layered-file": 6.85,
+      "layer-forward-child": 49.37,
+      "layer-backward-child": 195.55,
+      "layer-review-child": 95.79,
+      "layer-publish-child": 35.98
+    },
+    "observations": {
+      "parent-unknown": 1,
+      "coordinate-layered-file": 3153,
+      "layer-forward-child": 633,
+      "layer-backward-child": 2060,
+      "layer-review-child": 1063,
+      "layer-publish-child": 336
+    }
+  },
+  "candidate": {
+    "scope": "Diagnostic only, candidate suite first actual update on the existing 8.34M reference fixture; exact fingerprint versus prior reference, not a broad performance qualification; sample union mode occupancy and observed tick lower bounds, not causal or exact per-phase timings. Child lifetime and CPU between final observation and exit can be missed. Parent-only includes unobserved fast children. No comparison to prior timed runs because sampler changed.",
+    "actual": {
+      "seconds": 346.25889542900404,
+      "files": 1280,
+      "bank_raw_sha256": [
+        "be450e71e96522f4ef711927d5601bf05ff383792fcc8a0f8f8c00556bd58810",
+        "273776a8835ccbe9020da2f260c5919d0b3a4eeb8d1e91be85e942c17ec80310",
+        "bfd7941db0e50599f3dff6f21cc673edcfc2130c0bb06138bbf5ee3442da49fb",
+        "f80cbadfb04bf5f0117d48e92996a740c7e3f627ffbb329d4046e07f47e537c9",
+        "577128a790847f69807ccc87642073af496e0bf359c06fb10c85569935a0e4fb"
+      ],
+      "receipt_sha256": "1b2c269565d665176c80a72ffbf06166dc8a44bbf875af79e47c77f72190b267",
+      "first_write_s": 77.766562908,
+      "last_write_s": 301.134905105,
+      "child_user_s": 429.610315,
+      "child_sys_s": 23.280891,
+      "sample_count": 3277,
+      "complete_samples": 3205,
+      "complete_family_samples": 3132,
+      "max_sampled_processes": 5,
+      "sampled_sum_pss_kib": 163840,
+      "sampled_sum_rss_kib": 167380
+    },
+    "phase_sampled_wall_seconds": {
+      "parent-only-or-unobserved": 8.833375648981018,
+      "layer-forward-child": 73.93574156500836,
+      "layer-backward-child": 221.86480589601706,
+      "layer-review-child": 32.41603803200269,
+      "layer-publish-child": 9.205430019996129
+    },
+    "phase_sample_counts": {
+      "parent-only-or-unobserved": 85,
+      "layer-forward-child": 695,
+      "layer-backward-child": 2114,
+      "layer-review-child": 298,
+      "layer-publish-child": 85
+    },
+    "observed_process_instances_lower_bound": {
+      "coordinate-layered-file": 2,
+      "layer-forward-child": 257,
+      "layer-backward-child": 256,
+      "layer-review-child": 256,
+      "layer-publish-child": 4
+    },
+    "observed_cpu_seconds_lower_bound": {
+      "coordinate-layered-file": 7.51,
+      "layer-forward-child": 57.05,
+      "layer-backward-child": 203.86,
+      "layer-review-child": 100.67,
+      "layer-publish-child": 34.08
+    },
+    "observations": {
+      "coordinate-layered-file": 3278,
+      "layer-forward-child": 695,
+      "layer-backward-child": 2114,
+      "layer-review-child": 1066,
+      "layer-publish-child": 318
+    }
+  },
+  "note": "Sampled phase wall occupancy, lower-bound CPU tick counters, not causal per-phase timing. Separate runs and no repeated matched wide test; no broad speed promotion. More than one mode can occupy a sample."
+}
