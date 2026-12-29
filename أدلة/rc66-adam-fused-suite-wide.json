@@ -1,0 +1,1040 @@
+{
+  "scope": "Fresh 2085120 independent connected FP64 parameters width180 depth64 four sectors, 2 rows (4170240 parameter-row products/update), 2 consecutive actual updates per path per build, same pinned CPU0–3 and same sealed contract. Optional source qualified previously on main #429; not frozen RC66.",
+  "source_main_commit": "fa4ea2151a4807a156b83a6d24779c3ec8e4e5df",
+  "candidate_executable_sha256": "5c0b20875ab3afa9b7f3cfacdb892abba277d5126e4e1984322f1e93cd0fa9ea",
+  "reference_executable_sha256": "57a28c88cc9f77eb0378886a5c445ee7aa405435d049afbfc4ed766f223d078c",
+  "independent_exact_executables": true,
+  "pairs": [
+    {
+      "build": "primary",
+      "step": 1,
+      "reference_seconds": 90.81474235399946,
+      "suite_seconds": 82.4933387830024,
+      "reference_pss_kib": 49979,
+      "suite_pss_kib": 47199,
+      "exact": true
+    },
+    {
+      "build": "primary",
+      "step": 2,
+      "reference_seconds": 93.54417139499856,
+      "suite_seconds": 89.03265538899723,
+      "reference_pss_kib": 48747,
+      "suite_pss_kib": 47218,
+      "exact": true
+    },
+    {
+      "build": "independent",
+      "step": 1,
+      "reference_seconds": 86.32283151600132,
+      "suite_seconds": 80.67374669700075,
+      "reference_pss_kib": 50079,
+      "suite_pss_kib": 50351,
+      "exact": true
+    },
+    {
+      "build": "independent",
+      "step": 2,
+      "reference_seconds": 94.34955896700558,
+      "suite_seconds": 80.36107126200659,
+      "reference_pss_kib": 52015,
+      "suite_pss_kib": 45359,
+      "exact": true
+    }
+  ],
+  "reference_median_seconds": 92.17945687449901,
+  "candidate_median_seconds": 81.58354274000158,
+  "median_time_gain_pct": 11.494875858211683,
+  "reference_median_sampled_pss_kib": 50029.0,
+  "candidate_median_sampled_pss_kib": 47208.5,
+  "median_sampled_pss_gain_pct": 5.637730116532413,
+  "full_chain_gain_pct": [
+    6.9608348823698485,
+    10.869160734244321
+  ],
+  "time_wins": 4,
+  "memory_wins": 3,
+  "complete_results": [
+    {
+      "fixture_sha256": "02f3868547f7358f9c72d8c8eac618c2c66c956bf21608bcc263611cefcf2ce7",
+      "layers": 64,
+      "parameters": 2085120,
+      "results": [
+        {
+          "bank_raw_sha256": [
+            "30cc9856daac4f75eae0e446fd5f8fd391c1480e8c58640e9bb6ed3bf49c6e95",
+            "11726346d5887255aaa5fe3fdc48a4b5dcc79e139634a9454a7ee5904a23471e",
+            "aabb2bb76fca7d8af65edfc195d2aba7741c046b8665968c4a40bfa06df2dc86",
+            "8f6ac714cb836c0503c95d181e41fd757a908d25ea76a730ecfdcc2c6baafafd",
+            "50808d4a07750efbdfd91b7052c44d3d73e79866172eddef071137108937d510"
+          ],
+          "child_sys_s": 5.407179,
+          "child_user_s": 111.563458,
+          "complete_family_samples": 817,
+          "complete_samples": 853,
+          "conditional_WMV": [
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            },
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            },
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            }
+          ],
+          "files": 320,
+          "first_write_s": 19.182380246,
+          "last_write_s": 78.05552695,
+          "loss_before": 5.19295685089021,
+          "math_G": {
+            "bit_exact": 2085120,
+            "count": 2085120,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          "math_W": {
+            "bit_exact": 2085120,
+            "count": 2085120,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          "max_sampled_processes": 5,
+          "next_request_sha256": "65e97bb839c16d46a8670a3e30c9d07aa2e38c0a79c0c2f481f43e385354be28",
+          "receipt_sha256": "95e729ea72dd288f9f7db9a29778a892baa032b0fbbd917429a39cfa5061f1d3",
+          "request_sha256": "02f3868547f7358f9c72d8c8eac618c2c66c956bf21608bcc263611cefcf2ce7",
+          "sample_count": 868,
+          "sampled_sum_pss_kib": 49979,
+          "sampled_sum_rss_kib": 53644,
+          "seconds": 90.81474235399946,
+          "step": 1,
+          "which": "receipt-integrated"
+        },
+        {
+          "bank_raw_sha256": [
+            "30cc9856daac4f75eae0e446fd5f8fd391c1480e8c58640e9bb6ed3bf49c6e95",
+            "11726346d5887255aaa5fe3fdc48a4b5dcc79e139634a9454a7ee5904a23471e",
+            "aabb2bb76fca7d8af65edfc195d2aba7741c046b8665968c4a40bfa06df2dc86",
+            "8f6ac714cb836c0503c95d181e41fd757a908d25ea76a730ecfdcc2c6baafafd",
+            "50808d4a07750efbdfd91b7052c44d3d73e79866172eddef071137108937d510"
+          ],
+          "child_sys_s": 5.548875,
+          "child_user_s": 105.010278,
+          "complete_family_samples": 736,
+          "complete_samples": 773,
+          "conditional_WMV": [
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            },
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            },
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            }
+          ],
+          "files": 320,
+          "first_write_s": 17.037326353,
+          "last_write_s": 69.978374443,
+          "loss_before": 5.19295685089021,
+          "math_G": {
+            "bit_exact": 2085120,
+            "count": 2085120,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          "math_W": {
+            "bit_exact": 2085120,
+            "count": 2085120,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          "max_sampled_processes": 5,
+          "next_request_sha256": "65e97bb839c16d46a8670a3e30c9d07aa2e38c0a79c0c2f481f43e385354be28",
+          "receipt_sha256": "95e729ea72dd288f9f7db9a29778a892baa032b0fbbd917429a39cfa5061f1d3",
+          "request_sha256": "02f3868547f7358f9c72d8c8eac618c2c66c956bf21608bcc263611cefcf2ce7",
+          "sample_count": 792,
+          "sampled_sum_pss_kib": 47199,
+          "sampled_sum_rss_kib": 50864,
+          "seconds": 82.4933387830024,
+          "step": 1,
+          "which": "adam-fused-suite"
+        },
+        {
+          "bank_raw_sha256": [
+            "52ee01b65bb782785f1d5d961402fd97c7e894f3008533d11ba5adc50a7223a9",
+            "4d89754ffa611635641b60f89303c33d83cf1a4fc4a542d92cb1401378f06112",
+            "fc87412115aa3d76b4318b0666c100718b1009edf7864ed09ad21384e897badc",
+            "b8f9bfbdc430bd5cc78b50c7da0d91480be29eefbd26a6bcbcf4b95a594a82e2",
+            "3cff13e1c857ced3b2df0e1942e3fdc1a1f8bae97bdcf7bdefa84bcfaabe2377"
+          ],
+          "child_sys_s": 5.725741000000001,
+          "child_user_s": 120.57070099999999,
+          "complete_family_samples": 779,
+          "complete_samples": 822,
+          "conditional_WMV": [
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            },
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            },
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            }
+          ],
+          "files": 320,
+          "first_write_s": 18.157896759,
+          "last_write_s": 72.194948926,
+          "loss_before": 5.184666211346261,
+          "math_G": {
+            "bit_exact": 2085120,
+            "count": 2085120,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          "math_W": {
+            "bit_exact": 2085120,
+            "count": 2085120,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          "max_sampled_processes": 5,
+          "next_request_sha256": "e866351ba5e17bf8f4ef86a4d9611046e001e04afc8594d925dbff8d1c45fdd2",
+          "receipt_sha256": "7834783793fdba17afa0ec8bc62716e68afc9bf3ee90a237377152db85a05856",
+          "request_sha256": "65e97bb839c16d46a8670a3e30c9d07aa2e38c0a79c0c2f481f43e385354be28",
+          "sample_count": 849,
+          "sampled_sum_pss_kib": 47218,
+          "sampled_sum_rss_kib": 50724,
+          "seconds": 89.03265538899723,
+          "step": 2,
+          "which": "adam-fused-suite"
+        },
+        {
+          "bank_raw_sha256": [
+            "52ee01b65bb782785f1d5d961402fd97c7e894f3008533d11ba5adc50a7223a9",
+            "4d89754ffa611635641b60f89303c33d83cf1a4fc4a542d92cb1401378f06112",
+            "fc87412115aa3d76b4318b0666c100718b1009edf7864ed09ad21384e897badc",
+            "b8f9bfbdc430bd5cc78b50c7da0d91480be29eefbd26a6bcbcf4b95a594a82e2",
+            "3cff13e1c857ced3b2df0e1942e3fdc1a1f8bae97bdcf7bdefa84bcfaabe2377"
+          ],
+          "child_sys_s": 5.567437999999999,
+          "child_user_s": 113.71128200000004,
+          "complete_family_samples": 850,
+          "complete_samples": 890,
+          "conditional_WMV": [
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            },
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            },
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            }
+          ],
+          "files": 320,
+          "first_write_s": 17.52973299,
+          "last_write_s": 81.198972857,
+          "loss_before": 5.184666211346261,
+          "math_G": {
+            "bit_exact": 2085120,
+            "count": 2085120,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          "math_W": {
+            "bit_exact": 2085120,
+            "count": 2085120,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          "max_sampled_processes": 5,
+          "next_request_sha256": "e866351ba5e17bf8f4ef86a4d9611046e001e04afc8594d925dbff8d1c45fdd2",
+          "receipt_sha256": "7834783793fdba17afa0ec8bc62716e68afc9bf3ee90a237377152db85a05856",
+          "request_sha256": "65e97bb839c16d46a8670a3e30c9d07aa2e38c0a79c0c2f481f43e385354be28",
+          "sample_count": 903,
+          "sampled_sum_pss_kib": 48747,
+          "sampled_sum_rss_kib": 52412,
+          "seconds": 93.54417139499856,
+          "step": 2,
+          "which": "receipt-integrated"
+        }
+      ],
+      "rows": 2,
+      "scope": "Fresh explicit dyadic connected chain, not historical RC66 fixture; 2 consecutive sealed updates per executable, same CPU0–3. Each step mathematical oracle starts from actual previous shared FP64 state, plus conditional oracle on actual gradient high+low pair. Build order reversed for independence."
+    },
+    {
+      "fixture_sha256": "02f3868547f7358f9c72d8c8eac618c2c66c956bf21608bcc263611cefcf2ce7",
+      "layers": 64,
+      "parameters": 2085120,
+      "results": [
+        {
+          "bank_raw_sha256": [
+            "30cc9856daac4f75eae0e446fd5f8fd391c1480e8c58640e9bb6ed3bf49c6e95",
+            "11726346d5887255aaa5fe3fdc48a4b5dcc79e139634a9454a7ee5904a23471e",
+            "aabb2bb76fca7d8af65edfc195d2aba7741c046b8665968c4a40bfa06df2dc86",
+            "8f6ac714cb836c0503c95d181e41fd757a908d25ea76a730ecfdcc2c6baafafd",
+            "50808d4a07750efbdfd91b7052c44d3d73e79866172eddef071137108937d510"
+          ],
+          "child_sys_s": 5.428734,
+          "child_user_s": 104.572354,
+          "complete_family_samples": 717,
+          "complete_samples": 752,
+          "conditional_WMV": [
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            },
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            },
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            }
+          ],
+          "files": 320,
+          "first_write_s": 15.700522272,
+          "last_write_s": 67.169525979,
+          "loss_before": 5.19295685089021,
+          "math_G": {
+            "bit_exact": 2085120,
+            "count": 2085120,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          "math_W": {
+            "bit_exact": 2085120,
+            "count": 2085120,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          "max_sampled_processes": 5,
+          "next_request_sha256": "65e97bb839c16d46a8670a3e30c9d07aa2e38c0a79c0c2f481f43e385354be28",
+          "receipt_sha256": "95e729ea72dd288f9f7db9a29778a892baa032b0fbbd917429a39cfa5061f1d3",
+          "request_sha256": "02f3868547f7358f9c72d8c8eac618c2c66c956bf21608bcc263611cefcf2ce7",
+          "sample_count": 774,
+          "sampled_sum_pss_kib": 50351,
+          "sampled_sum_rss_kib": 54016,
+          "seconds": 80.67374669700075,
+          "step": 1,
+          "which": "adam-fused-suite-independent"
+        },
+        {
+          "bank_raw_sha256": [
+            "30cc9856daac4f75eae0e446fd5f8fd391c1480e8c58640e9bb6ed3bf49c6e95",
+            "11726346d5887255aaa5fe3fdc48a4b5dcc79e139634a9454a7ee5904a23471e",
+            "aabb2bb76fca7d8af65edfc195d2aba7741c046b8665968c4a40bfa06df2dc86",
+            "8f6ac714cb836c0503c95d181e41fd757a908d25ea76a730ecfdcc2c6baafafd",
+            "50808d4a07750efbdfd91b7052c44d3d73e79866172eddef071137108937d510"
+          ],
+          "child_sys_s": 5.696529999999999,
+          "child_user_s": 107.49864999999998,
+          "complete_family_samples": 769,
+          "complete_samples": 809,
+          "conditional_WMV": [
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            },
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            },
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            }
+          ],
+          "files": 320,
+          "first_write_s": 16.457225145,
+          "last_write_s": 73.546359647,
+          "loss_before": 5.19295685089021,
+          "math_G": {
+            "bit_exact": 2085120,
+            "count": 2085120,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          "math_W": {
+            "bit_exact": 2085120,
+            "count": 2085120,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          "max_sampled_processes": 5,
+          "next_request_sha256": "65e97bb839c16d46a8670a3e30c9d07aa2e38c0a79c0c2f481f43e385354be28",
+          "receipt_sha256": "95e729ea72dd288f9f7db9a29778a892baa032b0fbbd917429a39cfa5061f1d3",
+          "request_sha256": "02f3868547f7358f9c72d8c8eac618c2c66c956bf21608bcc263611cefcf2ce7",
+          "sample_count": 825,
+          "sampled_sum_pss_kib": 50079,
+          "sampled_sum_rss_kib": 53744,
+          "seconds": 86.32283151600132,
+          "step": 1,
+          "which": "receipt-integrated-independent"
+        },
+        {
+          "bank_raw_sha256": [
+            "52ee01b65bb782785f1d5d961402fd97c7e894f3008533d11ba5adc50a7223a9",
+            "4d89754ffa611635641b60f89303c33d83cf1a4fc4a542d92cb1401378f06112",
+            "fc87412115aa3d76b4318b0666c100718b1009edf7864ed09ad21384e897badc",
+            "b8f9bfbdc430bd5cc78b50c7da0d91480be29eefbd26a6bcbcf4b95a594a82e2",
+            "3cff13e1c857ced3b2df0e1942e3fdc1a1f8bae97bdcf7bdefa84bcfaabe2377"
+          ],
+          "child_sys_s": 5.858617000000001,
+          "child_user_s": 118.55111000000002,
+          "complete_family_samples": 840,
+          "complete_samples": 876,
+          "conditional_WMV": [
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            },
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            },
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            }
+          ],
+          "files": 320,
+          "first_write_s": 16.605565628,
+          "last_write_s": 80.686812467,
+          "loss_before": 5.184666211346261,
+          "math_G": {
+            "bit_exact": 2085120,
+            "count": 2085120,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          "math_W": {
+            "bit_exact": 2085120,
+            "count": 2085120,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          "max_sampled_processes": 5,
+          "next_request_sha256": "e866351ba5e17bf8f4ef86a4d9611046e001e04afc8594d925dbff8d1c45fdd2",
+          "receipt_sha256": "7834783793fdba17afa0ec8bc62716e68afc9bf3ee90a237377152db85a05856",
+          "request_sha256": "65e97bb839c16d46a8670a3e30c9d07aa2e38c0a79c0c2f481f43e385354be28",
+          "sample_count": 899,
+          "sampled_sum_pss_kib": 52015,
+          "sampled_sum_rss_kib": 55680,
+          "seconds": 94.34955896700558,
+          "step": 2,
+          "which": "receipt-integrated-independent"
+        },
+        {
+          "bank_raw_sha256": [
+            "52ee01b65bb782785f1d5d961402fd97c7e894f3008533d11ba5adc50a7223a9",
+            "4d89754ffa611635641b60f89303c33d83cf1a4fc4a542d92cb1401378f06112",
+            "fc87412115aa3d76b4318b0666c100718b1009edf7864ed09ad21384e897badc",
+            "b8f9bfbdc430bd5cc78b50c7da0d91480be29eefbd26a6bcbcf4b95a594a82e2",
+            "3cff13e1c857ced3b2df0e1942e3fdc1a1f8bae97bdcf7bdefa84bcfaabe2377"
+          ],
+          "child_sys_s": 5.023668000000001,
+          "child_user_s": 97.85027600000001,
+          "complete_family_samples": 719,
+          "complete_samples": 760,
+          "conditional_WMV": [
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            },
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            },
+            {
+              "bit_exact": 2085120,
+              "count": 2085120,
+              "max_abs": 0.0,
+              "outside_gate": 0
+            }
+          ],
+          "files": 320,
+          "first_write_s": 15.78179447,
+          "last_write_s": 69.742851565,
+          "loss_before": 5.184666211346261,
+          "math_G": {
+            "bit_exact": 2085120,
+            "count": 2085120,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          "math_W": {
+            "bit_exact": 2085120,
+            "count": 2085120,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          "max_sampled_processes": 5,
+          "next_request_sha256": "e866351ba5e17bf8f4ef86a4d9611046e001e04afc8594d925dbff8d1c45fdd2",
+          "receipt_sha256": "7834783793fdba17afa0ec8bc62716e68afc9bf3ee90a237377152db85a05856",
+          "request_sha256": "65e97bb839c16d46a8670a3e30c9d07aa2e38c0a79c0c2f481f43e385354be28",
+          "sample_count": 773,
+          "sampled_sum_pss_kib": 45359,
+          "sampled_sum_rss_kib": 49024,
+          "seconds": 80.36107126200659,
+          "step": 2,
+          "which": "adam-fused-suite-independent"
+        }
+      ],
+      "rows": 2,
+      "scope": "Fresh explicit dyadic connected chain, not historical RC66 fixture; 2 consecutive sealed updates per executable, same CPU0–3. Each step mathematical oracle starts from actual previous shared FP64 state, plus conditional oracle on actual gradient high+low pair. Build order reversed for independence."
+    }
+  ],
+  "natural_peers": [
+    {
+      "framework": "torch",
+      "process": {
+        "returncode": 0,
+        "process_wall_seconds": 23.267629818998103,
+        "phase_samples": {
+          "compute_first": {
+            "sample_count": 5,
+            "max_sampled_sum_pss_kib": 383515,
+            "max_sampled_sum_rss_kib": 387308
+          },
+          "compute_second": {
+            "sample_count": 8,
+            "max_sampled_sum_pss_kib": 395867,
+            "max_sampled_sum_rss_kib": 399660
+          },
+          "done": {
+            "sample_count": 21,
+            "max_sampled_sum_pss_kib": 379911,
+            "max_sampled_sum_rss_kib": 383708
+          },
+          "setup": {
+            "sample_count": 148,
+            "max_sampled_sum_pss_kib": 302439,
+            "max_sampled_sum_rss_kib": 306228
+          },
+          "startup": {
+            "sample_count": 2,
+            "max_sampled_sum_pss_kib": 11580,
+            "max_sampled_sum_rss_kib": 14436
+          },
+          "verification": {
+            "sample_count": 187,
+            "max_sampled_sum_pss_kib": 526199,
+            "max_sampled_sum_rss_kib": 529992
+          }
+        },
+        "limits": "sampled peaks; short warm updates may have no samples; no audit parity"
+      },
+      "result": {
+        "framework": "torch",
+        "version": "2.9.1+cpu",
+        "parameters": 2085120,
+        "rows": 2,
+        "layers": 64,
+        "setup_seconds": 6.365641438998864,
+        "initialization_seconds": 2.801335382995603,
+        "steps": [
+          {
+            "step": 1,
+            "seconds": 0.28286872299941024,
+            "loss_before": 5.19295685089021,
+            "differences_vs_qualified_jadhwa": {
+              "G": {
+                "count": 2085120,
+                "bit_exact": 44366,
+                "max_abs": 2.3314683517128287e-15,
+                "outside_gate": 16749,
+                "sha256": "e48641e1bd57c8708b530b2318b6588837beaf29de2e9ac03620591e8a7032de"
+              },
+              "W": {
+                "count": 2085120,
+                "bit_exact": 688149,
+                "max_abs": 8.346662662243876e-15,
+                "outside_gate": 836786,
+                "sha256": "37a6ca864fd34eae5bba140fa31008ac611ea2f3954a54e3472fad8ea935b7c1"
+              },
+              "M": {
+                "count": 2085120,
+                "bit_exact": 44366,
+                "max_abs": 2.2898349882893854e-16,
+                "outside_gate": 1840,
+                "sha256": "a64e55af408d49b9d8870c26bf40f7999784c55af8c1284543a4f02f09a7c84f"
+              },
+              "V": {
+                "count": 2085120,
+                "bit_exact": 44101,
+                "max_abs": 1.2739375526704677e-18,
+                "outside_gate": 0,
+                "sha256": "822dd42dd4ce79419ce8313547de0b5afa015868b2d4b8d5d805caa02906f7d8"
+              }
+            }
+          },
+          {
+            "step": 2,
+            "seconds": 0.7515963609985192,
+            "loss_before": 5.184666211346334,
+            "differences_vs_qualified_jadhwa": {
+              "G": {
+                "count": 2085120,
+                "bit_exact": 155,
+                "max_abs": 2.657631059665988e-13,
+                "outside_gate": 2078088,
+                "sha256": "1304e7df2521e135baf35b76f50356a5d6a6436c933f64da175219777ecfd785"
+              },
+              "W": {
+                "count": 2085120,
+                "bit_exact": 3089,
+                "max_abs": 8.349006031832014e-15,
+                "outside_gate": 2072642,
+                "sha256": "be9a1b4b79313021395a51c57ef0d134257fdb264189fae40b0e2e44716a50ea"
+              },
+              "M": {
+                "count": 2085120,
+                "bit_exact": 19,
+                "max_abs": 2.6574228928488708e-14,
+                "outside_gate": 2012618,
+                "sha256": "2251cfae4cb019af99f04f919f217127f6ca0b91e7ab57bbdc6646e3bb7869eb"
+              },
+              "V": {
+                "count": 2085120,
+                "bit_exact": 595,
+                "max_abs": 1.4482569332154027e-17,
+                "outside_gate": 184,
+                "sha256": "6b1fd3731f82c845f2858009b9e4e4a20f328a3df22f6fdd914c678f9ba27a7a"
+              }
+            }
+          }
+        ],
+        "scope": "Two consecutive natural FP64 in-memory updates starting from identical fresh fixture, keeping own moments and previous weights; no sealed publication/audit contract. JIT first-call inclusive, second actual step warm; verification excluded. TensorFlow AdamW epsilon convention differs."
+      }
+    },
+    {
+      "framework": "jax",
+      "process": {
+        "returncode": 0,
+        "process_wall_seconds": 14.84575985000265,
+        "phase_samples": {
+          "compute_first": {
+            "sample_count": 12,
+            "max_sampled_sum_pss_kib": 390557,
+            "max_sampled_sum_rss_kib": 394420
+          },
+          "compute_second": {
+            "sample_count": 2,
+            "max_sampled_sum_pss_kib": 478313,
+            "max_sampled_sum_rss_kib": 482176
+          },
+          "done": {
+            "sample_count": 10,
+            "max_sampled_sum_pss_kib": 490083,
+            "max_sampled_sum_rss_kib": 493948
+          },
+          "setup": {
+            "sample_count": 53,
+            "max_sampled_sum_pss_kib": 274937,
+            "max_sampled_sum_rss_kib": 278800
+          },
+          "startup": {
+            "sample_count": 8,
+            "max_sampled_sum_pss_kib": 14014,
+            "max_sampled_sum_rss_kib": 16928
+          },
+          "verification": {
+            "sample_count": 161,
+            "max_sampled_sum_pss_kib": 620285,
+            "max_sampled_sum_rss_kib": 624148
+          }
+        },
+        "limits": "sampled peaks; short warm updates may have no samples; no audit parity"
+      },
+      "result": {
+        "framework": "jax",
+        "version": "0.12.2",
+        "parameters": 2085120,
+        "rows": 2,
+        "layers": 64,
+        "setup_seconds": 2.891751868999563,
+        "initialization_seconds": 0.1973996469969279,
+        "steps": [
+          {
+            "step": 1,
+            "seconds": 0.7757078680006089,
+            "loss_before": 5.19295685089021,
+            "differences_vs_qualified_jadhwa": {
+              "G": {
+                "count": 2085120,
+                "bit_exact": 39600,
+                "max_abs": 4.773959005888173e-15,
+                "outside_gate": 18517,
+                "sha256": "f846d0fe0c057fa2c9a27686d8de711122e9765415d935bacd5bfe61c14052ee"
+              },
+              "W": {
+                "count": 2085120,
+                "bit_exact": 743406,
+                "max_abs": 1.453333709888066e-14,
+                "outside_gate": 901938,
+                "sha256": "5ac640f9da86b2b82a71b7f7800ee762935fbba0c6041c59d869cf873fda36c1"
+              },
+              "M": {
+                "count": 2085120,
+                "bit_exact": 50760,
+                "max_abs": 4.753142324176451e-16,
+                "outside_gate": 2564,
+                "sha256": "22d6c96c7dcdf332a3d9ba87f5b45a64e4baaabec54879e5301e932ac2f9cdb8"
+              },
+              "V": {
+                "count": 2085120,
+                "bit_exact": 39420,
+                "max_abs": 2.6291902682773483e-18,
+                "outside_gate": 0,
+                "sha256": "fd0645f2330c95918dfacaf8cc58d56a8605e0dec86906e6f9cb693982024340"
+              }
+            }
+          },
+          {
+            "step": 2,
+            "seconds": 0.10551113400288159,
+            "loss_before": 5.1846662113463875,
+            "differences_vs_qualified_jadhwa": {
+              "G": {
+                "count": 2085120,
+                "bit_exact": 59,
+                "max_abs": 4.59243754136196e-13,
+                "outside_gate": 2078735,
+                "sha256": "b7cdf8448c442b6706947953cfd145da0fe907bb9b92c0d28a703fc3cf0b531c"
+              },
+              "W": {
+                "count": 2085120,
+                "bit_exact": 2002,
+                "max_abs": 1.4537026456761545e-14,
+                "outside_gate": 2074619,
+                "sha256": "62fd8d03606351de70723c5145f4300e20236f65fc9285e1a21de30adc7f25ad"
+              },
+              "M": {
+                "count": 2085120,
+                "bit_exact": 30,
+                "max_abs": 4.5923334579534014e-14,
+                "outside_gate": 2044842,
+                "sha256": "3df33b818749bad16ce3a4ff6495d3b65cfb26314dfc8858d5a48006646fc675"
+              },
+              "V": {
+                "count": 2085120,
+                "bit_exact": 444,
+                "max_abs": 2.5028129525470066e-17,
+                "outside_gate": 542,
+                "sha256": "fccaf9cf45dc9dab6dc61358f9ad26790a952ac40012e9c41a7fca91bc5ca87f"
+              }
+            }
+          }
+        ],
+        "scope": "Two consecutive natural FP64 in-memory updates starting from identical fresh fixture, keeping own moments and previous weights; no sealed publication/audit contract. JIT first-call inclusive, second actual step warm; verification excluded. TensorFlow AdamW epsilon convention differs."
+      }
+    },
+    {
+      "framework": "tensorflow",
+      "process": {
+        "returncode": 0,
+        "process_wall_seconds": 22.97297267900285,
+        "phase_samples": {
+          "compute_first": {
+            "sample_count": 13,
+            "max_sampled_sum_pss_kib": 1145589,
+            "max_sampled_sum_rss_kib": 1149576
+          },
+          "compute_second": {
+            "sample_count": 10,
+            "max_sampled_sum_pss_kib": 1292929,
+            "max_sampled_sum_rss_kib": 1296916
+          },
+          "done": {
+            "sample_count": 25,
+            "max_sampled_sum_pss_kib": 1081315,
+            "max_sampled_sum_rss_kib": 1085304
+          },
+          "setup": {
+            "sample_count": 161,
+            "max_sampled_sum_pss_kib": 563013,
+            "max_sampled_sum_rss_kib": 566996
+          },
+          "startup": {
+            "sample_count": 4,
+            "max_sampled_sum_pss_kib": 13052,
+            "max_sampled_sum_rss_kib": 15956
+          },
+          "verification": {
+            "sample_count": 139,
+            "max_sampled_sum_pss_kib": 1244057,
+            "max_sampled_sum_rss_kib": 1248044
+          }
+        },
+        "limits": "sampled peaks; short warm updates may have no samples; no audit parity"
+      },
+      "result": {
+        "framework": "tensorflow",
+        "version": "2.22.1",
+        "parameters": 2085120,
+        "rows": 2,
+        "layers": 64,
+        "setup_seconds": 10.042964296000719,
+        "initialization_seconds": 0.030111907995888032,
+        "steps": [
+          {
+            "step": 1,
+            "seconds": 0.8773087299996405,
+            "loss_before": 5.19295685089021,
+            "differences_vs_qualified_jadhwa": {
+              "G": {
+                "count": 2085120,
+                "bit_exact": 40680,
+                "max_abs": 4.773959005888173e-15,
+                "outside_gate": 18519,
+                "sha256": "594417b3e83a8516cf5f055272615f06c77d2b60d1aae175d0fe6f799e5ba5a8"
+              },
+              "W": {
+                "count": 2085120,
+                "bit_exact": 0,
+                "max_abs": 6.978387606415559e-05,
+                "outside_gate": 2085120,
+                "sha256": "f53f182f3957e235edede53edc70d392d5054ed4b2dab70fc30d6f1d1567253b"
+              },
+              "M": {
+                "count": 2085120,
+                "bit_exact": 51480,
+                "max_abs": 4.753142324176451e-16,
+                "outside_gate": 2744,
+                "sha256": "a3bab5a9688866e8861c8c2406ad1a5d81b4c450d47f6f0ebc63459f868eebbe"
+              },
+              "V": {
+                "count": 2085120,
+                "bit_exact": 40500,
+                "max_abs": 2.6291902682773483e-18,
+                "outside_gate": 0,
+                "sha256": "9d2f75ec47272821efce71bd2443ce29201d45a39dd9ef4d194ca0d47ccf522e"
+              }
+            }
+          },
+          {
+            "step": 2,
+            "seconds": 0.6647444109985372,
+            "loss_before": 5.181851731343549,
+            "differences_vs_qualified_jadhwa": {
+              "G": {
+                "count": 2085120,
+                "bit_exact": 0,
+                "max_abs": 0.010327874352572475,
+                "outside_gate": 2085120,
+                "sha256": "be1bb5a0d110db5cbc85a05e7aa4b009ed75cfbbf746ce9eccaacc3e8fda0874"
+              },
+              "W": {
+                "count": 2085120,
+                "bit_exact": 0,
+                "max_abs": 6.968996584382231e-05,
+                "outside_gate": 2085120,
+                "sha256": "72dabb4ca208acdf0d1698b3d339fecf6e36254e92060e8c1b0bebb27c57f01f"
+              },
+              "M": {
+                "count": 2085120,
+                "bit_exact": 0,
+                "max_abs": 0.001032787435257249,
+                "outside_gate": 2085120,
+                "sha256": "02498ee68b8f429ccef250412b96d2d6b841b8b9bca66da6aa07e126a7532282"
+              },
+              "V": {
+                "count": 2085120,
+                "bit_exact": 0,
+                "max_abs": 6.695426910490069e-07,
+                "outside_gate": 2085120,
+                "sha256": "62562970d61f7815cd9894d523b913563adac211af2e92d3d2ce0f39114795f6"
+              }
+            }
+          }
+        ],
+        "scope": "Two consecutive natural FP64 in-memory updates starting from identical fresh fixture, keeping own moments and previous weights; no sealed publication/audit contract. JIT first-call inclusive, second actual step warm; verification excluded. TensorFlow AdamW epsilon convention differs."
+      }
+    },
+    {
+      "framework": "numpy",
+      "process": {
+        "returncode": 0,
+        "process_wall_seconds": 9.573204116000852,
+        "phase_samples": {
+          "compute_first": {
+            "sample_count": 3,
+            "max_sampled_sum_pss_kib": 169866,
+            "max_sampled_sum_rss_kib": 174872
+          },
+          "compute_second": {
+            "sample_count": 2,
+            "max_sampled_sum_pss_kib": 218110,
+            "max_sampled_sum_rss_kib": 223116
+          },
+          "done": {
+            "sample_count": 2,
+            "max_sampled_sum_pss_kib": 120810,
+            "max_sampled_sum_rss_kib": 125820
+          },
+          "setup": {
+            "sample_count": 7,
+            "max_sampled_sum_pss_kib": 53403,
+            "max_sampled_sum_rss_kib": 58404
+          },
+          "startup": {
+            "sample_count": 4,
+            "max_sampled_sum_pss_kib": 10372,
+            "max_sampled_sum_rss_kib": 13216
+          },
+          "verification": {
+            "sample_count": 155,
+            "max_sampled_sum_pss_kib": 283278,
+            "max_sampled_sum_rss_kib": 288284
+          }
+        },
+        "limits": "sampled peaks; short warm updates may have no samples; no audit parity"
+      },
+      "result": {
+        "framework": "numpy",
+        "version": "2.3.5",
+        "parameters": 2085120,
+        "rows": 2,
+        "layers": 64,
+        "setup_seconds": 0.3255558090022532,
+        "initialization_seconds": 0.05550093100464437,
+        "steps": [
+          {
+            "step": 1,
+            "seconds": 0.14423593099490972,
+            "loss_before": 5.19295685089021,
+            "differences_vs_qualified_jadhwa": {
+              "G": {
+                "count": 2085120,
+                "bit_exact": 65155,
+                "max_abs": 5.551115123125783e-16,
+                "outside_gate": 2380,
+                "sha256": "bfef39fa20bde5db4a109834020898be65290275e7b1d51df64ec1fce110505e"
+              },
+              "W": {
+                "count": 2085120,
+                "bit_exact": 954296,
+                "max_abs": 9.260306280470254e-16,
+                "outside_gate": 642758,
+                "sha256": "db3e95f59022532cccb1bf8038ba8c3fcf359ab7f3d90da1771d26fb1844564b"
+              },
+              "M": {
+                "count": 2085120,
+                "bit_exact": 65404,
+                "max_abs": 5.204170427930421e-17,
+                "outside_gate": 13,
+                "sha256": "54dac4ac839b5116b2298b51d210c9bfef932085750df43f9659558c656fa822"
+              },
+              "V": {
+                "count": 2085120,
+                "bit_exact": 54768,
+                "max_abs": 2.981555974335137e-19,
+                "outside_gate": 0,
+                "sha256": "292837696a212ba266044ed256a40f2dea194b46992789785a3837f31cfa79e4"
+              }
+            }
+          },
+          {
+            "step": 2,
+            "seconds": 0.06208560799859697,
+            "loss_before": 5.1846662113462685,
+            "differences_vs_qualified_jadhwa": {
+              "G": {
+                "count": 2085120,
+                "bit_exact": 299,
+                "max_abs": 2.8144153674247718e-14,
+                "outside_gate": 2012443,
+                "sha256": "9aee7cbed4672f27ad667a846731c04a4399eef5df9458fada0ddc347e0e3ad8"
+              },
+              "W": {
+                "count": 2085120,
+                "bit_exact": 8323,
+                "max_abs": 9.267476943764354e-16,
+                "outside_gate": 1485351,
+                "sha256": "a713e9b7d105b093ba19b58aa53f6320062bcfaedfa7d3b8a73e6a5f94cd6b6d"
+              },
+              "M": {
+                "count": 2085120,
+                "bit_exact": 477,
+                "max_abs": 2.8119867545584043e-15,
+                "outside_gate": 175349,
+                "sha256": "82d38c932dc9b6ba4f4519f6d0271ba71c18dfcdd62f4ab3c56fe5bf8148048e"
+              },
+              "V": {
+                "count": 2085120,
+                "bit_exact": 342,
+                "max_abs": 1.5322826015830293e-18,
+                "outside_gate": 0,
+                "sha256": "820da4913955df2a69edde64d844910261e49e5a2f7068f242eaef2d9f601c75"
+              }
+            }
+          }
+        ],
+        "scope": "Two consecutive natural FP64 in-memory updates starting from identical fresh fixture, keeping own moments and previous weights; no sealed publication/audit contract. JIT first-call inclusive, second actual step warm; verification excluded. TensorFlow AdamW epsilon convention differs."
+      }
+    }
+  ],
+  "decision": "Qualified optional wider fixture; no default or RC promotion."
+}
