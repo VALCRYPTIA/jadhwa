@@ -1,0 +1,1127 @@
+{
+  "schema": "JADHWA-RC66-DIGEST-FORMAT-DIAGNOSTIC-V1",
+  "scope": "optional local native candidates; no change to actual SHA, bank checks, publication receipts, default path or release version; no repeatable end-to-end speedup demonstrated",
+  "gate": 7e-18,
+  "cpu_affinity": "0-3 for full updates, CPU0 micro; process-family observer CPU8",
+  "single": {
+    "micro": {
+      "checks_per_run": 1000,
+      "runs": [
+        {
+          "which": "original",
+          "seconds": 0.0346408010009327
+        },
+        {
+          "which": "native",
+          "seconds": 0.013123961000019335
+        },
+        {
+          "which": "native",
+          "seconds": 0.014993484999649809
+        },
+        {
+          "which": "original",
+          "seconds": 0.04357065000112925
+        },
+        {
+          "which": "original",
+          "seconds": 0.03516808599852084
+        },
+        {
+          "which": "native",
+          "seconds": 0.012997469999390887
+        },
+        {
+          "which": "native",
+          "seconds": 0.015822286000911845
+        },
+        {
+          "which": "original",
+          "seconds": 0.03165629899922351
+        },
+        {
+          "which": "original",
+          "seconds": 0.030604040999605786
+        },
+        {
+          "which": "native",
+          "seconds": 0.013692237998839119
+        },
+        {
+          "which": "native",
+          "seconds": 0.019956901000114158
+        },
+        {
+          "which": "original",
+          "seconds": 0.034369486000287
+        }
+      ],
+      "median_seconds": {
+        "original": 0.03450514350060985,
+        "native": 0.014342861499244464
+      }
+    },
+    "updates": [
+      {
+        "fixture_sha256": "ba9dd08a9b0810e4c74a6dec13f4547669c94b408fccf2699ae6d722fce977eb",
+        "layers": 4,
+        "parameters": 80,
+        "results": [
+          {
+            "bank_raw_sha256": [
+              "edf7d098aeff7b307f66347c48edb59cb1e38a5038f8190297af27a72d707500",
+              "9e132485d5107211de325a45e7917cbe3e4b5b9cde3e4ee91d7d2102317759ee",
+              "9f10bada7e74595fcf98183611e002e32235b1fa238b232d52e80c1c41e05cd3",
+              "ea6ce610aba82b18af842c09fe4a26e45a5561cddb981c88a671802cd908c787",
+              "3826e1857d566f2f67025c29049c91bd246c0dda703a65e6892bd5e6b8025861"
+            ],
+            "child_sys_s": 0.12315,
+            "child_user_s": 5.224731,
+            "complete_family_samples": 34,
+            "complete_samples": 54,
+            "conditional_WMV": [
+              {
+                "bit_exact": 80,
+                "count": 80,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 80,
+                "count": 80,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 80,
+                "count": 80,
+                "max_abs": 0,
+                "outside_gate": 0
+              }
+            ],
+            "files": 20,
+            "first_write_s": 1.490018576,
+            "last_write_s": 2.826044508,
+            "math_G": {
+              "bit_exact": 80,
+              "count": 80,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "math_W": {
+              "bit_exact": 80,
+              "count": 80,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "max_sampled_processes": 2,
+            "receipt_sha256": "f145c437c74a7f514515dbff18e0e69fc4a56e0f9c7bebd36f12369b8973f92a",
+            "sample_count": 54,
+            "sampled_sum_pss_kib": 13468,
+            "sampled_sum_rss_kib": 14336,
+            "seconds": 5.496076228000675,
+            "which": "digest"
+          },
+          {
+            "bank_raw_sha256": [
+              "edf7d098aeff7b307f66347c48edb59cb1e38a5038f8190297af27a72d707500",
+              "9e132485d5107211de325a45e7917cbe3e4b5b9cde3e4ee91d7d2102317759ee",
+              "9f10bada7e74595fcf98183611e002e32235b1fa238b232d52e80c1c41e05cd3",
+              "ea6ce610aba82b18af842c09fe4a26e45a5561cddb981c88a671802cd908c787",
+              "3826e1857d566f2f67025c29049c91bd246c0dda703a65e6892bd5e6b8025861"
+            ],
+            "child_sys_s": 0.11936399999999998,
+            "child_user_s": 5.537993999999999,
+            "complete_family_samples": 37,
+            "complete_samples": 56,
+            "conditional_WMV": [
+              {
+                "bit_exact": 80,
+                "count": 80,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 80,
+                "count": 80,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 80,
+                "count": 80,
+                "max_abs": 0,
+                "outside_gate": 0
+              }
+            ],
+            "files": 20,
+            "first_write_s": 1.499900806,
+            "last_write_s": 2.867927364,
+            "math_G": {
+              "bit_exact": 80,
+              "count": 80,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "math_W": {
+              "bit_exact": 80,
+              "count": 80,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "max_sampled_processes": 2,
+            "receipt_sha256": "f145c437c74a7f514515dbff18e0e69fc4a56e0f9c7bebd36f12369b8973f92a",
+            "sample_count": 56,
+            "sampled_sum_pss_kib": 13816,
+            "sampled_sum_rss_kib": 14716,
+            "seconds": 5.693235481001466,
+            "which": "native"
+          }
+        ],
+        "rows": 2,
+        "scope": "new explicitly reproducible dense dyadic fixture (not historical stage621); external sampled process-family benchmark, 4 pinned CPU cores"
+      },
+      {
+        "fixture_sha256": "467f12343f25a5941c92aaba10f2777557d90369eef745aefff1eb5e25c5b64d",
+        "layers": 256,
+        "parameters": 529920,
+        "results": [
+          {
+            "bank_raw_sha256": [
+              "cd55947c200286fb81812557b9e5641294ea8890fcdfc7526a50f5d7ecf7252d",
+              "119b8a5228d6d451a7933895987577376e6a746ae25fb0e7cfb033c27562de41",
+              "a501bee340399b80ee131c33488650397d6f6e985b1b71763c251173908ee8d8",
+              "b030d1306a234356757e7e67e4b4983175bd7367f442b1f801d5fc988c3e2aba",
+              "5ed3284888be2b4cc5f56172614320c969b1884e269b3666e08ad53925710e42"
+            ],
+            "child_sys_s": 3.730076,
+            "child_user_s": 190.230091,
+            "complete_family_samples": 1498,
+            "complete_samples": 1548,
+            "conditional_WMV": [
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              }
+            ],
+            "files": 1280,
+            "first_write_s": 43.779401668,
+            "last_write_s": 113.216736636,
+            "math_G": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "math_W": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "max_sampled_processes": 5,
+            "receipt_sha256": "5acfe6a2731e7c822f4c82aa9ef66da1df1417191f61360f8d6074fe67ddffd4",
+            "sample_count": 1561,
+            "sampled_sum_pss_kib": 81044,
+            "sampled_sum_rss_kib": 81912,
+            "seconds": 159.2219046320006,
+            "which": "digest"
+          },
+          {
+            "bank_raw_sha256": [
+              "cd55947c200286fb81812557b9e5641294ea8890fcdfc7526a50f5d7ecf7252d",
+              "119b8a5228d6d451a7933895987577376e6a746ae25fb0e7cfb033c27562de41",
+              "a501bee340399b80ee131c33488650397d6f6e985b1b71763c251173908ee8d8",
+              "b030d1306a234356757e7e67e4b4983175bd7367f442b1f801d5fc988c3e2aba",
+              "5ed3284888be2b4cc5f56172614320c969b1884e269b3666e08ad53925710e42"
+            ],
+            "child_sys_s": 3.662886,
+            "child_user_s": 178.084489,
+            "complete_family_samples": 1402,
+            "complete_samples": 1449,
+            "conditional_WMV": [
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              }
+            ],
+            "files": 1280,
+            "first_write_s": 38.183385982,
+            "last_write_s": 102.700676864,
+            "math_G": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "math_W": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "max_sampled_processes": 5,
+            "receipt_sha256": "5acfe6a2731e7c822f4c82aa9ef66da1df1417191f61360f8d6074fe67ddffd4",
+            "sample_count": 1459,
+            "sampled_sum_pss_kib": 80028,
+            "sampled_sum_rss_kib": 80864,
+            "seconds": 148.4976458250003,
+            "which": "native"
+          },
+          {
+            "bank_raw_sha256": [
+              "cd55947c200286fb81812557b9e5641294ea8890fcdfc7526a50f5d7ecf7252d",
+              "119b8a5228d6d451a7933895987577376e6a746ae25fb0e7cfb033c27562de41",
+              "a501bee340399b80ee131c33488650397d6f6e985b1b71763c251173908ee8d8",
+              "b030d1306a234356757e7e67e4b4983175bd7367f442b1f801d5fc988c3e2aba",
+              "5ed3284888be2b4cc5f56172614320c969b1884e269b3666e08ad53925710e42"
+            ],
+            "child_sys_s": 3.8922040000000004,
+            "child_user_s": 190.44828500000006,
+            "complete_family_samples": 1496,
+            "complete_samples": 1549,
+            "conditional_WMV": [
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              }
+            ],
+            "files": 1280,
+            "first_write_s": 43.318341032,
+            "last_write_s": 110.487649659,
+            "math_G": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "math_W": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "max_sampled_processes": 5,
+            "receipt_sha256": "5acfe6a2731e7c822f4c82aa9ef66da1df1417191f61360f8d6074fe67ddffd4",
+            "sample_count": 1563,
+            "sampled_sum_pss_kib": 80248,
+            "sampled_sum_rss_kib": 81084,
+            "seconds": 159.38047476300017,
+            "which": "native"
+          },
+          {
+            "bank_raw_sha256": [
+              "cd55947c200286fb81812557b9e5641294ea8890fcdfc7526a50f5d7ecf7252d",
+              "119b8a5228d6d451a7933895987577376e6a746ae25fb0e7cfb033c27562de41",
+              "a501bee340399b80ee131c33488650397d6f6e985b1b71763c251173908ee8d8",
+              "b030d1306a234356757e7e67e4b4983175bd7367f442b1f801d5fc988c3e2aba",
+              "5ed3284888be2b4cc5f56172614320c969b1884e269b3666e08ad53925710e42"
+            ],
+            "child_sys_s": 3.6329770000000003,
+            "child_user_s": 185.40139599999998,
+            "complete_family_samples": 1468,
+            "complete_samples": 1520,
+            "conditional_WMV": [
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              }
+            ],
+            "files": 1280,
+            "first_write_s": 41.033709502,
+            "last_write_s": 110.679067184,
+            "math_G": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "math_W": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "max_sampled_processes": 5,
+            "receipt_sha256": "5acfe6a2731e7c822f4c82aa9ef66da1df1417191f61360f8d6074fe67ddffd4",
+            "sample_count": 1536,
+            "sampled_sum_pss_kib": 80524,
+            "sampled_sum_rss_kib": 81360,
+            "seconds": 156.45450480600084,
+            "which": "digest"
+          }
+        ],
+        "rows": 2,
+        "scope": "new explicitly reproducible dense dyadic fixture (not historical stage621); external sampled process-family benchmark, 4 pinned CPU cores"
+      },
+      {
+        "fixture_sha256": "467f12343f25a5941c92aaba10f2777557d90369eef745aefff1eb5e25c5b64d",
+        "layers": 256,
+        "parameters": 529920,
+        "results": [
+          {
+            "bank_raw_sha256": [
+              "cd55947c200286fb81812557b9e5641294ea8890fcdfc7526a50f5d7ecf7252d",
+              "119b8a5228d6d451a7933895987577376e6a746ae25fb0e7cfb033c27562de41",
+              "a501bee340399b80ee131c33488650397d6f6e985b1b71763c251173908ee8d8",
+              "b030d1306a234356757e7e67e4b4983175bd7367f442b1f801d5fc988c3e2aba",
+              "5ed3284888be2b4cc5f56172614320c969b1884e269b3666e08ad53925710e42"
+            ],
+            "child_sys_s": 3.994026,
+            "child_user_s": 185.173225,
+            "complete_family_samples": 1482,
+            "complete_samples": 1540,
+            "conditional_WMV": [
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              }
+            ],
+            "files": 1280,
+            "first_write_s": 43.487185296,
+            "last_write_s": 109.320458614,
+            "math_G": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "math_W": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "max_sampled_processes": 5,
+            "receipt_sha256": "5acfe6a2731e7c822f4c82aa9ef66da1df1417191f61360f8d6074fe67ddffd4",
+            "sample_count": 1557,
+            "sampled_sum_pss_kib": 80032,
+            "sampled_sum_rss_kib": 80900,
+            "seconds": 158.50003195499994,
+            "which": "native"
+          },
+          {
+            "bank_raw_sha256": [
+              "cd55947c200286fb81812557b9e5641294ea8890fcdfc7526a50f5d7ecf7252d",
+              "119b8a5228d6d451a7933895987577376e6a746ae25fb0e7cfb033c27562de41",
+              "a501bee340399b80ee131c33488650397d6f6e985b1b71763c251173908ee8d8",
+              "b030d1306a234356757e7e67e4b4983175bd7367f442b1f801d5fc988c3e2aba",
+              "5ed3284888be2b4cc5f56172614320c969b1884e269b3666e08ad53925710e42"
+            ],
+            "child_sys_s": 3.5557300000000005,
+            "child_user_s": 194.154047,
+            "complete_family_samples": 1517,
+            "complete_samples": 1572,
+            "conditional_WMV": [
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              }
+            ],
+            "files": 1280,
+            "first_write_s": 40.289488676,
+            "last_write_s": 110.29884924,
+            "math_G": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "math_W": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "max_sampled_processes": 5,
+            "receipt_sha256": "5acfe6a2731e7c822f4c82aa9ef66da1df1417191f61360f8d6074fe67ddffd4",
+            "sample_count": 1580,
+            "sampled_sum_pss_kib": 80612,
+            "sampled_sum_rss_kib": 81480,
+            "seconds": 160.8923308120011,
+            "which": "digest"
+          },
+          {
+            "bank_raw_sha256": [
+              "cd55947c200286fb81812557b9e5641294ea8890fcdfc7526a50f5d7ecf7252d",
+              "119b8a5228d6d451a7933895987577376e6a746ae25fb0e7cfb033c27562de41",
+              "a501bee340399b80ee131c33488650397d6f6e985b1b71763c251173908ee8d8",
+              "b030d1306a234356757e7e67e4b4983175bd7367f442b1f801d5fc988c3e2aba",
+              "5ed3284888be2b4cc5f56172614320c969b1884e269b3666e08ad53925710e42"
+            ],
+            "child_sys_s": 3.925428,
+            "child_user_s": 188.039898,
+            "complete_family_samples": 1480,
+            "complete_samples": 1527,
+            "conditional_WMV": [
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              }
+            ],
+            "files": 1280,
+            "first_write_s": 43.159635188,
+            "last_write_s": 109.136914435,
+            "math_G": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "math_W": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "max_sampled_processes": 5,
+            "receipt_sha256": "5acfe6a2731e7c822f4c82aa9ef66da1df1417191f61360f8d6074fe67ddffd4",
+            "sample_count": 1535,
+            "sampled_sum_pss_kib": 81052,
+            "sampled_sum_rss_kib": 81920,
+            "seconds": 156.36023868399934,
+            "which": "digest"
+          },
+          {
+            "bank_raw_sha256": [
+              "cd55947c200286fb81812557b9e5641294ea8890fcdfc7526a50f5d7ecf7252d",
+              "119b8a5228d6d451a7933895987577376e6a746ae25fb0e7cfb033c27562de41",
+              "a501bee340399b80ee131c33488650397d6f6e985b1b71763c251173908ee8d8",
+              "b030d1306a234356757e7e67e4b4983175bd7367f442b1f801d5fc988c3e2aba",
+              "5ed3284888be2b4cc5f56172614320c969b1884e269b3666e08ad53925710e42"
+            ],
+            "child_sys_s": 3.6362159999999992,
+            "child_user_s": 185.70261500000004,
+            "complete_family_samples": 1467,
+            "complete_samples": 1520,
+            "conditional_WMV": [
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              }
+            ],
+            "files": 1280,
+            "first_write_s": 41.951221839,
+            "last_write_s": 110.200545105,
+            "math_G": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "math_W": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "max_sampled_processes": 5,
+            "receipt_sha256": "5acfe6a2731e7c822f4c82aa9ef66da1df1417191f61360f8d6074fe67ddffd4",
+            "sample_count": 1541,
+            "sampled_sum_pss_kib": 80480,
+            "sampled_sum_rss_kib": 81292,
+            "seconds": 156.7696398629996,
+            "which": "native"
+          }
+        ],
+        "rows": 2,
+        "scope": "new explicitly reproducible dense dyadic fixture (not historical stage621); external sampled process-family benchmark, 4 pinned CPU cores"
+      }
+    ],
+    "independent_equivalence_cases_per_build": 457,
+    "builds": 2
+  },
+  "batch": {
+    "micro": {
+      "checks_per_run": 6400,
+      "runs": [
+        {
+          "which": "original",
+          "seconds": 0.17673558500064246
+        },
+        {
+          "which": "single",
+          "seconds": 0.06504067899913935
+        },
+        {
+          "which": "batch",
+          "seconds": 0.009033958000145503
+        },
+        {
+          "which": "batch",
+          "seconds": 0.009016731000883738
+        },
+        {
+          "which": "single",
+          "seconds": 0.06790933699994639
+        },
+        {
+          "which": "original",
+          "seconds": 0.16135631699944497
+        },
+        {
+          "which": "original",
+          "seconds": 0.15498366300016642
+        },
+        {
+          "which": "single",
+          "seconds": 0.05807343099877471
+        },
+        {
+          "which": "batch",
+          "seconds": 0.008416707001742907
+        },
+        {
+          "which": "batch",
+          "seconds": 0.00835962000019208
+        },
+        {
+          "which": "single",
+          "seconds": 0.0581158940003661
+        },
+        {
+          "which": "original",
+          "seconds": 0.1476854539996566
+        },
+        {
+          "which": "original",
+          "seconds": 0.17528215699894645
+        },
+        {
+          "which": "single",
+          "seconds": 0.06663921300059883
+        },
+        {
+          "which": "batch",
+          "seconds": 0.008806273999653058
+        },
+        {
+          "which": "batch",
+          "seconds": 0.008464908998575993
+        },
+        {
+          "which": "single",
+          "seconds": 0.06772515100055898
+        },
+        {
+          "which": "original",
+          "seconds": 0.16741687200010347
+        }
+      ],
+      "median_seconds": {
+        "original": 0.16438659449977422,
+        "single": 0.06583994599986909,
+        "batch": 0.008635591499114526
+      }
+    },
+    "updates": [
+      {
+        "fixture_sha256": "ba9dd08a9b0810e4c74a6dec13f4547669c94b408fccf2699ae6d722fce977eb",
+        "layers": 4,
+        "parameters": 80,
+        "results": [
+          {
+            "bank_raw_sha256": [
+              "edf7d098aeff7b307f66347c48edb59cb1e38a5038f8190297af27a72d707500",
+              "9e132485d5107211de325a45e7917cbe3e4b5b9cde3e4ee91d7d2102317759ee",
+              "9f10bada7e74595fcf98183611e002e32235b1fa238b232d52e80c1c41e05cd3",
+              "ea6ce610aba82b18af842c09fe4a26e45a5561cddb981c88a671802cd908c787",
+              "3826e1857d566f2f67025c29049c91bd246c0dda703a65e6892bd5e6b8025861"
+            ],
+            "child_sys_s": 0.10811799999999999,
+            "child_user_s": 5.561443,
+            "complete_family_samples": 38,
+            "complete_samples": 57,
+            "conditional_WMV": [
+              {
+                "bit_exact": 80,
+                "count": 80,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 80,
+                "count": 80,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 80,
+                "count": 80,
+                "max_abs": 0,
+                "outside_gate": 0
+              }
+            ],
+            "files": 20,
+            "first_write_s": 1.545650463,
+            "last_write_s": 2.985678341,
+            "math_G": {
+              "bit_exact": 80,
+              "count": 80,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "math_W": {
+              "bit_exact": 80,
+              "count": 80,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "max_sampled_processes": 2,
+            "receipt_sha256": "f145c437c74a7f514515dbff18e0e69fc4a56e0f9c7bebd36f12369b8973f92a",
+            "sample_count": 57,
+            "sampled_sum_pss_kib": 13636,
+            "sampled_sum_rss_kib": 14480,
+            "seconds": 5.780941893999625,
+            "which": "digest"
+          },
+          {
+            "bank_raw_sha256": [
+              "edf7d098aeff7b307f66347c48edb59cb1e38a5038f8190297af27a72d707500",
+              "9e132485d5107211de325a45e7917cbe3e4b5b9cde3e4ee91d7d2102317759ee",
+              "9f10bada7e74595fcf98183611e002e32235b1fa238b232d52e80c1c41e05cd3",
+              "ea6ce610aba82b18af842c09fe4a26e45a5561cddb981c88a671802cd908c787",
+              "3826e1857d566f2f67025c29049c91bd246c0dda703a65e6892bd5e6b8025861"
+            ],
+            "child_sys_s": 0.12037300000000001,
+            "child_user_s": 5.530355000000001,
+            "complete_family_samples": 38,
+            "complete_samples": 55,
+            "conditional_WMV": [
+              {
+                "bit_exact": 80,
+                "count": 80,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 80,
+                "count": 80,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 80,
+                "count": 80,
+                "max_abs": 0,
+                "outside_gate": 0
+              }
+            ],
+            "files": 20,
+            "first_write_s": 1.516841238,
+            "last_write_s": 2.832866685,
+            "math_G": {
+              "bit_exact": 80,
+              "count": 80,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "math_W": {
+              "bit_exact": 80,
+              "count": 80,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "max_sampled_processes": 2,
+            "receipt_sha256": "f145c437c74a7f514515dbff18e0e69fc4a56e0f9c7bebd36f12369b8973f92a",
+            "sample_count": 56,
+            "sampled_sum_pss_kib": 13124,
+            "sampled_sum_rss_kib": 14028,
+            "seconds": 5.713328346000708,
+            "which": "batch"
+          }
+        ],
+        "rows": 2,
+        "scope": "new explicitly reproducible dense dyadic fixture (not historical stage621); external sampled process-family benchmark, 4 pinned CPU cores"
+      },
+      {
+        "fixture_sha256": "467f12343f25a5941c92aaba10f2777557d90369eef745aefff1eb5e25c5b64d",
+        "layers": 256,
+        "parameters": 529920,
+        "results": [
+          {
+            "bank_raw_sha256": [
+              "cd55947c200286fb81812557b9e5641294ea8890fcdfc7526a50f5d7ecf7252d",
+              "119b8a5228d6d451a7933895987577376e6a746ae25fb0e7cfb033c27562de41",
+              "a501bee340399b80ee131c33488650397d6f6e985b1b71763c251173908ee8d8",
+              "b030d1306a234356757e7e67e4b4983175bd7367f442b1f801d5fc988c3e2aba",
+              "5ed3284888be2b4cc5f56172614320c969b1884e269b3666e08ad53925710e42"
+            ],
+            "child_sys_s": 4.075972,
+            "child_user_s": 189.572969,
+            "complete_family_samples": 1479,
+            "complete_samples": 1536,
+            "conditional_WMV": [
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              }
+            ],
+            "files": 1280,
+            "first_write_s": 42.116138053,
+            "last_write_s": 107.585404674,
+            "math_G": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "math_W": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "max_sampled_processes": 5,
+            "receipt_sha256": "5acfe6a2731e7c822f4c82aa9ef66da1df1417191f61360f8d6074fe67ddffd4",
+            "sample_count": 1545,
+            "sampled_sum_pss_kib": 80848,
+            "sampled_sum_rss_kib": 81692,
+            "seconds": 157.72497838399977,
+            "which": "digest"
+          },
+          {
+            "bank_raw_sha256": [
+              "cd55947c200286fb81812557b9e5641294ea8890fcdfc7526a50f5d7ecf7252d",
+              "119b8a5228d6d451a7933895987577376e6a746ae25fb0e7cfb033c27562de41",
+              "a501bee340399b80ee131c33488650397d6f6e985b1b71763c251173908ee8d8",
+              "b030d1306a234356757e7e67e4b4983175bd7367f442b1f801d5fc988c3e2aba",
+              "5ed3284888be2b4cc5f56172614320c969b1884e269b3666e08ad53925710e42"
+            ],
+            "child_sys_s": 3.6127389999999995,
+            "child_user_s": 169.41769900000003,
+            "complete_family_samples": 1343,
+            "complete_samples": 1396,
+            "conditional_WMV": [
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              }
+            ],
+            "files": 1280,
+            "first_write_s": 41.015652,
+            "last_write_s": 100.036796283,
+            "math_G": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "math_W": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "max_sampled_processes": 5,
+            "receipt_sha256": "5acfe6a2731e7c822f4c82aa9ef66da1df1417191f61360f8d6074fe67ddffd4",
+            "sample_count": 1416,
+            "sampled_sum_pss_kib": 79400,
+            "sampled_sum_rss_kib": 80304,
+            "seconds": 144.43772719200024,
+            "which": "batch"
+          },
+          {
+            "bank_raw_sha256": [
+              "cd55947c200286fb81812557b9e5641294ea8890fcdfc7526a50f5d7ecf7252d",
+              "119b8a5228d6d451a7933895987577376e6a746ae25fb0e7cfb033c27562de41",
+              "a501bee340399b80ee131c33488650397d6f6e985b1b71763c251173908ee8d8",
+              "b030d1306a234356757e7e67e4b4983175bd7367f442b1f801d5fc988c3e2aba",
+              "5ed3284888be2b4cc5f56172614320c969b1884e269b3666e08ad53925710e42"
+            ],
+            "child_sys_s": 3.760518000000001,
+            "child_user_s": 184.43602699999997,
+            "complete_family_samples": 1417,
+            "complete_samples": 1469,
+            "conditional_WMV": [
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              }
+            ],
+            "files": 1280,
+            "first_write_s": 38.947523371,
+            "last_write_s": 102.388753365,
+            "math_G": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "math_W": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "max_sampled_processes": 5,
+            "receipt_sha256": "5acfe6a2731e7c822f4c82aa9ef66da1df1417191f61360f8d6074fe67ddffd4",
+            "sample_count": 1493,
+            "sampled_sum_pss_kib": 79528,
+            "sampled_sum_rss_kib": 80432,
+            "seconds": 152.13617584299936,
+            "which": "batch"
+          },
+          {
+            "bank_raw_sha256": [
+              "cd55947c200286fb81812557b9e5641294ea8890fcdfc7526a50f5d7ecf7252d",
+              "119b8a5228d6d451a7933895987577376e6a746ae25fb0e7cfb033c27562de41",
+              "a501bee340399b80ee131c33488650397d6f6e985b1b71763c251173908ee8d8",
+              "b030d1306a234356757e7e67e4b4983175bd7367f442b1f801d5fc988c3e2aba",
+              "5ed3284888be2b4cc5f56172614320c969b1884e269b3666e08ad53925710e42"
+            ],
+            "child_sys_s": 2.9340959999999985,
+            "child_user_s": 174.54880200000002,
+            "complete_family_samples": 1359,
+            "complete_samples": 1408,
+            "conditional_WMV": [
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              },
+              {
+                "bit_exact": 529920,
+                "count": 529920,
+                "max_abs": 0,
+                "outside_gate": 0
+              }
+            ],
+            "files": 1280,
+            "first_write_s": 39.518148087,
+            "last_write_s": 100.67933353,
+            "math_G": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "math_W": {
+              "bit_exact": 529920,
+              "count": 529920,
+              "max_abs": 0,
+              "outside_gate": 0
+            },
+            "max_sampled_processes": 5,
+            "receipt_sha256": "5acfe6a2731e7c822f4c82aa9ef66da1df1417191f61360f8d6074fe67ddffd4",
+            "sample_count": 1424,
+            "sampled_sum_pss_kib": 80960,
+            "sampled_sum_rss_kib": 81804,
+            "seconds": 144.76766738300103,
+            "which": "digest"
+          }
+        ],
+        "rows": 2,
+        "scope": "new explicitly reproducible dense dyadic fixture (not historical stage621); external sampled process-family benchmark, 4 pinned CPU cores"
+      }
+    ],
+    "independent_equivalence_cases_per_build": 398,
+    "builds": 2
+  },
+  "source_sha256": {
+    "hex-native/ضغط_خطوة_واحدة.برهان": "cb76db7ab365cb3fe84299a5436312e0a5f08a2272a71202031a1f99ca5269fd",
+    "hex-native/قياس_فحص_أصلي.برهان": "06d75e322618280986dd8489e35b6066bd906d37bbade80bf5548b448ec707f6",
+    "hex-native/اختبار_فحص_أصلي.برهان": "e853581e3f0b77626d8ec91de7fc835a3f6d9d3f9c249a2a796f3d3d492dcae2",
+    "hex-native/ملف_فحص_بصمة_أصلي.برهان": "2ef169f85e7cd7861c399892eaa39cddd0a9e7573e54f06a1cbf21e0f6f8f42b",
+    "hex-batch/قياس_فحص_بصمات_أصلي.برهان": "d1702591e51cda5f0417afc720e03d150cce9b35118826ecdaba3ba19266837a",
+    "hex-batch/اختبار_فحص_بصمات_أصلي.برهان": "02e1a12cc47c775d2630a3ce4adb90c8692848f05263f1a5f3faf589208822b7",
+    "hex-batch/ملف_فحص_بصمات_أصلي.برهان": "e2a86169161fac2aed5b1e8a17c3c1aee417f9f15c95e0adcaf6f78c04a30c0e"
+  },
+  "qualification": {
+    "hex-native/guards": {
+      "cases_per_executable": 48,
+      "valid": 4,
+      "rejected": 44,
+      "verified": true,
+      "raw_log_sha256": "2c12901c2de6ee667740314dd54601f42f2fd93ee03ae2ef79204fc143d91ead"
+    },
+    "hex-native/e2e": {
+      "cases_per_executable": 9,
+      "valid": 1,
+      "rejected": 8,
+      "verified": true,
+      "raw_log_sha256": "acbf522ca980ea15d1fecba6f0b1ed18a1ac4d5c15140b50a94bcb961cbeae62"
+    },
+    "hex-native/independent-seed-sha256": "bca0cfa38ff070fceebdcae762b0385682b22ec20a546b25c897a2c644681cb4",
+    "hex-native/independent-test-sha256": "ae32fdeba25a225596c953c609f2f854d8fd8dcb70b5398be737bea4cadf76e5",
+    "hex-native/independent-native-sha256": "85ffd38113eb796271532e0160e729b5d82740f9bf4c054eccc281a3834eeafc",
+    "hex-batch/guards": {
+      "cases_per_executable": 48,
+      "valid": 4,
+      "rejected": 44,
+      "verified": true,
+      "raw_log_sha256": "2c12901c2de6ee667740314dd54601f42f2fd93ee03ae2ef79204fc143d91ead"
+    },
+    "hex-batch/e2e": {
+      "cases_per_executable": 9,
+      "valid": 1,
+      "rejected": 8,
+      "verified": true,
+      "raw_log_sha256": "acbf522ca980ea15d1fecba6f0b1ed18a1ac4d5c15140b50a94bcb961cbeae62"
+    },
+    "hex-batch/independent-seed-sha256": "8a555d85bca31ad679011d9bf2a8fa6e7d38609934e06592188031cf8e64820c",
+    "hex-batch/independent-test-sha256": "73e9a6bad936af4d1414428531a73cb7f2b2bf163f470175e6f8376ba093e382",
+    "hex-batch/independent-batch-sha256": "e153436b0ada6ccb5f6ff5e0f50ecc3367fc49ea065c8d3d8c49b16a00513e67"
+  }
+}
