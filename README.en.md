@@ -15,7 +15,9 @@ RC66: 16,680,960 parameter-row products per step, 66,723,840 over four; neither 
 
 ## Start in 30 seconds
 
-Once the [pinned portable Burhan compiler](أدلة/release-1.1.0-rc.1.md) is available (Linux x86-64), try the [portable graph example](أمثلة/رسم_محمول.برهان). Complete program:
+Download the [pinned portable Burhan compiler archive (Linux x86-64)](https://github.com/LeaderX404/Burhan/blob/231ffa78d6d3877f9cf6b2a3fa534a867ebcdb0f/release-preview/2026-12-23-public/Burhan-Linux-x86_64.tar.gz) from its GitHub file page, verify [SHA256SUMS](https://github.com/LeaderX404/Burhan/blob/231ffa78d6d3877f9cf6b2a3fa534a867ebcdb0f/release-preview/2026-12-23-public/SHA256SUMS), and extract it. The compiler is `Burhan-Linux-x86_64/burhan`; this archive was tested with the example below in a clean directory. See the [portable runtime contract](أدلة/release-1.1.0-rc.1.md).
+
+Complete [portable graph example](أمثلة/رسم_محمول.برهان):
 
 ```burhan
 استورد "جذوة_رسم.برهان"
