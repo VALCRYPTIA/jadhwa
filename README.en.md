@@ -65,6 +65,7 @@ Numerical result: `[58,64,139,154]`. The portable and native graph entry points 
 | Estimate FP64 payload before allocating resources (planning only) | [Resource preflight](خطة_موارد.برهان) | [Resource contract](توثيق/خطة-موارد-FP64.md) |
 | Balance four connected sectors before execution (planning only) | [Four-sector planner](خطة_قطاعات.برهان) | [Shape contract](توثيق/خطة-قطاعات-رباعية.md) |
 | Assemble a request from trusted W/M/V banks (read-only) | [Request assembler](واجهة_طلب_رباعي.برهان) | [Native assembly contract](توثيق/تجميع-طلب-رباعي.md) |
+| Assemble large requests with bounded read workers (optional; measured at 8.34M) | [Chunked request assembler](واجهة_طلب_رباعي_مجزأ.برهان) | [Contract and evidence](توثيق/تجميع-طلب-رباعي-مجزأ.md) |
 
 ## Documentation and benchmarks
 
