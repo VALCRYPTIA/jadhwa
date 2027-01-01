@@ -68,6 +68,7 @@ Numerical result: `[58,64,139,154]`. The portable and native graph entry points 
 | Assemble large requests with bounded read workers (optional; measured at 8.34M) | [Chunked request assembler](واجهة_طلب_رباعي_مجزأ.برهان) | [Contract and evidence](توثيق/تجميع-طلب-رباعي-مجزأ.md) |
 | Generate new deterministic W/M/V banks (optional) | [Native initializer](واجهة_تهيئة_بنوك_رباعية.برهان) | [Initialization contract](توثيق/تهيئة-بنوك-رباعية-أصلية.md) |
 | Resume directly from sealed publication without copying (optional) | [Resume interface](واجهة_استئناف_رباعي.برهان) | [Qualification and contract](توثيق/استئناف-رباعي-مباشر.md) |
+| Allocation-free direct resume validation (optional) | [Direct validation interface](واجهة_استئناف_فحص_مباشر.برهان) | [Qualification and matched metrics](توثيق/استئناف-بلا-تخصيص.md) |
 
 ## Documentation and benchmarks
 
