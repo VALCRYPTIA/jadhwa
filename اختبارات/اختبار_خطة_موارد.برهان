@@ -1,0 +1,68 @@
+استورد "خطة_موارد.برهان"
+دالة تحقق_موارد(شرط،رسالة)
+    إن ليس شرط
+        ارفض(رسالة)
+    نهاية
+نهاية
+اجعل ر = موارد_خطة(1000000000000،2،4،8000000000000،"binary-fp64")
+تحقق_موارد(ر!=لاشيء،"trillion plan")
+تحقق_موارد(ر["parameters"]==1000000000000 و ر["rows_per_update"]==2 و ر["updates"]==4،"axes")
+تحقق_موارد(ر["parameter_row_products_per_update"]==2000000000000 و ر["parameter_row_products_total"]==8000000000000،"products")
+تحقق_موارد(ر["weight_bytes"]==8000000000000 و ر["previous_adam_state_bytes"]==24000000000000 و ر["gradient_pair_bytes"]==16000000000000،"binary state")
+تحقق_موارد(ر["new_five_bank_bytes"]==40000000000000 و ر["peak_payload_lower_bound_bytes"]==64000000000000،"binary peak")
+تحقق_موارد(ر["deficit_lower_bound_bytes"]==56000000000000 و ر["max_parameters_by_payload_only"]==125000000000 و ليس ر["payload_fits_budget"] و ليس ر["physical_execution_proven"]،"binary budget")
+اجعل هـ = موارد_خطة(1000000000000،2،4،128000000000000،"sealed-hex-fp64")
+تحقق_موارد(هـ["weight_bytes"]==16000000000000 و هـ["previous_adam_state_bytes"]==48000000000000 و هـ["new_five_bank_bytes"]==80000000000000 و هـ["peak_payload_lower_bound_bytes"]==128000000000000،"hex footprint")
+تحقق_موارد(هـ["deficit_lower_bound_bytes"]==0 و هـ["payload_fits_budget"] و ليس هـ["physical_execution_proven"]،"fit not proof")
+اجعل ق = موارد_خطة(8340480،2،4،0،"sealed-hex-fp64")
+تحقق_موارد(ق["parameter_row_products_per_update"]==16680960 و ق["parameter_row_products_total"]==66723840 و ق["peak_payload_lower_bound_bytes"]==1067581440 و ق["max_parameters_by_payload_only"]==0،"RC66 axes")
+اجعل ص = موارد_خطة(1،1،1،63،"binary-fp64")
+تحقق_موارد(ص["deficit_lower_bound_bytes"]==1 و ص["max_parameters_by_payload_only"]==0 و ليس ص["payload_fits_budget"]،"one byte short")
+اجعل ص = موارد_خطة(1،1،1،64،"binary-fp64")
+تحقق_موارد(ص["payload_fits_budget"] و ص["max_parameters_by_payload_only"]==1،"exact fit")
+اجعل ص = موارد_خطة(1،1،1،9007199254740991،"binary-fp64")
+تحقق_موارد(ص["max_parameters_by_payload_only"]==1000000000000،"maximum modeled domain")
+تحقق_موارد(موارد_خطة(0،1،1،1،"binary-fp64")==لاشيء،"zero parameter")
+تحقق_موارد(موارد_خطة(1000000000001،1،1،1،"binary-fp64")==لاشيء،"parameter limit")
+تحقق_موارد(موارد_خطة(1،0،1،1،"binary-fp64")==لاشيء،"row zero")
+تحقق_موارد(موارد_خطة(1،1،0،1،"binary-fp64")==لاشيء،"step zero")
+تحقق_موارد(موارد_خطة(1،1،1،0-1،"binary-fp64")==لاشيء،"negative budget")
+تحقق_موارد(موارد_خطة(1،1،1،9007199254740992،"binary-fp64")==لاشيء،"exact integer cap")
+تحقق_موارد(موارد_خطة(1،1،1،1،"fp32")==لاشيء،"precision")
+تحقق_موارد(موارد_خطة(1.0،1،1،1،"binary-fp64")==لاشيء،"float")
+تحقق_موارد(موارد_خطة("1"،1،1،1،"binary-fp64")==لاشيء،"text")
+تحقق_موارد(موارد_خطة(1000000000000،1000000،1،1،"binary-fp64")==لاشيء،"products overflow")
+تحقق_موارد(موارد_خطة(1000000000000،1000،1000،1،"binary-fp64")==لاشيء،"total overflow")
+تحقق_موارد(موارد_خطة(1000000000000،9007،1،0،"binary-fp64")["parameter_row_products_total"]==9007000000000000،"near cap")
+تحقق_موارد(موارد_خطة(1000000000000،9008،1،0،"binary-fp64")==لاشيء،"above cap")
+تحقق_موارد(موارد_خطة(حق،1،1،10،"binary-fp64")==لاشيء،"boolean")
+تحقق_موارد(موارد_خطة([]،1،1،10،"binary-fp64")==لاشيء،"list")
+تحقق_موارد(موارد_خطة(1،1000001،1،1،"binary-fp64")==لاشيء،"row bound")
+تحقق_موارد(موارد_خطة(1،1،1000001،1،"binary-fp64")==لاشيء،"step bound")
+تحقق_موارد(موارد_خطة(1،1،1،0،[]) == لاشيء،"representation type")
+# مصفوفة حتمية من 512 حالة: ميزانية أقل ببايت واحد، مساوية، وفوقها.
+لكل ف في مدى(1،65)
+    اجعل م = ف*15625
+    اجعل صف = (ف%7)+1
+    اجعل جولات = (ف%9)+1
+    لكل بايت في [8،16]
+        اجعل تمثيل = "binary-fp64"
+        إن بايت==16
+            اجعل تمثيل = "sealed-hex-fp64"
+        نهاية
+        اجعل حد = (م*8)*بايت
+        لكل ب في [حد-1،حد،حد+1،حد+8*بايت]
+            اجعل ر = موارد_خطة(م،صف،جولات،ب،تمثيل)
+            تحقق_موارد(ر!=لاشيء،"grid accepted")
+            تحقق_موارد(ر["parameters"]==م و ر["rows_per_update"]==صف و ر["updates"]==جولات و ر["parameter_row_products_total"]==م*صف*جولات،"grid axes")
+            تحقق_موارد(ر["previous_adam_state_bytes"]+ر["new_five_bank_bytes"]==حد و ر["peak_payload_lower_bound_bytes"]==حد،"grid payload")
+            تحقق_موارد(ر["payload_fits_budget"]==(ب>=حد) و ر["max_parameters_by_payload_only"]==ب//(8*بايت) و ليس ر["physical_execution_proven"]،"grid budget")
+            إن ب<حد
+                تحقق_موارد(ر["deficit_lower_bound_bytes"]==1،"grid short")
+            وإلا
+                تحقق_موارد(ر["deficit_lower_bound_bytes"]==0،"grid enough")
+            نهاية
+        نهاية
+    نهاية
+نهاية
+اطبع_سطر "موارد: كل الاختبارات ناجحة (512 حالة شبكية)"

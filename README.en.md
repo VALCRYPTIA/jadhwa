@@ -62,6 +62,7 @@ Numerical result: `[58,64,139,154]`. The portable and native graph entry points 
 | One or four sealed training steps with 64 rows | [Raw-zero audit interface](واجهة_تدريب_صفر_خام.برهان) | [RC23 contract](أدلة/single-zero-audit-training.md) |
 | Streaming inference | [Session service](واجهة_خدمة_جلسة_متدفقة.برهان) | [Historical guide](توثيق/RELEASE_HISTORY.en.md) |
 | Independent expert bank | [Binary bank](واجهة_بنك_ثنائي.برهان) | [1.2.0 contract](أدلة/release-1.2.0.md) |
+| Estimate FP64 payload before allocating resources (planning only) | [Resource preflight](خطة_موارد.برهان) | [Resource contract](توثيق/خطة-موارد-FP64.md) |
 
 ## Documentation and benchmarks
 
