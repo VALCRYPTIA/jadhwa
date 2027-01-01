@@ -63,6 +63,7 @@ Numerical result: `[58,64,139,154]`. The portable and native graph entry points 
 | Streaming inference | [Session service](واجهة_خدمة_جلسة_متدفقة.برهان) | [Historical guide](توثيق/RELEASE_HISTORY.en.md) |
 | Independent expert bank | [Binary bank](واجهة_بنك_ثنائي.برهان) | [1.2.0 contract](أدلة/release-1.2.0.md) |
 | Estimate FP64 payload before allocating resources (planning only) | [Resource preflight](خطة_موارد.برهان) | [Resource contract](توثيق/خطة-موارد-FP64.md) |
+| Balance four connected sectors before execution (planning only) | [Four-sector planner](خطة_قطاعات.برهان) | [Shape contract](توثيق/خطة-قطاعات-رباعية.md) |
 
 ## Documentation and benchmarks
 

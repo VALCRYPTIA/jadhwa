@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "خطة_قطاعات.برهان": "432e750e821f6f82d794fde1593d6028c61e092aa6277eaefa0603fc2e006da7",
+    "اختبار_خطة_قطاعات.برهان": "209450c9b80110fcdef0c21e6b891cff1f709806cd84ee7dd1065bdc6cf26d51",
+    "اختبار_خطة_قطاعات_أصلية.برهان": "a92f5febb6811ca7e9edff597759579c5292e62cd3f06291bfa8bfacaa02cad9",
+    "خطة_قطاعات_محمولة.برهان": "42ed6dbf9f28b34c74c75414c1b0bc32fc9d0a88a00b85e1e0371e0975803a0b"
+  },
+  "builds": [
+    [
+      "portable",
+      "ab1a9f9bfd529724dd678b109f6e31dbb6c5fa6b62548b6ee341767e5de48ad4",
+      "قطاعات: RC66 وحدود و24 حالة تحقق شامل ناجحة"
+    ],
+    [
+      "native",
+      "65d11b93368b3760555bfd3cc5fc1424d5534f9128b6a2db08684f8e53396c1c",
+      "قطاعات: RC66 وحدود و24 حالة تحقق شامل ناجحة"
+    ],
+    [
+      "independent",
+      "65d11b93368b3760555bfd3cc5fc1424d5534f9128b6a2db08684f8e53396c1c",
+      "قطاعات: RC66 وحدود و24 حالة تحقق شامل ناجحة"
+    ],
+    [
+      "cross",
+      "df90a4fffc2f096bdc965b1400ad3f1945340aad415a28b477445c0be843fdd8",
+      "قطاعات: 100 تحقق ضد الحارس الأصلي"
+    ],
+    [
+      "cross-independent",
+      "df90a4fffc2f096bdc965b1400ad3f1945340aad415a28b477445c0be843fdd8",
+      "قطاعات: 100 تحقق ضد الحارس الأصلي"
+    ]
+  ],
+  "example_output": [
+    "[0، 64، 128، 192، 256]",
+    "2085120",
+    "{budget_bytes: 2000000000، bytes_per_value: 16، deficit_lower_bound_bytes: 0، format: JADHWA-RESOURCE-PREFLIGHT-V1، gradient_pair_bytes: 266895360، max_parameters_by_payload_only: 15625000، new_five_bank_bytes: 667238400، parameter_row_products_per_update: 16680960، parameter_row_products_total: 66723840، parameters: 8340480، payload_fits_budget: حق، peak_payload_lower_bound_bytes: 1067581440، physical_execution_proven: باطل، previous_adam_state_bytes: 400343040، representation: sealed-hex-fp64، rows_per_update: 2، updates: 4، weight_bytes: 133447680}"
+  ],
+  "portable_and_native_example_equal": true,
+  "scope": "Shape and resource planning only; no seals or physical execution. Exact min-max partition tested against exhaustive search on 24 small shapes and 100 sector counts against native shape guard on each of two independent native builds."
+}
