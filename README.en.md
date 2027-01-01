@@ -62,6 +62,7 @@ Numerical result: `[58,64,139,154]`. The portable and native graph entry points 
 | Independent expert bank | [Binary bank](واجهة_بنك_ثنائي.برهان) | [1.2.0 contract](أدلة/release-1.2.0.md) |
 | Estimate FP64 payload before allocating resources (planning only) | [Resource preflight](خطة_موارد.برهان) | [Resource contract](توثيق/خطة-موارد-FP64.md) |
 | Balance four connected sectors before execution (planning only) | [Four-sector planner](خطة_قطاعات.برهان) | [Shape contract](توثيق/خطة-قطاعات-رباعية.md) |
+| Assemble a request from trusted W/M/V banks (read-only) | [Request assembler](واجهة_طلب_رباعي.برهان) | [Native assembly contract](توثيق/تجميع-طلب-رباعي.md) |
 
 ## Documentation and benchmarks
 
