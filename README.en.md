@@ -67,6 +67,7 @@ Numerical result: `[58,64,139,154]`. The portable and native graph entry points 
 | Assemble a request from trusted W/M/V banks (read-only) | [Request assembler](واجهة_طلب_رباعي.برهان) | [Native assembly contract](توثيق/تجميع-طلب-رباعي.md) |
 | Assemble large requests with bounded read workers (optional; measured at 8.34M) | [Chunked request assembler](واجهة_طلب_رباعي_مجزأ.برهان) | [Contract and evidence](توثيق/تجميع-طلب-رباعي-مجزأ.md) |
 | Allocation-free initial assembly (optional) | [Initial validation interface](واجهة_طلب_رباعي_فحص_مباشر.برهان) | [Qualification and metrics](توثيق/تجميع-أولي-بلا-تخصيص.md) |
+| One-command isolated initial sealed step (optional) | [Isolated interface](واجهة_خطوة_رباعية_معزولة.برهان) | [Contract and matched evidence](توثيق/خطوة-أولية-معزولة.md) |
 | Generate new deterministic W/M/V banks (optional) | [Native initializer](واجهة_تهيئة_بنوك_رباعية.برهان) | [Initialization contract](توثيق/تهيئة-بنوك-رباعية-أصلية.md) |
 | Resume directly from sealed publication without copying (optional) | [Resume interface](واجهة_استئناف_رباعي.برهان) | [Qualification and contract](توثيق/استئناف-رباعي-مباشر.md) |
 | Allocation-free direct resume validation (optional) | [Direct validation interface](واجهة_استئناف_فحص_مباشر.برهان) | [Qualification and matched metrics](توثيق/استئناف-بلا-تخصيص.md) |
