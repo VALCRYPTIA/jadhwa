@@ -66,6 +66,7 @@ Numerical result: `[58,64,139,154]`. The portable and native graph entry points 
 | Balance four connected sectors before execution (planning only) | [Four-sector planner](خطة_قطاعات.برهان) | [Shape contract](توثيق/خطة-قطاعات-رباعية.md) |
 | Assemble a request from trusted W/M/V banks (read-only) | [Request assembler](واجهة_طلب_رباعي.برهان) | [Native assembly contract](توثيق/تجميع-طلب-رباعي.md) |
 | Assemble large requests with bounded read workers (optional; measured at 8.34M) | [Chunked request assembler](واجهة_طلب_رباعي_مجزأ.برهان) | [Contract and evidence](توثيق/تجميع-طلب-رباعي-مجزأ.md) |
+| Generate new deterministic W/M/V banks (optional) | [Native initializer](واجهة_تهيئة_بنوك_رباعية.برهان) | [Initialization contract](توثيق/تهيئة-بنوك-رباعية-أصلية.md) |
 
 ## Documentation and benchmarks
 
