@@ -1,0 +1,371 @@
+{
+  "qualification": {
+    "fixture_sha256": "6dfb4431ebb5dce573b01743288093422b3da295c3215b06c64324f5e3927707",
+    "layers": 256,
+    "parameters": 8340480,
+    "results": [
+      {
+        "bank_raw_sha256": [
+          "be450e71e96522f4ef711927d5601bf05ff383792fcc8a0f8f8c00556bd58810",
+          "273776a8835ccbe9020da2f260c5919d0b3a4eeb8d1e91be85e942c17ec80310",
+          "bfd7941db0e50599f3dff6f21cc673edcfc2130c0bb06138bbf5ee3442da49fb",
+          "f80cbadfb04bf5f0117d48e92996a740c7e3f627ffbb329d4046e07f47e537c9",
+          "577128a790847f69807ccc87642073af496e0bf359c06fb10c85569935a0e4fb"
+        ],
+        "child_sys_s": 14.188189999999999,
+        "child_user_s": 304.546115,
+        "complete_family_samples": 2093,
+        "complete_samples": 2143,
+        "conditional_WMV": [
+          {
+            "bit_exact": 8340480,
+            "count": 8340480,
+            "max_abs": 0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 8340480,
+            "count": 8340480,
+            "max_abs": 0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 8340480,
+            "count": 8340480,
+            "max_abs": 0,
+            "outside_gate": 0
+          }
+        ],
+        "files": 1280,
+        "first_write_s": 43.489680846,
+        "input_unchanged": true,
+        "kind": "primary",
+        "last_write_s": 187.836024972,
+        "loss_before": 5.19295685089021,
+        "math_G": {
+          "bit_exact": 5482120,
+          "count": 8340480,
+          "max_abs": 3.944304526105059e-31,
+          "outside_gate": 0
+        },
+        "math_W": {
+          "bit_exact": 8324516,
+          "count": 8340480,
+          "max_abs": 1.6155871338926322e-27,
+          "outside_gate": 0
+        },
+        "max_sampled_processes": 5,
+        "next_request_sha256": "ca522eedfe836583b6d03ff14aeb5dead4f75f4d634237f08e28b939f84d86dc",
+        "receipt_sha256": "1b2c269565d665176c80a72ffbf06166dc8a44bbf875af79e47c77f72190b267",
+        "request_sha256": "6dfb4431ebb5dce573b01743288093422b3da295c3215b06c64324f5e3927707",
+        "sample_count": 2178,
+        "sampled_sum_pss_kib": 172039,
+        "sampled_sum_rss_kib": 175704,
+        "seconds": 223.9826182249999,
+        "step": 1
+      },
+      {
+        "bank_raw_sha256": [
+          "be450e71e96522f4ef711927d5601bf05ff383792fcc8a0f8f8c00556bd58810",
+          "273776a8835ccbe9020da2f260c5919d0b3a4eeb8d1e91be85e942c17ec80310",
+          "bfd7941db0e50599f3dff6f21cc673edcfc2130c0bb06138bbf5ee3442da49fb",
+          "f80cbadfb04bf5f0117d48e92996a740c7e3f627ffbb329d4046e07f47e537c9",
+          "577128a790847f69807ccc87642073af496e0bf359c06fb10c85569935a0e4fb"
+        ],
+        "child_sys_s": 13.20878,
+        "child_user_s": 294.43868000000003,
+        "complete_family_samples": 2015,
+        "complete_samples": 2065,
+        "conditional_WMV": [
+          {
+            "bit_exact": 8340480,
+            "count": 8340480,
+            "max_abs": 0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 8340480,
+            "count": 8340480,
+            "max_abs": 0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 8340480,
+            "count": 8340480,
+            "max_abs": 0,
+            "outside_gate": 0
+          }
+        ],
+        "files": 1280,
+        "first_write_s": 40.367891882,
+        "input_unchanged": true,
+        "kind": "independent",
+        "last_write_s": 180.470496578,
+        "loss_before": 5.19295685089021,
+        "math_G": {
+          "bit_exact": 5482120,
+          "count": 8340480,
+          "max_abs": 3.944304526105059e-31,
+          "outside_gate": 0
+        },
+        "math_W": {
+          "bit_exact": 8324516,
+          "count": 8340480,
+          "max_abs": 1.6155871338926322e-27,
+          "outside_gate": 0
+        },
+        "max_sampled_processes": 5,
+        "next_request_sha256": "ca522eedfe836583b6d03ff14aeb5dead4f75f4d634237f08e28b939f84d86dc",
+        "receipt_sha256": "1b2c269565d665176c80a72ffbf06166dc8a44bbf875af79e47c77f72190b267",
+        "request_sha256": "6dfb4431ebb5dce573b01743288093422b3da295c3215b06c64324f5e3927707",
+        "sample_count": 2095,
+        "sampled_sum_pss_kib": 158999,
+        "sampled_sum_rss_kib": 162664,
+        "seconds": 216.3706031469992,
+        "step": 1
+      },
+      {
+        "bank_raw_sha256": [
+          "d88b510c37c529e561214a05d368a59482248fa7454b5bb31e35d4507c65b5fe",
+          "da60c11e7d89ccefdcbd57daa9e91dc1e7e7f97d7a1c3dd4597dc275eb17644e",
+          "4c2e77047d16cd24aaa615561ef1936f8f283e9a85f54ddb891300a1c9c6f3ee",
+          "ab6e25a16d65ae30f6f2445af1ac3772a86e5bfcef7dcb569bb70ac9b8fb59b3",
+          "b5ca5729cabe40721f97c9b88d3c68e60c7b4216fdcd3c6aaf0b1f7950925c17"
+        ],
+        "child_sys_s": 12.566531999999999,
+        "child_user_s": 295.458491,
+        "complete_family_samples": 2059,
+        "complete_samples": 2107,
+        "conditional_WMV": [
+          {
+            "bit_exact": 8340480,
+            "count": 8340480,
+            "max_abs": 0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 8340480,
+            "count": 8340480,
+            "max_abs": 0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 8340480,
+            "count": 8340480,
+            "max_abs": 0,
+            "outside_gate": 0
+          }
+        ],
+        "files": 1280,
+        "first_write_s": 42.433191606,
+        "input_unchanged": true,
+        "kind": "independent",
+        "last_write_s": 185.267598952,
+        "loss_before": 5.184849675320938,
+        "math_G": {
+          "bit_exact": 8340480,
+          "count": 8340480,
+          "max_abs": 0,
+          "outside_gate": 0
+        },
+        "math_W": {
+          "bit_exact": 8340480,
+          "count": 8340480,
+          "max_abs": 0,
+          "outside_gate": 0
+        },
+        "max_sampled_processes": 5,
+        "next_request_sha256": "81b1eebd8f32d705d4bb12ab64e53c01155390a7e06b654b41f73fe43a2348e8",
+        "receipt_sha256": "4973c2a3ea1a711ca92810e0d45c9080d6ac63dd530022eb3e85d0f8d0ecae65",
+        "request_sha256": "ca522eedfe836583b6d03ff14aeb5dead4f75f4d634237f08e28b939f84d86dc",
+        "sample_count": 2125,
+        "sampled_sum_pss_kib": 174140,
+        "sampled_sum_rss_kib": 177680,
+        "seconds": 218.2239345909984,
+        "step": 2
+      },
+      {
+        "bank_raw_sha256": [
+          "d88b510c37c529e561214a05d368a59482248fa7454b5bb31e35d4507c65b5fe",
+          "da60c11e7d89ccefdcbd57daa9e91dc1e7e7f97d7a1c3dd4597dc275eb17644e",
+          "4c2e77047d16cd24aaa615561ef1936f8f283e9a85f54ddb891300a1c9c6f3ee",
+          "ab6e25a16d65ae30f6f2445af1ac3772a86e5bfcef7dcb569bb70ac9b8fb59b3",
+          "b5ca5729cabe40721f97c9b88d3c68e60c7b4216fdcd3c6aaf0b1f7950925c17"
+        ],
+        "child_sys_s": 14.978833999999999,
+        "child_user_s": 306.6505609999999,
+        "complete_family_samples": 2175,
+        "complete_samples": 2223,
+        "conditional_WMV": [
+          {
+            "bit_exact": 8340480,
+            "count": 8340480,
+            "max_abs": 0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 8340480,
+            "count": 8340480,
+            "max_abs": 0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 8340480,
+            "count": 8340480,
+            "max_abs": 0,
+            "outside_gate": 0
+          }
+        ],
+        "files": 1280,
+        "first_write_s": 45.193458109,
+        "input_unchanged": true,
+        "kind": "primary",
+        "last_write_s": 196.467780976,
+        "loss_before": 5.184849675320938,
+        "math_G": {
+          "bit_exact": 8340480,
+          "count": 8340480,
+          "max_abs": 0,
+          "outside_gate": 0
+        },
+        "math_W": {
+          "bit_exact": 8340480,
+          "count": 8340480,
+          "max_abs": 0,
+          "outside_gate": 0
+        },
+        "max_sampled_processes": 5,
+        "next_request_sha256": "81b1eebd8f32d705d4bb12ab64e53c01155390a7e06b654b41f73fe43a2348e8",
+        "receipt_sha256": "4973c2a3ea1a711ca92810e0d45c9080d6ac63dd530022eb3e85d0f8d0ecae65",
+        "request_sha256": "ca522eedfe836583b6d03ff14aeb5dead4f75f4d634237f08e28b939f84d86dc",
+        "sample_count": 2235,
+        "sampled_sum_pss_kib": 174155,
+        "sampled_sum_rss_kib": 177820,
+        "seconds": 230.04975638299948,
+        "step": 2
+      }
+    ],
+    "rows": 2,
+    "scope": "Two successive updates on actual 8.34M independently initialized native Burhan banks, exact assembler and coordinator on independent seed builds, Decimal80/160 and conditional actual gradient pair. New deterministic fixture not historical RC66. CPU0–3; no new accelerator claims."
+  },
+  "numpy": {
+    "framework": "numpy",
+    "version": "2.3.5",
+    "parameters": 8340480,
+    "rows": 2,
+    "layers": 256,
+    "setup_seconds": 1.7014380359978531,
+    "initialization_seconds": 0.16302856099719065,
+    "steps": [
+      {
+        "step": 1,
+        "seconds": 0.6352752390012029,
+        "loss_before": 5.19295685089021,
+        "differences_vs_replayed_jadhwa": {
+          "G": {
+            "count": 8340480,
+            "bit_exact": 56455,
+            "max_abs": 7.216449660063518e-16,
+            "outside_gate": 3112,
+            "sha256": "66c1445efedd296297ec937e477028313747df1c12fa727e57a2b07170951ebb"
+          },
+          "W": {
+            "count": 8340480,
+            "bit_exact": 856120,
+            "max_abs": 2.3108923524969458e-14,
+            "outside_gate": 6961990,
+            "sha256": "56f752dc905d983867acc44761c2ac9ba85ef0d0623f2709be07a89477f018f5"
+          },
+          "M": {
+            "count": 8340480,
+            "bit_exact": 56243,
+            "max_abs": 6.938893903907228e-17,
+            "outside_gate": 195,
+            "sha256": "157f69c294a4945ca874e7f117e0406c50c0ecd6d9e90c56c94c629516f1d48f"
+          },
+          "V": {
+            "count": 8340480,
+            "bit_exact": 52753,
+            "max_abs": 3.7947076036992655e-19,
+            "outside_gate": 0,
+            "sha256": "d185ef2ca10c72078d59583e56e921ecdc3eaf43b4b2b2a5ec0174f9e945f9af"
+          }
+        }
+      },
+      {
+        "step": 2,
+        "seconds": 0.6921632119992864,
+        "loss_before": 5.184849675321891,
+        "differences_vs_replayed_jadhwa": {
+          "G": {
+            "count": 8340480,
+            "bit_exact": 189,
+            "max_abs": 3.170359808013501e-12,
+            "outside_gate": 8334195,
+            "sha256": "e1acad5d9c5b0bbe0214f985b7df2de6858d562cdb028e82b6cf8530d4dbee40"
+          },
+          "W": {
+            "count": 8340480,
+            "bit_exact": 1293,
+            "max_abs": 2.3109986146963024e-14,
+            "outside_gate": 8329991,
+            "sha256": "a8937057d04d7065473b0b8c694940358c5a44bac4d6625c077dce2f369433fa"
+          },
+          "M": {
+            "count": 8340480,
+            "bit_exact": 1,
+            "max_abs": 3.170345930225693e-13,
+            "outside_gate": 8330982,
+            "sha256": "a1572ffe8cc7a4221a43a7130b148e1b9f66a1791fee1f1e0dc06b36549d2673"
+          },
+          "V": {
+            "count": 8340480,
+            "bit_exact": 220,
+            "max_abs": 1.6882721891493813e-16,
+            "outside_gate": 2346,
+            "sha256": "3f2f2a30b565b439287a6945a4b89adfc4a65891073086bbc3932b74c201ce3d"
+          }
+        }
+      }
+    ],
+    "scope": "Two consecutive natural FP64 in-memory updates starting from identical fresh fixture, keeping own moments and previous weights; no sealed publication/audit contract. JIT first-call inclusive, second actual step warm; verification excluded. TensorFlow AdamW epsilon convention differs."
+  },
+  "numpy_sampling": {
+    "returncode": 0,
+    "process_wall_seconds": 41.65089811500002,
+    "phase_samples": {
+      "compute_first": {
+        "sample_count": 12,
+        "max_sampled_sum_pss_kib": 782719,
+        "max_sampled_sum_rss_kib": 787844
+      },
+      "compute_second": {
+        "sample_count": 14,
+        "max_sampled_sum_pss_kib": 807347,
+        "max_sampled_sum_rss_kib": 812472
+      },
+      "done": {
+        "sample_count": 1,
+        "max_sampled_sum_pss_kib": 43725,
+        "max_sampled_sum_rss_kib": 48852
+      },
+      "setup": {
+        "sample_count": 35,
+        "max_sampled_sum_pss_kib": 339064,
+        "max_sampled_sum_rss_kib": 344180
+      },
+      "startup": {
+        "sample_count": 3,
+        "max_sampled_sum_pss_kib": 12028,
+        "max_sampled_sum_rss_kib": 14956
+      },
+      "verification": {
+        "sample_count": 668,
+        "max_sampled_sum_pss_kib": 1020895,
+        "max_sampled_sum_rss_kib": 1026020
+      }
+    },
+    "limits": "PSS samples; independent in-memory compute, no audit contract."
+  },
+  "scope": "Four actual executions, two successive updates per independently built native initializer/assembler/coordinator path; fresh deterministic fixture. All raw banks, request seals, and receipts agree between builds. No performance claim for equal audit contracts; no release version change."
+}
