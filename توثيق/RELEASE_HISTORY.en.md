@@ -2,6 +2,10 @@
 
 [Current README](../README.en.md) · [Changelog](../CHANGELOG.md)
 
+## 2.0.0-rc.66 operational candidate (historical)
+
+8,340,480 independent connected parameters, 256 layers, two rows, four actual consecutive updates in two independent builds, LR 0.0001; G/W and conditional moments bit-exact in the historical fixture. 66,723,840 parameter-row products is not an independent parameter count. [RC66 guide](../أدلة/release-2.0.0-rc.66.md) · [PyTorch/JAX comparison](مقارنة-أربع-خطوات-رباعية.md). Frozen branch preserved.
+
 ## 2.0.0-rc.65 operational candidate (historical)
 
 **8,340,480 independent connected parameters | two distinct physical rows per update | 16,680,960 parameter-row products per update.** Three actual consecutive updates across 256 layers and four sectors at LR 0.02; gradients, weights and conditional moments were bit-exact against the mathematical reference in two independent builds. The 50,042,880 products across three updates are not independent parameters. The fourth update on this high-rate trajectory failed closed without publication. [Release guide](../أدلة/release-2.0.0-rc.65.md) · [Actual PyTorch and JAX comparison](../توثيق/مقارنة-ثلاث-خطوات-رباعية.md).
