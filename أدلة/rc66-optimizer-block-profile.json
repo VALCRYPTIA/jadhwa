@@ -1,0 +1,1233 @@
+{
+  "scope": "Diagnostic subprocess markers, single CPU core, exact actual layer optimizer state and high/low gradient from two earlier sealed 521280-parameter updates. Four layers from each step, 32580 independent parameters per layer. Excludes reverse gradient construction, review/persistence, scheduling. Marker wall-time includes pipe/observer and is not whole-step speed.",
+  "results": [
+    {
+      "step": 1,
+      "sector": 0,
+      "layer": 0,
+      "parameters": 32580,
+      "sha256": [
+        "edba22768f151e369f4845c62b5b638157d9b6108ed5bd4738325ce4f029d65b",
+        "feb8b1500904893cf0eb2921f524a144ae6b4c1330bbadeb492a8b93e6a21320",
+        "286b4c68c51630aa750d1b2f2738928659e6bb9de2a851c3f36362cf99bb4516"
+      ],
+      "phases": {
+        "start": 0.002420182,
+        "read-state": 0.047249377,
+        "read-grad": 0.032642767,
+        "gradient-split": 0.004953636,
+        "slice": 0.015189392,
+        "optimizer": 0.175910506,
+        "encode": 0.033094259,
+        "hash": 0.013993235
+      },
+      "markers": [
+        [
+          "start",
+          2420182
+        ],
+        [
+          "read-state",
+          49669559
+        ],
+        [
+          "read-grad",
+          82312326
+        ],
+        [
+          "gradient-split",
+          87265962
+        ],
+        [
+          "slice",
+          88963693
+        ],
+        [
+          "optimizer",
+          109073628
+        ],
+        [
+          "encode",
+          111918942
+        ],
+        [
+          "slice",
+          113577358
+        ],
+        [
+          "optimizer",
+          133672619
+        ],
+        [
+          "encode",
+          136389787
+        ],
+        [
+          "slice",
+          137967806
+        ],
+        [
+          "optimizer",
+          158578177
+        ],
+        [
+          "encode",
+          161915970
+        ],
+        [
+          "slice",
+          165767238
+        ],
+        [
+          "optimizer",
+          192353085
+        ],
+        [
+          "encode",
+          196515889
+        ],
+        [
+          "slice",
+          197302387
+        ],
+        [
+          "optimizer",
+          217920981
+        ],
+        [
+          "encode",
+          221121617
+        ],
+        [
+          "slice",
+          222482942
+        ],
+        [
+          "optimizer",
+          243949868
+        ],
+        [
+          "encode",
+          247510697
+        ],
+        [
+          "slice",
+          248652736
+        ],
+        [
+          "optimizer",
+          270893381
+        ],
+        [
+          "encode",
+          277267726
+        ],
+        [
+          "slice",
+          280381822
+        ],
+        [
+          "optimizer",
+          304564749
+        ],
+        [
+          "encode",
+          311460119
+        ],
+        [
+          "hash",
+          325453354
+        ],
+        [
+          "edba22768f151e369f4845c62b5b638157d9b6108ed5bd4738325ce4f029d65b",
+          325461042
+        ],
+        [
+          "feb8b1500904893cf0eb2921f524a144ae6b4c1330bbadeb492a8b93e6a21320",
+          325461600
+        ],
+        [
+          "286b4c68c51630aa750d1b2f2738928659e6bb9de2a851c3f36362cf99bb4516",
+          325462572
+        ]
+      ],
+      "seconds": 0.325453354
+    },
+    {
+      "step": 1,
+      "sector": 1,
+      "layer": 3,
+      "parameters": 32580,
+      "sha256": [
+        "aed89b8d635fb4b492990158c949b210c85747486f76fd522c8236c593c2e13e",
+        "feb15ec4fb69b8aa22d32614565a4c0686c4a4eda2e02d83067243c4c0f070a9",
+        "b6d92fac301754261cd1c0b0224d35ebd007175521ea04f9c6c6538334239234"
+      ],
+      "phases": {
+        "start": 0.003784519,
+        "read-state": 0.045703094,
+        "read-grad": 0.041627257,
+        "gradient-split": 0.004318405,
+        "slice": 0.012479003999999998,
+        "optimizer": 0.166551015,
+        "encode": 0.025283687000000003,
+        "hash": 0.010245058
+      },
+      "markers": [
+        [
+          "start",
+          3784519
+        ],
+        [
+          "read-state",
+          49487613
+        ],
+        [
+          "read-grad",
+          91114870
+        ],
+        [
+          "gradient-split",
+          95433275
+        ],
+        [
+          "slice",
+          97120380
+        ],
+        [
+          "optimizer",
+          117731503
+        ],
+        [
+          "encode",
+          120354778
+        ],
+        [
+          "slice",
+          121416857
+        ],
+        [
+          "optimizer",
+          141202801
+        ],
+        [
+          "encode",
+          144259499
+        ],
+        [
+          "slice",
+          145835276
+        ],
+        [
+          "optimizer",
+          167530544
+        ],
+        [
+          "encode",
+          170557368
+        ],
+        [
+          "slice",
+          172116645
+        ],
+        [
+          "optimizer",
+          195136258
+        ],
+        [
+          "encode",
+          198805687
+        ],
+        [
+          "slice",
+          199956287
+        ],
+        [
+          "optimizer",
+          221338658
+        ],
+        [
+          "encode",
+          224836452
+        ],
+        [
+          "slice",
+          226321470
+        ],
+        [
+          "optimizer",
+          245668610
+        ],
+        [
+          "encode",
+          248428017
+        ],
+        [
+          "slice",
+          249834860
+        ],
+        [
+          "optimizer",
+          272883934
+        ],
+        [
+          "encode",
+          276191164
+        ],
+        [
+          "slice",
+          278743469
+        ],
+        [
+          "optimizer",
+          296403951
+        ],
+        [
+          "encode",
+          299746981
+        ],
+        [
+          "hash",
+          309992039
+        ],
+        [
+          "aed89b8d635fb4b492990158c949b210c85747486f76fd522c8236c593c2e13e",
+          309995390
+        ],
+        [
+          "feb15ec4fb69b8aa22d32614565a4c0686c4a4eda2e02d83067243c4c0f070a9",
+          309996740
+        ],
+        [
+          "b6d92fac301754261cd1c0b0224d35ebd007175521ea04f9c6c6538334239234",
+          309997545
+        ]
+      ],
+      "seconds": 0.309992039
+    },
+    {
+      "step": 1,
+      "sector": 2,
+      "layer": 0,
+      "parameters": 32580,
+      "sha256": [
+        "978438de0e2f0e3bf332350a25f9e09ba5424aa95c0445fa1a56b79e247b8cb0",
+        "98247bffe8748f0bd2dc4e4ecde11e48e66b760fdd6a20d5e623ef37026547bd",
+        "add3c3b92edea81a7d2b74618fdc66c27cb6f3247cafe4d4b502118ac41b9d2f"
+      ],
+      "phases": {
+        "start": 0.003138066,
+        "read-state": 0.057319804,
+        "read-grad": 0.034362361,
+        "gradient-split": 0.003389223,
+        "slice": 0.013758709,
+        "optimizer": 0.173832224,
+        "encode": 0.026831805,
+        "hash": 0.009998446
+      },
+      "markers": [
+        [
+          "start",
+          3138066
+        ],
+        [
+          "read-state",
+          60457870
+        ],
+        [
+          "read-grad",
+          94820231
+        ],
+        [
+          "gradient-split",
+          98209454
+        ],
+        [
+          "slice",
+          99485254
+        ],
+        [
+          "optimizer",
+          118698417
+        ],
+        [
+          "encode",
+          121663167
+        ],
+        [
+          "slice",
+          123447998
+        ],
+        [
+          "optimizer",
+          143699096
+        ],
+        [
+          "encode",
+          146231275
+        ],
+        [
+          "slice",
+          147435784
+        ],
+        [
+          "optimizer",
+          167337236
+        ],
+        [
+          "encode",
+          170636880
+        ],
+        [
+          "slice",
+          172106738
+        ],
+        [
+          "optimizer",
+          192190256
+        ],
+        [
+          "encode",
+          194931158
+        ],
+        [
+          "slice",
+          195956848
+        ],
+        [
+          "optimizer",
+          224249682
+        ],
+        [
+          "encode",
+          228487518
+        ],
+        [
+          "slice",
+          231303032
+        ],
+        [
+          "optimizer",
+          255947432
+        ],
+        [
+          "encode",
+          259016871
+        ],
+        [
+          "slice",
+          260433199
+        ],
+        [
+          "optimizer",
+          281242777
+        ],
+        [
+          "encode",
+          284912850
+        ],
+        [
+          "slice",
+          287679029
+        ],
+        [
+          "optimizer",
+          308315210
+        ],
+        [
+          "encode",
+          312632192
+        ],
+        [
+          "hash",
+          322630638
+        ],
+        [
+          "978438de0e2f0e3bf332350a25f9e09ba5424aa95c0445fa1a56b79e247b8cb0",
+          322635697
+        ],
+        [
+          "98247bffe8748f0bd2dc4e4ecde11e48e66b760fdd6a20d5e623ef37026547bd",
+          322636415
+        ],
+        [
+          "add3c3b92edea81a7d2b74618fdc66c27cb6f3247cafe4d4b502118ac41b9d2f",
+          322637061
+        ]
+      ],
+      "seconds": 0.322630638
+    },
+    {
+      "step": 1,
+      "sector": 3,
+      "layer": 3,
+      "parameters": 32580,
+      "sha256": [
+        "cf714f7d9fb3061de18756f0c1f595deb0316109ab09300fd66e17fa815c1b01",
+        "a4eaa54391e6b9b9bcd44c3b2be9ed5e3ce97207fcfc466a6686cd6ec3e17d72",
+        "99db677aee8bc28264e7a67f7238c3e1f0f912ab6704f84690574257347977da"
+      ],
+      "phases": {
+        "start": 0.002680993,
+        "read-state": 0.065218899,
+        "read-grad": 0.033744897,
+        "gradient-split": 0.004718668,
+        "slice": 0.014743102000000001,
+        "optimizer": 0.16847671,
+        "encode": 0.029486892,
+        "hash": 0.01346458
+      },
+      "markers": [
+        [
+          "start",
+          2680993
+        ],
+        [
+          "read-state",
+          67899892
+        ],
+        [
+          "read-grad",
+          101644789
+        ],
+        [
+          "gradient-split",
+          106363457
+        ],
+        [
+          "slice",
+          107772910
+        ],
+        [
+          "optimizer",
+          129433516
+        ],
+        [
+          "encode",
+          133871913
+        ],
+        [
+          "slice",
+          135775672
+        ],
+        [
+          "optimizer",
+          159507947
+        ],
+        [
+          "encode",
+          162490366
+        ],
+        [
+          "slice",
+          163660968
+        ],
+        [
+          "optimizer",
+          184622873
+        ],
+        [
+          "encode",
+          187954402
+        ],
+        [
+          "slice",
+          189868112
+        ],
+        [
+          "optimizer",
+          210618799
+        ],
+        [
+          "encode",
+          213696889
+        ],
+        [
+          "slice",
+          215147420
+        ],
+        [
+          "optimizer",
+          237613497
+        ],
+        [
+          "encode",
+          241305255
+        ],
+        [
+          "slice",
+          242544724
+        ],
+        [
+          "optimizer",
+          259839129
+        ],
+        [
+          "encode",
+          263265044
+        ],
+        [
+          "slice",
+          265106014
+        ],
+        [
+          "optimizer",
+          287743117
+        ],
+        [
+          "encode",
+          292095435
+        ],
+        [
+          "slice",
+          295910043
+        ],
+        [
+          "optimizer",
+          314883695
+        ],
+        [
+          "encode",
+          319070161
+        ],
+        [
+          "hash",
+          332534741
+        ],
+        [
+          "cf714f7d9fb3061de18756f0c1f595deb0316109ab09300fd66e17fa815c1b01",
+          332589044
+        ],
+        [
+          "a4eaa54391e6b9b9bcd44c3b2be9ed5e3ce97207fcfc466a6686cd6ec3e17d72",
+          332590129
+        ],
+        [
+          "99db677aee8bc28264e7a67f7238c3e1f0f912ab6704f84690574257347977da",
+          332590767
+        ]
+      ],
+      "seconds": 0.332534741
+    },
+    {
+      "step": 2,
+      "sector": 0,
+      "layer": 0,
+      "parameters": 32580,
+      "sha256": [
+        "996dd27f5acace576cf39446b60b49c348bd7ee36795f1fa30af6a0ff8ca0543",
+        "6d1ac777042a767ec126ab9cb6d43adf5392455df2603eae285634b1d88067cd",
+        "e7074b87f538dec0446a7c44977e0e313c8b2fdb11b72775ab3a5accf7e70433"
+      ],
+      "phases": {
+        "start": 0.003583746,
+        "read-state": 0.057233618,
+        "read-grad": 0.032777455,
+        "gradient-split": 0.003488125,
+        "slice": 0.016022678,
+        "optimizer": 0.20072250300000002,
+        "encode": 0.024915027999999995,
+        "hash": 0.011892272
+      },
+      "markers": [
+        [
+          "start",
+          3583746
+        ],
+        [
+          "read-state",
+          60817364
+        ],
+        [
+          "read-grad",
+          93594819
+        ],
+        [
+          "gradient-split",
+          97082944
+        ],
+        [
+          "slice",
+          98188281
+        ],
+        [
+          "optimizer",
+          121880723
+        ],
+        [
+          "encode",
+          124454886
+        ],
+        [
+          "slice",
+          127557368
+        ],
+        [
+          "optimizer",
+          156358281
+        ],
+        [
+          "encode",
+          159373283
+        ],
+        [
+          "slice",
+          160772368
+        ],
+        [
+          "optimizer",
+          185098671
+        ],
+        [
+          "encode",
+          187747322
+        ],
+        [
+          "slice",
+          188990941
+        ],
+        [
+          "optimizer",
+          210280357
+        ],
+        [
+          "encode",
+          213289619
+        ],
+        [
+          "slice",
+          214416022
+        ],
+        [
+          "optimizer",
+          238027211
+        ],
+        [
+          "encode",
+          241347027
+        ],
+        [
+          "slice",
+          242929234
+        ],
+        [
+          "optimizer",
+          266608908
+        ],
+        [
+          "encode",
+          269995353
+        ],
+        [
+          "slice",
+          272001631
+        ],
+        [
+          "optimizer",
+          302674758
+        ],
+        [
+          "encode",
+          306589818
+        ],
+        [
+          "slice",
+          311047085
+        ],
+        [
+          "optimizer",
+          335696524
+        ],
+        [
+          "encode",
+          338743153
+        ],
+        [
+          "hash",
+          350635425
+        ],
+        [
+          "996dd27f5acace576cf39446b60b49c348bd7ee36795f1fa30af6a0ff8ca0543",
+          350640979
+        ],
+        [
+          "6d1ac777042a767ec126ab9cb6d43adf5392455df2603eae285634b1d88067cd",
+          350641840
+        ],
+        [
+          "e7074b87f538dec0446a7c44977e0e313c8b2fdb11b72775ab3a5accf7e70433",
+          350752946
+        ]
+      ],
+      "seconds": 0.350635425
+    },
+    {
+      "step": 2,
+      "sector": 1,
+      "layer": 3,
+      "parameters": 32580,
+      "sha256": [
+        "f0871bab1e6b15d590409d7c87762b551b6abf9b5c9b17de821b7de3465126a8",
+        "f690ea18caecef9000eeec093649b39b5c54794ec90e2ccb05b28d8565740a66",
+        "71d42bb82d6b18a084528c1998bc12e6cf6e47ed0881a9632cf80cd189251923"
+      ],
+      "phases": {
+        "start": 0.004038505,
+        "read-state": 0.048453985,
+        "read-grad": 0.035044644,
+        "gradient-split": 0.003585439,
+        "slice": 0.015349768,
+        "optimizer": 0.185763713,
+        "encode": 0.025832011000000002,
+        "hash": 0.013439987
+      },
+      "markers": [
+        [
+          "start",
+          4038505
+        ],
+        [
+          "read-state",
+          52492490
+        ],
+        [
+          "read-grad",
+          87537134
+        ],
+        [
+          "gradient-split",
+          91122573
+        ],
+        [
+          "slice",
+          92393595
+        ],
+        [
+          "optimizer",
+          114675859
+        ],
+        [
+          "encode",
+          117203450
+        ],
+        [
+          "slice",
+          118389723
+        ],
+        [
+          "optimizer",
+          140706016
+        ],
+        [
+          "encode",
+          143476898
+        ],
+        [
+          "slice",
+          148023411
+        ],
+        [
+          "optimizer",
+          176882912
+        ],
+        [
+          "encode",
+          180975854
+        ],
+        [
+          "slice",
+          182348299
+        ],
+        [
+          "optimizer",
+          206429069
+        ],
+        [
+          "encode",
+          209061029
+        ],
+        [
+          "slice",
+          210314874
+        ],
+        [
+          "optimizer",
+          233000801
+        ],
+        [
+          "encode",
+          236161406
+        ],
+        [
+          "slice",
+          237203991
+        ],
+        [
+          "optimizer",
+          258593141
+        ],
+        [
+          "encode",
+          261597126
+        ],
+        [
+          "slice",
+          262990121
+        ],
+        [
+          "optimizer",
+          285550421
+        ],
+        [
+          "encode",
+          289247907
+        ],
+        [
+          "slice",
+          292531997
+        ],
+        [
+          "optimizer",
+          314121505
+        ],
+        [
+          "encode",
+          318068065
+        ],
+        [
+          "hash",
+          331508052
+        ],
+        [
+          "f0871bab1e6b15d590409d7c87762b551b6abf9b5c9b17de821b7de3465126a8",
+          331514591
+        ],
+        [
+          "f690ea18caecef9000eeec093649b39b5c54794ec90e2ccb05b28d8565740a66",
+          331515474
+        ],
+        [
+          "71d42bb82d6b18a084528c1998bc12e6cf6e47ed0881a9632cf80cd189251923",
+          331522379
+        ]
+      ],
+      "seconds": 0.331508052
+    },
+    {
+      "step": 2,
+      "sector": 2,
+      "layer": 0,
+      "parameters": 32580,
+      "sha256": [
+        "4505aec3fbc1fb87c7db93ecdef9fdc55727a3ffae00075b5e9d8452bb770b36",
+        "9401dc1561a00bd49d8743898580163ac752b1ecc7207e43fcde8ab17d36a442",
+        "f335cc84159201012f504d7a7363e48fce805fecfa924aeaba9a5b9ba2c630c1"
+      ],
+      "phases": {
+        "start": 0.004417439,
+        "read-state": 0.054930867,
+        "read-grad": 0.035388333,
+        "gradient-split": 0.003830535,
+        "slice": 0.012427065000000001,
+        "optimizer": 0.191547221,
+        "encode": 0.024079453000000004,
+        "hash": 0.011842907
+      },
+      "markers": [
+        [
+          "start",
+          4417439
+        ],
+        [
+          "read-state",
+          59348306
+        ],
+        [
+          "read-grad",
+          94736639
+        ],
+        [
+          "gradient-split",
+          98567174
+        ],
+        [
+          "slice",
+          99789087
+        ],
+        [
+          "optimizer",
+          122221294
+        ],
+        [
+          "encode",
+          124547742
+        ],
+        [
+          "slice",
+          125865231
+        ],
+        [
+          "optimizer",
+          151890326
+        ],
+        [
+          "encode",
+          154663445
+        ],
+        [
+          "slice",
+          156167785
+        ],
+        [
+          "optimizer",
+          177938044
+        ],
+        [
+          "encode",
+          181025737
+        ],
+        [
+          "slice",
+          182197246
+        ],
+        [
+          "optimizer",
+          206994836
+        ],
+        [
+          "encode",
+          210360717
+        ],
+        [
+          "slice",
+          211479288
+        ],
+        [
+          "optimizer",
+          234225718
+        ],
+        [
+          "encode",
+          237401608
+        ],
+        [
+          "slice",
+          238481941
+        ],
+        [
+          "optimizer",
+          263009732
+        ],
+        [
+          "encode",
+          265787326
+        ],
+        [
+          "slice",
+          266950921
+        ],
+        [
+          "optimizer",
+          289872193
+        ],
+        [
+          "encode",
+          292709901
+        ],
+        [
+          "slice",
+          296559216
+        ],
+        [
+          "optimizer",
+          322885793
+        ],
+        [
+          "encode",
+          326620913
+        ],
+        [
+          "hash",
+          338463820
+        ],
+        [
+          "4505aec3fbc1fb87c7db93ecdef9fdc55727a3ffae00075b5e9d8452bb770b36",
+          338470148
+        ],
+        [
+          "9401dc1561a00bd49d8743898580163ac752b1ecc7207e43fcde8ab17d36a442",
+          338470857
+        ],
+        [
+          "f335cc84159201012f504d7a7363e48fce805fecfa924aeaba9a5b9ba2c630c1",
+          338471476
+        ]
+      ],
+      "seconds": 0.33846382
+    },
+    {
+      "step": 2,
+      "sector": 3,
+      "layer": 3,
+      "parameters": 32580,
+      "sha256": [
+        "beb2ceb4115e646af9a07db3b7e3f8dc24b185cd7f939624a3ed353700fc9b1d",
+        "9a9e60cef9133c42402505e90318c373b4696ea4c123dd604253c2dfa82db73e",
+        "5287a96f2b042afaeb191ad037eb8f6c0a0c54653e181efc6d3274e19f60ac24"
+      ],
+      "phases": {
+        "start": 0.003211001,
+        "read-state": 0.049340992,
+        "read-grad": 0.034205275,
+        "gradient-split": 0.00426607,
+        "slice": 0.012828284,
+        "optimizer": 0.200382164,
+        "encode": 0.024805012,
+        "hash": 0.011847951
+      },
+      "markers": [
+        [
+          "start",
+          3211001
+        ],
+        [
+          "read-state",
+          52551993
+        ],
+        [
+          "read-grad",
+          86757268
+        ],
+        [
+          "gradient-split",
+          91023338
+        ],
+        [
+          "slice",
+          92465898
+        ],
+        [
+          "optimizer",
+          115521786
+        ],
+        [
+          "encode",
+          117819665
+        ],
+        [
+          "slice",
+          118926821
+        ],
+        [
+          "optimizer",
+          145053354
+        ],
+        [
+          "encode",
+          148319328
+        ],
+        [
+          "slice",
+          149517787
+        ],
+        [
+          "optimizer",
+          172658310
+        ],
+        [
+          "encode",
+          175581264
+        ],
+        [
+          "slice",
+          176986282
+        ],
+        [
+          "optimizer",
+          207813638
+        ],
+        [
+          "encode",
+          210981771
+        ],
+        [
+          "slice",
+          212043974
+        ],
+        [
+          "optimizer",
+          239086117
+        ],
+        [
+          "encode",
+          243109676
+        ],
+        [
+          "slice",
+          244355154
+        ],
+        [
+          "optimizer",
+          267564525
+        ],
+        [
+          "encode",
+          270911329
+        ],
+        [
+          "slice",
+          272267622
+        ],
+        [
+          "optimizer",
+          297300825
+        ],
+        [
+          "encode",
+          299804237
+        ],
+        [
+          "slice",
+          303815354
+        ],
+        [
+          "optimizer",
+          325762501
+        ],
+        [
+          "encode",
+          329038798
+        ],
+        [
+          "hash",
+          340886749
+        ],
+        [
+          "beb2ceb4115e646af9a07db3b7e3f8dc24b185cd7f939624a3ed353700fc9b1d",
+          340891863
+        ],
+        [
+          "9a9e60cef9133c42402505e90318c373b4696ea4c123dd604253c2dfa82db73e",
+          340892803
+        ],
+        [
+          "5287a96f2b042afaeb191ad037eb8f6c0a0c54653e181efc6d3274e19f60ac24",
+          340893577
+        ]
+      ],
+      "seconds": 0.340886749
+    }
+  ],
+  "median_seconds": 0.3320213965,
+  "median_phase_fraction": {
+    "start": 0.00997360789,
+    "read_state": 0.15486388553,
+    "read_grad": 0.1030167714,
+    "gradient_split": 0.01191601949,
+    "slice": 0.04349045642,
+    "optimizer": 0.55043435037,
+    "encode": 0.07974255045,
+    "hash": 0.03487321929
+  },
+  "assertion": "24 output W/M/V SHA256 exact against previous sealed banks; no production or runtime changes."
+}
