@@ -1,0 +1,31 @@
+{
+  "sources": {
+    "خطة_موارد.برهان": "65be4807c76b5345cec78dc46e81901915405c3ed992dddb99a97c47a2975398",
+    "اختبار_خطة_موارد.برهان": "c11c7a5d5af99f5b8035ab248953dc8002d6e7b6c6087b43fca37cd45cf070e1",
+    "خطة_موارد_تريليون.برهان": "4770e3b212f73fa336d387d06e31d573acf7ec68eccc0ad67d4f91494247664a"
+  },
+  "builds": [
+    [
+      "portable-expanded",
+      "50fd942fa0125117a6523674ca69b3b5dfa43398a9ea797ef14a37c20c48e4b0",
+      "موارد: كل الاختبارات ناجحة (512 حالة شبكية)"
+    ],
+    [
+      "native-expanded",
+      "fac885b1987f493067ae9fc78337d88df7599519407d05dcc4bae7e95e0f8b90",
+      "موارد: كل الاختبارات ناجحة (512 حالة شبكية)"
+    ],
+    [
+      "independent-expanded",
+      "fac885b1987f493067ae9fc78337d88df7599519407d05dcc4bae7e95e0f8b90",
+      "موارد: كل الاختبارات ناجحة (512 حالة شبكية)"
+    ]
+  ],
+  "portable_and_native_example_equal": true,
+  "example_output": "{budget_bytes: 8000000000000، bytes_per_value: 8، deficit_lower_bound_bytes: 56000000000000، format: JADHWA-RESOURCE-PREFLIGHT-V1، gradient_pair_bytes: 16000000000000، max_parameters_by_payload_only: 125000000000، new_five_bank_bytes: 40000000000000، parameter_row_products_per_update: 2000000000000، parameter_row_products_total: 8000000000000، parameters: 1000000000000، payload_fits_budget: باطل، peak_payload_lower_bound_bytes: 64000000000000، physical_execution_proven: باطل، previous_adam_state_bytes: 24000000000000، representation: binary-fp64، rows_per_update: 2، updates: 4، weight_bytes: 8000000000000}",
+  "compiler_hashes": [
+    "f35f71b8fcb29ff8908a5dad80ac323d0db5e39dfcee281314a5ff57b62d0255",
+    "86d328013ba6522b5c8bf1194a4f37b0134eb2635c39b02c41d3bb13a2374c48"
+  ],
+  "scope": "Resource planning only; actual allocations/training not performed."
+}
