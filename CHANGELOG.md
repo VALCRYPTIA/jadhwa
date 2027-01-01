@@ -1,5 +1,10 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.67 — 2027-01-01 (native initialization to four actual sealed updates; CPU FP64, not stable)
+
+- #464–#472: resource and sector preflight, read-only bounded native request assembly and exclusive deterministic bank initializer, independently built and guarded. No changed default, precision or fuel.
+- #474 and continuation: four actual updates per independent build at 8,340,480 independent connected parameters, two rows, 256 layers; all five raw banks/receipts and next requests identical. Math W max 1.616e-27 at step 1, steps 2–4 exact; all conditional W/M/V exact. Fresh four-step NumPy lighter-contract comparison, clean portable graph regression. [Guide](أدلة/release-2.0.0-rc.67.md).
+
 ## 2.0.0-rc.66 — 2026-12-28 (four actual consecutive 8.340M connected updates, separate low-rate fixture; CPU FP64, not stable)
 
 - 615/616: LR 0.0001 from generation zero, four actual connected sealed updates in each independent build; all five banks and replies identical for each generation; fresh Decimal80/160 G/W and conditional W/M/V bit exact. 66,723,840 parameter-row products, 8,340,480 independent parameters, two rows per update. [Guide](أدلة/release-2.0.0-rc.66.md).

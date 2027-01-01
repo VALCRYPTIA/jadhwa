@@ -8,10 +8,10 @@
 
 | Version | Status | Qualified scope |
 |---|---|---|
-| **[2.0.0-rc.66](أدلة/release-2.0.0-rc.66.md)** | Operational candidate on `main` | 8,340,480 independent connected parameters, 256 layers, two rows, four actual consecutive updates at LR 0.0001. Two independent builds, exact G/W and conditional moments. |
+| **[2.0.0-rc.67](أدلة/release-2.0.0-rc.67.md)** | Operational candidate on `main` | Optional native Burhan initialization followed by four actual consecutive updates, 8,340,480 independent connected parameters, 256 layers, two rows, two independent builds. Max W error 1.616×10⁻²⁷; last three exact. |
 | **[1.2.0](أدلة/release-1.2.0.md)** | [Frozen stable](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable) | One billion physical independent FP64 parameters across 1,000 independent experts, not a connected billion-parameter model. |
 
-RC66: 16,680,960 parameter-row products per step, 66,723,840 over four; neither number is an independent parameter count. Strict gate 7×10⁻¹⁸. Qualified on Linux x86-64 CPU only; no general stability or qualified GPU/TPU/NPU claim. [Actual PyTorch and JAX comparison](توثيق/مقارنة-أربع-خطوات-رباعية.md) distinguishes numerical accuracy and different audit contracts.
+RC67: 16,680,960 parameter-row products per step, 66,723,840 over four; neither number is an independent parameter count. Strict gate 7×10⁻¹⁸. Qualified on Linux x86-64 CPU only. [Fresh NumPy comparison](أدلة/release-2.0.0-rc.67.md) uses a lighter audit contract; no general speed superiority. [Frozen RC66](أدلة/release-2.0.0-rc.66.md) retains PyTorch/JAX comparisons on a different fixture.
 
 ## Start in 30 seconds
 
@@ -68,7 +68,7 @@ Numerical result: `[58,64,139,154]`. The portable and native graph entry points 
 
 ## Documentation and benchmarks
 
-- [RC23–65 release history and earlier operating paths](توثيق/RELEASE_HISTORY.en.md) · [CHANGELOG](CHANGELOG.md).
+- [RC23–66 release history and earlier operating paths](توثيق/RELEASE_HISTORY.en.md) · [CHANGELOG](CHANGELOG.md).
 - [RC66 raw evidence](أدلة/rc66-four-sector-low-rate-four.json) · [Peer comparison](توثيق/مقارنة-أربع-خطوات-رباعية.md) · [Coordinator phase profile](توثيق/قياس-مراحل-رباعية.md) · [Optional parallel publication and limits](توثيق/نشر-رباعي-متواز.md).
 - [Physical billion proof](أدلة/billion-packed-bank.md) · [Logical repeated work](أدلة/operating-envelope.md) (not a trillion physical parameters).
 - [Tests](اختبارات/README.md) · [Benchmarks](قياسات/README.md) · [Documentation](توثيق/) · [Evidence](أدلة/) · [Dependencies](اعتماديات/).
