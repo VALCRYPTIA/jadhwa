@@ -2,6 +2,10 @@
 
 [Current README](../README.en.md) · [Changelog](../CHANGELOG.md)
 
+## 2.0.0-rc.67 operational candidate (historical)
+
+8,340,480 independent connected parameters, 256 layers, native initialization followed by four actual consecutive updates in two independent builds. Max W error 1.616e-27 at step 1, last three exact. [Guide](../أدلة/release-2.0.0-rc.67.md) · [Frozen branch](https://github.com/VALCRYPTIA/jadhwa/tree/release/2.0.0-rc.67).
+
 ## 2.0.0-rc.66 operational candidate (historical)
 
 8,340,480 independent connected parameters, 256 layers, two rows, four actual consecutive updates in two independent builds, LR 0.0001; G/W and conditional moments bit-exact in the historical fixture. 66,723,840 parameter-row products is not an independent parameter count. [RC66 guide](../أدلة/release-2.0.0-rc.66.md) · [PyTorch/JAX comparison](مقارنة-أربع-خطوات-رباعية.md). Frozen branch preserved.
