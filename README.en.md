@@ -70,7 +70,7 @@ Numerical result: `[58,64,139,154]`. The portable and native graph entry points 
 | Resume directly from sealed publication without copying (optional) | [Resume interface](واجهة_استئناف_رباعي.برهان) | [Qualification and contract](توثيق/استئناف-رباعي-مباشر.md) |
 | Allocation-free direct resume validation (optional) | [Direct validation interface](واجهة_استئناف_فحص_مباشر.برهان) | [Qualification and matched metrics](توثيق/استئناف-بلا-تخصيص.md) |
 | One-command isolated sealed resume (optional) | [Isolated resume](واجهة_استئناف_رباعية_معزولة.برهان) | [Contract and matched evidence](توثيق/استئناف-معزول.md) |
-| Eight connected sectors (experimental; 512 layers qualified at width 90 (4,193,280 parameters)) | [Separate sources](مسارات/ثمانية_قطاعات/مصادر/) | [Contract and evidence](توثيق/ثمانية-قطاعات.md) |
+| Eight connected sectors (experimental; 512 layers and 16,680,960 independent parameters with complete receipt) | [Separate sources](مسارات/ثمانية_قطاعات/مصادر/) · [Complete receipt](مسارات/ثمانية_قطاعات/مراجعة_معزولة/) | [Contract and evidence](توثيق/ثمانية-قطاعات.md) |
 
 ## Documentation and benchmarks
 
