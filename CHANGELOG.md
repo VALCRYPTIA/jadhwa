@@ -1,5 +1,9 @@
 # سجل الإصدارات | Changelog
 
+## 2.0.0-rc.68 — 2027-01-02 (four actual sealed eight-sector updates; CPU FP64, not stable)
+
+- Isolated optional binary transport, 16,680,960 independent connected parameters, 512 layers, two rows, LR 1e-5. Four actual consecutive generations in each of two independent builds; five banks and receipts identical, conditional W/M/V exact. Mathematical W max 5.049e-29 at step 1; G/W zero in steps 2–4. Terminal fifth resume rejected unchanged. Fresh pinned portable graph regression passed. NumPy compute-only faster; no general speed or memory victory. [Guide](أدلة/release-2.0.0-rc.68.md).
+
 ## 2.0.0-rc.67 — 2027-01-01 (native initialization to four actual sealed updates; CPU FP64, not stable)
 
 - #464–#472: resource and sector preflight, read-only bounded native request assembly and exclusive deterministic bank initializer, independently built and guarded. No changed default, precision or fuel.
