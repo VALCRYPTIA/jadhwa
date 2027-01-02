@@ -1,0 +1,244 @@
+{
+  "scope": "Original fixed LR 1e-4 step4 actual attempt rejected before any output bank or receipt. Prior step3 remains sealed and unchanged; no new qualification or modified guards. External natural rate screen distinct fresh boundary test.",
+  "parameters": 16680960,
+  "layers": 512,
+  "rows": 2,
+  "step": 4,
+  "training_seconds_before_refusal": 92.77997257099923,
+  "resume_seconds": 18.01226539700292,
+  "request_sha256": "abcf283a5de1b1b5c9092e9efcdab871f12c87df61ddf1f92a5ea155ed59fc1c",
+  "stderr": "probability exponent\nsector child framing\n",
+  "published_receipt_bytes": 0,
+  "output_bank_count": 0,
+  "prior_step3_catalog_primary": "f5bf592f324787cc23b3f81f1779a99ac7e652f5323faa2263cc9c9d52120474",
+  "prior_step3_catalog_independent": "f5bf592f324787cc23b3f81f1779a99ac7e652f5323faa2263cc9c9d52120474",
+  "input_unchanged": true,
+  "trace": {
+    "logit_min_max": [
+      [
+        4226.648227824262,
+        6784.646722743487
+      ],
+      [
+        8107.1122359041665,
+        13013.59256560811
+      ]
+    ],
+    "offset_min_max": [
+      [
+        -2557.998494919225,
+        0.0
+      ],
+      [
+        -4906.480329703944,
+        0.0
+      ]
+    ],
+    "offset_counts": [
+      [
+        179,
+        179,
+        179,
+        179,
+        179,
+        179,
+        179,
+        179
+      ],
+      [
+        179,
+        179,
+        179,
+        179,
+        179,
+        179,
+        179,
+        179
+      ]
+    ],
+    "thresholds": [
+      -12,
+      -24,
+      -32,
+      -64,
+      -100,
+      -128,
+      -256,
+      -700
+    ],
+    "delta_primary": {
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": "probability exponent\n"
+    },
+    "delta_independent": {
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr": "probability exponent\n"
+    }
+  },
+  "captured_trace_sha256": {
+    "step4-trace-activation-high.hex": "5887fe5c8fd5d337f193d66426efa805d6e58bc85f7c3b9db7b610b53df91c52",
+    "step4-trace-activation-low.hex": "2c2012c67190870c49d24e544d10c2a3f0184424a7164f5752f8d9a26525854e",
+    "step4-trace-final-weight.hex": "ff64806265fff95a55c00d337c6537f060e10e1a2e5697414ef1167724e47062",
+    "step4-trace-logit-high.hex": "81d7d287b27542ae5d22a8873df05d4cac011135e6c7b46d49478a1599e41ea1",
+    "step4-trace-logit-low.hex": "df3aa536338468e2e3051a893dd9d77c94ef4024693fdcb232ab8227ca863db2",
+    "step4-trace-target.hex": "e46109ff15ae2e4a6d6465ff6f20d08a836fda73258583bb910393bc2a0cfd80"
+  },
+  "natural_screen": {
+    "scope": "Natural NumPy FP64 sensitivity screen only; fresh identical initialization; no sealed outputs; distinct optimizer configuration does not continue prior chain.",
+    "results": [
+      {
+        "lr": 0.0001,
+        "steps": [
+          {
+            "step": 1,
+            "loss_before": 5.19295685089021,
+            "max_abs_logit": 0.125,
+            "min_logit_offset": 0.0,
+            "max_abs_gradient": 0.49444444444444446,
+            "all_finite": true
+          },
+          {
+            "step": 2,
+            "loss_before": 5.184849675322964,
+            "max_abs_logit": 0.052651144109830336,
+            "min_logit_offset": -0.01081189655424241,
+            "max_abs_gradient": 0.49439920286886746,
+            "all_finite": true
+          },
+          {
+            "step": 3,
+            "loss_before": 0.7532963307778662,
+            "max_abs_logit": 40.256452497934085,
+            "min_logit_offset": -12.429611576852253,
+            "max_abs_gradient": 5.367537803922685,
+            "all_finite": true
+          },
+          {
+            "step": 4,
+            "loss_before": 356.1948278716827,
+            "max_abs_logit": 13013.592561751122,
+            "min_logit_offset": -4906.480328137398,
+            "max_abs_gradient": 3518.0459461483156,
+            "all_finite": true
+          }
+        ]
+      },
+      {
+        "lr": 1e-05,
+        "steps": [
+          {
+            "step": 1,
+            "loss_before": 5.19295685089021,
+            "max_abs_logit": 0.125,
+            "min_logit_offset": 0.0,
+            "max_abs_gradient": 0.49444444444444446,
+            "all_finite": true
+          },
+          {
+            "step": 2,
+            "loss_before": 5.191119939868733,
+            "max_abs_logit": 0.1149562820949025,
+            "min_logit_offset": -0.0024428287990723163,
+            "max_abs_gradient": 0.49443422907979895,
+            "all_finite": true
+          },
+          {
+            "step": 3,
+            "loss_before": 5.186183288492126,
+            "max_abs_logit": 0.22069093810382723,
+            "min_logit_offset": -0.009006923259126304,
+            "max_abs_gradient": 0.4944066746533869,
+            "all_finite": true
+          },
+          {
+            "step": 4,
+            "loss_before": 5.173684851437237,
+            "max_abs_logit": 0.43294482437517756,
+            "min_logit_offset": -0.025625010928367997,
+            "max_abs_gradient": 0.4943362677289958,
+            "all_finite": true
+          }
+        ]
+      },
+      {
+        "lr": 1e-06,
+        "steps": [
+          {
+            "step": 1,
+            "loss_before": 5.19295685089021,
+            "max_abs_logit": 0.125,
+            "min_logit_offset": 0.0,
+            "max_abs_gradient": 0.49444444444444446,
+            "all_finite": true
+          },
+          {
+            "step": 2,
+            "loss_before": 5.192757563420843,
+            "max_abs_logit": 0.12396007155081329,
+            "min_logit_offset": -0.0002649518890360386,
+            "max_abs_gradient": 0.4944433371713373,
+            "all_finite": true
+          },
+          {
+            "step": 3,
+            "loss_before": 5.192534927400801,
+            "max_abs_logit": 0.1317896429716749,
+            "min_logit_offset": -0.0005609396950082279,
+            "max_abs_gradient": 0.4944420998879889,
+            "all_finite": true
+          },
+          {
+            "step": 4,
+            "loss_before": 5.1922809103129195,
+            "max_abs_logit": 0.14129762785550093,
+            "min_logit_offset": -0.0008986508243417346,
+            "max_abs_gradient": 0.49444068782941925,
+            "all_finite": true
+          }
+        ]
+      },
+      {
+        "lr": 1e-07,
+        "steps": [
+          {
+            "step": 1,
+            "loss_before": 5.19295685089021,
+            "max_abs_logit": 0.125,
+            "min_logit_offset": 0.0,
+            "max_abs_gradient": 0.49444444444444446,
+            "all_finite": true
+          },
+          {
+            "step": 2,
+            "loss_before": 5.192936759137956,
+            "max_abs_logit": 0.12489564272687494,
+            "min_logit_offset": -2.6711180505401e-05,
+            "max_abs_gradient": 0.49444433282244227,
+            "all_finite": true
+          },
+          {
+            "step": 3,
+            "loss_before": 5.192916477027699,
+            "max_abs_logit": 0.1255350728706126,
+            "min_logit_offset": -5.367497938504884e-05,
+            "max_abs_gradient": 0.49444422014041567,
+            "all_finite": true
+          },
+          {
+            "step": 4,
+            "loss_before": 5.192895935520846,
+            "max_abs_logit": 0.12631712430738123,
+            "min_logit_offset": -8.098344710977257e-05,
+            "max_abs_gradient": 0.4944441060144054,
+            "all_finite": true
+          }
+        ]
+      }
+    ]
+  },
+  "next_candidate_lr": 1e-05,
+  "next_candidate_not_qualified": true,
+  "next_is_new_chain_not_resume": true
+}
