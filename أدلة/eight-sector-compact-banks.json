@@ -1,0 +1,347 @@
+{
+  "scope": "optional isolated binary transport; canonical hex hash maintained; no default/version changes",
+  "source_sha256": "352cf615f91ad95d17a4c5980afce6e126992a448bf88db537197f835f94b3b2",
+  "builds": {
+    "primary": {
+      "runtime.برهان": "913ce0f234b343eaedcc5a02c6b5b978f8ce4214e29669407a2f75eaa8cab686",
+      "runtime.hex": "9798e830f039dcb74165ec6207c092590192ecaace08cb47b8bfadffdf520bf5",
+      "compiler-direct.برهان": "3ca3fa56fecbf049bd4788c745728c8263e59d922574548dc9a9d215b526d6ba",
+      "seed-direct": "5bc7e61c62a6f66ad22c1fe711bce3cb161c6bba209793319217ad9dc1ed47a1",
+      "initializer": "ab8c511880745c6ae8179dc24d9ff4d5cc62bcbdbd8f05d53299bcc7df50a221",
+      "assembler": "b5c4ff5160a27d45f7aecf3ddb61fd28b194b86a37ecc2431cb5b8e1784d1fa1",
+      "resumer": "e4b67967931f0a6e2300e0aff15a7447e9d9edaeaa850ad4bf6df716dc4b6b91",
+      "coordinator": "bb672d9963d8222ff4311286039dbded25783399d22d56948a28f92135762385",
+      "src/عقد_تدريب_طبقات_واسع.برهان": "fc20fac9c23d898008ab3aa720f68418919f5515591907f9886032d057bd1798",
+      "src/عقد_تدريب_طبقات_ملفي.برهان": "e49d0e302bc4e3738a8b981a8732a4d9a30dd24eb91452f5323b8a756eb87e63",
+      "src/واجهة_طلب_ثمانية.برهان": "7e31dcf2bef047bdea487cee29e9c6f1fe76589f53e8b8ba72dba2aa805f8bc3",
+      "src/واجهة_استئناف_ثمانية.برهان": "a26bebcdd8c488adfbc297b71feac67e70bc88861e069d9aef53ea0df75fd82c",
+      "src/منسق_ثماني_إيصال_موحد.برهان": "6ba40bc863b7154d47f56440aa4319a32530a0e790d8863f486af7572b2dba92"
+    },
+    "independent": {
+      "runtime.برهان": "913ce0f234b343eaedcc5a02c6b5b978f8ce4214e29669407a2f75eaa8cab686",
+      "runtime.hex": "9798e830f039dcb74165ec6207c092590192ecaace08cb47b8bfadffdf520bf5",
+      "compiler-direct.برهان": "3ca3fa56fecbf049bd4788c745728c8263e59d922574548dc9a9d215b526d6ba",
+      "seed-direct": "5bc7e61c62a6f66ad22c1fe711bce3cb161c6bba209793319217ad9dc1ed47a1",
+      "initializer": "ab8c511880745c6ae8179dc24d9ff4d5cc62bcbdbd8f05d53299bcc7df50a221",
+      "assembler": "b5c4ff5160a27d45f7aecf3ddb61fd28b194b86a37ecc2431cb5b8e1784d1fa1",
+      "resumer": "e4b67967931f0a6e2300e0aff15a7447e9d9edaeaa850ad4bf6df716dc4b6b91",
+      "coordinator": "bb672d9963d8222ff4311286039dbded25783399d22d56948a28f92135762385",
+      "src/عقد_تدريب_طبقات_واسع.برهان": "fc20fac9c23d898008ab3aa720f68418919f5515591907f9886032d057bd1798",
+      "src/عقد_تدريب_طبقات_ملفي.برهان": "e49d0e302bc4e3738a8b981a8732a4d9a30dd24eb91452f5323b8a756eb87e63",
+      "src/واجهة_طلب_ثمانية.برهان": "7e31dcf2bef047bdea487cee29e9c6f1fe76589f53e8b8ba72dba2aa805f8bc3",
+      "src/واجهة_استئناف_ثمانية.برهان": "a26bebcdd8c488adfbc297b71feac67e70bc88861e069d9aef53ea0df75fd82c",
+      "src/منسق_ثماني_إيصال_موحد.برهان": "6ba40bc863b7154d47f56440aa4319a32530a0e790d8863f486af7572b2dba92"
+    }
+  },
+  "narrow": {
+    "parameters": 160,
+    "layers": 8,
+    "rows": 2,
+    "binary_canonical_receipts_match_qualified_hex": true,
+    "results": [
+      {
+        "build": "primary",
+        "initialization_seconds": 0.1841453629967873,
+        "assembly_seconds": 0.5128074360036408,
+        "steps": [
+          {
+            "step": 1,
+            "seconds": 10.776990186001058,
+            "receipt_sha256": "46fab54f0fda005e9fb7412e7274f6feee463eb0d21533af949a9b3783eea3b9",
+            "canonical_catalog_sha256": "964f1eb7896e58d89cd9ece9c6121c151a0649d580fefb19d6af413888197e02",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          },
+          {
+            "step": 2,
+            "seconds": 10.73346774399397,
+            "receipt_sha256": "f0b388411c38fef6b1fc37e15c309b68b91e43b763e778e6fb0c3aec3c1e683b",
+            "canonical_catalog_sha256": "b23b2afdbedd788049124229c321f1b528c54f74cf2872f5b407eb4235399268",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          },
+          {
+            "step": 3,
+            "seconds": 10.49951858699933,
+            "receipt_sha256": "0b28b62b129b419df48a08904dcf441fe256b7b77abaa8105d800ae3bc82b948",
+            "canonical_catalog_sha256": "14f0d23545868e84050bf1f5e5c675347f92599ffb14f4a040714f15eb576a19",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          },
+          {
+            "step": 4,
+            "seconds": 10.46445084700099,
+            "receipt_sha256": "23e14dadeba05f2077bc9bd9956067d3e43ef263cc0bdeaa1780ae5151d7070e",
+            "canonical_catalog_sha256": "ad960f81a2e65ee2389a60ffd8f289d256dcc75851ceb818d49ccd59a9963805",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          }
+        ]
+      },
+      {
+        "build": "independent",
+        "initialization_seconds": 0.17944815000373637,
+        "assembly_seconds": 0.47539134699763963,
+        "steps": [
+          {
+            "step": 1,
+            "seconds": 10.408191461996466,
+            "receipt_sha256": "46fab54f0fda005e9fb7412e7274f6feee463eb0d21533af949a9b3783eea3b9",
+            "canonical_catalog_sha256": "964f1eb7896e58d89cd9ece9c6121c151a0649d580fefb19d6af413888197e02",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          },
+          {
+            "step": 2,
+            "seconds": 10.389130615003523,
+            "receipt_sha256": "f0b388411c38fef6b1fc37e15c309b68b91e43b763e778e6fb0c3aec3c1e683b",
+            "canonical_catalog_sha256": "b23b2afdbedd788049124229c321f1b528c54f74cf2872f5b407eb4235399268",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          },
+          {
+            "step": 3,
+            "seconds": 10.587896960001672,
+            "receipt_sha256": "0b28b62b129b419df48a08904dcf441fe256b7b77abaa8105d800ae3bc82b948",
+            "canonical_catalog_sha256": "14f0d23545868e84050bf1f5e5c675347f92599ffb14f4a040714f15eb576a19",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          },
+          {
+            "step": 4,
+            "seconds": 10.334653640995384,
+            "receipt_sha256": "23e14dadeba05f2077bc9bd9956067d3e43ef263cc0bdeaa1780ae5151d7070e",
+            "canonical_catalog_sha256": "ad960f81a2e65ee2389a60ffd8f289d256dcc75851ceb818d49ccd59a9963805",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          }
+        ]
+      }
+    ]
+  },
+  "wide": {
+    "parameters": 4193280,
+    "layers": 512,
+    "rows": 2,
+    "matched_qualified_reference": true,
+    "metric_note": "CPU affinity0-3; actual sealed training and publication; wait4 max RSS is process/child high-water, not aggregate worker PSS; two reversed-order matched pairs. Initialization/assembly not in training timing. No new numerical claims beyond byte-identical qualified reference.",
+    "results": [
+      {
+        "build": "primary",
+        "initialization_seconds": 41.548438243997225,
+        "initialization_peak_rss": 46868,
+        "assembly_seconds": 9.560853946000861,
+        "assembly_peak_rss": 45844,
+        "results": [
+          {
+            "kind": "hex",
+            "seconds": 260.4554231610018,
+            "peak_rss_kib_wait4_not_aggregate": 62892,
+            "physical_output_bytes": 335462400,
+            "canonical_output_catalog_sha256": "67ab5857f8c7d201334ab2fd325b41cb1821c2344a6e5a430fc3fb6ea7bfaad3",
+            "receipt_sha256": "c032dc3dd1141e550f5fedd42a392d1f1107e3eb490c88fbcaf6d583114db161",
+            "matched_previously_qualified_reference": true
+          },
+          {
+            "kind": "bin",
+            "seconds": 266.534208202007,
+            "peak_rss_kib_wait4_not_aggregate": 63532,
+            "physical_output_bytes": 167731200,
+            "canonical_output_catalog_sha256": "67ab5857f8c7d201334ab2fd325b41cb1821c2344a6e5a430fc3fb6ea7bfaad3",
+            "receipt_sha256": "c032dc3dd1141e550f5fedd42a392d1f1107e3eb490c88fbcaf6d583114db161",
+            "matched_previously_qualified_reference": true
+          }
+        ]
+      },
+      {
+        "build": "independent",
+        "initialization_seconds": 43.51361663900025,
+        "initialization_peak_rss": 46868,
+        "assembly_seconds": 9.824120545003098,
+        "assembly_peak_rss": 45844,
+        "results": [
+          {
+            "kind": "bin",
+            "seconds": 267.3793088050006,
+            "peak_rss_kib_wait4_not_aggregate": 63660,
+            "physical_output_bytes": 167731200,
+            "canonical_output_catalog_sha256": "67ab5857f8c7d201334ab2fd325b41cb1821c2344a6e5a430fc3fb6ea7bfaad3",
+            "receipt_sha256": "c032dc3dd1141e550f5fedd42a392d1f1107e3eb490c88fbcaf6d583114db161",
+            "matched_previously_qualified_reference": true
+          },
+          {
+            "kind": "hex",
+            "seconds": 255.74633727000037,
+            "peak_rss_kib_wait4_not_aggregate": 63148,
+            "physical_output_bytes": 335462400,
+            "canonical_output_catalog_sha256": "67ab5857f8c7d201334ab2fd325b41cb1821c2344a6e5a430fc3fb6ea7bfaad3",
+            "receipt_sha256": "c032dc3dd1141e550f5fedd42a392d1f1107e3eb490c88fbcaf6d583114db161",
+            "matched_previously_qualified_reference": true
+          }
+        ]
+      }
+    ]
+  },
+  "sealed_guards": [
+    {
+      "build": "primary",
+      "cases": [
+        {
+          "case": "valid",
+          "accepted": true,
+          "returncode": 0,
+          "stdout_bytes": 6285,
+          "original_unchanged": true
+        },
+        {
+          "case": "missing",
+          "accepted": false,
+          "returncode": 1,
+          "stdout_bytes": 0,
+          "original_unchanged": true
+        },
+        {
+          "case": "finite-tamper",
+          "accepted": false,
+          "returncode": 1,
+          "stdout_bytes": 0,
+          "original_unchanged": true
+        },
+        {
+          "case": "symlink",
+          "accepted": false,
+          "returncode": 1,
+          "stdout_bytes": 0,
+          "original_unchanged": true
+        },
+        {
+          "case": "truncated",
+          "accepted": false,
+          "returncode": 1,
+          "stdout_bytes": 0,
+          "original_unchanged": true
+        },
+        {
+          "case": "oversize",
+          "accepted": false,
+          "returncode": 1,
+          "stdout_bytes": 0,
+          "original_unchanged": true
+        },
+        {
+          "case": "negative-variance",
+          "accepted": false,
+          "returncode": 1,
+          "stdout_bytes": 0,
+          "original_unchanged": true
+        },
+        {
+          "case": "nan",
+          "accepted": false,
+          "returncode": 1,
+          "stdout_bytes": 0,
+          "original_unchanged": true
+        },
+        {
+          "case": "hex-reader-rejects-bin",
+          "accepted": false,
+          "returncode": 1,
+          "stdout_bytes": 0,
+          "original_unchanged": true
+        },
+        {
+          "case": "hex-renamed",
+          "accepted": false,
+          "returncode": 1,
+          "stdout_bytes": 0,
+          "original_unchanged": true
+        }
+      ]
+    },
+    {
+      "build": "independent",
+      "cases": [
+        {
+          "case": "valid",
+          "accepted": true,
+          "returncode": 0,
+          "stdout_bytes": 6285,
+          "original_unchanged": true
+        },
+        {
+          "case": "missing",
+          "accepted": false,
+          "returncode": 1,
+          "stdout_bytes": 0,
+          "original_unchanged": true
+        },
+        {
+          "case": "finite-tamper",
+          "accepted": false,
+          "returncode": 1,
+          "stdout_bytes": 0,
+          "original_unchanged": true
+        },
+        {
+          "case": "symlink",
+          "accepted": false,
+          "returncode": 1,
+          "stdout_bytes": 0,
+          "original_unchanged": true
+        },
+        {
+          "case": "truncated",
+          "accepted": false,
+          "returncode": 1,
+          "stdout_bytes": 0,
+          "original_unchanged": true
+        },
+        {
+          "case": "oversize",
+          "accepted": false,
+          "returncode": 1,
+          "stdout_bytes": 0,
+          "original_unchanged": true
+        },
+        {
+          "case": "negative-variance",
+          "accepted": false,
+          "returncode": 1,
+          "stdout_bytes": 0,
+          "original_unchanged": true
+        },
+        {
+          "case": "nan",
+          "accepted": false,
+          "returncode": 1,
+          "stdout_bytes": 0,
+          "original_unchanged": true
+        },
+        {
+          "case": "hex-reader-rejects-bin",
+          "accepted": false,
+          "returncode": 1,
+          "stdout_bytes": 0,
+          "original_unchanged": true
+        },
+        {
+          "case": "hex-renamed",
+          "accepted": false,
+          "returncode": 1,
+          "stdout_bytes": 0,
+          "original_unchanged": true
+        }
+      ]
+    }
+  ],
+  "previous_mathematical_qualification": "https://github.com/VALCRYPTIA/jadhwa/pull/496",
+  "note": "Wide outputs decoded to byte-identical previous canonical banks and receipt; not a new Decimal reference run. Initial external timing harness lacked /usr/bin/time; rerun used wait4."
+}
