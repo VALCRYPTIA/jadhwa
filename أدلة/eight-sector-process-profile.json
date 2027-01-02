@@ -1,0 +1,199 @@
+{
+  "stage": "RC68 optional compact bank process-tree sampling on existing exact workload",
+  "parameters_independent": 4193280,
+  "layers": 512,
+  "rows_per_update": 2,
+  "four_actual_steps_total": [
+    {
+      "runs": {
+        "records": [
+          {
+            "build": "primary",
+            "parameters": 4193280,
+            "layers": 512,
+            "rows": 2,
+            "exact": true,
+            "elapsed_observed_seconds_not_benchmark": 268.3324352819909,
+            "interval_seconds": 0.2,
+            "samples": 1337,
+            "peak_processes_sampled": 0,
+            "peak_rss_sum_bytes_not_pss": 0,
+            "clock_ticks_per_second": 100,
+            "roles": {}
+          },
+          {
+            "build": "independent",
+            "parameters": 4193280,
+            "layers": 512,
+            "rows": 2,
+            "exact": true,
+            "elapsed_observed_seconds_not_benchmark": 272.26127182999335,
+            "interval_seconds": 0.2,
+            "samples": 1356,
+            "peak_processes_sampled": 0,
+            "peak_rss_sum_bytes_not_pss": 0,
+            "clock_ticks_per_second": 100,
+            "roles": {}
+          }
+        ],
+        "limitations": "Sampled own process tree only; missed short-lived children, CPU deltas underestimate, RSS sum duplicates memory; wall time overhead, no speed claim."
+      },
+      "sampling": "unavailable: sandbox lacks task children; no profiling conclusions from this attempt"
+    },
+    {
+      "runs": {
+        "records": [
+          {
+            "build": "primary",
+            "parameters": 4193280,
+            "layers": 512,
+            "rows": 2,
+            "exact": true,
+            "elapsed_observed_seconds_not_benchmark": 280.07703406899236,
+            "interval_seconds": 0.2,
+            "samples": 1391,
+            "peak_processes_sampled": 6,
+            "peak_rss_sum_bytes_not_pss": 92188672,
+            "clock_ticks_per_second": 100,
+            "roles": {
+              "-c": {
+                "samples": 1,
+                "runnable_samples": 1,
+                "unique": 1,
+                "observed_ticks": 0,
+                "peak_simultaneous": 1
+              },
+              "coordinate-layered-review8": {
+                "samples": 1390,
+                "runnable_samples": 35,
+                "unique": 1,
+                "observed_ticks": 734,
+                "peak_simultaneous": 1
+              },
+              "layer-forward-child": {
+                "samples": 360,
+                "runnable_samples": 360,
+                "unique": 357,
+                "observed_ticks": 60,
+                "peak_simultaneous": 1
+              },
+              "exited-or-transitional": {
+                "samples": 21,
+                "runnable_samples": 4,
+                "unique": 21,
+                "observed_ticks": 0,
+                "peak_simultaneous": 2
+              },
+              "layer-backward-child": {
+                "samples": 682,
+                "runnable_samples": 681,
+                "unique": 512,
+                "observed_ticks": 3367,
+                "peak_simultaneous": 1
+              },
+              "layer-review-sector8": {
+                "samples": 307,
+                "runnable_samples": 14,
+                "unique": 9,
+                "observed_ticks": 224,
+                "peak_simultaneous": 2
+              },
+              "layer-review-child": {
+                "samples": 505,
+                "runnable_samples": 505,
+                "unique": 496,
+                "observed_ticks": 178,
+                "peak_simultaneous": 4
+              },
+              "layer-publish-child": {
+                "samples": 160,
+                "runnable_samples": 160,
+                "unique": 8,
+                "observed_ticks": 3052,
+                "peak_simultaneous": 1
+              }
+            }
+          },
+          {
+            "build": "independent",
+            "parameters": 4193280,
+            "layers": 512,
+            "rows": 2,
+            "exact": true,
+            "elapsed_observed_seconds_not_benchmark": 277.76984282299236,
+            "interval_seconds": 0.2,
+            "samples": 1380,
+            "peak_processes_sampled": 6,
+            "peak_rss_sum_bytes_not_pss": 92295168,
+            "clock_ticks_per_second": 100,
+            "roles": {
+              "-c": {
+                "samples": 1,
+                "runnable_samples": 1,
+                "unique": 1,
+                "observed_ticks": 0,
+                "peak_simultaneous": 1
+              },
+              "coordinate-layered-review8": {
+                "samples": 1379,
+                "runnable_samples": 31,
+                "unique": 1,
+                "observed_ticks": 705,
+                "peak_simultaneous": 1
+              },
+              "layer-forward-child": {
+                "samples": 357,
+                "runnable_samples": 357,
+                "unique": 355,
+                "observed_ticks": 40,
+                "peak_simultaneous": 1
+              },
+              "layer-backward-child": {
+                "samples": 670,
+                "runnable_samples": 670,
+                "unique": 512,
+                "observed_ticks": 3119,
+                "peak_simultaneous": 1
+              },
+              "exited-or-transitional": {
+                "samples": 20,
+                "runnable_samples": 4,
+                "unique": 20,
+                "observed_ticks": 0,
+                "peak_simultaneous": 2
+              },
+              "layer-review-sector8": {
+                "samples": 316,
+                "runnable_samples": 16,
+                "unique": 8,
+                "observed_ticks": 230,
+                "peak_simultaneous": 1
+              },
+              "layer-review-child": {
+                "samples": 507,
+                "runnable_samples": 505,
+                "unique": 494,
+                "observed_ticks": 260,
+                "peak_simultaneous": 4
+              },
+              "layer-publish-child": {
+                "samples": 166,
+                "runnable_samples": 166,
+                "unique": 8,
+                "observed_ticks": 3173,
+                "peak_simultaneous": 1
+              }
+            }
+          }
+        ],
+        "limitations": "Sampled own process tree only; missed short-lived children, CPU deltas underestimate, RSS sum duplicates memory; wall time overhead, no speed claim."
+      },
+      "sampling": "200ms own descendant snapshots, PPID stat mapping"
+    }
+  ],
+  "receipt_sha256": "c032dc3dd1141e550f5fedd42a392d1f1107e3eb490c88fbcaf6d583114db161",
+  "physical_catalog_sha256": "a7e47bb712eeb03c20d534d3d4f931fb952c7940a2fa7bafaf0a592a990d0520",
+  "verified": "all four runs exact to retained reference; unchanged input; 2560 physical files per output",
+  "limitations": "Sampling misses short-lived workers; observed tick deltas underestimate CPU; summed RSS not PSS; instrumented wall time not performance measurement. No process or numerical code changed. No speed comparison with peers.",
+  "finding": "Forward and backward each sampled at peak one worker in both builds; backward observed 512 unique workers in each build. Review child peak four. Target duplicate canonical hex encode/hash/decode in layer bank reads, without changing guards, hash bytes, fuel, or FP64 order."
+}
