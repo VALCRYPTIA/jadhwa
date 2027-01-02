@@ -1,0 +1,715 @@
+{
+  "scope": "Optional no-copy eight-sector continuation interface; trusted previous full receipt, actual FP64 prior W/M/V banks at offsets 2–4, 16 half waves of at most four workers; Linux x86-64 CPU0–3, no accelerator, no change to old scopes, no fuel or numerical gate relaxation.",
+  "sources": {
+    "مسارات/ثمانية_قطاعات/مراجعة_معزولة/مولد_استئناف_ثماني.برهان": "fc420a2e5ab77650f120c29222982913396154d968bbdb50537b4daad467bce8",
+    "مسارات/ثمانية_قطاعات/مراجعة_معزولة/واجهة_استئناف_ثمانية.برهان": "b9292b8129be68eb965ea7a6c274a57de04822798e66504b7029d3c0fcef0a3e"
+  },
+  "resumer_both_independent_builds_sha256": "8e4574efc7855e1217683e409190609cb83c87c5d1c425c06aba1988b3d1fb0f",
+  "prior_qualified_main": "ab5958c6c946e62fec07184f9cf610cba8309b24",
+  "prior_step1_receipt_sha256": "d03f1999031e84ec7894356ff51f0f4dfd164386abb76bdab254fa229c4a9ebc",
+  "guards": {
+    "primary": [
+      {
+        "input_unchanged": true,
+        "name": "valid-replay",
+        "seconds": 0.5976368650008226,
+        "stdout_bytes": 6285,
+        "success": true
+      },
+      {
+        "input_unchanged": true,
+        "name": "valid-512-layers",
+        "seconds": 7.688594466999348,
+        "stdout_bytes": 108641,
+        "success": true
+      },
+      {
+        "input_unchanged": true,
+        "name": "bad-digest",
+        "seconds": 0.426748548001342,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "invalid-digest",
+        "seconds": 0.0027334369951859117,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "receipt-changed-stale-digest",
+        "seconds": 0.4740269600006286,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "wrong-root-domain",
+        "seconds": 0.030147290002787486,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "swapped-headers",
+        "seconds": 0.09825372599880211,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "publication-not-digest",
+        "seconds": 0.4217198059996008,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "missing-header",
+        "seconds": 0.4053615879965946,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "generation-4",
+        "seconds": 0.027464688995678443,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "changed-input",
+        "seconds": 0.41570147599850316,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "changed-target",
+        "seconds": 0.4353456829994684,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "trailing",
+        "seconds": 0.4549691840002197,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "missing-data-line",
+        "seconds": 0.4519899049992091,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "wrong-mode",
+        "seconds": 0.002951791997475084,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "missing-path",
+        "seconds": 0.44906376699509565,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "late-bank-missing",
+        "seconds": 0.5234977539948886,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "late-bank-nan",
+        "seconds": 0.6217661510017933,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "late-bank-digest",
+        "seconds": 0.5368402230014908,
+        "stdout_bytes": 0,
+        "success": false
+      }
+    ],
+    "independent": [
+      {
+        "input_unchanged": true,
+        "name": "valid-replay",
+        "seconds": 0.5405949819978559,
+        "stdout_bytes": 6285,
+        "success": true
+      },
+      {
+        "input_unchanged": true,
+        "name": "valid-512-layers",
+        "seconds": 7.92418320899742,
+        "stdout_bytes": 108641,
+        "success": true
+      },
+      {
+        "input_unchanged": true,
+        "name": "bad-digest",
+        "seconds": 0.457547842997883,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "invalid-digest",
+        "seconds": 0.002583827001217287,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "receipt-changed-stale-digest",
+        "seconds": 0.44510558000183664,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "wrong-root-domain",
+        "seconds": 0.05311385100503685,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "swapped-headers",
+        "seconds": 0.0997020050053834,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "publication-not-digest",
+        "seconds": 0.4214171460043872,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "missing-header",
+        "seconds": 0.40343955799471587,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "generation-4",
+        "seconds": 0.027790378000645433,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "changed-input",
+        "seconds": 0.4453414750023512,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "changed-target",
+        "seconds": 0.4331012619950343,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "trailing",
+        "seconds": 0.44611239500227384,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "missing-data-line",
+        "seconds": 0.46420176099491073,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "wrong-mode",
+        "seconds": 0.00430028199480148,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "missing-path",
+        "seconds": 0.4350515810001525,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "late-bank-missing",
+        "seconds": 0.5107430810021469,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "late-bank-nan",
+        "seconds": 0.512416433004546,
+        "stdout_bytes": 0,
+        "success": false
+      },
+      {
+        "input_unchanged": true,
+        "name": "late-bank-digest",
+        "seconds": 0.5544195419934113,
+        "stdout_bytes": 0,
+        "success": false
+      }
+    ]
+  },
+  "terminal_step4_refusals": {
+    "primary": {
+      "stdout_bytes": 0,
+      "stderr": "segmented root bounds\n"
+    },
+    "independent": {
+      "stdout_bytes": 0,
+      "stderr": "segmented root bounds\n"
+    }
+  },
+  "narrow_chain": {
+    "layers": 8,
+    "parameters": 160,
+    "rows": 2,
+    "steps": [
+      {
+        "conditional_WMV": [
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "input_unchanged": true,
+        "kind": "primary",
+        "loss_before": 1.38520987698358,
+        "math_G_W": [
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "output_bank_catalog_sha256": "45f9eafee642dbc59b03f9f2a1c8974aecfe00bab88bbfce47c979fcac4ef443",
+        "receipt_sha256": "f0b388411c38fef6b1fc37e15c309b68b91e43b763e778e6fb0c3aec3c1e683b",
+        "request_sha256": "72bf8ff2f2b2dac1c009e7ac35fead964199a557fbdd97748d8bec9f1c9889e8",
+        "resume_seconds": 0.530888989000232,
+        "step": 2,
+        "training_seconds": 12.761794482001278
+      },
+      {
+        "conditional_WMV": [
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "input_unchanged": true,
+        "kind": "independent",
+        "loss_before": 1.38520987698358,
+        "math_G_W": [
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "output_bank_catalog_sha256": "45f9eafee642dbc59b03f9f2a1c8974aecfe00bab88bbfce47c979fcac4ef443",
+        "receipt_sha256": "f0b388411c38fef6b1fc37e15c309b68b91e43b763e778e6fb0c3aec3c1e683b",
+        "request_sha256": "72bf8ff2f2b2dac1c009e7ac35fead964199a557fbdd97748d8bec9f1c9889e8",
+        "resume_seconds": 0.5539280730008613,
+        "step": 2,
+        "training_seconds": 10.570216369000264
+      },
+      {
+        "conditional_WMV": [
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "input_unchanged": true,
+        "kind": "independent",
+        "loss_before": 1.384126612435309,
+        "math_G_W": [
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "output_bank_catalog_sha256": "2d6be57975c5463c7a1127009bc43d157134f25b3b56c01542de10be54da58bc",
+        "receipt_sha256": "0b28b62b129b419df48a08904dcf441fe256b7b77abaa8105d800ae3bc82b948",
+        "request_sha256": "ddafcf4ddd94a2b6c8c500a764e1aa806bfa169b8e4ff50383e853d2cbdfa5b8",
+        "resume_seconds": 0.5286249130003853,
+        "step": 3,
+        "training_seconds": 10.435232800002268
+      },
+      {
+        "conditional_WMV": [
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "input_unchanged": true,
+        "kind": "primary",
+        "loss_before": 1.384126612435309,
+        "math_G_W": [
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "output_bank_catalog_sha256": "2d6be57975c5463c7a1127009bc43d157134f25b3b56c01542de10be54da58bc",
+        "receipt_sha256": "0b28b62b129b419df48a08904dcf441fe256b7b77abaa8105d800ae3bc82b948",
+        "request_sha256": "ddafcf4ddd94a2b6c8c500a764e1aa806bfa169b8e4ff50383e853d2cbdfa5b8",
+        "resume_seconds": 0.5634298020013375,
+        "step": 3,
+        "training_seconds": 10.54677316100424
+      },
+      {
+        "conditional_WMV": [
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "input_unchanged": true,
+        "kind": "primary",
+        "loss_before": 1.383044587916142,
+        "math_G_W": [
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "output_bank_catalog_sha256": "8d8cb5f1c3d301690931e763a34d18cdf9eef394def16225124f6fcae137cb41",
+        "receipt_sha256": "23e14dadeba05f2077bc9bd9956067d3e43ef263cc0bdeaa1780ae5151d7070e",
+        "request_sha256": "91d26e9aa0ef08ce09aee19f3b4d0aa72e08fe596b569d43d135223fd57568fc",
+        "resume_seconds": 0.5449045999994269,
+        "step": 4,
+        "training_seconds": 10.609978915999818
+      },
+      {
+        "conditional_WMV": [
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "input_unchanged": true,
+        "kind": "independent",
+        "loss_before": 1.383044587916142,
+        "math_G_W": [
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 160,
+            "count": 160,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "output_bank_catalog_sha256": "8d8cb5f1c3d301690931e763a34d18cdf9eef394def16225124f6fcae137cb41",
+        "receipt_sha256": "23e14dadeba05f2077bc9bd9956067d3e43ef263cc0bdeaa1780ae5151d7070e",
+        "request_sha256": "91d26e9aa0ef08ce09aee19f3b4d0aa72e08fe596b569d43d135223fd57568fc",
+        "resume_seconds": 0.5647863150006742,
+        "step": 4,
+        "training_seconds": 10.411821444999077
+      }
+    ]
+  },
+  "wide_step2": {
+    "layers": 512,
+    "parameters": 16680960,
+    "rows": 2,
+    "steps": [
+      {
+        "conditional_WMV": [
+          {
+            "bit_exact": 16680960,
+            "count": 16680960,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 16680960,
+            "count": 16680960,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 16680960,
+            "count": 16680960,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "input_unchanged": true,
+        "kind": "primary",
+        "loss_before": 5.184849675320938,
+        "math_G_W": [
+          {
+            "bit_exact": 16680960,
+            "count": 16680960,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 16680960,
+            "count": 16680960,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "output_bank_catalog_sha256": "6a405436542bb0bd233d3dd7c892f970f6e84b9482c6f4a1f136eb862883dae4",
+        "receipt_sha256": "6411d579b6b0ff6ea12c337a1a99447af7b3c500023cb31757b249ffed4115ac",
+        "request_sha256": "6c8b7f1143f175406859e379e705cc24c3aa634658d4d3655789903dcca485a5",
+        "resume_seconds": 16.217162455002835,
+        "step": 2,
+        "training_seconds": 420.12589072599803
+      },
+      {
+        "conditional_WMV": [
+          {
+            "bit_exact": 16680960,
+            "count": 16680960,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 16680960,
+            "count": 16680960,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 16680960,
+            "count": 16680960,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "input_unchanged": true,
+        "kind": "independent",
+        "loss_before": 5.184849675320938,
+        "math_G_W": [
+          {
+            "bit_exact": 16680960,
+            "count": 16680960,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 16680960,
+            "count": 16680960,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "output_bank_catalog_sha256": "6a405436542bb0bd233d3dd7c892f970f6e84b9482c6f4a1f136eb862883dae4",
+        "receipt_sha256": "6411d579b6b0ff6ea12c337a1a99447af7b3c500023cb31757b249ffed4115ac",
+        "request_sha256": "6c8b7f1143f175406859e379e705cc24c3aa634658d4d3655789903dcca485a5",
+        "resume_seconds": 15.79586844699952,
+        "step": 2,
+        "training_seconds": 421.70629801700125
+      }
+    ]
+  },
+  "external_peer_step2": {
+    "step": 2,
+    "framework": "numpy",
+    "version": "2.3.5",
+    "parameters": 16680960,
+    "layers": 512,
+    "rows": 2,
+    "setup_seconds": 1.416923978998966,
+    "compute_seconds": [
+      0.5857907620011247,
+      0.5548425079978188,
+      0.5217253149967291
+    ],
+    "median_compute_seconds": 0.5548425079978188,
+    "process_peak_rss_kib_through_setup_and_compute": 1972864,
+    "loss_before": 5.184849675320938,
+    "differences_vs_sealed_jadhwa": {
+      "G": {
+        "count": 16680960,
+        "bit_exact": 58924,
+        "outside_gate": 68291,
+        "max_abs": 7.979727989493313e-16,
+        "sha256": "9ad97f74326a985a27e59710193871f88d021cf3bb28d44ff3105cd12bca96de"
+      },
+      "W": {
+        "count": 16680960,
+        "bit_exact": 132761,
+        "outside_gate": 1,
+        "max_abs": 1.1102230246251565e-16,
+        "sha256": "2edbf1e868b4d1828a7fc07bff4a6f7d7129eb7c69f15ae090fd5545caa8f872"
+      },
+      "M": {
+        "count": 16680960,
+        "bit_exact": 73681,
+        "outside_gate": 4192,
+        "max_abs": 7.979727989493313e-17,
+        "sha256": "34ea95d095d072226c43e730fb45dcfda231c391bfe372f420597c23927cf19a"
+      },
+      "V": {
+        "count": 16680960,
+        "bit_exact": 61279,
+        "outside_gate": 0,
+        "max_abs": 4.0657581468206416e-19,
+        "sha256": "bb6bed8d3d7acc54d6a9bd4c4a60bee3679730dfe39e6a21e98a855727704a72"
+      }
+    },
+    "contract": "same actual prior sealed FP64 banks and data, CPU affinity 0–3, 3 independent one-step in-memory natural computations; no sealed audit, no file publication, no compensation; setup separate, verification excluded; RSS not PSS or memory limit."
+  },
+  "limits": "At 16,680,960 independent parameters: two consecutive steps per build including #500 step1, four physical updates overall, not 4 consecutive. Step2 all mathematical G/W and conditional W/M/V exactly identical across Decimal80/160 and actual; prior banks unchanged; no physical GPU/TPU/NPU, no equal-contract peer speed superiority claimed."
+}
