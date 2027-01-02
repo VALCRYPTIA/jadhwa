@@ -1,0 +1,397 @@
+{
+  "stage": "Isolated finalizer attempt at width90; second fail-closed result.",
+  "decision": "Evidence only. Optional finalizer narrow exact, but full goal not reached. No candidate source activation, default, version, fuel or precision change. Next hypothesis isolate connected backward per-sector supervisors preserving arithmetic and original checks.",
+  "narrow": {
+    "all_prior_receipts_banks_exact": true,
+    "completed_steps_per_build": 4,
+    "direct_malformed_finalizer_rejects": 8,
+    "layers": 12,
+    "lr": 1e-05,
+    "parameters": 240,
+    "results": [
+      {
+        "build": "primary",
+        "catalog_sha256": "2c587e9e8a8d3f259828f66844bde0a72da857fd53149850e0999759d180ed13",
+        "conditional_WMV": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "loss_before": 1.3862943611198906,
+        "math_G_W": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "receipt_sha256": "a688b15bd8196afc2653a0353e977b2cdf6672bec5db9d13a85e096c2f182f01",
+        "rss_kib_not_aggregate": 29216,
+        "seconds": 30.067695848003495,
+        "step": 1
+      },
+      {
+        "build": "independent",
+        "catalog_sha256": "2c587e9e8a8d3f259828f66844bde0a72da857fd53149850e0999759d180ed13",
+        "conditional_WMV": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "loss_before": 1.3862943611198906,
+        "math_G_W": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "receipt_sha256": "a688b15bd8196afc2653a0353e977b2cdf6672bec5db9d13a85e096c2f182f01",
+        "rss_kib_not_aggregate": 29088,
+        "seconds": 27.058807060995605,
+        "step": 1
+      },
+      {
+        "build": "primary",
+        "catalog_sha256": "313fa8d5139ae778c197c50cf7077b672e7caa16a858e53d258f2c2bfae34f9c",
+        "conditional_WMV": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "loss_before": 1.3861328734601237,
+        "math_G_W": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "receipt_sha256": "70ca16ec56f024b62ff8ae1bf84680504e745889b46a49ddf2a08698bca92bce",
+        "rss_kib_not_aggregate": 29216,
+        "seconds": 29.42834775899246,
+        "step": 2
+      },
+      {
+        "build": "independent",
+        "catalog_sha256": "313fa8d5139ae778c197c50cf7077b672e7caa16a858e53d258f2c2bfae34f9c",
+        "conditional_WMV": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "loss_before": 1.3861328734601237,
+        "math_G_W": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "receipt_sha256": "70ca16ec56f024b62ff8ae1bf84680504e745889b46a49ddf2a08698bca92bce",
+        "rss_kib_not_aggregate": 29216,
+        "seconds": 31.784005616995273,
+        "step": 2
+      },
+      {
+        "build": "primary",
+        "catalog_sha256": "bf410674515e0c5585451fa8063642eef08b1e518da247911d300ef03f12524c",
+        "conditional_WMV": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "loss_before": 1.3859714127893468,
+        "math_G_W": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "receipt_sha256": "a18b00d3a722a3adb46350f08155169c38f88130ceb2be1cddc8516500e59261",
+        "rss_kib_not_aggregate": 29216,
+        "seconds": 34.521839663997525,
+        "step": 3
+      },
+      {
+        "build": "independent",
+        "catalog_sha256": "bf410674515e0c5585451fa8063642eef08b1e518da247911d300ef03f12524c",
+        "conditional_WMV": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "loss_before": 1.3859714127893468,
+        "math_G_W": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "receipt_sha256": "a18b00d3a722a3adb46350f08155169c38f88130ceb2be1cddc8516500e59261",
+        "rss_kib_not_aggregate": 29216,
+        "seconds": 31.786205281998264,
+        "step": 3
+      },
+      {
+        "build": "primary",
+        "catalog_sha256": "7039ef7f24ab3b4b9cc75126f9a98cb70678be5d0ee5e600a90249cd11f78c30",
+        "conditional_WMV": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "loss_before": 1.3858099795625527,
+        "math_G_W": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "receipt_sha256": "0534e7767b1aea360311f88e3e44d6161635857d07e7e727262410b8c98e9607",
+        "rss_kib_not_aggregate": 29088,
+        "seconds": 29.08171690099698,
+        "step": 4
+      },
+      {
+        "build": "independent",
+        "catalog_sha256": "7039ef7f24ab3b4b9cc75126f9a98cb70678be5d0ee5e600a90249cd11f78c30",
+        "conditional_WMV": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "loss_before": 1.3858099795625527,
+        "math_G_W": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "receipt_sha256": "0534e7767b1aea360311f88e3e44d6161635857d07e7e727262410b8c98e9607",
+        "rss_kib_not_aggregate": 29216,
+        "seconds": 30.08218085099361,
+        "step": 4
+      }
+    ],
+    "rows": 2,
+    "sectors": 12
+  },
+  "role_guard_rejections_per_build": 12,
+  "failed_replay": {
+    "parameters": 6289920,
+    "layers": 768,
+    "rows": 2,
+    "sectors": 12,
+    "observed_seconds_not_benchmark": 540.6019580159918,
+    "exit_code": 1,
+    "stderr": "تجاوز حد خطوات التنفيذ\n",
+    "receipt_bytes": 0,
+    "physical_bank_count": 3840,
+    "output_bytes": 251596800,
+    "same_unsealed_catalog_as_attempt1": true,
+    "unsealed_physical_catalog_sha256": "f8c77945f18a30dedca1181c08b4734ffd0ceadf77da6b407891cf7e431f6d1a",
+    "request_sha256": "8bd5d5bd4de45ddac3d8e91b450c0a1ddb62daf4fcfa9a1772fa7ac86f4747c2",
+    "samples": 2682,
+    "roles_observed_count_sum": {
+      "transition": 118,
+      "coordinate-layered-review8": 2681,
+      "layer-forward-child": 735,
+      "layer-backward-child": 1190,
+      "layer-review-sector8": 682,
+      "layer-review-child": 1109,
+      "layer-publish-child": 334
+    },
+    "last_sample": {
+      "seconds": 540.4,
+      "roles": {
+        "coordinate-layered-review8": 1,
+        "layer-review-sector8": 1,
+        "layer-publish-child": 1
+      }
+    },
+    "finalizer_observed_samples": 0,
+    "scope": "Sampling every 200ms; can miss short-lived children. Last observation contains review supervisor and publish child, finalizer not observed. Exact failing instruction unproven; phase points to coordinator/sector review before finalizer."
+  },
+  "recovery": "Duplicate 3840 unsealed bank outputs verified exactly against retained first failed attempt; not qualified data. Original first raw banks preserved, repeat proof archived."
+}
