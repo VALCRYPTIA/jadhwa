@@ -1,0 +1,188 @@
+{
+  "scope": "second actual sealed generation, fresh isolated optional binary LR=1e-5 chain, not continuation of old LR=1e-4 chain",
+  "parameters_x_rows_per_update": 33361920,
+  "backend": "Linux x86-64 CPU affinity 0–3 only",
+  "sealed": {
+    "layers": 512,
+    "lr": 1e-05,
+    "new_chain": true,
+    "parameters": 16680960,
+    "rows": 2,
+    "step": 2,
+    "steps": [
+      {
+        "build": "independent",
+        "conditional_WMV": [
+          {
+            "bit_exact": 16680960,
+            "count": 16680960,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 16680960,
+            "count": 16680960,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 16680960,
+            "count": 16680960,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "input_unchanged": true,
+        "loss_before": 5.191119939868687,
+        "mathematical_G_W": [
+          {
+            "bit_exact": 16680960,
+            "count": 16680960,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 16680960,
+            "count": 16680960,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "output_bank_catalog_sha256": "09ccdcdeeedea15c78339995cbd42c67b7f5d97c0032355ffb80a6cd29c42098",
+        "output_bytes": 667238400,
+        "peak_rss_kib_not_aggregate": 1517468,
+        "prior_receipt_sha256": "26bc4f3f4035fd3dd26511ed55733ad1793b6d6f4e83ae0911d2795a93abcae4",
+        "receipt_sha256": "9d02b8092694e9a212e9100e21eb62dbf81666c206c7713a3adb92120f8b445f",
+        "request_sha256": "e6d8e620f947d3ac22e347870227774273eb7196bdb18ecc6e5b2a4316b44d8f",
+        "resume_rss_kib_not_aggregate": 1517468,
+        "resume_seconds": 16.41868655399594,
+        "shared_exact_prior_input": true,
+        "step": 2,
+        "training_seconds": 437.81989472100395
+      },
+      {
+        "build": "primary",
+        "conditional_WMV": [
+          {
+            "bit_exact": 16680960,
+            "count": 16680960,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 16680960,
+            "count": 16680960,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 16680960,
+            "count": 16680960,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "input_unchanged": true,
+        "loss_before": 5.191119939868687,
+        "mathematical_G_W": [
+          {
+            "bit_exact": 16680960,
+            "count": 16680960,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 16680960,
+            "count": 16680960,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "output_bank_catalog_sha256": "09ccdcdeeedea15c78339995cbd42c67b7f5d97c0032355ffb80a6cd29c42098",
+        "output_bytes": 667238400,
+        "peak_rss_kib_not_aggregate": 2666896,
+        "prior_receipt_sha256": "26bc4f3f4035fd3dd26511ed55733ad1793b6d6f4e83ae0911d2795a93abcae4",
+        "receipt_sha256": "9d02b8092694e9a212e9100e21eb62dbf81666c206c7713a3adb92120f8b445f",
+        "request_sha256": "e6d8e620f947d3ac22e347870227774273eb7196bdb18ecc6e5b2a4316b44d8f",
+        "resume_rss_kib_not_aggregate": 2666896,
+        "resume_seconds": 15.740482324996265,
+        "shared_exact_prior_input": true,
+        "step": 2,
+        "training_seconds": 434.38398558000335
+      }
+    ]
+  },
+  "external_natural_numpy": {
+    "step": 2,
+    "framework": "numpy",
+    "version": "2.3.5",
+    "parameters": 16680960,
+    "layers": 512,
+    "rows": 2,
+    "setup_seconds": 3.338273057001061,
+    "compute_seconds": [
+      0.5808312510052929,
+      0.5647961999929976,
+      0.5279492109984858
+    ],
+    "median_compute_seconds": 0.5647961999929976,
+    "process_peak_rss_kib_through_setup_and_compute": 1864348,
+    "loss_before": 5.1911199398686865,
+    "differences_vs_sealed_jadhwa": {
+      "G": {
+        "count": 16680960,
+        "bit_exact": 207,
+        "outside_gate": 100229,
+        "max_abs": 2.192690473634684e-15,
+        "sha256": "9626c7cbaa49e0eda8edcf47fb732f70a7ce11e5732e4b2b89183d63e3440aa0"
+      },
+      "W": {
+        "count": 16680960,
+        "bit_exact": 14436787,
+        "outside_gate": 179,
+        "max_abs": 1.1102230246251565e-16,
+        "sha256": "88d8e7924db8916397586f759ae9f2825ad902cf7d512a25c38547a6d6ad1197"
+      },
+      "M": {
+        "count": 16680960,
+        "bit_exact": 263,
+        "outside_gate": 5429,
+        "max_abs": 2.203098814490545e-16,
+        "sha256": "19bbe3dcd126cfaf5af722172f8b07bd729bce7443c26e84f47e715eab129e0a"
+      },
+      "V": {
+        "count": 16680960,
+        "bit_exact": 20,
+        "outside_gate": 0,
+        "max_abs": 5.421010862427522e-19,
+        "sha256": "ba260522eff8f72b5c07e2c5522d5a133dbed38e832e7a00db2017444dc0a5ea"
+      }
+    },
+    "contract": "same actual prior sealed FP64 banks and data, fresh LR=1e-5 chain, CPU affinity 0–3, 3 independent one-step in-memory natural computations; no sealed audit, no file publication, no compensation; setup separate, verification excluded; RSS not PSS or memory limit."
+  },
+  "comparison": "NumPy in-memory only; no sealed publication. G/W full independent Decimal 80/160 bit exact; conditional W/M/V exact given gradient pair. wait4 RSS may include inherited parent peak; not aggregate engine PSS. No speed or memory win claimed.",
+  "prior_identity": {
+    "prior_receipt_sha256": "26bc4f3f4035fd3dd26511ed55733ad1793b6d6f4e83ae0911d2795a93abcae4",
+    "prior_canonical_bank_catalog_sha256": "092bbb9f661ee6cc8a9210e207b923cdc55a9e9fb6a722c2cc265e06f29698f5",
+    "shared_prior_input": true,
+    "explanation": "Both independently produced step1 outputs were byte-identical and audited; redundant scratch bank files reclaimed, retaining verified primary bytes and both receipts. Both independent executables consume those identical prior bytes; outputs still separately produced and verified."
+  },
+  "builds": {
+    "primary": {
+      "seed-direct": "5bc7e61c62a6f66ad22c1fe711bce3cb161c6bba209793319217ad9dc1ed47a1",
+      "initializer": "ab8c511880745c6ae8179dc24d9ff4d5cc62bcbdbd8f05d53299bcc7df50a221",
+      "assembler": "b5c4ff5160a27d45f7aecf3ddb61fd28b194b86a37ecc2431cb5b8e1784d1fa1",
+      "resumer": "e4b67967931f0a6e2300e0aff15a7447e9d9edaeaa850ad4bf6df716dc4b6b91",
+      "coordinator": "bb672d9963d8222ff4311286039dbded25783399d22d56948a28f92135762385"
+    },
+    "independent": {
+      "seed-direct": "5bc7e61c62a6f66ad22c1fe711bce3cb161c6bba209793319217ad9dc1ed47a1",
+      "initializer": "ab8c511880745c6ae8179dc24d9ff4d5cc62bcbdbd8f05d53299bcc7df50a221",
+      "assembler": "b5c4ff5160a27d45f7aecf3ddb61fd28b194b86a37ecc2431cb5b8e1784d1fa1",
+      "resumer": "e4b67967931f0a6e2300e0aff15a7447e9d9edaeaa850ad4bf6df716dc4b6b91",
+      "coordinator": "bb672d9963d8222ff4311286039dbded25783399d22d56948a28f92135762385"
+    }
+  },
+  "previous_stage": "https://github.com/VALCRYPTIA/jadhwa/pull/510"
+}
+
