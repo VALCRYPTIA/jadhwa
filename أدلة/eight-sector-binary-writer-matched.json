@@ -1,0 +1,230 @@
+{
+  "stage": "isolated canonical binary writer fusion, negative full-training performance qualification",
+  "decision": "Evidence only; do not activate or merge candidate writer source. Direct write microbenchmark improves but matched training and assembly are inconsistent. No default, numerical, release or fuel change.",
+  "canonical_contract": "Same lower-case hex validation, explicit fuel debit, native raw little-endian bank bytes, fail-closed before opening output, generic append untouched. Compare to RC68 optional compact baseline, not external peer speed.",
+  "direct": [
+    {
+      "build": "primary",
+      "valid_cases": 19,
+      "reject_cases": 42,
+      "exact": true,
+      "all_rejected_unchanged": true,
+      "timings": [
+        {
+          "baseline": 0.01638533899676986,
+          "new": 0.011968487000558525
+        },
+        {
+          "new": 0.01815831399289891,
+          "baseline": 0.020962604001397267
+        },
+        {
+          "baseline": 0.02005058800568804,
+          "new": 0.014245934988139197
+        },
+        {
+          "new": 0.012442142004147172,
+          "baseline": 0.015708206003182568
+        }
+      ],
+      "median_baseline": 0.01821796350122895,
+      "median_new": 0.013344038496143185
+    },
+    {
+      "build": "independent",
+      "valid_cases": 19,
+      "reject_cases": 42,
+      "exact": true,
+      "all_rejected_unchanged": true,
+      "timings": [
+        {
+          "new": 0.012576774999615736,
+          "baseline": 0.018238066011690535
+        },
+        {
+          "baseline": 0.018289908999577165,
+          "new": 0.010814427994773723
+        },
+        {
+          "new": 0.011987103003775701,
+          "baseline": 0.017927360997418873
+        },
+        {
+          "baseline": 0.01876061399525497,
+          "new": 0.02425654500257224
+        }
+      ],
+      "median_baseline": 0.01826398750563385,
+      "median_new": 0.012281939001695719
+    }
+  ],
+  "narrow": {
+    "parameters": 160,
+    "layers": 8,
+    "rows": 2,
+    "binary_canonical_receipts_match_qualified_hex": true,
+    "results": [
+      {
+        "build": "primary",
+        "initialization_seconds": 0.17522359399299603,
+        "assembly_seconds": 0.5282310360053089,
+        "steps": [
+          {
+            "step": 1,
+            "seconds": 10.921031471996685,
+            "receipt_sha256": "46fab54f0fda005e9fb7412e7274f6feee463eb0d21533af949a9b3783eea3b9",
+            "canonical_catalog_sha256": "964f1eb7896e58d89cd9ece9c6121c151a0649d580fefb19d6af413888197e02",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          },
+          {
+            "step": 2,
+            "seconds": 13.787741381995147,
+            "receipt_sha256": "f0b388411c38fef6b1fc37e15c309b68b91e43b763e778e6fb0c3aec3c1e683b",
+            "canonical_catalog_sha256": "b23b2afdbedd788049124229c321f1b528c54f74cf2872f5b407eb4235399268",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          },
+          {
+            "step": 3,
+            "seconds": 15.402653944009217,
+            "receipt_sha256": "0b28b62b129b419df48a08904dcf441fe256b7b77abaa8105d800ae3bc82b948",
+            "canonical_catalog_sha256": "14f0d23545868e84050bf1f5e5c675347f92599ffb14f4a040714f15eb576a19",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          },
+          {
+            "step": 4,
+            "seconds": 10.368070134005393,
+            "receipt_sha256": "23e14dadeba05f2077bc9bd9956067d3e43ef263cc0bdeaa1780ae5151d7070e",
+            "canonical_catalog_sha256": "ad960f81a2e65ee2389a60ffd8f289d256dcc75851ceb818d49ccd59a9963805",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          }
+        ]
+      },
+      {
+        "build": "independent",
+        "initialization_seconds": 0.16732271399814636,
+        "assembly_seconds": 0.5042676599987317,
+        "steps": [
+          {
+            "step": 1,
+            "seconds": 10.526169609001954,
+            "receipt_sha256": "46fab54f0fda005e9fb7412e7274f6feee463eb0d21533af949a9b3783eea3b9",
+            "canonical_catalog_sha256": "964f1eb7896e58d89cd9ece9c6121c151a0649d580fefb19d6af413888197e02",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          },
+          {
+            "step": 2,
+            "seconds": 10.82655886199791,
+            "receipt_sha256": "f0b388411c38fef6b1fc37e15c309b68b91e43b763e778e6fb0c3aec3c1e683b",
+            "canonical_catalog_sha256": "b23b2afdbedd788049124229c321f1b528c54f74cf2872f5b407eb4235399268",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          },
+          {
+            "step": 3,
+            "seconds": 10.475762468995526,
+            "receipt_sha256": "0b28b62b129b419df48a08904dcf441fe256b7b77abaa8105d800ae3bc82b948",
+            "canonical_catalog_sha256": "14f0d23545868e84050bf1f5e5c675347f92599ffb14f4a040714f15eb576a19",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          },
+          {
+            "step": 4,
+            "seconds": 10.677253065994591,
+            "receipt_sha256": "23e14dadeba05f2077bc9bd9956067d3e43ef263cc0bdeaa1780ae5151d7070e",
+            "canonical_catalog_sha256": "ad960f81a2e65ee2389a60ffd8f289d256dcc75851ceb818d49ccd59a9963805",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          }
+        ]
+      }
+    ]
+  },
+  "narrow_rejections": 14,
+  "wide": {
+    "parameters": 4193280,
+    "layers": 512,
+    "rows": 2,
+    "same_verified_initial_banks": true,
+    "all_exact_to_RC68_optional_baseline": true,
+    "records": [
+      {
+        "build": "primary",
+        "metrics": {
+          "baseline": {
+            "train_seconds": 327.5724613229977,
+            "assembly_seconds": 9.583063733996823,
+            "wait4_rss_kib_not_aggregate": 63532,
+            "assembly_wait4_rss": 45908,
+            "output_bytes": 167731200,
+            "physical_catalog_sha256": "a7e47bb712eeb03c20d534d3d4f931fb952c7940a2fa7bafaf0a592a990d0520",
+            "receipt_sha256": "c032dc3dd1141e550f5fedd42a392d1f1107e3eb490c88fbcaf6d583114db161",
+            "exact": true
+          },
+          "new": {
+            "train_seconds": 369.0877852709964,
+            "assembly_seconds": 9.563265263001085,
+            "wait4_rss_kib_not_aggregate": 63388,
+            "assembly_wait4_rss": 46120,
+            "output_bytes": 167731200,
+            "physical_catalog_sha256": "a7e47bb712eeb03c20d534d3d4f931fb952c7940a2fa7bafaf0a592a990d0520",
+            "receipt_sha256": "c032dc3dd1141e550f5fedd42a392d1f1107e3eb490c88fbcaf6d583114db161",
+            "exact": true
+          }
+        },
+        "train_improvement": -0.12673630677110914,
+        "assembly_improvement": 0.0020659855287721296
+      },
+      {
+        "build": "independent",
+        "metrics": {
+          "new": {
+            "train_seconds": 258.5143104470044,
+            "assembly_seconds": 14.380984162999084,
+            "wait4_rss_kib_not_aggregate": 63468,
+            "assembly_wait4_rss": 46100,
+            "output_bytes": 167731200,
+            "physical_catalog_sha256": "a7e47bb712eeb03c20d534d3d4f931fb952c7940a2fa7bafaf0a592a990d0520",
+            "receipt_sha256": "c032dc3dd1141e550f5fedd42a392d1f1107e3eb490c88fbcaf6d583114db161",
+            "exact": true
+          },
+          "baseline": {
+            "train_seconds": 262.6512777570024,
+            "assembly_seconds": 9.957871356993564,
+            "wait4_rss_kib_not_aggregate": 63532,
+            "assembly_wait4_rss": 46100,
+            "output_bytes": 167731200,
+            "physical_catalog_sha256": "a7e47bb712eeb03c20d534d3d4f931fb952c7940a2fa7bafaf0a592a990d0520",
+            "receipt_sha256": "c032dc3dd1141e550f5fedd42a392d1f1107e3eb490c88fbcaf6d583114db161",
+            "exact": true
+          }
+        },
+        "train_improvement": 0.01575079834115789,
+        "assembly_improvement": -0.4441825614566812
+      }
+    ],
+    "metric_note": "Two reversed-order matched pairs, CPU affinity 0–3; assembly separate, training includes sealed publication; wait4 not aggregate PSS."
+  },
+  "candidate_source_sha256": "24782d417326979ad04513d756804e8d75f1561d6e017d050a38b601661bd7d0",
+  "test_source_sha256": "95fdb0b360abb5caed97c884c0c9d2c9b2f444742d48ca777040e73fdc4592fd",
+  "builds_sha256": {
+    "seed": "10eea6b1fb76cd2954e2317fe830562b988217cdc0d3e8c7c227d27a326a04ac",
+    "initializer": "d51f0d80e41fdc0c9a3390f023880e9366e752a8228dd35650ecd4b6c39f776a",
+    "assembler": "d980aacf43f637275ab64653ab21eb757e5b0af97cbbfc22cbdeadbc62d8e908",
+    "resumer": "0d8e80085b93c3670706351233509514a03e047646671995e72cd9c9ee6156f1",
+    "coordinator": "98e8c058cc81ddaaa0185a872bab57a5a54424863547f428b59c895f61a13500"
+  },
+  "hardware": "x86-64 CPU, affinity 0–3; wait4 RSS not total aggregate memory"
+}
