@@ -1,0 +1,734 @@
+{
+  "scope": "Optional eight-sector isolated review and complete receipt, not default/frozen version. Two independent actual builds and one sealed update per fixture per build, not two consecutive updates; Linux x86-64, CPU 0–3, FP64, 2 rows, existing fuel and numerical gates. No physical accelerator, no speed claim.",
+  "sources": {
+    "مسارات/ثمانية_قطاعات/مراجعة_معزولة/مولد_نطاق_مراجعة_ثمانية.برهان": "88c7318793b9950c6ee9132897f81489186db1593602357ae3b558e032e347a9",
+    "مسارات/ثمانية_قطاعات/مراجعة_معزولة/مولد_منسق_مراجعة_معزولة.برهان": "351c14ce76535dd91176716d8551c83e44e01ef8e1a153ceb4cf63ba342f40ac",
+    "مسارات/ثمانية_قطاعات/مراجعة_معزولة/عامل_مراجعة_قطاع.برهان": "9a84c800d6e886ed2b9a5840ef6553b874e7e8aa5c9d1ed4611f7051750fa3d3",
+    "مسارات/ثمانية_قطاعات/مراجعة_معزولة/مولد_إيصال_موحد.برهان": "635ace8f2c0bc62fbb5b36219bdb599502c36951d86f845e84215c53e792ce73",
+    "مسارات/ثمانية_قطاعات/مراجعة_معزولة/منسق_ثماني_إيصال_موحد.برهان": "8aa173860ceb35b1388fac782093bbd3834a8006ebc93985161c3f68f0472ad5",
+    "مسارات/ثمانية_قطاعات/مراجعة_معزولة/اختبار_نطاق_مراجعة_ثمانية.برهان": "7c8fbc334cf3151b218e20038f345cad8eba7fe683f92f6d4a339640d319e732",
+    "مسارات/ثمانية_قطاعات/مراجعة_معزولة/اختبار_رأس_مختوم.برهان": "a7edcf6873956a824ed2d0dd13e10b386924ecdc5e445d9c799a2311760ff746"
+  },
+  "fingerprints": {
+    "scoped_runtime_source": "d6cbf2c9b7c711835ba9291de2760362ab8129599a9a71ccabbd40d7ba173dc2",
+    "compiler_direct_source": "757f1ef1c7fa71d499497050208341025ee6bec7e5fb395199a8ee59f76912f4",
+    "seed_direct": "100870f8ad2791b08450622dce17390e3270769425a69172d8f445843fcdde2a",
+    "coordinator_both_builds": "35cea6b2d2c3373e304480260730f7e44bffa6824a4d7cb4636a8b465ad03100",
+    "scope_probe": "03970518ab530f2bab202bd12ece7f542fd7b4b122bb58253d63e2711240cacf"
+  },
+  "guards": {
+    "scope_modes_per_build": 6,
+    "worker_direct_valid_per_build": 1,
+    "worker_direct_refusals_per_build": 13,
+    "legacy_refusals_per_build": 21,
+    "canonical_head_valid_per_build": 20,
+    "canonical_head_refusals_per_build": 11,
+    "canonical_head_observations_total": 62,
+    "exact_rational_fallback_self_checks": 6010
+  },
+  "prior_failures": {
+    "original": {
+      "parameters": 16680960,
+      "raw_files": 2560,
+      "stderr": "fuel limit",
+      "seconds": 375.165,
+      "stdout_bytes": 0,
+      "qualified": false
+    },
+    "v2": {
+      "parameters": 16680960,
+      "raw_files": 2560,
+      "stderr": "fuel limit",
+      "seconds": 387.232,
+      "stdout_bytes": 55326,
+      "stdout_lines": 5,
+      "qualified": false
+    },
+    "v3_initial_conditional_reference_assertion": {
+      "failed": true,
+      "reason": "full-array Decimal80/160 mismatch not reproduced in independent per-layer recheck; no assertion weakened or old failure overwritten"
+    }
+  },
+  "v3_narrow": [
+    {
+      "conditional_WMV": [
+        {
+          "bit_exact": 160,
+          "count": 160,
+          "max_abs": 0.0,
+          "outside_gate": 0
+        },
+        {
+          "bit_exact": 160,
+          "count": 160,
+          "max_abs": 0.0,
+          "outside_gate": 0
+        },
+        {
+          "bit_exact": 160,
+          "count": 160,
+          "max_abs": 0.0,
+          "outside_gate": 0
+        }
+      ],
+      "input_unchanged": true,
+      "kind": "primary",
+      "layers": 8,
+      "loss": 1.3862943611198906,
+      "matched_old_qualified_output": true,
+      "math_G_W": [
+        {
+          "bit_exact": 160,
+          "count": 160,
+          "max_abs": 0.0,
+          "outside_gate": 0
+        },
+        {
+          "bit_exact": 160,
+          "count": 160,
+          "max_abs": 0.0,
+          "outside_gate": 0
+        }
+      ],
+      "output_bank_catalog_sha256": "fb648c96a7fa5007dba92bf517cd061722a61c56394328cb04d41f7959eb1c92",
+      "parameter_row_products": 320,
+      "parameters": 160,
+      "receipt_sha256": "46fab54f0fda005e9fb7412e7274f6feee463eb0d21533af949a9b3783eea3b9",
+      "request_sha256": "894cfde1d6d34c1d4607613514e7df6b9bf43bcd234caa8469d025818371069c",
+      "rows": 2,
+      "seconds": {
+        "assembly": null,
+        "initialization": null,
+        "training": 10.921677662998263
+      }
+    },
+    {
+      "conditional_WMV": [
+        {
+          "bit_exact": 160,
+          "count": 160,
+          "max_abs": 0.0,
+          "outside_gate": 0
+        },
+        {
+          "bit_exact": 160,
+          "count": 160,
+          "max_abs": 0.0,
+          "outside_gate": 0
+        },
+        {
+          "bit_exact": 160,
+          "count": 160,
+          "max_abs": 0.0,
+          "outside_gate": 0
+        }
+      ],
+      "input_unchanged": true,
+      "kind": "independent",
+      "layers": 8,
+      "loss": 1.3862943611198906,
+      "matched_old_qualified_output": true,
+      "math_G_W": [
+        {
+          "bit_exact": 160,
+          "count": 160,
+          "max_abs": 0.0,
+          "outside_gate": 0
+        },
+        {
+          "bit_exact": 160,
+          "count": 160,
+          "max_abs": 0.0,
+          "outside_gate": 0
+        }
+      ],
+      "output_bank_catalog_sha256": "fb648c96a7fa5007dba92bf517cd061722a61c56394328cb04d41f7959eb1c92",
+      "parameter_row_products": 320,
+      "parameters": 160,
+      "receipt_sha256": "46fab54f0fda005e9fb7412e7274f6feee463eb0d21533af949a9b3783eea3b9",
+      "request_sha256": "894cfde1d6d34c1d4607613514e7df6b9bf43bcd234caa8469d025818371069c",
+      "rows": 2,
+      "seconds": {
+        "assembly": null,
+        "initialization": null,
+        "training": 10.734066411998356
+      }
+    }
+  ],
+  "v3_medium": [
+    {
+      "conditional_WMV": [
+        {
+          "bit_exact": 4193280,
+          "count": 4193280,
+          "max_abs": 0.0,
+          "outside_gate": 0
+        },
+        {
+          "bit_exact": 4193280,
+          "count": 4193280,
+          "max_abs": 0.0,
+          "outside_gate": 0
+        },
+        {
+          "bit_exact": 4193280,
+          "count": 4193280,
+          "max_abs": 0.0,
+          "outside_gate": 0
+        }
+      ],
+      "input_unchanged": true,
+      "kind": "primary",
+      "layers": 512,
+      "loss": 4.499809670330265,
+      "matched_old_qualified_output": true,
+      "math_G_W": [
+        {
+          "bit_exact": 2979790,
+          "count": 4193280,
+          "max_abs": 1.9721522630525295e-31,
+          "outside_gate": 0
+        },
+        {
+          "bit_exact": 4179768,
+          "count": 4193280,
+          "max_abs": 4.0389678347315804e-28,
+          "outside_gate": 0
+        }
+      ],
+      "output_bank_catalog_sha256": "6226943b22c894f14cdc5fdadeae6893f5c42946ab082d61efded0d521fa72d3",
+      "parameter_row_products": 8386560,
+      "parameters": 4193280,
+      "receipt_sha256": "c032dc3dd1141e550f5fedd42a392d1f1107e3eb490c88fbcaf6d583114db161",
+      "request_sha256": "b56157925c7be28ddc8549188950101ab6b0e15322218a3e6779c1b6bd64f27b",
+      "rows": 2,
+      "seconds": {
+        "assembly": null,
+        "initialization": null,
+        "training": 243.7140772290004
+      }
+    },
+    {
+      "conditional_WMV": [
+        {
+          "bit_exact": 4193280,
+          "count": 4193280,
+          "max_abs": 0.0,
+          "outside_gate": 0
+        },
+        {
+          "bit_exact": 4193280,
+          "count": 4193280,
+          "max_abs": 0.0,
+          "outside_gate": 0
+        },
+        {
+          "bit_exact": 4193280,
+          "count": 4193280,
+          "max_abs": 0.0,
+          "outside_gate": 0
+        }
+      ],
+      "input_unchanged": true,
+      "kind": "independent",
+      "layers": 512,
+      "loss": 4.499809670330265,
+      "matched_old_qualified_output": true,
+      "math_G_W": [
+        {
+          "bit_exact": 2979790,
+          "count": 4193280,
+          "max_abs": 1.9721522630525295e-31,
+          "outside_gate": 0
+        },
+        {
+          "bit_exact": 4179768,
+          "count": 4193280,
+          "max_abs": 4.0389678347315804e-28,
+          "outside_gate": 0
+        }
+      ],
+      "output_bank_catalog_sha256": "6226943b22c894f14cdc5fdadeae6893f5c42946ab082d61efded0d521fa72d3",
+      "parameter_row_products": 8386560,
+      "parameters": 4193280,
+      "receipt_sha256": "c032dc3dd1141e550f5fedd42a392d1f1107e3eb490c88fbcaf6d583114db161",
+      "request_sha256": "b56157925c7be28ddc8549188950101ab6b0e15322218a3e6779c1b6bd64f27b",
+      "rows": 2,
+      "seconds": {
+        "assembly": null,
+        "initialization": null,
+        "training": 250.55111084600503
+      }
+    }
+  ],
+  "v3_wide": [
+    {
+      "input_unchanged": true,
+      "kind": "primary",
+      "layers": 512,
+      "matched_old_qualified_output": false,
+      "output_bank_catalog_sha256": "87adb9a17617388d5d383056cb7fcd0b51aa912a445078a9265c233d43777a31",
+      "parameter_row_products": 33361920,
+      "parameters": 16680960,
+      "receipt_sha256": "d03f1999031e84ec7894356ff51f0f4dfd164386abb76bdab254fa229c4a9ebc",
+      "request_sha256": "b580286146f081ae464f040a31d2a974cc009f2e98f47de8f961209ef7169313",
+      "rows": 2,
+      "seconds": {
+        "assembly": null,
+        "initialization": null,
+        "training": 416.26226109800336
+      },
+      "math_G_W": [
+        {
+          "max_abs": 3.944304526105059e-31,
+          "outside_gate": 0,
+          "bit_exact": 5449720,
+          "count": 16680960
+        },
+        {
+          "max_abs": 1.6155871338926322e-27,
+          "outside_gate": 0,
+          "bit_exact": 16618914,
+          "count": 16680960
+        }
+      ],
+      "loss": 5.19295685089021,
+      "conditional_WMV": [
+        {
+          "count": 16680960,
+          "bit_exact": 16680960,
+          "max_abs": 0.0,
+          "outside_gate": 0
+        },
+        {
+          "count": 16680960,
+          "bit_exact": 16680960,
+          "max_abs": 0.0,
+          "outside_gate": 0
+        },
+        {
+          "count": 16680960,
+          "bit_exact": 16680960,
+          "max_abs": 0.0,
+          "outside_gate": 0
+        }
+      ],
+      "prior_unsealed_raw_banks_equal": true,
+      "conditional_reference": "Original full-array Decimal80/160 conditional assertion failed for undetermined reason; independently re-read all physical banks and re-evaluated every layer separately, both precisions agreed at all 16,680,960 lanes across gradient and W/M/V, and actual W/M/V matched exactly. Exact rational midpoint fallback tested, never invoked because no disagreements in recheck.",
+      "decimal_disagreements": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "input_unchanged": true,
+      "kind": "independent",
+      "layers": 512,
+      "matched_old_qualified_output": false,
+      "output_bank_catalog_sha256": "87adb9a17617388d5d383056cb7fcd0b51aa912a445078a9265c233d43777a31",
+      "parameter_row_products": 33361920,
+      "parameters": 16680960,
+      "receipt_sha256": "d03f1999031e84ec7894356ff51f0f4dfd164386abb76bdab254fa229c4a9ebc",
+      "request_sha256": "b580286146f081ae464f040a31d2a974cc009f2e98f47de8f961209ef7169313",
+      "rows": 2,
+      "seconds": {
+        "assembly": 15.159717869006272,
+        "initialization": 135.59713849500258,
+        "training": 501.30067748500005
+      },
+      "math_G_W": [
+        {
+          "max_abs": 3.944304526105059e-31,
+          "outside_gate": 0,
+          "bit_exact": 5449720,
+          "count": 16680960
+        },
+        {
+          "max_abs": 1.6155871338926322e-27,
+          "outside_gate": 0,
+          "bit_exact": 16618914,
+          "count": 16680960
+        }
+      ],
+      "loss": 5.19295685089021,
+      "conditional_WMV": [
+        {
+          "count": 16680960,
+          "bit_exact": 16680960,
+          "max_abs": 0.0,
+          "outside_gate": 0
+        },
+        {
+          "count": 16680960,
+          "bit_exact": 16680960,
+          "max_abs": 0.0,
+          "outside_gate": 0
+        },
+        {
+          "count": 16680960,
+          "bit_exact": 16680960,
+          "max_abs": 0.0,
+          "outside_gate": 0
+        }
+      ],
+      "prior_unsealed_raw_banks_equal": true,
+      "conditional_reference": "Original full-array Decimal80/160 conditional assertion failed for undetermined reason; independently re-read all physical banks and re-evaluated every layer separately, both precisions agreed at all 16,680,960 lanes across gradient and W/M/V, and actual W/M/V matched exactly. Exact rational midpoint fallback tested, never invoked because no disagreements in recheck.",
+      "decimal_disagreements": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "conditional_recheck": {
+    "sectors": [
+      {
+        "sector": 0,
+        "count": 2085120,
+        "decimal_disagreements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_80_disagreements": [
+          0,
+          0,
+          0
+        ],
+        "actual_160_disagreements": [
+          0,
+          0,
+          0
+        ],
+        "exact_rational_actual_failures": [
+          0,
+          0,
+          0
+        ],
+        "max_abs_error": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "examples": [],
+        "layers": 64,
+        "elapsed": 130.769721097
+      },
+      {
+        "sector": 1,
+        "count": 2085120,
+        "decimal_disagreements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_80_disagreements": [
+          0,
+          0,
+          0
+        ],
+        "actual_160_disagreements": [
+          0,
+          0,
+          0
+        ],
+        "exact_rational_actual_failures": [
+          0,
+          0,
+          0
+        ],
+        "max_abs_error": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "examples": [],
+        "layers": 64,
+        "elapsed": 130.8395359089991
+      },
+      {
+        "sector": 2,
+        "count": 2085120,
+        "decimal_disagreements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_80_disagreements": [
+          0,
+          0,
+          0
+        ],
+        "actual_160_disagreements": [
+          0,
+          0,
+          0
+        ],
+        "exact_rational_actual_failures": [
+          0,
+          0,
+          0
+        ],
+        "max_abs_error": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "examples": [],
+        "layers": 64,
+        "elapsed": 138.81456989599974
+      },
+      {
+        "sector": 3,
+        "count": 2085120,
+        "decimal_disagreements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_80_disagreements": [
+          0,
+          0,
+          0
+        ],
+        "actual_160_disagreements": [
+          0,
+          0,
+          0
+        ],
+        "exact_rational_actual_failures": [
+          0,
+          0,
+          0
+        ],
+        "max_abs_error": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "examples": [],
+        "layers": 64,
+        "elapsed": 139.1038987350039
+      },
+      {
+        "sector": 4,
+        "count": 2085120,
+        "decimal_disagreements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_80_disagreements": [
+          0,
+          0,
+          0
+        ],
+        "actual_160_disagreements": [
+          0,
+          0,
+          0
+        ],
+        "exact_rational_actual_failures": [
+          0,
+          0,
+          0
+        ],
+        "max_abs_error": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "examples": [],
+        "layers": 64,
+        "elapsed": 135.54372952200356
+      },
+      {
+        "sector": 5,
+        "count": 2085120,
+        "decimal_disagreements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_80_disagreements": [
+          0,
+          0,
+          0
+        ],
+        "actual_160_disagreements": [
+          0,
+          0,
+          0
+        ],
+        "exact_rational_actual_failures": [
+          0,
+          0,
+          0
+        ],
+        "max_abs_error": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "examples": [],
+        "layers": 64,
+        "elapsed": 133.90030617599405
+      },
+      {
+        "sector": 6,
+        "count": 2085120,
+        "decimal_disagreements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_80_disagreements": [
+          0,
+          0,
+          0
+        ],
+        "actual_160_disagreements": [
+          0,
+          0,
+          0
+        ],
+        "exact_rational_actual_failures": [
+          0,
+          0,
+          0
+        ],
+        "max_abs_error": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "examples": [],
+        "layers": 64,
+        "elapsed": 140.6479150189989
+      },
+      {
+        "sector": 7,
+        "count": 2085120,
+        "decimal_disagreements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual_80_disagreements": [
+          0,
+          0,
+          0
+        ],
+        "actual_160_disagreements": [
+          0,
+          0,
+          0
+        ],
+        "exact_rational_actual_failures": [
+          0,
+          0,
+          0
+        ],
+        "max_abs_error": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "examples": [],
+        "layers": 64,
+        "elapsed": 139.08266004500183
+      }
+    ],
+    "total_parameters": 16680960,
+    "decimal_disagreements": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "exact_rational_actual_failures": [
+      0,
+      0,
+      0
+    ]
+  },
+  "mathematical_recheck": {
+    "math_G_W": [
+      {
+        "max_abs": 3.944304526105059e-31,
+        "outside_gate": 0,
+        "bit_exact": 5449720,
+        "count": 16680960
+      },
+      {
+        "max_abs": 1.6155871338926322e-27,
+        "outside_gate": 0,
+        "bit_exact": 16618914,
+        "count": 16680960
+      }
+    ],
+    "loss": 5.19295685089021,
+    "precision_agreement": true
+  },
+  "wide_raw_files_per_build": 2560,
+  "wide_receipt_bytes": 109573,
+  "external_peer": {
+    "framework": "numpy",
+    "version": "2.3.5",
+    "parameters": 16680960,
+    "layers": 512,
+    "rows": 2,
+    "setup_seconds": 5.206048200001533,
+    "compute_seconds": [
+      0.5903141720045824,
+      0.5897901479984284,
+      0.5310778139973991
+    ],
+    "median_compute_seconds": 0.5897901479984284,
+    "process_peak_rss_kib_through_setup_and_compute": 1972628,
+    "loss_before": 5.19295685089021,
+    "differences_vs_sealed_jadhwa": {
+      "G": {
+        "count": 16680960,
+        "bit_exact": 73141,
+        "outside_gate": 2929,
+        "max_abs": 7.771561172376096e-16,
+        "sha256": "03f4ddedbf0c216e2ffecda0d2c4b10b19b359f5c5ffcfbb013757789144f5f3"
+      },
+      "W": {
+        "count": 16680960,
+        "bit_exact": 856586,
+        "outside_gate": 15302288,
+        "max_abs": 2.1066799923629774e-14,
+        "sha256": "0aae6cb82c5b9a9cc39187b543463dab6750797e0ba815dd331d40d3725c6753"
+      },
+      "M": {
+        "count": 16680960,
+        "bit_exact": 71350,
+        "outside_gate": 195,
+        "max_abs": 7.632783294297951e-17,
+        "sha256": "4fecde57712a80af3fe557474b7448c8a33dc76fe99f86d94bf8fee49c489a0b"
+      },
+      "V": {
+        "count": 16680960,
+        "bit_exact": 66166,
+        "outside_gate": 0,
+        "max_abs": 4.0657581468206416e-19,
+        "sha256": "032f0da4f9a2fcf42e061ee4fd908002310fc31a8517e8b4a467f8ea99632457"
+      }
+    },
+    "contract": "same physically initialized FP64 banks and data, CPU affinity 0–3, 3 independent one-step in-memory natural computations; no sealed audit, no file publication, no compensation; setup separate, verification excluded; RSS not PSS or memory limit."
+  },
+  "limits": "One current generation per wide build. CPU-only. Peer uses natural lighter in-memory FP64, not sealed publication, no comparison of peak RSS for Jadhwa."
+}
