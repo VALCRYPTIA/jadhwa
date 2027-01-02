@@ -1,0 +1,510 @@
+{
+  "stage": "Isolated twelve-sector schema, optional experimental path with narrow actual training and independent high precision reference.",
+  "decision": "Publish qualified narrow source and planning guard tests only; 768-layer and 25M physical capacity unqualified. No default or runtime or version changes.",
+  "planning_not_execution": {
+    "sectors": 12,
+    "maximum_layers_per_sector": 64,
+    "maximum_layers": 768,
+    "width180_uniform_parameters": 25021440,
+    "parameter_row_products_per_update": 50042880,
+    "binary_payload_lower_bound_bytes": 1601372160,
+    "proof_of_physical_execution": false
+  },
+  "builds": {
+    "primary": {
+      "generator": "f84db363ffcfb2427e8b72fd93707ece86710b552d7d55196008ce9f304687c9",
+      "initializer": "5d1fc7bdf96802fe8eb36b481b96aa186bbdc7954d868a5960e39a8be264cd5b",
+      "assembler": "832233cafba14de0e055ae4c6552a56870d0f44b338e409f9892390873c117e9",
+      "resumer": "8fbe0f83ddd56990080c2285848a4fb04c684c466df94a47f4f1e557ba9a6a8e",
+      "coordinator": "4947b5cfdf14e437dac0bbd2e8953bfa92bc3a59211e8670c4c88acff3ab3d3a",
+      "plan-test": "39f83d056afb910f9fa4faf049f4803e2dbec132eb6129c08654b50becbbe1b9"
+    },
+    "independent": {
+      "generator": "f84db363ffcfb2427e8b72fd93707ece86710b552d7d55196008ce9f304687c9",
+      "initializer": "5d1fc7bdf96802fe8eb36b481b96aa186bbdc7954d868a5960e39a8be264cd5b",
+      "assembler": "832233cafba14de0e055ae4c6552a56870d0f44b338e409f9892390873c117e9",
+      "resumer": "8fbe0f83ddd56990080c2285848a4fb04c684c466df94a47f4f1e557ba9a6a8e",
+      "coordinator": "4947b5cfdf14e437dac0bbd2e8953bfa92bc3a59211e8670c4c88acff3ab3d3a",
+      "plan-test": "39f83d056afb910f9fa4faf049f4803e2dbec132eb6129c08654b50becbbe1b9"
+    }
+  },
+  "sources": {
+    "مولد_اثني_عشر_قطاعا.برهان": "758021e47212ededa882e7808eaac2bf4c7948a9b8a6ab8d6e456d3cbc62734f",
+    "اختبار_خطة_اثني_عشر.برهان": "0ac7110ac73388df40d368daaae01f8667a7d7df66f75fd0fd84f321756deccb"
+  },
+  "actual_narrow": {
+    "completed_steps_per_build": 4,
+    "layers": 12,
+    "lr": 1e-05,
+    "parameters": 240,
+    "results": [
+      {
+        "assembly_seconds": 0.795726469004876,
+        "build": "primary",
+        "initialization_seconds": 0.34122590100741945
+      },
+      {
+        "assembly_seconds": 0.8080047120020026,
+        "build": "independent",
+        "initialization_seconds": 0.25887015799526125
+      },
+      {
+        "build": "primary",
+        "catalog_sha256": "2c587e9e8a8d3f259828f66844bde0a72da857fd53149850e0999759d180ed13",
+        "conditional_WMV": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "loss_before": 1.3862943611198906,
+        "math_G_W": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "receipt_sha256": "a688b15bd8196afc2653a0353e977b2cdf6672bec5db9d13a85e096c2f182f01",
+        "rss_kib_not_aggregate": 40476,
+        "seconds": 17.406759165009134,
+        "step": 1
+      },
+      {
+        "build": "independent",
+        "catalog_sha256": "2c587e9e8a8d3f259828f66844bde0a72da857fd53149850e0999759d180ed13",
+        "conditional_WMV": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "loss_before": 1.3862943611198906,
+        "math_G_W": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "receipt_sha256": "a688b15bd8196afc2653a0353e977b2cdf6672bec5db9d13a85e096c2f182f01",
+        "rss_kib_not_aggregate": 40476,
+        "seconds": 17.526048436004203,
+        "step": 1
+      },
+      {
+        "build": "primary",
+        "catalog_sha256": "313fa8d5139ae778c197c50cf7077b672e7caa16a858e53d258f2c2bfae34f9c",
+        "conditional_WMV": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "loss_before": 1.3861328734601237,
+        "math_G_W": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "receipt_sha256": "70ca16ec56f024b62ff8ae1bf84680504e745889b46a49ddf2a08698bca92bce",
+        "rss_kib_not_aggregate": 40220,
+        "seconds": 17.258845549004036,
+        "step": 2
+      },
+      {
+        "build": "independent",
+        "catalog_sha256": "313fa8d5139ae778c197c50cf7077b672e7caa16a858e53d258f2c2bfae34f9c",
+        "conditional_WMV": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "loss_before": 1.3861328734601237,
+        "math_G_W": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "receipt_sha256": "70ca16ec56f024b62ff8ae1bf84680504e745889b46a49ddf2a08698bca92bce",
+        "rss_kib_not_aggregate": 40476,
+        "seconds": 17.216756203997647,
+        "step": 2
+      },
+      {
+        "build": "primary",
+        "catalog_sha256": "bf410674515e0c5585451fa8063642eef08b1e518da247911d300ef03f12524c",
+        "conditional_WMV": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "loss_before": 1.3859714127893468,
+        "math_G_W": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "receipt_sha256": "a18b00d3a722a3adb46350f08155169c38f88130ceb2be1cddc8516500e59261",
+        "rss_kib_not_aggregate": 40348,
+        "seconds": 18.36384842499683,
+        "step": 3
+      },
+      {
+        "build": "independent",
+        "catalog_sha256": "bf410674515e0c5585451fa8063642eef08b1e518da247911d300ef03f12524c",
+        "conditional_WMV": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "loss_before": 1.3859714127893468,
+        "math_G_W": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "receipt_sha256": "a18b00d3a722a3adb46350f08155169c38f88130ceb2be1cddc8516500e59261",
+        "rss_kib_not_aggregate": 40348,
+        "seconds": 17.44211538399395,
+        "step": 3
+      },
+      {
+        "build": "primary",
+        "catalog_sha256": "7039ef7f24ab3b4b9cc75126f9a98cb70678be5d0ee5e600a90249cd11f78c30",
+        "conditional_WMV": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "loss_before": 1.3858099795625527,
+        "math_G_W": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "receipt_sha256": "0534e7767b1aea360311f88e3e44d6161635857d07e7e727262410b8c98e9607",
+        "rss_kib_not_aggregate": 40476,
+        "seconds": 17.684228607991827,
+        "step": 4
+      },
+      {
+        "build": "independent",
+        "catalog_sha256": "7039ef7f24ab3b4b9cc75126f9a98cb70678be5d0ee5e600a90249cd11f78c30",
+        "conditional_WMV": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "loss_before": 1.3858099795625527,
+        "math_G_W": [
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 240,
+            "count": 240,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "receipt_sha256": "0534e7767b1aea360311f88e3e44d6161635857d07e7e727262410b8c98e9607",
+        "rss_kib_not_aggregate": 40348,
+        "seconds": 17.719886952996603,
+        "step": 4
+      }
+    ],
+    "rows": 2,
+    "sectors": 12
+  },
+  "guards": [
+    {
+      "build": "primary",
+      "case": "reject-duplicate-init",
+      "stderr": "Linux: تعذّر فتح الملف.\nLinux: تعذّر فتح الملف.\nLinux: تعذّر فتح الملف.\nLinux: تعذّر فتح الملف.\ninitializer workers\n",
+      "no_stdout": true
+    },
+    {
+      "build": "primary",
+      "case": "reject-eight-plan",
+      "stderr": "initializer topology\n",
+      "no_stdout": true
+    },
+    {
+      "build": "primary",
+      "case": "reject-eight-root",
+      "stderr": "segmented root bounds\n",
+      "no_stdout": true
+    },
+    {
+      "build": "primary",
+      "case": "reject-nan",
+      "stderr": "request bank canonical\nchunk workers\n",
+      "no_stdout": true
+    },
+    {
+      "build": "primary",
+      "case": "reject-negative-variance",
+      "stderr": "request bank canonical\nchunk workers\n",
+      "no_stdout": true
+    },
+    {
+      "build": "primary",
+      "case": "reject-oversize",
+      "stderr": "request bank length\nchunk workers\n",
+      "no_stdout": true
+    },
+    {
+      "build": "primary",
+      "case": "reject-truncate",
+      "stderr": "request bank length\nchunk workers\n",
+      "no_stdout": true
+    },
+    {
+      "build": "primary",
+      "case": "old-reject-twelve-root",
+      "stderr": "segmented root bounds\n",
+      "no_stdout": true
+    },
+    {
+      "build": "primary",
+      "case": "step-4/resume",
+      "stderr": "segmented root bounds\n",
+      "no_stdout": true
+    },
+    {
+      "build": "independent",
+      "case": "reject-duplicate-init",
+      "stderr": "Linux: تعذّر فتح الملف.\nLinux: تعذّر فتح الملف.\nLinux: تعذّر فتح الملف.\nLinux: تعذّر فتح الملف.\ninitializer workers\n",
+      "no_stdout": true
+    },
+    {
+      "build": "independent",
+      "case": "reject-eight-plan",
+      "stderr": "initializer topology\n",
+      "no_stdout": true
+    },
+    {
+      "build": "independent",
+      "case": "reject-eight-root",
+      "stderr": "segmented root bounds\n",
+      "no_stdout": true
+    },
+    {
+      "build": "independent",
+      "case": "reject-nan",
+      "stderr": "request bank canonical\nchunk workers\n",
+      "no_stdout": true
+    },
+    {
+      "build": "independent",
+      "case": "reject-negative-variance",
+      "stderr": "request bank canonical\nchunk workers\n",
+      "no_stdout": true
+    },
+    {
+      "build": "independent",
+      "case": "reject-oversize",
+      "stderr": "request bank length\nchunk workers\n",
+      "no_stdout": true
+    },
+    {
+      "build": "independent",
+      "case": "reject-truncate",
+      "stderr": "request bank length\nchunk workers\n",
+      "no_stdout": true
+    },
+    {
+      "build": "independent",
+      "case": "old-reject-twelve-root",
+      "stderr": "segmented root bounds\n",
+      "no_stdout": true
+    },
+    {
+      "build": "independent",
+      "case": "step-4/resume",
+      "stderr": "segmented root bounds\n",
+      "no_stdout": true
+    }
+  ],
+  "scope": "CPU x86-64; FP64, two rows, LR 1e-5, two independent builds, four successive real updates each. Decimal80/160 agreement for G/W and conditioned W/M/V; all G/W max absolute errors zero, W/M/V exact. Cross-format rejection old/new. No peer speed claim."
+}
