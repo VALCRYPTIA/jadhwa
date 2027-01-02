@@ -1,0 +1,34 @@
+{
+  "stage": "Twelve-sector 768-layer width90 first physical attempt; fail closed at execution limit.",
+  "parameters": 6289920,
+  "layers": 768,
+  "rows": 2,
+  "sectors": 12,
+  "parameter_row_products_per_update": 12579840,
+  "lr": 1e-05,
+  "decision": "Unqualified; no published receipt. Do not count as qualified update. No guard, fuel bound, precision, runtime or version changes.",
+  "initialization_assembly": {
+    "primary": {
+      "initialization_seconds": 65.436373731005,
+      "assembly_seconds": 14.734129382995889
+    },
+    "independent": {
+      "initialization_seconds": 64.0765464730066,
+      "assembly_seconds": 14.834357019994059
+    }
+  },
+  "training": {
+    "primary_seconds": 420.57371887599584,
+    "exit_code": 1,
+    "stderr": "تجاوز حد خطوات التنفيذ\n",
+    "receipt_bytes": 0,
+    "bank_files_created": 3840,
+    "output_bytes": 251596800,
+    "unsealed_physical_catalog_sha256": "f8c77945f18a30dedca1181c08b4734ffd0ceadf77da6b407891cf7e431f6d1a",
+    "independent_training_not_attempted": true,
+    "input_catalog_equal_and_bound_to_request": true,
+    "input_catalog_sha256": "8f4ccb3e11f99b0917adeec4af37a9f449602064ec4936e8c6ac139316f3856d",
+    "request_sha256": "8bd5d5bd4de45ddac3d8e91b450c0a1ddb62daf4fcfa9a1772fa7ac86f4747c2"
+  },
+  "next_hypothesis": "Separate final verification and receipt assembly into bounded read-only child preserving original checks. Because all physical bank files exist, late-stage exhaustion is plausible, exact failing instruction not yet localized."
+}
