@@ -1,0 +1,162 @@
+{
+  "stage": "Actual maximum-depth 12-sector execution, 768 layers, 15,360 independent parameters.",
+  "decision": "Optional depth qualification at width4; no width180/25M physical claim, no default or version change.",
+  "actual": {
+    "actual_updates_completed": 2,
+    "layers": 768,
+    "lr": 1e-05,
+    "parameters": 15360,
+    "results": [
+      {
+        "assembly_seconds": 11.118132310992223,
+        "bank_catalog_sha256": "52be9d890dec9a5989d7c9ac99e510eedb555197d2c1a191eff34899a5038d94",
+        "build": "primary",
+        "conditional_WMV": [
+          {
+            "bit_exact": 15360,
+            "count": 15360,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 15360,
+            "count": 15360,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 15360,
+            "count": 15360,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "existing_primary_execution_reused": true,
+        "initialization_seconds": 13.65623720700387,
+        "input_unchanged": true,
+        "loss_before": 1.3862943611198906,
+        "math_G_W": [
+          {
+            "bit_exact": 15360,
+            "count": 15360,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 15360,
+            "count": 15360,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "output_bytes": 614400,
+        "receipt_sha256": "bb1a555b7df4f902707b39d48eb1ff2f1e24340e412d24fc5a3cb7346594313b",
+        "request_sha256": "b2bacf42522c1389454431ca724e7118d05e8901fd3ea93de015992e2114910a",
+        "resume_seconds": 11.372475829004543,
+        "training_seconds": 259.3464328320115,
+        "wait4_rss_kib_not_aggregate": null
+      },
+      {
+        "assembly_seconds": 11.04498580499785,
+        "bank_catalog_sha256": "52be9d890dec9a5989d7c9ac99e510eedb555197d2c1a191eff34899a5038d94",
+        "build": "independent",
+        "conditional_WMV": [
+          {
+            "bit_exact": 15360,
+            "count": 15360,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 15360,
+            "count": 15360,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 15360,
+            "count": 15360,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "existing_primary_execution_reused": false,
+        "initialization_seconds": 12.984476391997305,
+        "input_unchanged": true,
+        "loss_before": 1.3862943611198906,
+        "math_G_W": [
+          {
+            "bit_exact": 15360,
+            "count": 15360,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          },
+          {
+            "bit_exact": 15360,
+            "count": 15360,
+            "max_abs": 0.0,
+            "outside_gate": 0
+          }
+        ],
+        "output_bytes": 614400,
+        "receipt_sha256": "bb1a555b7df4f902707b39d48eb1ff2f1e24340e412d24fc5a3cb7346594313b",
+        "request_sha256": "b2bacf42522c1389454431ca724e7118d05e8901fd3ea93de015992e2114910a",
+        "resume_seconds": 11.138260923995404,
+        "training_seconds": 265.95137622300535,
+        "wait4_rss_kib_not_aggregate": 78492
+      }
+    ],
+    "rows": 2,
+    "sectors": 12
+  },
+  "external_numpy": {
+    "step": 1,
+    "framework": "numpy",
+    "version": "2.3.5",
+    "parameters": 15360,
+    "layers": 768,
+    "rows": 2,
+    "setup_seconds": 0.25734180299332365,
+    "compute_seconds": [
+      0.01028305599174928,
+      0.012452476003090851,
+      0.008621004992164671
+    ],
+    "median_compute_seconds": 0.01028305599174928,
+    "process_peak_rss_kib_through_setup_and_compute": 25416,
+    "loss_before": 1.3862943611198906,
+    "differences_vs_sealed_jadhwa": {
+      "G": {
+        "count": 15360,
+        "bit_exact": 944,
+        "outside_gate": 9287,
+        "max_abs": 8.604228440844963e-16,
+        "sha256": "7263f1b9127568abc151c4d8c27ed772d0266ef451752e2bd79f4634e2724734"
+      },
+      "W": {
+        "count": 15360,
+        "bit_exact": 13941,
+        "outside_gate": 0,
+        "max_abs": 2.168404344971009e-19,
+        "sha256": "81426ee0ddf5ccd8855bbed5c1a84d92f5963781c9f91459b9d8470ec7e97380"
+      },
+      "M": {
+        "count": 15360,
+        "bit_exact": 925,
+        "outside_gate": 2084,
+        "max_abs": 8.673617379884035e-17,
+        "sha256": "d17ff8228c552565a8551989a77ce54da9a04690b1f311c41ff94b25d3eb7ec8"
+      },
+      "V": {
+        "count": 15360,
+        "bit_exact": 546,
+        "outside_gate": 0,
+        "max_abs": 2.913793338554793e-19,
+        "sha256": "7108a3d0b9175e468ea4ca0e3ff465caafa71e5b30db324f6f8477e2ead21b00"
+      }
+    },
+    "contract": "same actual prior sealed FP64 banks and data, fresh twelve-sector LR=1e-5 step, CPU affinity 0–3, 3 independent one-step in-memory natural computations; no sealed audit, no file publication, no compensation; setup separate, verification excluded; RSS not PSS or memory limit."
+  },
+  "qualification_note": "First primary training exited 0 with 14-line receipt and 3840 physical bank files. External checker mistakenly expected request framing (15 lines). Corrected only the external verification receipt flag, reused original primary physical output and timing; no change to Burhan source, runtime, numerical gate, guards or input. Primary wait4 RSS was not saved, so null. Independent build executed fresh, both mathematical and conditioned oracles passed.",
+  "comparison_scope": "The natural NumPy in-memory compute times exclude sealed file loading/receipts/publication, while Jadhwa training includes them; no speed or aggregate memory equivalence claim. NumPy natural W was within 7e-18, but G and M were not. PyTorch/JAX/TensorFlow unavailable in this execution environment."
+}
