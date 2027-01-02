@@ -1,0 +1,80 @@
+{
+  "stage": "Paired sector review at 16,680,960 independent connected parameters",
+  "decision": "Exact full training at larger size, but inconsistent speed across reversed-order pairs. Evidence only, retain optional qualification at 4.193M, no default or release change.",
+  "parameters": 16680960,
+  "layers": 512,
+  "rows_per_update": 2,
+  "parameter_row_products_per_update": 33361920,
+  "step": 4,
+  "learning_rate": 1e-05,
+  "physical_training_replays": 4,
+  "new_sequential_updates": 0,
+  "scope": "Same RC68 pinned request and retained step3 state, CPU 0–3, two independent builds and reversed order. No assembly or peer rerun. All 5 banks exactly match retained RC68 step4 reference. Wait4 RSS is not aggregate process-tree memory.",
+  "records": [
+    {
+      "parameters": 16680960,
+      "layers": 512,
+      "rows": 2,
+      "step": 4,
+      "lr": 1e-05,
+      "build": "primary",
+      "metrics": {
+        "baseline": {
+          "train_seconds": 518.9622265849903,
+          "wait4_rss_kib_not_aggregate": 75500,
+          "output_bytes": 667238400,
+          "physical_catalog_sha256": "7be62d8b93ff3607681bb61e617a7740c61be27a5a9bded2c57d05b199b85ae4",
+          "receipt_sha256": "cffbe0e8eee125b189ba4a9e52e1392a37d95d07bd44c81ffd4734cc6ee3dc13",
+          "request_sha256": "127cbd7f592e51babded43b7e207868c07bd0c62b471b2ed6c989b3bb5126078",
+          "exact": true,
+          "input_unchanged": true
+        },
+        "new": {
+          "train_seconds": 441.5724914279999,
+          "wait4_rss_kib_not_aggregate": 75708,
+          "output_bytes": 667238400,
+          "physical_catalog_sha256": "7be62d8b93ff3607681bb61e617a7740c61be27a5a9bded2c57d05b199b85ae4",
+          "receipt_sha256": "cffbe0e8eee125b189ba4a9e52e1392a37d95d07bd44c81ffd4734cc6ee3dc13",
+          "request_sha256": "127cbd7f592e51babded43b7e207868c07bd0c62b471b2ed6c989b3bb5126078",
+          "exact": true,
+          "input_unchanged": true
+        }
+      },
+      "train_improvement": 0.14912402327670427,
+      "scope": "Exact replay of prior qualified fourth step, not additional sequential training. Same pinned request, input state, CPU 0–3, all five banks and receipt identical. No assembly time, RSS not aggregate."
+    },
+    {
+      "parameters": 16680960,
+      "layers": 512,
+      "rows": 2,
+      "step": 4,
+      "lr": 1e-05,
+      "build": "independent",
+      "metrics": {
+        "new": {
+          "train_seconds": 466.86055363100604,
+          "wait4_rss_kib_not_aggregate": 75580,
+          "output_bytes": 667238400,
+          "physical_catalog_sha256": "7be62d8b93ff3607681bb61e617a7740c61be27a5a9bded2c57d05b199b85ae4",
+          "receipt_sha256": "cffbe0e8eee125b189ba4a9e52e1392a37d95d07bd44c81ffd4734cc6ee3dc13",
+          "request_sha256": "127cbd7f592e51babded43b7e207868c07bd0c62b471b2ed6c989b3bb5126078",
+          "exact": true,
+          "input_unchanged": true
+        },
+        "baseline": {
+          "train_seconds": 432.5766363149887,
+          "wait4_rss_kib_not_aggregate": 75452,
+          "output_bytes": 667238400,
+          "physical_catalog_sha256": "7be62d8b93ff3607681bb61e617a7740c61be27a5a9bded2c57d05b199b85ae4",
+          "receipt_sha256": "cffbe0e8eee125b189ba4a9e52e1392a37d95d07bd44c81ffd4734cc6ee3dc13",
+          "request_sha256": "127cbd7f592e51babded43b7e207868c07bd0c62b471b2ed6c989b3bb5126078",
+          "exact": true,
+          "input_unchanged": true
+        }
+      },
+      "train_improvement": -0.07925512946809454,
+      "scope": "Exact replay of prior qualified fourth step, not additional sequential training. Same pinned request, input state, CPU 0–3, all five banks and receipt identical. No assembly time, RSS not aggregate."
+    }
+  ],
+  "prior_comparison_note": "RC68 peers computed natural in-memory math under a lighter contract. No new peer timing or speed/memory superiority claimed."
+}
