@@ -1,0 +1,181 @@
+{
+  "stage": "Optional isolated paired-sector review; two supervisor processes, at most two review workers per supervisor, publication one per supervisor. Original type23 unchanged. No arithmetic, reduction order, guard, fuel or default change.",
+  "decision": "Qualified optional source on narrow and 4.193M physical workload; not default; larger workload remains unqualified.",
+  "guards_rejections_per_build": 15,
+  "narrow_rejections_per_build": 7,
+  "narrow": {
+    "parameters": 160,
+    "layers": 8,
+    "rows": 2,
+    "binary_canonical_receipts_match_qualified_hex": true,
+    "results": [
+      {
+        "build": "primary",
+        "initialization_seconds": 0.2871100310003385,
+        "assembly_seconds": 0.8810450619930634,
+        "steps": [
+          {
+            "step": 1,
+            "seconds": 10.503422060995945,
+            "receipt_sha256": "46fab54f0fda005e9fb7412e7274f6feee463eb0d21533af949a9b3783eea3b9",
+            "canonical_catalog_sha256": "964f1eb7896e58d89cd9ece9c6121c151a0649d580fefb19d6af413888197e02",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          },
+          {
+            "step": 2,
+            "seconds": 9.814738867004053,
+            "receipt_sha256": "f0b388411c38fef6b1fc37e15c309b68b91e43b763e778e6fb0c3aec3c1e683b",
+            "canonical_catalog_sha256": "b23b2afdbedd788049124229c321f1b528c54f74cf2872f5b407eb4235399268",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          },
+          {
+            "step": 3,
+            "seconds": 11.812363526012632,
+            "receipt_sha256": "0b28b62b129b419df48a08904dcf441fe256b7b77abaa8105d800ae3bc82b948",
+            "canonical_catalog_sha256": "14f0d23545868e84050bf1f5e5c675347f92599ffb14f4a040714f15eb576a19",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          },
+          {
+            "step": 4,
+            "seconds": 13.887345476992778,
+            "receipt_sha256": "23e14dadeba05f2077bc9bd9956067d3e43ef263cc0bdeaa1780ae5151d7070e",
+            "canonical_catalog_sha256": "ad960f81a2e65ee2389a60ffd8f289d256dcc75851ceb818d49ccd59a9963805",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          }
+        ]
+      },
+      {
+        "build": "independent",
+        "initialization_seconds": 0.3413220639922656,
+        "assembly_seconds": 0.5367188539967174,
+        "steps": [
+          {
+            "step": 1,
+            "seconds": 12.71645393599465,
+            "receipt_sha256": "46fab54f0fda005e9fb7412e7274f6feee463eb0d21533af949a9b3783eea3b9",
+            "canonical_catalog_sha256": "964f1eb7896e58d89cd9ece9c6121c151a0649d580fefb19d6af413888197e02",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          },
+          {
+            "step": 2,
+            "seconds": 10.582817982998677,
+            "receipt_sha256": "f0b388411c38fef6b1fc37e15c309b68b91e43b763e778e6fb0c3aec3c1e683b",
+            "canonical_catalog_sha256": "b23b2afdbedd788049124229c321f1b528c54f74cf2872f5b407eb4235399268",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          },
+          {
+            "step": 3,
+            "seconds": 11.041420294001,
+            "receipt_sha256": "0b28b62b129b419df48a08904dcf441fe256b7b77abaa8105d800ae3bc82b948",
+            "canonical_catalog_sha256": "14f0d23545868e84050bf1f5e5c675347f92599ffb14f4a040714f15eb576a19",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          },
+          {
+            "step": 4,
+            "seconds": 12.14143293199595,
+            "receipt_sha256": "23e14dadeba05f2077bc9bd9956067d3e43ef263cc0bdeaa1780ae5151d7070e",
+            "canonical_catalog_sha256": "ad960f81a2e65ee2389a60ffd8f289d256dcc75851ceb818d49ccd59a9963805",
+            "bin_bytes": 6400,
+            "hex_bytes": 12800,
+            "exact": true
+          }
+        ]
+      }
+    ]
+  },
+  "matched_training": {
+    "parameters": 4193280,
+    "layers": 512,
+    "rows": 2,
+    "same_verified_initial_banks": true,
+    "all_exact_to_RC68_optional_baseline": true,
+    "records": [
+      {
+        "build": "primary",
+        "metrics": {
+          "baseline": {
+            "train_seconds": 264.5091791409941,
+            "assembly_seconds": 14.647689920995617,
+            "wait4_rss_kib_not_aggregate": 63532,
+            "assembly_wait4_rss": 46084,
+            "output_bytes": 167731200,
+            "physical_catalog_sha256": "a7e47bb712eeb03c20d534d3d4f931fb952c7940a2fa7bafaf0a592a990d0520",
+            "receipt_sha256": "c032dc3dd1141e550f5fedd42a392d1f1107e3eb490c88fbcaf6d583114db161",
+            "exact": true
+          },
+          "new": {
+            "train_seconds": 258.4467702550028,
+            "assembly_seconds": 9.877029579001828,
+            "wait4_rss_kib_not_aggregate": 63660,
+            "assembly_wait4_rss": 45920,
+            "output_bytes": 167731200,
+            "physical_catalog_sha256": "a7e47bb712eeb03c20d534d3d4f931fb952c7940a2fa7bafaf0a592a990d0520",
+            "receipt_sha256": "c032dc3dd1141e550f5fedd42a392d1f1107e3eb490c88fbcaf6d583114db161",
+            "exact": true
+          }
+        },
+        "train_improvement": 0.022919465047221754,
+        "assembly_improvement": 0.325693701035796
+      },
+      {
+        "build": "independent",
+        "metrics": {
+          "new": {
+            "train_seconds": 250.37045706799836,
+            "assembly_seconds": 10.533496424002806,
+            "wait4_rss_kib_not_aggregate": 63468,
+            "assembly_wait4_rss": 45828,
+            "output_bytes": 167731200,
+            "physical_catalog_sha256": "a7e47bb712eeb03c20d534d3d4f931fb952c7940a2fa7bafaf0a592a990d0520",
+            "receipt_sha256": "c032dc3dd1141e550f5fedd42a392d1f1107e3eb490c88fbcaf6d583114db161",
+            "exact": true
+          },
+          "baseline": {
+            "train_seconds": 267.8561413520074,
+            "assembly_seconds": 9.642604612003197,
+            "wait4_rss_kib_not_aggregate": 63292,
+            "assembly_wait4_rss": 45792,
+            "output_bytes": 167731200,
+            "physical_catalog_sha256": "a7e47bb712eeb03c20d534d3d4f931fb952c7940a2fa7bafaf0a592a990d0520",
+            "receipt_sha256": "c032dc3dd1141e550f5fedd42a392d1f1107e3eb490c88fbcaf6d583114db161",
+            "exact": true
+          }
+        },
+        "train_improvement": 0.06528013207294714,
+        "assembly_improvement": -0.09239120007996782
+      }
+    ],
+    "metric_note": "Two reversed-order matched pairs, CPU affinity 0–3; assembly separate, training includes sealed publication; wait4 not aggregate PSS."
+  },
+  "binary_sha256": {
+    "primary": {
+      "seed-direct": "b36e2427fa744544b6ec730613a06f3d0c6816b18698fc5bec88ae5a7d33a85e",
+      "coordinator": "a38ac83a309f67f7c27b65dac2ca080747e0c69d3318416b546c2e5a0649dc23",
+      "guards": "e4e13e14f8b3f27e33e1cb3f77fb60e7e956ac6d2dc32074ead664cbaa438945"
+    },
+    "independent": {
+      "seed-direct": "b36e2427fa744544b6ec730613a06f3d0c6816b18698fc5bec88ae5a7d33a85e",
+      "coordinator": "a38ac83a309f67f7c27b65dac2ca080747e0c69d3318416b546c2e5a0649dc23",
+      "guards": "e4e13e14f8b3f27e33e1cb3f77fb60e7e956ac6d2dc32074ead664cbaa438945"
+    }
+  },
+  "source_sha256": {
+    "مولد_مراجعة_قطاعين_معزولة.برهان": "ba091b080a53447680d0e51dbf30a46b72f9866b21c0787db63676c9ae60b4eb",
+    "اختبار_حراس_مراجعة_زوج.برهان": "84c5b34a71ef81fac834fe5d115f06ba21c92f8a6737887c35326613bc8a056b"
+  },
+  "build_note": "Two independent builds; exact reversible compiler literal dictionary repacking, no limit change. CPU x86-64 only. Assembly uses same executable in both arms; assembly difference not a candidate effect. No competitor or overall memory win."
+}
