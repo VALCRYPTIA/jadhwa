@@ -1,0 +1,178 @@
+{
+  "parameters": 16680960,
+  "layers": 512,
+  "rows": 2,
+  "read_only": true,
+  "actual_training_updates_in_this_stage": 0,
+  "same_inputs": true,
+  "records": [
+    {
+      "phase": "assembly",
+      "input_physical_catalog_sha256": "3b01c9ec1987c9f261c11753327b8e7b5e5108542b86eacd7ba09101f9d73cd7",
+      "request_sha256": "bb06dcad0d1c38b4ab9486e62cc1bb3d9d7f0f455765b7544ee9fcc830702377",
+      "pairs": [
+        {
+          "build": "primary",
+          "pair": 0,
+          "metrics": {
+            "baseline": {
+              "seconds": 15.607339839989436,
+              "wait4_rss_kib_not_aggregate": 46612,
+              "request_sha256": "bb06dcad0d1c38b4ab9486e62cc1bb3d9d7f0f455765b7544ee9fcc830702377"
+            },
+            "new": {
+              "seconds": 13.640234451013384,
+              "wait4_rss_kib_not_aggregate": 46340,
+              "request_sha256": "bb06dcad0d1c38b4ab9486e62cc1bb3d9d7f0f455765b7544ee9fcc830702377"
+            }
+          },
+          "improvement": 0.12603719846837036,
+          "exact": true
+        },
+        {
+          "build": "primary",
+          "pair": 1,
+          "metrics": {
+            "new": {
+              "seconds": 13.50410381500842,
+              "wait4_rss_kib_not_aggregate": 46468,
+              "request_sha256": "bb06dcad0d1c38b4ab9486e62cc1bb3d9d7f0f455765b7544ee9fcc830702377"
+            },
+            "baseline": {
+              "seconds": 15.662773300995468,
+              "wait4_rss_kib_not_aggregate": 46596,
+              "request_sha256": "bb06dcad0d1c38b4ab9486e62cc1bb3d9d7f0f455765b7544ee9fcc830702377"
+            }
+          },
+          "improvement": 0.13782166443345323,
+          "exact": true
+        },
+        {
+          "build": "independent",
+          "pair": 0,
+          "metrics": {
+            "new": {
+              "seconds": 13.421769264998147,
+              "wait4_rss_kib_not_aggregate": 46612,
+              "request_sha256": "bb06dcad0d1c38b4ab9486e62cc1bb3d9d7f0f455765b7544ee9fcc830702377"
+            },
+            "baseline": {
+              "seconds": 15.273341438994976,
+              "wait4_rss_kib_not_aggregate": 46484,
+              "request_sha256": "bb06dcad0d1c38b4ab9486e62cc1bb3d9d7f0f455765b7544ee9fcc830702377"
+            }
+          },
+          "improvement": 0.12122901733012437,
+          "exact": true
+        },
+        {
+          "build": "independent",
+          "pair": 1,
+          "metrics": {
+            "baseline": {
+              "seconds": 15.324103206992731,
+              "wait4_rss_kib_not_aggregate": 46596,
+              "request_sha256": "bb06dcad0d1c38b4ab9486e62cc1bb3d9d7f0f455765b7544ee9fcc830702377"
+            },
+            "new": {
+              "seconds": 13.647525622000103,
+              "wait4_rss_kib_not_aggregate": 46596,
+              "request_sha256": "bb06dcad0d1c38b4ab9486e62cc1bb3d9d7f0f455765b7544ee9fcc830702377"
+            }
+          },
+          "improvement": 0.10940787609858749,
+          "exact": true
+        }
+      ],
+      "median_baseline_seconds": 15.465721523491084,
+      "median_new_seconds": 13.572169133010902,
+      "median_improvement": 0.12243543811415714,
+      "input_unchanged": true
+    },
+    {
+      "phase": "resume",
+      "input_physical_catalog_sha256": "49909e83b1b779b491e340b3cf5b9ff194080423940cd1997c1b0339145cd922",
+      "request_sha256": "127cbd7f592e51babded43b7e207868c07bd0c62b471b2ed6c989b3bb5126078",
+      "pairs": [
+        {
+          "build": "primary",
+          "pair": 0,
+          "metrics": {
+            "baseline": {
+              "seconds": 15.97404901900154,
+              "wait4_rss_kib_not_aggregate": 47520,
+              "request_sha256": "127cbd7f592e51babded43b7e207868c07bd0c62b471b2ed6c989b3bb5126078"
+            },
+            "new": {
+              "seconds": 13.625831874000141,
+              "wait4_rss_kib_not_aggregate": 47584,
+              "request_sha256": "127cbd7f592e51babded43b7e207868c07bd0c62b471b2ed6c989b3bb5126078"
+            }
+          },
+          "improvement": 0.1470019994434808,
+          "exact": true
+        },
+        {
+          "build": "primary",
+          "pair": 1,
+          "metrics": {
+            "new": {
+              "seconds": 13.836400626998511,
+              "wait4_rss_kib_not_aggregate": 47560,
+              "request_sha256": "127cbd7f592e51babded43b7e207868c07bd0c62b471b2ed6c989b3bb5126078"
+            },
+            "baseline": {
+              "seconds": 15.471419616995263,
+              "wait4_rss_kib_not_aggregate": 47760,
+              "request_sha256": "127cbd7f592e51babded43b7e207868c07bd0c62b471b2ed6c989b3bb5126078"
+            }
+          },
+          "improvement": 0.1056799589483497,
+          "exact": true
+        },
+        {
+          "build": "independent",
+          "pair": 0,
+          "metrics": {
+            "new": {
+              "seconds": 13.685526370987645,
+              "wait4_rss_kib_not_aggregate": 47488,
+              "request_sha256": "127cbd7f592e51babded43b7e207868c07bd0c62b471b2ed6c989b3bb5126078"
+            },
+            "baseline": {
+              "seconds": 15.888496835003025,
+              "wait4_rss_kib_not_aggregate": 47648,
+              "request_sha256": "127cbd7f592e51babded43b7e207868c07bd0c62b471b2ed6c989b3bb5126078"
+            }
+          },
+          "improvement": 0.13865191193934367,
+          "exact": true
+        },
+        {
+          "build": "independent",
+          "pair": 1,
+          "metrics": {
+            "baseline": {
+              "seconds": 18.21139864399447,
+              "wait4_rss_kib_not_aggregate": 47504,
+              "request_sha256": "127cbd7f592e51babded43b7e207868c07bd0c62b471b2ed6c989b3bb5126078"
+            },
+            "new": {
+              "seconds": 13.89614651100419,
+              "wait4_rss_kib_not_aggregate": 47472,
+              "request_sha256": "127cbd7f592e51babded43b7e207868c07bd0c62b471b2ed6c989b3bb5126078"
+            }
+          },
+          "improvement": 0.23695336186676197,
+          "exact": true
+        }
+      ],
+      "median_baseline_seconds": 15.931272927002283,
+      "median_new_seconds": 13.760963498993078,
+      "median_improvement": 0.136229505197334,
+      "input_unchanged": true
+    }
+  ],
+  "terminal_rejects": 4,
+  "metric_note": "CPU affinity 0–3. Four reversed-order matched pairs per phase; wait4 not aggregate PSS. Full read/audit/request, not training."
+}
