@@ -8,10 +8,10 @@
 
 | Version | Status | Qualified scope |
 |---|---|---|
-| **[2.0.0-rc.67](أدلة/release-2.0.0-rc.67.md)** | Operational candidate on `main` | Optional native Burhan initialization followed by four actual consecutive updates, 8,340,480 independent connected parameters, 256 layers, two rows, two independent builds. Max W error 1.616×10⁻²⁷; last three exact. |
+| **[2.0.0-rc.68](أدلة/release-2.0.0-rc.68.md)** | Operational candidate on `main` | Eight sectors, 16,680,960 independent connected parameters, 512 layers, two rows, four actual consecutive updates in two independent builds. Max W error 5.049×10⁻²⁹; last three exact. |
 | **[1.2.0](أدلة/release-1.2.0.md)** | [Frozen stable](https://github.com/VALCRYPTIA/jadhwa/tree/release/1.2.0-stable) | One billion physical independent FP64 parameters across 1,000 independent experts, not a connected billion-parameter model. |
 
-RC67: 16,680,960 parameter-row products per step, 66,723,840 over four; neither number is an independent parameter count. Strict gate 7×10⁻¹⁸. Qualified on Linux x86-64 CPU only. [Fresh NumPy comparison](أدلة/release-2.0.0-rc.67.md) uses a lighter audit contract; no general speed superiority. [Frozen RC66](أدلة/release-2.0.0-rc.66.md) retains PyTorch/JAX comparisons on a different fixture.
+RC68: 33,361,920 parameter-row products per step, 133,447,680 over four; neither is an independent parameter count. Strict gate 7×10⁻¹⁸, Linux x86-64 CPU only. [NumPy comparison](أدلة/release-2.0.0-rc.68.md) has a lighter audit contract; no general speed superiority. [Frozen RC67](أدلة/release-2.0.0-rc.67.md) · [RC66 with PyTorch/JAX comparison](أدلة/release-2.0.0-rc.66.md).
 
 ## Start in 30 seconds
 
@@ -70,12 +70,12 @@ Numerical result: `[58,64,139,154]`. The portable and native graph entry points 
 | Resume directly from sealed publication without copying (optional) | [Resume interface](واجهة_استئناف_رباعي.برهان) | [Qualification and contract](توثيق/استئناف-رباعي-مباشر.md) |
 | Allocation-free direct resume validation (optional) | [Direct validation interface](واجهة_استئناف_فحص_مباشر.برهان) | [Qualification and matched metrics](توثيق/استئناف-بلا-تخصيص.md) |
 | One-command isolated sealed resume (optional) | [Isolated resume](واجهة_استئناف_رباعية_معزولة.برهان) | [Contract and matched evidence](توثيق/استئناف-معزول.md) |
-| Eight connected sectors (experimental; 512 layers and 16,680,960 independent parameters; three consecutive qualified steps per build) | [Separate sources](مسارات/ثمانية_قطاعات/مصادر/) · [Complete receipt](مسارات/ثمانية_قطاعات/مراجعة_معزولة/) | [Contract and evidence](توثيق/ثمانية-قطاعات.md) |
+| Eight connected sectors (experimental; 512 layers and 16,680,960 independent parameters; four consecutive qualified steps per build) | [Separate sources](مسارات/ثمانية_قطاعات/مصادر/) · [Complete receipt](مسارات/ثمانية_قطاعات/مراجعة_معزولة/) | [Contract and evidence](توثيق/ثمانية-قطاعات.md) |
 
 ## Documentation and benchmarks
 
-- [RC23–66 release history and earlier operating paths](توثيق/RELEASE_HISTORY.en.md) · [CHANGELOG](CHANGELOG.md).
-- [RC66 raw evidence](أدلة/rc66-four-sector-low-rate-four.json) · [Peer comparison](توثيق/مقارنة-أربع-خطوات-رباعية.md) · [Coordinator phase profile](توثيق/قياس-مراحل-رباعية.md) · [Optional parallel publication and limits](توثيق/نشر-رباعي-متواز.md).
+- [RC23–67 release history and earlier operating paths](توثيق/RELEASE_HISTORY.en.md) · [CHANGELOG](CHANGELOG.md).
+- [RC68 evidence](أدلة/release-2.0.0-rc.68.md) · [RC67 evidence](أدلة/release-2.0.0-rc.67.md) · [RC66 raw evidence](أدلة/rc66-four-sector-low-rate-four.json) · [Peer comparison](توثيق/مقارنة-أربع-خطوات-رباعية.md) · [Coordinator phase profile](توثيق/قياس-مراحل-رباعية.md) · [Optional parallel publication and limits](توثيق/نشر-رباعي-متواز.md).
 - [Physical billion proof](أدلة/billion-packed-bank.md) · [Logical repeated work](أدلة/operating-envelope.md) (not a trillion physical parameters).
 - [Tests](اختبارات/README.md) · [Benchmarks](قياسات/README.md) · [Documentation](توثيق/) · [Evidence](أدلة/) · [Dependencies](اعتماديات/).
 
